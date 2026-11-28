@@ -1,5 +1,93 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0bg312bmr",
+    "titulo": "VOLTOU O LITRÃO WELLA POR 100 CONTO",
+    "loja": "Amazon",
+    "preco": 100,
+    "precoAntigo": 218,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BG312BMR?tag=achadin022061-20",
+    "imagem": "img/7d3cd688a38fa325.jpg",
+    "data": "2026-11-28T14:01:10.930Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-6-pares-meias-soquete-invisivel-lupo-algodao-unissex/up/mlbu3086222250",
+    "titulo": "PREÇÃO NAS MEIAS DA LUPO",
+    "loja": "Mercado Livre",
+    "preco": 34,
+    "precoAntigo": 82,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/kit-6-pares-meias-soquete-invisivel-lupo-algodao-unissex/up/MLBU3086222250?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/9ceb0a6fc41e7c0d.jpg",
+    "data": "2026-11-28T13:58:54.101Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0gy9b1rql",
+    "titulo": "DESPENCOU O PREÇO DESSE HIDRATANTE",
+    "loja": "Amazon",
+    "preco": 21,
+    "precoAntigo": 53,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GY9B1RQL?tag=achadin022061-20",
+    "imagem": "img/5a17d59ca05f4ca2.jpg",
+    "data": "2026-11-28T13:58:10.615Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-dapon-h02d-bluetooth-51-modo-sem-fio-e-p2-35mm-dobravel-almofadas-maciasmicrofone-integrado-controle-no-fone-carregamento-tipo-c-preto/p/mlb24117280",
+    "titulo": "CORRE, QUE TÁ 70 CONTO O HEADPHONE DAPON!",
+    "loja": "Mercado Livre",
+    "preco": 70,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-dapon-h02d-bluetooth-51-modo-sem-fio-e-p2-35mm-dobravel-almofadas-maciasmicrofone-integrado-controle-no-fone-carregamento-tipo-c-preto/p/MLB24117280?pdp_filters=item_id%3AMLB4587377807&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/5d13672a78d73c64.jpg",
+    "data": "2026-11-28T13:58:10.461Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-sem-fio-tws-philips-tat1109wt00-na-cor-branca-com-bluetooth-microfone-tecnologia-ipx4/p/mlb46051336",
+    "titulo": "96 CONTO NO FONE SEM FIO TWS PHILIPS",
+    "loja": "Mercado Livre",
+    "preco": 96,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/fone-de-ouvido-sem-fio-tws-philips-tat1109wt00-na-cor-branca-com-bluetooth-microfone-tecnologia-ipx4/p/MLB46051336?pdp_filters=item_id%3AMLB5306087580&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/ad7839c320d26e74.jpg",
+    "data": "2026-11-28T13:56:10.111Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b076jrk1xq",
+    "titulo": "Resgate cupom do anúncio de 60%",
+    "loja": "Amazon",
+    "preco": 100.98,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B076JRK1XQ?tag=achadin022061-20",
+    "imagem": "img/e3c69482b2a4161b.jpg",
+    "data": "2026-11-28T13:54:25.105Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/power-bank-i2go-plus-10000mah-usb-c-preto/p/mlb21030521",
+    "titulo": "CARREGADOR PORTÁTIL PRA NÃO FICAR SEM BATERIA NO DIA A DIA",
+    "loja": "Mercado Livre",
+    "preco": 48.93,
+    "precoAntigo": 149.9,
+    "cupom": "GARANTIDO",
+    "link": "https://www.mercadolivre.com.br/power-bank-i2go-plus-10000mah-usb-c-preto/p/MLB21030521?pdp_filters=item_id%3AMLB4806315152&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/c69e6010d9ef3f87.jpg",
+    "data": "2026-11-28T13:54:09.488Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cq3v2kk9",
+    "titulo": "POLO 67 NO MENOR VALOR",
+    "loja": "Amazon",
+    "preco": 390,
+    "precoAntigo": 749,
+    "cupom": "BFFRAG15",
+    "link": "https://www.amazon.com.br/dp/B0CQ3V2KK9?tag=achadin022061-20",
+    "imagem": "img/5a9662e4bdc77d56.jpg",
+    "data": "2026-11-28T13:52:55.249Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b000c1vtiy",
     "titulo": "PREÇÃO NESSE CALVIN KLEIN",
     "loja": "Amazon",
@@ -3210,93 +3298,5 @@
     "link": "https://produto.mercadolivre.com.br/MLB-5352056568-tnis-puma-rebound-v6-low-bdp-moda-casual-masculino-_JM?matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/17402a1d9ecf8dbf.jpg",
     "data": "2026-11-27T19:08:29.505Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smartwatch-bettdow-fb041-com-gps-e-alexa-integrados-resistente-agua/p/mlb62961572",
-    "titulo": "SAIUU CUPOM MERCADO LIVRE!",
-    "loja": "Mercado Livre",
-    "preco": 300,
-    "precoAntigo": 1999,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/smartwatch-bettdow-fb041-com-gps-e-alexa-integrados-resistente-agua/p/MLB62961572?pdp_filters=item_id%3AMLB7779457736&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/32d94c90d6f9784c.jpg",
-    "data": "2026-11-27T19:04:31.223Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cadeira-gamer-wells-preta-healer/up/mlbu4456581321",
-    "titulo": "CADEIRA GAMER WELLS: CONFORTO PRA MARATONA DE JOGO 🎮",
-    "loja": "Mercado Livre",
-    "preco": 57.09,
-    "precoAntigo": 888.07,
-    "cupom": "SOHOJEBF",
-    "link": "https://www.mercadolivre.com.br/cadeira-gamer-wells-preta-healer/up/MLBU4456581321?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/83cab4ff5d74720e.jpg",
-    "data": "2026-11-27T19:04:29.803Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-under-armour-baller-oferta-basquete-original/up/mlbu4761244253",
-    "titulo": "TÊNIS DE BASQUETE UNDER ARMOUR PRA QUADRA COM SUPORTE E CONFORTE",
-    "loja": "Mercado Livre",
-    "preco": 327,
-    "precoAntigo": 649,
-    "cupom": "BLACKMELI",
-    "link": "https://www.mercadolivre.com.br/tenis-masculino-under-armour-baller-oferta-basquete-original/up/MLBU4761244253?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/0cb7cc313669758d.jpg",
-    "data": "2026-11-27T19:02:33.315Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3071692326-camiseta-nike-dri-fit-feminina-_jm",
-    "titulo": "CAMISETA NIKE DRI-FIT: SEQUINHA DO INÍCIO AO FIM DO TREINO",
-    "loja": "Mercado Livre",
-    "preco": 63.55,
-    "precoAntigo": 129.99,
-    "cupom": "",
-    "link": "https://produto.mercadolivre.com.br/MLB-3071692326-camiseta-nike-dri-fit-feminina-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/f028a5a7bb4715fb.jpg",
-    "data": "2026-11-27T19:02:31.420Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fdbjz8df",
-    "titulo": "CAIU MAIS A ONE BLADE INTIMATE",
-    "loja": "Amazon",
-    "preco": 120,
-    "precoAntigo": 224,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FDBJZ8DF?tag=achadin022061-20",
-    "imagem": "img/126dba7e34c68923.jpg",
-    "data": "2026-11-27T19:01:32.482Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07vryjwpb",
-    "titulo": "O MELHOR PRA SUA LAVA LOUÇAS",
-    "loja": "Amazon",
-    "preco": 80,
-    "precoAntigo": 146,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07VRYJWPB?tag=achadin022061-20",
-    "imagem": "img/495fe443149b1089.jpg",
-    "data": "2026-11-27T19:01:29.994Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-court-classic-clean-bdp-puma/up/mlbu3982004757",
-    "titulo": "PRECINHOO NO TÊNIS PUMA CASUAL",
-    "loja": "Mercado Livre",
-    "preco": 147,
-    "precoAntigo": 399,
-    "cupom": "BLACKMELI",
-    "link": "https://www.mercadolivre.com.br/tenis-court-classic-clean-bdp-puma/up/MLBU3982004757?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/6567f4c91f5de05f.jpg",
-    "data": "2026-11-27T19:00:30.886Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/azzaro-pour-homme-edt-100ml/dp/b09532p5p4",
-    "titulo": "AZZARO O SEU PERDER ESSA PROMO",
-    "loja": "Amazon",
-    "preco": 231,
-    "precoAntigo": 379,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09532P5P4?tag=achadin022061-20",
-    "imagem": "img/120f1f7711c3940f.jpg",
-    "data": "2026-11-27T18:58:29.955Z"
   }
 ]
