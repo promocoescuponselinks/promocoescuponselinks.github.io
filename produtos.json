@@ -1,5 +1,82 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b000c1vtiy",
+    "titulo": "PREÇÃO NESSE CALVIN KLEIN",
+    "loja": "Amazon",
+    "preco": 233,
+    "precoAntigo": 429,
+    "cupom": "BFFRAG15",
+    "link": "https://www.amazon.com.br/dp/B000C1VTIY?tag=achadin022061-20",
+    "imagem": "img/296f20e84892941c.jpg",
+    "data": "2026-11-28T13:49:12.319Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4012769899-kit-2-jaquetas-corta-vento-rock-saints-liso-com-capuz-_jm",
+    "titulo": "MAIS UM DO ML",
+    "loja": "Mercado Livre",
+    "preco": 500,
+    "precoAntigo": null,
+    "cupom": "BOMDEMAIS25",
+    "link": "https://produto.mercadolivre.com.br/MLB-4012769899-kit-2-jaquetas-corta-vento-rock-saints-liso-com-capuz-_JM?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/fcc14abc99b558f0.jpg",
+    "data": "2026-11-28T13:49:08.915Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/escorredor-de-louca-inoxidavel-2-andares-drenagem-automatica-bandeja-grande-360o-organizador-pia-com-porta-pratos-tigelas-talheres-copos-sensacional/p/mlb75944797",
+    "titulo": "APROVEITA O ESCORREDOR DE LOUÇA COMPLETÃO NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 63,
+    "precoAntigo": 299.98,
+    "cupom": "BOMDEMAIS25",
+    "link": "https://www.mercadolivre.com.br/escorredor-de-louca-inoxidavel-2-andares-drenagem-automatica-bandeja-grande-360o-organizador-pia-com-porta-pratos-tigelas-talheres-copos-sensacional/p/MLB75944797?pdp_filters=item_id%3AMLB7286295760&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/8fb94869435f61a2.jpg",
+    "data": "2026-11-28T13:44:10.877Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5242634804-kit-2-camisetas-dry-wolf-alpha-_jm",
+    "titulo": "KIT DUAS CAMISETAS DRY WOLF SÓ PROS ALPHA 🐺🐺🐺🐺🐺",
+    "loja": "Mercado Livre",
+    "preco": 61,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://produto.mercadolivre.com.br/MLB-5242634804-kit-2-camisetas-dry-wolf-alpha-_JM?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/a253282083512030.jpg",
+    "data": "2026-11-28T13:44:09.102Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0ft5w5r51",
+    "titulo": "PREÇO ABSURDO NESSE KIT",
+    "loja": "Amazon",
+    "preco": 419,
+    "precoAntigo": 749,
+    "cupom": "BFFRAG15",
+    "link": "https://www.amazon.com.br/dp/B0FT5W5R51?tag=achadin022061-20",
+    "imagem": "img/4a0b02335d4f3940.jpg",
+    "data": "2026-11-28T13:43:11.820Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/impressora-multifuncional-hp-smart-tank-584-preta/p/mlb34801962",
+    "titulo": "PREÇÃO, MENOS DE 600 CONTO NA SMART TANK",
+    "loja": "Mercado Livre",
+    "preco": 538,
+    "precoAntigo": 1363,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/impressora-multifuncional-hp-smart-tank-584-preta/p/MLB34801962?pdp_filters=item_id%3AMLB4319861067&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/1a494c25425c02ae.jpg",
+    "data": "2026-11-28T13:43:09.026Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-02-travesseiro-antialergico-pluma-de-ganso-70cm-x-50cm-cor-branco/p/mlb67515886",
+    "titulo": "MUITO BARATO ESSE KIT COM 2 TRAVESSEIROS ANTIALÉRGICOS",
+    "loja": "Mercado Livre",
+    "preco": 26,
+    "precoAntigo": 58,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/kit-02-travesseiro-antialergico-pluma-de-ganso-70cm-x-50cm-cor-branco/p/MLB67515886?pdp_filters=item_id%3AMLB5291533282&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/a78286a9814653b3.jpg",
+    "data": "2026-11-28T13:42:09.311Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/suplemento-em-po-z2-performance-z2-saltz-500-limao-sem-acucar-eletrolitos-x-150g-de-10-un/p/mlb65441491",
     "titulo": "NOVOS CUPONS MERCADO LIVRE!",
     "loja": "Mercado Livre",
@@ -3221,82 +3298,5 @@
     "link": "https://www.amazon.com.br/dp/B09532P5P4?tag=achadin022061-20",
     "imagem": "img/120f1f7711c3940f.jpg",
     "data": "2026-11-27T18:58:29.955Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/locao-hidratante-corporal-3-ceramidas-hidratacao-120h-cerave-473ml/p/mlb21361292",
-    "titulo": "CERAVE 3 CERAMIDAS: HIDRATAÇÃO QUE DURA 5 DIAS",
-    "loja": "Mercado Livre",
-    "preco": 25,
-    "precoAntigo": 143.9,
-    "cupom": "BLACKMELI",
-    "link": "https://www.mercadolivre.com.br/locao-hidratante-corporal-3-ceramidas-hidratacao-120h-cerave-473ml/p/MLB21361292?pdp_filters=item_id%3AMLB3269837602&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/9af53c31a9a918e2.jpg",
-    "data": "2026-11-27T18:56:29.900Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3827168491-tnis-fila-racer-speedzone-masculino-_jm",
-    "titulo": "SPEEDZONE NO MENOR PREÇO",
-    "loja": "Mercado Livre",
-    "preco": 208,
-    "precoAntigo": 599,
-    "cupom": "BLACKMELI",
-    "link": "https://produto.mercadolivre.com.br/MLB-3827168491-tnis-fila-racer-speedzone-masculino-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/1f93356a0fee3156.jpg",
-    "data": "2026-11-27T18:56:14.758Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lattafa-qaed-al-fursan-edp-masculino-eau-de-parfum-spray/p/mlb22234109",
-    "titulo": "SÓ UM DESSE PRA TE SALVAR...",
-    "loja": "Mercado Livre",
-    "preco": 107.1,
-    "precoAntigo": null,
-    "cupom": "BLACKMELI",
-    "link": "https://www.mercadolivre.com.br/lattafa-qaed-al-fursan-edp-masculino-eau-de-parfum-spray/p/MLB22234109?pdp_filters=item_id%3AMLB6908587694&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/554a6c1bc323b885.jpg",
-    "data": "2026-11-27T18:56:13.193Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-casio-g-shock-ga-2100-1a1dr-masculino-preto-carbon/up/mlbu1439835133",
-    "titulo": "CORREEE G-SHOCK CARBON POR MENOS DE 300 CONTO",
-    "loja": "Mercado Livre",
-    "preco": 284,
-    "precoAntigo": 819,
-    "cupom": "BLACKMELI",
-    "link": "https://www.mercadolivre.com.br/relogio-casio-g-shock-ga-2100-1a1dr-masculino-preto-carbon/up/MLBU1439835133?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/57ce65cc08a6d0f4.jpg",
-    "data": "2026-11-27T18:55:28.349Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4262635783-tnis-nike-sb-chron-2-masculino-_jm",
-    "titulo": "SB CHRON ROSINHA NA PROMO",
-    "loja": "Mercado Livre",
-    "preco": 189,
-    "precoAntigo": 499,
-    "cupom": "BLACKMELI",
-    "link": "https://produto.mercadolivre.com.br/MLB-4262635783-tnis-nike-sb-chron-2-masculino-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/99337ea1c365421a.jpg",
-    "data": "2026-11-27T18:54:44.677Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5665149830-tnis-fila-kr7-pro-vermelho-e-verde-_jm",
-    "titulo": "FILA CHEGOU PRA REDUZIR O PACE",
-    "loja": "Mercado Livre",
-    "preco": 207,
-    "precoAntigo": 349,
-    "cupom": "BLACKMELI",
-    "link": "https://produto.mercadolivre.com.br/MLB-5665149830-tnis-fila-kr7-pro-vermelho-e-verde-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/91d107e148c90be3.jpg",
-    "data": "2026-11-27T18:54:43.422Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/rack-arcus-para-tv-ate-75-polegadas-com-led-180-cm-organico-cedro-e-off-white/p/mlb78825660",
-    "titulo": "RACK PRA TV DE ATÉ 75 POLEGADAS",
-    "loja": "Mercado Livre",
-    "preco": 594,
-    "precoAntigo": 1999,
-    "cupom": "CUPONOMOVEIS",
-    "link": "https://www.mercadolivre.com.br/rack-arcus-para-tv-ate-75-polegadas-com-led-180-cm-organico-cedro-e-off-white/p/MLB78825660?pdp_filters=item_id%3AMLB5348424133&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/1d8789e85b7fdd19.jpg",
-    "data": "2026-11-27T18:53:58.473Z"
   }
 ]
