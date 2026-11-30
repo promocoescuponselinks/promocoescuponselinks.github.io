@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/desodorante-antitranspirante-gillette-hydra-aloe/dp/b0847kgpy5",
+    "titulo": "VOLTOU OS DESODORANTES DA GILLETTE",
+    "loja": "Amazon",
+    "preco": 1,
+    "precoAntigo": 22,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0847KGPY5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/desodorante-antitranspirante-gillette-hydra-aloe/dp/b0847kgpy5",
+    "imagem": "img/7b38d6a426b646df.jpg",
+    "data": "2026-11-30T23:49:30.830Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-e-feminino-delta-122-olympikus/up/mlbu3170073402",
+    "titulo": "OLYMPIKUS DELTA 122: LEVEZA NOS PASSOS",
+    "loja": "Mercado Livre",
+    "preco": 33.61,
+    "precoAntigo": 229.99,
+    "cupom": "",
+    "link": "https://meli.la/2zo51Ne",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-e-feminino-delta-122-olympikus/up/mlbu3170073402",
+    "imagem": "img/b2112347a8d7cf7e.jpg",
+    "data": "2026-11-30T23:45:45.112Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07xlb46nh",
+    "titulo": "NA PADARIA CUSTA 7 CONTO CADA UM",
+    "loja": "Amazon",
+    "preco": 1.5,
+    "precoAntigo": 31,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07XLB46NH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07xlb46nh",
+    "imagem": "img/e41fdfacd6c0d692.jpg",
+    "data": "2026-11-30T23:42:02.515Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/testo-essencial-formula-exclusiva-com-feno-grego-boro-arginina-zma-vitamina-b6-60-capsulas/p/mlb58582424",
     "titulo": "ELEVE A SUA TESTOSTERONA",
     "loja": "Mercado Livre",
@@ -3350,38 +3386,5 @@
     "link": "https://www.mercadolivre.com.br/escorredor-de-louca-inoxidavel-2-andares-drenagem-automatica-bandeja-grande-360o-organizador-pia-com-porta-pratos-tigelas-talheres-copos-sensacional/p/MLB75944797?pdp_filters=item_id%3AMLB7286295760&matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/8fb94869435f61a2.jpg",
     "data": "2026-11-28T13:44:10.877Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5242634804-kit-2-camisetas-dry-wolf-alpha-_jm",
-    "titulo": "KIT DUAS CAMISETAS DRY WOLF SÓ PROS ALPHA 🐺🐺🐺🐺🐺",
-    "loja": "Mercado Livre",
-    "preco": 61,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://produto.mercadolivre.com.br/MLB-5242634804-kit-2-camisetas-dry-wolf-alpha-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/a253282083512030.jpg",
-    "data": "2026-11-28T13:44:09.102Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0ft5w5r51",
-    "titulo": "PREÇO ABSURDO NESSE KIT",
-    "loja": "Amazon",
-    "preco": 419,
-    "precoAntigo": 749,
-    "cupom": "BFFRAG15",
-    "link": "https://www.amazon.com.br/dp/B0FT5W5R51?tag=achadin022061-20",
-    "imagem": "img/4a0b02335d4f3940.jpg",
-    "data": "2026-11-28T13:43:11.820Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/impressora-multifuncional-hp-smart-tank-584-preta/p/mlb34801962",
-    "titulo": "PREÇÃO, MENOS DE 600 CONTO NA SMART TANK",
-    "loja": "Mercado Livre",
-    "preco": 538,
-    "precoAntigo": 1363,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/impressora-multifuncional-hp-smart-tank-584-preta/p/MLB34801962?pdp_filters=item_id%3AMLB4319861067&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/1a494c25425c02ae.jpg",
-    "data": "2026-11-28T13:43:09.026Z"
   }
 ]
