@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0ggrhtzq5",
+    "titulo": "SEU SETUP MERECE",
+    "loja": "Amazon",
+    "preco": 824.25,
+    "precoAntigo": null,
+    "cupom": "25IMPERDIVEL",
+    "link": "https://www.amazon.com.br/dp/B0GGRHTZQ5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0ggrhtzq5",
+    "imagem": "img/0725bbc064b80439.jpg",
+    "data": "2026-11-30T22:45:12.307Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-2-baby-tee-feminina-blusa-slim-fit-manga-curta/up/mlbu3916242207",
+    "titulo": "KIT 2 BABY TEES SLIM FIT: O Nº 1 EM BLUSAS 💕",
+    "loja": "Mercado Livre",
+    "preco": 23.75,
+    "precoAntigo": 33.99,
+    "cupom": "",
+    "link": "https://meli.la/1k3JoaH",
+    "produto": "https://www.mercadolivre.com.br/kit-2-baby-tee-feminina-blusa-slim-fit-manga-curta/up/mlbu3916242207",
+    "imagem": "img/9b75f4830db138c7.jpg",
+    "data": "2026-11-30T22:44:13.006Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b093mk3z12",
+    "titulo": "BAIXOU O PREÇO DESSA AIR FRYER",
+    "loja": "Amazon",
+    "preco": 196,
+    "precoAntigo": 319,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B093MK3Z12?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b093mk3z12",
+    "imagem": "img/6a8d76c8df9efc81.jpg",
+    "data": "2026-11-30T22:41:27.362Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4470131321-chinelo-feminino-slide-nuvem-confort-ergonomico-original-_jm",
+    "titulo": "SLIDE NUVEM CONFORT: PISADA MACIA O DIA INTEIRO",
+    "loja": "Mercado Livre",
+    "preco": 35.14,
+    "precoAntigo": 69.98,
+    "cupom": "",
+    "link": "https://meli.la/1WMNKyE",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4470131321-chinelo-feminino-slide-nuvem-confort-ergonomico-original-_jm",
+    "imagem": "img/fa65da8bc76b827e.jpg",
+    "data": "2026-11-30T22:38:13.125Z"
+  },
+  {
+    "id": "ae:1005010724623265",
+    "titulo": "Fones de Ouvido Sem Fio Baseus Bowie MC2 AIR Clip-on TWS, Fones de Ouvido Bluetooth 6.0, F",
+    "loja": "AliExpress",
+    "preco": 178.36,
+    "precoAntigo": 329.91,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3MRF7up",
+    "produto": "ae:1005010724623265",
+    "imagem": "img/8b8c073d71c5e327.jpg",
+    "data": "2026-11-30T22:36:12.965Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/calca-dry-fit-masculina-tecnologica-poliamida-com-elastano/up/mlbu4537133717",
     "titulo": "CALÇA DRY-FIT É BOA DEMAIS",
     "loja": "Mercado Livre",
@@ -3301,60 +3361,5 @@
     "link": "https://www.mercadolivre.com.br/air-fryer-philco-95l-visor-glass-redstone-1800w-paf95a/p/MLB64644921?pdp_filters=item_id%3AMLB4452264949&matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/42ad8315cb77ea5d.jpg",
     "data": "2026-11-28T13:04:08.843Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/geladeira-electrolux-efficient-autosense-duplex/dp/b0dnr7tbtw",
-    "titulo": "GELADEIRA ELECTROLUX 110V PARCELADINHA",
-    "loja": "Amazon",
-    "preco": 2549,
-    "precoAntigo": 2999,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DNR7TBTW?tag=achadin022061-20",
-    "imagem": "img/6eee29a5473a323c.jpg",
-    "data": "2026-11-28T13:03:24.677Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-boost-run-w-adidas/up/mlbu3850038773",
-    "titulo": "ADIDAS BOOST RUN: IMPULSO EM CADA PASSADA 🏃‍♀️",
-    "loja": "Mercado Livre",
-    "preco": 48.33,
-    "precoAntigo": 499.99,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/tenis-boost-run-w-adidas/up/MLBU3850038773?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/5d6dea9fe58f9a93.jpg",
-    "data": "2026-11-28T13:02:10.118Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/massageador-pistola-eletrica-profissional-muscular-portatil/up/mlbu3906385947",
-    "titulo": "MASSAGEADOR PRA ALIVIAR A TENSÃO MUSCULAR APÓS OS TREINOS",
-    "loja": "Mercado Livre",
-    "preco": 24.27,
-    "precoAntigo": 70,
-    "cupom": "PROMOFLASH18",
-    "link": "https://www.mercadolivre.com.br/massageador-pistola-eletrica-profissional-muscular-portatil/up/MLBU3906385947?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/cb646560740e8eee.jpg",
-    "data": "2026-11-28T13:02:08.623Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fwmxwdgw",
-    "titulo": "MENOR VALOR NESSE LAVA E SECA",
-    "loja": "Amazon",
-    "preco": 4,
-    "precoAntigo": 4669,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FWMXWDGW?tag=achadin022061-20",
-    "imagem": "img/44950e8635136950.jpg",
-    "data": "2026-11-28T13:01:54.639Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0blt2mqy2",
-    "titulo": "VENTILADOR DE TETO INVERTER",
-    "loja": "Amazon",
-    "preco": 177,
-    "precoAntigo": 329,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BLT2MQY2?tag=achadin022061-20",
-    "imagem": "img/6fcbc283b2c227a6.jpg",
-    "data": "2026-11-28T13:01:12.338Z"
   }
 ]
