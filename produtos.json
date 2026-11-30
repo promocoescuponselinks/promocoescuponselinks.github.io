@@ -1,5 +1,89 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/camiseta-masculina-academia-dry-lupo-blusa-sport-fit/up/mlbu5539429417",
+    "titulo": "52 CONTO A PEITA DA LUPO",
+    "loja": "Mercado Livre",
+    "preco": 52,
+    "precoAntigo": 118,
+    "cupom": "CYBERMODA",
+    "link": "https://meli.la/1ZtCG42",
+    "produto": "https://www.mercadolivre.com.br/camiseta-masculina-academia-dry-lupo-blusa-sport-fit/up/mlbu5539429417",
+    "imagem": "img/ee3b03c523069ff0.jpg",
+    "data": "2026-11-30T21:42:57.065Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/boss-bottled-beyond-eau-de-parfum-for-him-50ml/p/mlb54151163",
+    "titulo": "P E R F U M A Ç O",
+    "loja": "Mercado Livre",
+    "preco": 336,
+    "precoAntigo": 592,
+    "cupom": "OFERTAS20",
+    "link": "https://meli.la/1WYmLCz",
+    "produto": "https://www.mercadolivre.com.br/boss-bottled-beyond-eau-de-parfum-for-him-50ml/p/mlb54151163",
+    "imagem": "img/575de6c810d2e52b.jpg",
+    "data": "2026-11-30T21:42:12.366Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s25-fe-5g-128gb-8gb-ram-camera-tripla-de-50128-tela-grande-de-67-jetblack/p/mlb61692896",
+    "titulo": "GALAXY S25 FE: TELA GRANDE E CÂMERA TRIPLA",
+    "loja": "Mercado Livre",
+    "preco": 299.9,
+    "precoAntigo": 4499,
+    "cupom": "",
+    "link": "https://meli.la/1UxHFrM",
+    "produto": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s25-fe-5g-128gb-8gb-ram-camera-tripla-de-50128-tela-grande-de-67-jetblack/p/mlb61692896",
+    "imagem": "img/5e0888ae7c52ac7d.jpg",
+    "data": "2026-11-30T21:40:13.374Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4082677763-camisa-social-slim-fit-eterno-masculina-gola-padre-_jm",
+    "titulo": "GOLA PADRE É ELEGANTE DEMAIS",
+    "loja": "Mercado Livre",
+    "preco": 48,
+    "precoAntigo": 78,
+    "cupom": "CYBERMODA",
+    "link": "https://meli.la/1WPap82",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4082677763-camisa-social-slim-fit-eterno-masculina-gola-padre-_jm",
+    "imagem": "img/440bd72ed194060d.jpg",
+    "data": "2026-11-30T21:39:57.310Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/hugo-boss-hugo-intense-eau-de-parfum-75ml-masculino/p/mlb35790123",
+    "titulo": "EVOLUÇÃO DO HUGO MAN",
+    "loja": "Mercado Livre",
+    "preco": 256,
+    "precoAntigo": 629,
+    "cupom": "OFERTAS20",
+    "link": "https://meli.la/1WR48We",
+    "produto": "https://www.mercadolivre.com.br/hugo-boss-hugo-intense-eau-de-parfum-75ml-masculino/p/mlb35790123",
+    "imagem": "img/f49a5e993e9494ea.jpg",
+    "data": "2026-11-30T21:39:12.345Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-2-camisetas-americana-canelada-textura-justa-basica-lisa/up/mlbu3553069810",
+    "titulo": "21 CONTO CADA CAMISA CANELADA",
+    "loja": "Mercado Livre",
+    "preco": 43,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/26pveAQ",
+    "produto": "https://www.mercadolivre.com.br/kit-2-camisetas-americana-canelada-textura-justa-basica-lisa/up/mlbu3553069810",
+    "imagem": "img/bce57e5e846c1635.jpg",
+    "data": "2026-11-30T21:36:57.204Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/loreal-paris-glycolic-bright-gel-de-limpeza-anti-marcas-com-acido-glicolico-e-niacinamida-para-todos-os-tipos-de-pele-150-ml/p/mlb36261496",
+    "titulo": "GLYCOLIC-BRIGHT: PELE UNIFORME DESDE A LIMPEZA",
+    "loja": "Mercado Livre",
+    "preco": 29.57,
+    "precoAntigo": 60.39,
+    "cupom": "",
+    "link": "https://meli.la/1D8ozia",
+    "produto": "https://www.mercadolivre.com.br/loreal-paris-glycolic-bright-gel-de-limpeza-anti-marcas-com-acido-glicolico-e-niacinamida-para-todos-os-tipos-de-pele-150-ml/p/mlb36261496",
+    "imagem": "img/9e32d3b80b3e4836.jpg",
+    "data": "2026-11-30T21:36:13.530Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07gmcx5s4",
     "titulo": "CAIU AS CARGAS SENSITIVE",
     "loja": "Amazon",
@@ -3246,82 +3330,5 @@
     "link": "https://www.mercadolivre.com.br/fone-de-ouvido-headphone-bluetooth-60-sem-fio-premium-potente-super-bass-compativel-bateria-de-50-horas-para-iphone-samsung-xiaomi-redmi-lenovo-motorola-esportivo-caminhada-academia-cor-preto-inova/p/MLB66856732?pdp_filters=item_id%3AMLB6513021468&matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/ad80b2ed84ab1bf3.jpg",
     "data": "2026-11-28T12:30:08.419Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-khamrah-qahwa-unissex-100ml-com-nf/p/mlb75491401",
-    "titulo": "ESSE FAZ SUCESSO NAS ARABIAS, corre que o cupom tá esgotando",
-    "loja": "Mercado Livre",
-    "preco": 35,
-    "precoAntigo": 253,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/perfume-arabe-khamrah-qahwa-unissex-100ml-com-nf/p/MLB75491401?pdp_filters=item_id%3AMLB7303326644&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/8b1680ca1011d075.jpg",
-    "data": "2026-11-28T12:29:40.323Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-dark-lab-premium-pure-em-po-sem-sabor-x-500g/p/mlb26796581",
-    "titulo": "QUEM NÃO TOMA NÃO CRESCE",
-    "loja": "Mercado Livre",
-    "preco": 32.92,
-    "precoAntigo": null,
-    "cupom": "PROMOFLASH18",
-    "link": "https://www.mercadolivre.com.br/creatina-dark-lab-premium-pure-em-po-sem-sabor-x-500g/p/MLB26796581?pdp_filters=item_id%3AMLB4812143184&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/c9dcdaf8cc926b10.jpg",
-    "data": "2026-11-28T12:29:38.165Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-liquid-brun-masculino-eau-de-parfum-100ml/p/mlb81014460",
-    "titulo": "PERFUMAÇO ÁRABE, praticamente igualzinho ao marly",
-    "loja": "Mercado Livre",
-    "preco": 35,
-    "precoAntigo": 419,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/perfume-arabe-liquid-brun-masculino-eau-de-parfum-100ml/p/MLB81014460?pdp_filters=item_id%3AMLB6785016028&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/cbf5180e84afc53d.jpg",
-    "data": "2026-11-28T12:28:08.454Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/colchao-inflavel-queen-nepui-com-bomba-eletrica-e-2-travesseiros/p/mlb67290243",
-    "titulo": "PREÇÃO NO COLCHÃO INFLÁVEL QUEEN COM 2 TRAVESSEIROS + ENCHEDOR ELÉTRICO",
-    "loja": "Mercado Livre",
-    "preco": 299,
-    "precoAntigo": null,
-    "cupom": "M2JMELI",
-    "link": "https://www.mercadolivre.com.br/colchao-inflavel-queen-nepui-com-bomba-eletrica-e-2-travesseiros/p/MLB67290243?pdp_filters=item_id%3AMLB6764386730&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/1a1ca1df7aa4c355.jpg",
-    "data": "2026-11-28T12:28:08.319Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07nq9pfkn",
-    "titulo": "MOP GIRATÓRIO PRA LIMPAR O CHÃO COM MAIS PRATICIDADE",
-    "loja": "Amazon",
-    "preco": 39.59,
-    "precoAntigo": 139,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07NQ9PFKN?tag=achadin022061-20",
-    "imagem": "img/29bed1e96436e90d.jpg",
-    "data": "2026-11-28T12:26:10.129Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/desodorante-nivea-invisible-aerosol-unidades/dp/b08nx5dkm1",
-    "titulo": "5 REAIS CADA DESODORANTE, é desodorante pro resto da vida",
-    "loja": "Amazon",
-    "preco": 103,
-    "precoAntigo": 190,
-    "cupom": "25OFFNIVEA",
-    "link": "https://www.amazon.com.br/dp/B08NX5DKM1?tag=achadin022061-20",
-    "imagem": "img/11349d311f9d33e6.jpg",
-    "data": "2026-11-28T12:24:24.732Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/escova-secadora-mondial-bivolt-es-02-bi/p/mlb37141751",
-    "titulo": "PREÇÃO NESSA ESCOVA SECADORA MENINAS",
-    "loja": "Mercado Livre",
-    "preco": 79.9,
-    "precoAntigo": 105.16,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/escova-secadora-mondial-bivolt-es-02-bi/p/MLB37141751?pdp_filters=item_id%3AMLB4163100949&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/fc2d7253654ddbb6.jpg",
-    "data": "2026-11-28T12:24:13.046Z"
   }
 ]
