@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d9msvssp",
+    "titulo": "CADEIRA POR 80 CONTO 😱",
+    "loja": "Amazon",
+    "preco": 81,
+    "precoAntigo": 339,
+    "cupom": "ULTIMOBLACK",
+    "link": "https://www.amazon.com.br/dp/B0D9MSVSSP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d9msvssp",
+    "imagem": "img/1c8c4336799b289a.jpg",
+    "data": "2026-11-30T22:12:57.258Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-olympikus-gama/up/mlbu3296945256",
+    "titulo": "OLYMPIKUS GAMA: CONFORTO PELA METADE DO PREÇO",
+    "loja": "Mercado Livre",
+    "preco": 34.59,
+    "precoAntigo": 329.99,
+    "cupom": "",
+    "link": "https://meli.la/21RHter",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-olympikus-gama/up/mlbu3296945256",
+    "imagem": "img/5112779497d8acf2.jpg",
+    "data": "2026-11-30T22:10:12.758Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/iphone-17e-256gb-preto-distribuidor-autorizado/p/mlb1066130044",
+    "titulo": "IPHONE 17E 256GB DIRETO DA LOJA OFICIAL",
+    "loja": "Mercado Livre",
+    "preco": 479.9,
+    "precoAntigo": 5799,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/iphone-17e-256gb-preto-distribuidor-autorizado/p/MLB1066130044?pdp_filters=item_id%3AMLB6844828954&matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://www.mercadolivre.com.br/iphone-17e-256gb-preto-distribuidor-autorizado/p/mlb1066130044",
+    "imagem": "img/0dead5e29a2c1001.jpg",
+    "data": "2026-11-30T22:06:12.491Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0c2j8dqc1",
     "titulo": "ONEBLADE 3 EM 1 NO PREÇÃO",
     "loja": "Amazon",
@@ -3308,38 +3344,5 @@
     "link": "https://www.mercadolivre.com.br/perfume-arabe-asad-elixir-masculino-edp-100ml-com-nf/p/MLB80583488?pdp_filters=item_id%3AMLB6183088862&matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/dd08cba7523d29e4.jpg",
     "data": "2026-11-28T12:44:39.824Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4258109581-kit-2-legging-grossa-feminina-cintura-alta-fitness-academia-_jm",
-    "titulo": "SEU NOVO UNIFORME DE TREINO AI Ó",
-    "loja": "Mercado Livre",
-    "preco": 39.87,
-    "precoAntigo": null,
-    "cupom": "CORREAQUIML30",
-    "link": "https://produto.mercadolivre.com.br/MLB-4258109581-kit-2-legging-grossa-feminina-cintura-alta-fitness-academia-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/a608b503917c3e1d.jpg",
-    "data": "2026-11-28T12:44:38.076Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5143190942-macaquinho-short-saia-curto-verao-soltinho-vestido-feminino-_jm",
-    "titulo": "MACAQUINHO SHORT SAIA: SOLTINHO PRO CALOR, perfeito pras festas de fim de ano",
-    "loja": "Mercado Livre",
-    "preco": 48.56,
-    "precoAntigo": 78.99,
-    "cupom": "PROMOFLASH18",
-    "link": "https://produto.mercadolivre.com.br/MLB-5143190942-macaquinho-short-saia-curto-verao-soltinho-vestido-feminino-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/87623fc128cef039.jpg",
-    "data": "2026-11-28T12:44:08.579Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/serra-corte-rapida-policorte-8pol-1600w-205mm-5000rpm-mestri-m-313-amarelo/p/mlb75368429",
-    "titulo": "ELES FAZEM NA MALDADE PQP🤤",
-    "loja": "Mercado Livre",
-    "preco": 333.36,
-    "precoAntigo": null,
-    "cupom": "MELIGVN",
-    "link": "https://www.mercadolivre.com.br/serra-corte-rapida-policorte-8pol-1600w-205mm-5000rpm-mestri-m-313-amarelo/p/MLB75368429?pdp_filters=item_id%3AMLB7145008648&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/6db95c52ef8dfd30.jpg",
-    "data": "2026-11-28T12:40:53.139Z"
   }
 ]
