@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0c2j8dqc1",
+    "titulo": "ONEBLADE 3 EM 1 NO PREÇÃO",
+    "loja": "Amazon",
+    "preco": 120,
+    "precoAntigo": 244,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C2J8DQC1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0c2j8dqc1",
+    "imagem": "img/07cd2017b0914385.jpg",
+    "data": "2026-11-30T22:04:42.246Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tratamento-facial-serum-antiolheiras-dia-e-noite-15g-sallve-todo-tipo-de-pele-dianoite/p/mlb53156425",
+    "titulo": "SÉRUM ANTIOLHEIRAS SALLVE: OLHAR DESCANSADO 👁️👄👁️",
+    "loja": "Mercado Livre",
+    "preco": 23.09,
+    "precoAntigo": 84.9,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/tratamento-facial-serum-antiolheiras-dia-e-noite-15g-sallve-todo-tipo-de-pele-dianoite/p/MLB53156425?pdp_filters=item_id%3AMLB4176632811&matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://www.mercadolivre.com.br/tratamento-facial-serum-antiolheiras-dia-e-noite-15g-sallve-todo-tipo-de-pele-dianoite/p/mlb53156425",
+    "imagem": "img/7f81351a78e90954.jpg",
+    "data": "2026-11-30T22:02:13.777Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3960350629-guarda-sol-gigante-240m-uv-praia-piscina-respiravel-vero-_jm",
+    "titulo": "ISSO AQUI SALVA NA PRAIA",
+    "loja": "Mercado Livre",
+    "preco": 103,
+    "precoAntigo": 299,
+    "cupom": "",
+    "link": "https://produto.mercadolivre.com.br/MLB-3960350629-guarda-sol-gigante-240m-uv-praia-piscina-respiravel-vero-_JM?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3960350629-guarda-sol-gigante-240m-uv-praia-piscina-respiravel-vero-_jm",
+    "imagem": "img/073a936ed35d0289.jpg",
+    "data": "2026-11-30T22:01:41.692Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-3-short-feminino-tactel-academia-praia-piscina-verao/up/mlbu4272621375",
+    "titulo": "3 SHORTS TACTEL FEMININOS: DA ACADEMIA À PISCINA",
+    "loja": "Mercado Livre",
+    "preco": 40.75,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/kit-3-short-feminino-tactel-academia-praia-piscina-verao/up/MLBU4272621375?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://www.mercadolivre.com.br/kit-3-short-feminino-tactel-academia-praia-piscina-verao/up/mlbu4272621375",
+    "imagem": "img/1e1d45e29085528f.jpg",
+    "data": "2026-11-30T22:00:12.549Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4134976789-sapato-mocassim-loafer-gugi-tratorado-conforto-premium-leve-_jm",
+    "titulo": "CAIU O PREÇO NO MOCASSIM",
+    "loja": "Mercado Livre",
+    "preco": 61,
+    "precoAntigo": 149,
+    "cupom": "CYBERMODA",
+    "link": "https://produto.mercadolivre.com.br/MLB-4134976789-sapato-mocassim-loafer-gugi-tratorado-conforto-premium-leve-_JM?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4134976789-sapato-mocassim-loafer-gugi-tratorado-conforto-premium-leve-_jm",
+    "imagem": "img/51a20a2c1a003621.jpg",
+    "data": "2026-11-30T21:59:26.668Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/chinelo-qix-full-casual-adulto-masculino-feminino-liso-eva/up/mlbu3638413956",
+    "titulo": "VOLTOU O SLIDE DA QIX",
+    "loja": "Mercado Livre",
+    "preco": 47,
+    "precoAntigo": 109,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/chinelo-qix-full-casual-adulto-masculino-feminino-liso-eva/up/MLBU3638413956?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://www.mercadolivre.com.br/chinelo-qix-full-casual-adulto-masculino-feminino-liso-eva/up/mlbu3638413956",
+    "imagem": "img/e475dc0fdf213dd5.jpg",
+    "data": "2026-11-30T21:58:41.774Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/whey-protein-3w-fresh-whey-dux-nutrition-900g-sabor-coco-e-abacaxi/p/mlb69859122",
     "titulo": "AQUI ESTAMOS FALANDO DA ELITE",
     "loja": "Mercado Livre",
@@ -3269,71 +3341,5 @@
     "link": "https://www.mercadolivre.com.br/serra-corte-rapida-policorte-8pol-1600w-205mm-5000rpm-mestri-m-313-amarelo/p/MLB75368429?pdp_filters=item_id%3AMLB7145008648&matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/6db95c52ef8dfd30.jpg",
     "data": "2026-11-28T12:40:53.139Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5350374760-tnis-feminino-casual-lancamento-novo-plataforma-confortavel-_jm",
-    "titulo": "TÊNIS PLATAFORMA CASUAL: CONFORTO COM UM UP NA ALTURA",
-    "loja": "Mercado Livre",
-    "preco": 6.8,
-    "precoAntigo": 118.99,
-    "cupom": "",
-    "link": "https://produto.mercadolivre.com.br/MLB-5350374760-tnis-feminino-casual-lancamento-novo-plataforma-confortavel-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/44f86b9adac86a32.jpg",
-    "data": "2026-11-28T12:40:10.440Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-qaed-al-fursan-edp-masculino-90ml-original-com-nf/p/mlb80724503",
-    "titulo": "CREED AVENTUS DA LATTAFA, esse não tem erro",
-    "loja": "Mercado Livre",
-    "preco": 35,
-    "precoAntigo": 277,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/perfume-arabe-qaed-al-fursan-edp-masculino-90ml-original-com-nf/p/MLB80724503?pdp_filters=item_id%3AMLB6888718584&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/bbd3ceb4f6c63227.jpg",
-    "data": "2026-11-28T12:40:08.972Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0d8v3qldd",
-    "titulo": "FILTRO DE LINHA PRA PROTEGER SEUS APARELHOS CONTRA SURTOS ELÉTRICOS",
-    "loja": "Amazon",
-    "preco": 44.59,
-    "precoAntigo": 89.9,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0D8V3QLDD?tag=achadin022061-20",
-    "imagem": "img/f686d45829ff375e.jpg",
-    "data": "2026-11-28T12:38:10.227Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hq7njmn9",
-    "titulo": "DESPENCOU O PREÇO DESSE FORNO BRASTEMP",
-    "loja": "Amazon",
-    "preco": 1911,
-    "precoAntigo": 2393,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HQ7NJMN9?tag=achadin022061-20",
-    "imagem": "img/c12c693653de46a6.jpg",
-    "data": "2026-11-28T12:37:54.627Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bd6755lc",
-    "titulo": "14 CONTO CADA PROTETOR FPS 70",
-    "loja": "Amazon",
-    "preco": 74,
-    "precoAntigo": 250,
-    "cupom": "25OFFNIVEA",
-    "link": "https://www.amazon.com.br/dp/B0BD6755LC?tag=achadin022061-20",
-    "imagem": "img/4241b17698164928.jpg",
-    "data": "2026-11-28T12:37:11.762Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-yara-elixir-feminino-eau-de-parfum-100ml/p/mlb73150122",
-    "titulo": "YARA ELIXIR, esse vale cada centavo meninas",
-    "loja": "Mercado Livre",
-    "preco": 35,
-    "precoAntigo": 288,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/perfume-arabe-yara-elixir-feminino-eau-de-parfum-100ml/p/MLB73150122?pdp_filters=item_id%3AMLB4553703993&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/b94d3f13e2b103f6.jpg",
-    "data": "2026-11-28T12:34:08.523Z"
   }
 ]
