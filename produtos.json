@@ -1,5 +1,82 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07f5rmgyw",
+    "titulo": "13 CONTO CADA HIDRATANTE NIVEA, corre que tá barato demais",
+    "loja": "Amazon",
+    "preco": 68,
+    "precoAntigo": 185,
+    "cupom": "25OFFNIVEA",
+    "link": "https://www.amazon.com.br/dp/B07F5RMGYW?tag=achadin022061-20",
+    "imagem": "img/6b8951213d0c0bf4.jpg",
+    "data": "2026-11-30T17:45:09.639Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camera-seguranca-hikvision-mini-bullet-exterior-thc-b127-lps/up/mlbu3258224170",
+    "titulo": "SUA CASA VIGIADA 24 HORAS",
+    "loja": "Mercado Livre",
+    "preco": 62,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/camera-seguranca-hikvision-mini-bullet-exterior-thc-b127-lps/up/MLBU3258224170?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/346ddf18f59770eb.jpg",
+    "data": "2026-11-30T17:44:22.998Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4447184975-kit-3-regatinhas-femininas-suplex-forro-duplo-basica-casual-_jm",
+    "titulo": "CORRE, 13 CONTO CADA REGATA PRO DIA A DIA MENINAS",
+    "loja": "Mercado Livre",
+    "preco": 40,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://produto.mercadolivre.com.br/MLB-4447184975-kit-3-regatinhas-femininas-suplex-forro-duplo-basica-casual-_JM?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/8daad55c5a57942d.jpg",
+    "data": "2026-11-30T17:43:39.975Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/soundbar-amvox-asb-0201-wireless-bluetooth-200w-bivolt-preto/p/mlb23426242",
+    "titulo": "SOUNDBAR 200W PRA TURBINAR O SOM DA TV! 🔊",
+    "loja": "Mercado Livre",
+    "preco": 499.9,
+    "precoAntigo": 2469,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/soundbar-amvox-asb-0201-wireless-bluetooth-200w-bivolt-preto/p/MLB23426242?pdp_filters=item_id%3AMLB3339217685&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/255685ffef4cd0c5.jpg",
+    "data": "2026-11-30T17:43:38.545Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3925287566-camiseta-black-skull-dry-fit-soldado-bope-preta-original-_jm",
+    "titulo": "PRECINHO NA CAMISETA DRY FIT BLACK SKULL",
+    "loja": "Mercado Livre",
+    "preco": 37,
+    "precoAntigo": 54,
+    "cupom": "",
+    "link": "https://produto.mercadolivre.com.br/MLB-3925287566-camiseta-black-skull-dry-fit-soldado-bope-preta-original-_JM?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/6c53d9a64435a2b9.jpg",
+    "data": "2026-11-30T17:41:38.360Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0fchbv7yv",
+    "titulo": "6 CONTO CADA SABONETE LÍQUIDO, isso aqui é pra fazer estoque",
+    "loja": "Amazon",
+    "preco": 67,
+    "precoAntigo": 153,
+    "cupom": "25OFFNIVEA",
+    "link": "https://www.amazon.com.br/dp/B0FCHBV7YV?tag=achadin022061-20",
+    "imagem": "img/6a9604db66b902be.jpg",
+    "data": "2026-11-30T17:41:24.883Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/proteina-growth-supplements-basic-whey-em-po-sabor-chocolate-x-1kg/p/mlb18725403",
+    "titulo": "BASIC WHEY NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 56,
+    "precoAntigo": 104,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/proteina-growth-supplements-basic-whey-em-po-sabor-chocolate-x-1kg/p/MLB18725403?pdp_filters=item_id%3AMLB4324797875&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/f9c2f6c71c24c2f3.jpg",
+    "data": "2026-11-30T17:38:23.150Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4240820381-mesinha-retangular-de-centro-sala-c-pes-palito-pvc-caramelo-_jm",
     "titulo": "COMECE A DECORAR SEU CATIVEIRO",
     "loja": "Mercado Livre",
@@ -3221,82 +3298,5 @@
     "link": "https://www.amazon.com.br/promotion/psp/A3O9G5VBP7OTZ5?btn_type=ss&btn_ref=srctok-56a00140d7081086&tag=achadin022061-20",
     "imagem": "img/ece25dc160820f0d.jpg",
     "data": "2026-11-27T22:04:16.981Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/celular-samsung-galaxy-qu%c3%a1drupla-tit%c3%a2nio/dp/b0dsyjcy45",
-    "titulo": "CORREEE S25 ULTRA 256GB BAIXOU DE PREÇO",
-    "loja": "Amazon",
-    "preco": 4363,
-    "precoAntigo": null,
-    "cupom": "SAMSUNG300",
-    "link": "https://www.amazon.com.br/dp/B0DSYJCY45?tag=achadin022061-20",
-    "imagem": "img/734815a094f9328f.jpg",
-    "data": "2026-11-27T22:03:30.903Z"
-  },
-  {
-    "id": "ae:1005012978019334",
-    "titulo": "Descascador de legumes WXCOO, em aço inoxidável, com cabo de madeira, para cortar frutas e",
-    "loja": "AliExpress",
-    "preco": 19.79,
-    "precoAntigo": 42.78,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4CemZVB",
-    "imagem": "img/403491ef2b20226b.jpg",
-    "data": "2026-11-27T22:02:58.435Z"
-  },
-  {
-    "id": "ae:1005006783027299",
-    "titulo": "Organizador de Fios para Cozinha, Suporte Fixo de Cabos Elétricos Sem Marcas para Uso Domé",
-    "loja": "AliExpress",
-    "preco": 11.08,
-    "precoAntigo": 23.83,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4diBpZr",
-    "imagem": "img/f739c5b8e1fc65bd.jpg",
-    "data": "2026-11-27T22:02:54.908Z"
-  },
-  {
-    "id": "ae:1005008580161794",
-    "titulo": "Xiaomi original usb tipo c cabo 120w 67w turbo carregador rápido mi 15 14 13 12t pro 12 11",
-    "loja": "AliExpress",
-    "preco": 14.13,
-    "precoAntigo": 30.53,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4XPbYtF",
-    "imagem": "img/9ad9fbda60e49e4e.jpg",
-    "data": "2026-11-27T22:02:52.386Z"
-  },
-  {
-    "id": "ae:1005009947504416",
-    "titulo": "Para samsung galaxy watch 7/6/6 clássico/5/5 pro/4/4 carregadores clássicos USB-C carregad",
-    "loja": "AliExpress",
-    "preco": 13.19,
-    "precoAntigo": 33.76,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3I6YUTX",
-    "imagem": "img/46e82f505cfa469f.jpg",
-    "data": "2026-11-27T22:02:48.877Z"
-  },
-  {
-    "id": "ae:1005006678116483",
-    "titulo": "Fones de ouvido sem fio Lenovo LP40 Pro, com Bluetooth 5.4, tecnologia TWS, controle por t",
-    "loja": "AliExpress",
-    "preco": 34.69,
-    "precoAntigo": 74.6,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3p2W669",
-    "imagem": "img/b41110a2441f5887.jpg",
-    "data": "2026-11-27T22:02:45.774Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/o-boticario-floratta-red-passion-eau-de-parfum-75ml/p/mlb45991710",
-    "titulo": "FLORATTA RED PASSION: O FLORAL MAIS QUERIDO DO BOTICÁRIO 🌹",
-    "loja": "Mercado Livre",
-    "preco": 119.15,
-    "precoAntigo": 229.9,
-    "cupom": "BLACKVIPMELI",
-    "link": "https://www.mercadolivre.com.br/o-boticario-floratta-red-passion-eau-de-parfum-75ml/p/MLB45991710?pdp_filters=item_id%3AMLB6415056696&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/ab862ccc9f9b9e5e.jpg",
-    "data": "2026-11-27T20:32:29.069Z"
   }
 ]
