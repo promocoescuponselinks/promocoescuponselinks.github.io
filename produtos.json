@@ -1,5 +1,93 @@
 [
   {
+    "id": "https://www.amazon.com.br/condicionado-prime-split-inverter-quente/dp/b0hqk8wkmx",
+    "titulo": "QUENTE E FRIO 9000 BTUS, no menor valor",
+    "loja": "Amazon",
+    "preco": 1444,
+    "precoAntigo": 2345,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HQK8WKMX?tag=achadin022061-20",
+    "imagem": "img/1c0b3d06f2ff72a6.jpg",
+    "data": "2026-11-30T19:15:12.680Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dckbmvh9",
+    "titulo": "PRA FAZER UM MILKSHAKE LOGO CEDO",
+    "loja": "Amazon",
+    "preco": 85,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DCKBMVH9?tag=achadin022061-20",
+    "imagem": "img/68fabca3a651baa1.jpg",
+    "data": "2026-11-30T19:15:10.272Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/monitor-gamer-aoc-agon-g50-27-144hz-05ms-ips-hdr10-g-sync-27g50f/p/mlb62870125",
+    "titulo": "CHEGA DE COLOCAR A CULPA NO MONITOR",
+    "loja": "Mercado Livre",
+    "preco": 568.02,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/monitor-gamer-aoc-agon-g50-27-144hz-05ms-ips-hdr10-g-sync-27g50f/p/MLB62870125?pdp_filters=item_id%3AMLB6233971228&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/b058f7b14b5e39f2.jpg",
+    "data": "2026-11-30T19:12:54.087Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-adidas-supernova-glide-corrida-ate-21-km-boost/up/mlbu5205259127",
+    "titulo": "CONFORTO PREMIUM PRA MARATONA",
+    "loja": "Mercado Livre",
+    "preco": 20,
+    "precoAntigo": 899,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/tenis-adidas-supernova-glide-corrida-ate-21-km-boost/up/MLBU5205259127?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/cf3d8c4d334814ca.jpg",
+    "data": "2026-11-30T19:12:09.009Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/hp-tradicional-cinza-15-6/dp/b0924gwys1",
+    "titulo": "CASA NOVA PRO SEU NOTE",
+    "loja": "Amazon",
+    "preco": 69,
+    "precoAntigo": 104,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0924GWYS1?tag=achadin022061-20",
+    "imagem": "img/c1f7fffc27d7094e.jpg",
+    "data": "2026-11-30T19:10:40.233Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/flexmove-adidas/up/mlbu3985530892",
+    "titulo": "CHINELO DAS 3 LISTRAS",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 89,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/flexmove-adidas/up/MLBU3985530892?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/13ddbc4ec2e05d7b.jpg",
+    "data": "2026-11-30T19:09:09.041Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/espelho-organico-70cm-decoracao-lapidado-design-moderno-luxo/up/mlbu3460372802",
+    "titulo": "SEU BANHEIRO MERECE UM DESSE",
+    "loja": "Mercado Livre",
+    "preco": 56,
+    "precoAntigo": 139,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/espelho-organico-70cm-decoracao-lapidado-design-moderno-luxo/up/MLBU3460372802?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/bd91fbe0d4b1808d.jpg",
+    "data": "2026-11-30T19:07:38.956Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/eps-5122-massageadorportatil-para-alivio-de-dor-de-pescoco-lombar-pernas-e-ombro/p/mlb65817665",
+    "titulo": "BAIXOU O MASSAGEADOR DA MÃOZINHA",
+    "loja": "Mercado Livre",
+    "preco": 63,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/eps-5122-massageadorportatil-para-alivio-de-dor-de-pescoco-lombar-pernas-e-ombro/p/MLB65817665?pdp_filters=item_id%3AMLB7752070392&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/7bae377baef230cf.jpg",
+    "data": "2026-11-30T19:05:38.722Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/panela-de-pressao-antiaderente-mimo-style-presscook-42-l-para-inducao-e-gas/p/mlb58330076",
     "titulo": "PANELA DE PRESSÃO QUE NÃO DEIXA NA MÃO",
     "loja": "Mercado Livre",
@@ -3210,93 +3298,5 @@
     "link": "https://www.mercadolivre.com.br/garrafa-termica-quick-flip-stanley-710ml-go-bottle-branco-cor-polar/p/MLB24221867?pdp_filters=item_id%3AMLB7842882660&matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/474aafd9a684b904.jpg",
     "data": "2026-11-27T23:14:00.070Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/conjunto-de-bowls-e-medidores-inox-electrolux-3-pecas/up/mlbu5334564236",
-    "titulo": "DESPENCOU OS BOWLS MAIS AMADOS DA ELECTROLUX",
-    "loja": "Mercado Livre",
-    "preco": 56,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/conjunto-de-bowls-e-medidores-inox-electrolux-3-pecas/up/MLBU5334564236?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/22ab4a01c3fa1782.jpg",
-    "data": "2026-11-27T23:05:46.792Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-asad-lataffa-100ml-eau-de-parfum-original-edp/up/mlbu5707548095",
-    "titulo": "O CLÁSSICO DOS ÁRABES, aproveita antes que esgote o cupom",
-    "loja": "Mercado Livre",
-    "preco": 35,
-    "precoAntigo": 289,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/perfume-asad-lataffa-100ml-eau-de-parfum-original-edp/up/MLBU5707548095?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/9409d35594a27b41.jpg",
-    "data": "2026-11-27T23:05:00.831Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-de-panelas-luxena-lxn-10-pecas-ceramica-antiaderente-para-inducao-e-com-soft-touch-borda-em-silicone/p/mlb80696934",
-    "titulo": "NOVO CUPOM MERCADO LIVRE!",
-    "loja": "Mercado Livre",
-    "preco": 300,
-    "precoAntigo": 1999,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/jogo-de-panelas-luxena-lxn-10-pecas-ceramica-antiaderente-para-inducao-e-com-soft-touch-borda-em-silicone/p/MLB80696934?pdp_filters=item_id%3AMLB5317165487&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/ab846e77167f79e1.jpg",
-    "data": "2026-11-27T23:04:49.776Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-body-splash-masculino-barbarius-e-midtown-200ml-primacial-perfume-fresco-amadeirado/p/mlb61856977",
-    "titulo": "27 CONTO CADA BODY SPLASH",
-    "loja": "Mercado Livre",
-    "preco": 54,
-    "precoAntigo": 139,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/kit-body-splash-masculino-barbarius-e-midtown-200ml-primacial-perfume-fresco-amadeirado/p/MLB61856977?pdp_filters=item_id%3AMLB5922472592&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/0a45cf3506e79950.jpg",
-    "data": "2026-11-27T23:04:17.811Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-12-potes-plastico-800ml-com-trava-lateral-transparente-reutilizavel-marmita-fitness-freezer-microondas-mantimentos-e-alimentos-organizador-de-cozinha-geladeira-salada-jogo-de-pote-mr-ogro/p/mlb81835556",
-    "titulo": "Kit 12 Potes Plástico 800ml Com Trava Lateral Transparente Reutilizável Marmita Fitness Freezer Microondas Mantimentos E Alimentos Organizad",
-    "loja": "Mercado Livre",
-    "preco": 9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/kit-12-potes-plastico-800ml-com-trava-lateral-transparente-reutilizavel-marmita-fitness-freezer-microondas-mantimentos-e-alimentos-organizador-de-cozinha-geladeira-salada-jogo-de-pote-mr-ogro/p/MLB81835556?pdp_filters=item_id%3AMLB5540937241&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/d42c45f8c4388e64.jpg",
-    "data": "2026-11-27T23:04:15.136Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/gloss-fran-by-franciny-ehlke-liphoney-mel/up/mlbu2980829097",
-    "titulo": "CORREEEEE TÁ DADO O GLOSS FAMOSINHO DE MEL",
-    "loja": "Mercado Livre",
-    "preco": 9,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/gloss-fran-by-franciny-ehlke-liphoney-mel/up/MLBU2980829097?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/12d2b8ea9ff05f58.jpg",
-    "data": "2026-11-27T22:55:15.841Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dsyjcy45",
-    "titulo": "DIVIDA BOA PRA FAZER NO FINAL DE MES",
-    "loja": "Amazon",
-    "preco": 4363,
-    "precoAntigo": null,
-    "cupom": "SAMSUNG300",
-    "link": "https://www.amazon.com.br/dp/B0DSYJCY45?tag=achadin022061-20",
-    "imagem": "img/1eda0587a2b0e0a7.jpg",
-    "data": "2026-11-27T22:53:47.145Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lava-louca-electrolux-14-servicos-lava-e-seca-50-min-lp14e-preto-110v/p/mlb66535195",
-    "titulo": "O CUPOM VOLTOUUU 🚨",
-    "loja": "Mercado Livre",
-    "preco": 299,
-    "precoAntigo": 300,
-    "cupom": "VOLTOUUU",
-    "link": "https://www.mercadolivre.com.br/lava-louca-electrolux-14-servicos-lava-e-seca-50-min-lp14e-preto-110v/p/MLB66535195?pdp_filters=item_id%3AMLB5554651863&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/fcd74c9ea3d92d22.jpg",
-    "data": "2026-11-27T22:50:45.185Z"
   }
 ]
