@@ -1,5 +1,93 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fdlhzns6",
+    "titulo": "NINGUÉM MERECE OVO GRUDADO",
+    "loja": "Amazon",
+    "preco": 50,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FDLHZNS6?tag=achadin022061-20",
+    "imagem": "img/5ac0a997038b7bb2.jpg",
+    "data": "2026-11-30T18:43:40.418Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/notebook-lenovo-ideapad-1-amd-ryzen-5-7520u-8gb-512gb-ssd-linux-15-82x5s00700/p/mlb75481185",
+    "titulo": "LENOVO IDEAPAD 1 RYZEN 5: PRONTO PROS ESTUDOS",
+    "loja": "Mercado Livre",
+    "preco": 2687,
+    "precoAntigo": 3199,
+    "cupom": "KEKMELI",
+    "link": "https://www.mercadolivre.com.br/notebook-lenovo-ideapad-1-amd-ryzen-5-7520u-8gb-512gb-ssd-linux-15-82x5s00700/p/MLB75481185?pdp_filters=item_id%3AMLB7175601672&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/7839c1852d52ec9f.jpg",
+    "data": "2026-11-30T18:43:39.901Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-professionals-fusion-duo-salao/p/mlb68593122",
+    "titulo": "VOLTOU A DUPLA DO FUSION WELLA",
+    "loja": "Mercado Livre",
+    "preco": 112,
+    "precoAntigo": 535,
+    "cupom": "7HCMELI",
+    "link": "https://www.mercadolivre.com.br/kit-professionals-fusion-duo-salao/p/MLB68593122?pdp_filters=item_id%3AMLB6669903606&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/f67f9d855af534f6.jpg",
+    "data": "2026-11-30T18:41:25.901Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-red-nose-legian-unissex-diversas-cores/up/mlbu5529614136",
+    "titulo": "RED NOSE LEGIAN: ESTILO DE RUA NO PÉ",
+    "loja": "Mercado Livre",
+    "preco": 143.55,
+    "precoAntigo": 179.99,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/tenis-red-nose-legian-unissex-diversas-cores/up/MLBU5529614136?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/6dd6234fd3d80530.jpg",
+    "data": "2026-11-30T18:39:40.021Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/conector-de-extensao-portatil-3-universal-plug-carregador-eletro-mex-modelo6em1-unidade1-unidade/p/mlb63429412",
+    "titulo": "QUERO VER FALTAR TOMADA AGORA",
+    "loja": "Mercado Livre",
+    "preco": 34,
+    "precoAntigo": 108,
+    "cupom": "SEMPREML",
+    "link": "https://www.mercadolivre.com.br/conector-de-extensao-portatil-3-universal-plug-carregador-eletro-mex-modelo6em1-unidade1-unidade/p/MLB63429412?pdp_filters=item_id%3AMLB7372387354&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/44f158247af9f1b0.jpg",
+    "data": "2026-11-30T18:39:11.443Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3799418417-tnis-nike-sb-malor-masculino-_jm",
+    "titulo": "SÓ POSTO NIKE LINDO NO GRUPO",
+    "loja": "Mercado Livre",
+    "preco": 221,
+    "precoAntigo": 449,
+    "cupom": "7HCMELI",
+    "link": "https://produto.mercadolivre.com.br/MLB-3799418417-tnis-nike-sb-malor-masculino-_JM?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/d8e0ea5306d83342.jpg",
+    "data": "2026-11-30T18:37:40.012Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3685360567-tnis-xplr-path-adidas-_jm",
+    "titulo": "O ADIDAS DE NOME ESTRANHO",
+    "loja": "Mercado Livre",
+    "preco": 211,
+    "precoAntigo": 399,
+    "cupom": "7HCMELI",
+    "link": "https://produto.mercadolivre.com.br/MLB-3685360567-tnis-xplr-path-adidas-_JM?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/dd187880a5edefc4.jpg",
+    "data": "2026-11-30T18:37:38.733Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4754558642-tnis-run-72-adidas-_jm",
+    "titulo": "ADIDAS CLÁSSICO NÃO TEM ERRO",
+    "loja": "Mercado Livre",
+    "preco": 219,
+    "precoAntigo": 449,
+    "cupom": "7HCMELI",
+    "link": "https://produto.mercadolivre.com.br/MLB-4754558642-tnis-run-72-adidas-_JM?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/4583b0469e9596ad.jpg",
+    "data": "2026-11-30T18:36:08.596Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/o-boticario-malbec-gold-desodorante-colonia-100ml/p/mlb47546541",
     "titulo": "O PERFUME DO CAFAJESTE, baixou mais ainda",
     "loja": "Mercado Livre",
@@ -3210,93 +3298,5 @@
     "link": "https://www.mercadolivre.com.br/geladeira-electrolux-frost-free-380l-autosense-inverter-black-inox-look-if41b/p/MLB74885263?pdp_filters=item_id%3AMLB5509613421&matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/5c107a6bc5a71550.jpg",
     "data": "2026-11-27T22:43:59.985Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-maquina-acabamento-kemei-km-032-e-shaver-km-2024-bivolt/up/mlbu3319066032",
-    "titulo": "PRA VC QUE NÃO CONSEGUIU VAGA PRA CORTAR O BELO",
-    "loja": "Mercado Livre",
-    "preco": 66.65,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/kit-maquina-acabamento-kemei-km-032-e-shaver-km-2024-bivolt/up/MLBU3319066032?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/c37e5ee89625d82d.jpg",
-    "data": "2026-11-27T22:41:00.261Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/good-girl-carolina-herrera-edp-perfume-feminino-150ml/up/mlbu1987513774",
-    "titulo": "O MELHOR PERFUME PARCELADINHO",
-    "loja": "Mercado Livre",
-    "preco": 549,
-    "precoAntigo": 1145,
-    "cupom": "BELEZAPREMIUM",
-    "link": "https://www.mercadolivre.com.br/good-girl-carolina-herrera-edp-perfume-feminino-150ml/up/MLBU1987513774?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/e11f29108c5e35f3.jpg",
-    "data": "2026-11-27T22:40:14.698Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-hisense-4k-50-polegadas-50qd6sf-hi-qled/p/mlb2122463891",
-    "titulo": "PREÇO HONESTO NA 50 POLEGADAS QLED",
-    "loja": "Mercado Livre",
-    "preco": 1639,
-    "precoAntigo": 2499,
-    "cupom": "OFERTABLACK",
-    "link": "https://www.mercadolivre.com.br/smart-tv-hisense-4k-50-polegadas-50qd6sf-hi-qled/p/MLB2122463891?pdp_filters=item_id%3AMLB7869567826&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/8bb7d7ed0f27ecfd.jpg",
-    "data": "2026-11-27T22:37:59.939Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mascara-de-tratamento-kerastase-resistance-masque-therapiste/up/mlbu5806244385",
-    "titulo": "PREÇO ABSURDO NA MÁSCARA KÉRASTASE",
-    "loja": "Mercado Livre",
-    "preco": 158,
-    "precoAntigo": 349,
-    "cupom": "BELEZAPREMIUM",
-    "link": "https://www.mercadolivre.com.br/mascara-de-tratamento-kerastase-resistance-masque-therapiste/up/MLBU5806244385?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/854cef85d0a1913e.jpg",
-    "data": "2026-11-27T22:35:44.723Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ar-condicionado-split-hi-wall-inverter-r-32-zen-agratto-12000-btus-quentefrio-220v-monofasico/p/mlb69729503",
-    "titulo": "SÓ ASSIM P SUPORTAR ESSE TAL DE EL NIÑO",
-    "loja": "Mercado Livre",
-    "preco": 1699,
-    "precoAntigo": null,
-    "cupom": "BLACKVIP",
-    "link": "https://www.mercadolivre.com.br/ar-condicionado-split-hi-wall-inverter-r-32-zen-agratto-12000-btus-quentefrio-220v-monofasico/p/MLB69729503?pdp_filters=item_id%3AMLB7044729290&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/6f0c150e301ddc28.jpg",
-    "data": "2026-11-27T22:32:45.245Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/geladeira-consul-crm53mb-duplex-frost-free-455l-branco/up/mlbu4867972133",
-    "titulo": "DESPENCOU O VALOR DESSA GELADEIRA GIGANTE DA CONSUL",
-    "loja": "Mercado Livre",
-    "preco": 2434,
-    "precoAntigo": 3299,
-    "cupom": "OFERTABLACK",
-    "link": "https://www.mercadolivre.com.br/geladeira-consul-crm53mb-duplex-frost-free-455l-branco/up/MLBU4867972133?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/85ae1bacf41608df.jpg",
-    "data": "2026-11-27T22:32:02.748Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08qv3xk76",
-    "titulo": "JOGO DO MIRANHA PRA PS5",
-    "loja": "Amazon",
-    "preco": 90.1,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08QV3XK76?tag=achadin022061-20",
-    "imagem": "img/1af1f89156f618a9.jpg",
-    "data": "2026-11-27T22:32:00.928Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-jbl-partybox-club-130-com-200w-de-pot/up/mlbu4712191505",
-    "titulo": "COOOORRREEEE MODELO NOVO DA JBL CAIU DE PREÇO",
-    "loja": "Mercado Livre",
-    "preco": 1550,
-    "precoAntigo": 2260,
-    "cupom": "OFERTABLACK",
-    "link": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-jbl-partybox-club-130-com-200w-de-pot/up/MLBU4712191505?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/fd11cd99f476f2fb.jpg",
-    "data": "2026-11-27T22:30:29.813Z"
   }
 ]
