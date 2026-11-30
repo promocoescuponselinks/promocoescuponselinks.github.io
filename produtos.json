@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07gmcx5s4",
+    "titulo": "CAIU AS CARGAS SENSITIVE",
+    "loja": "Amazon",
+    "preco": 75,
+    "precoAntigo": 130,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07GMCX5S4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07gmcx5s4",
+    "imagem": "img/9a64238e17ebdab2.jpg",
+    "data": "2026-11-30T21:35:27.362Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camiseta-ess-puma-logo-poly-puma/up/mlbu4653921179",
+    "titulo": "TIGRINHO NADA DISCRETO",
+    "loja": "Mercado Livre",
+    "preco": 56,
+    "precoAntigo": 99,
+    "cupom": "CYBERMODA",
+    "link": "https://meli.la/2PsqEhj",
+    "produto": "https://www.mercadolivre.com.br/camiseta-ess-puma-logo-poly-puma/up/mlbu4653921179",
+    "imagem": "img/8eb22b8b860d2473.jpg",
+    "data": "2026-11-30T21:33:11.857Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fones-de-ouvido-para-jogos-sem-fio-redragon-h510-pro-h510-pro-pretos-com-luz-led/p/mlb49653023",
+    "titulo": "REDRAGON H510-PRO: IMERSÃO TOTAL SEM FIO",
+    "loja": "Mercado Livre",
+    "preco": 53.12,
+    "precoAntigo": 489.66,
+    "cupom": "",
+    "link": "https://meli.la/1DWjqJq",
+    "produto": "https://www.mercadolivre.com.br/fones-de-ouvido-para-jogos-sem-fio-redragon-h510-pro-h510-pro-pretos-com-luz-led/p/mlb49653023",
+    "imagem": "img/90e936d6030074b3.jpg",
+    "data": "2026-11-30T21:32:13.118Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0djcjp1pb",
+    "titulo": "DUPLA MELHOR QUE BEBETO E ROMÁRIO",
+    "loja": "Amazon",
+    "preco": 19.47,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DJCJP1PB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0djcjp1pb",
+    "imagem": "img/29361c61f1995a7f.jpg",
+    "data": "2026-11-30T21:31:42.081Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-aws-eb-05-w-earbud-branco-aiwa-bivolt-branco/p/mlb47521452",
+    "titulo": "FONEZIN DA AIWA POR 80 CONTO",
+    "loja": "Mercado Livre",
+    "preco": 79,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://meli.la/1YAJLet",
+    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-aws-eb-05-w-earbud-branco-aiwa-bivolt-branco/p/mlb47521452",
+    "imagem": "img/9299c490185d5e78.jpg",
+    "data": "2026-11-30T21:29:26.906Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-elseve-colageno-lifter-sh-cond-masc-resgate-de-massa/p/mlb67567004",
+    "titulo": "KIT ELSEVE COLÁGENO LIFTER: VOLUME QUE DURA",
+    "loja": "Mercado Livre",
+    "preco": 6.7,
+    "precoAntigo": 89.99,
+    "cupom": "",
+    "link": "https://meli.la/1n8XPcH",
+    "produto": "https://www.mercadolivre.com.br/kit-elseve-colageno-lifter-sh-cond-masc-resgate-de-massa/p/mlb67567004",
+    "imagem": "img/b1ef308562a1cb47.jpg",
+    "data": "2026-11-30T21:26:13.167Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5937227400-tnis-fila-masculino-speed-lite-esportivo-treino-original-_jm",
     "titulo": "FILA PRA CORRIDINHAS LEVES",
     "loja": "Mercado Livre",
@@ -3251,71 +3323,5 @@
     "link": "https://www.mercadolivre.com.br/escova-secadora-mondial-bivolt-es-02-bi/p/MLB37141751?pdp_filters=item_id%3AMLB4163100949&matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/fc2d7253654ddbb6.jpg",
     "data": "2026-11-28T12:24:13.046Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2182188042-calca-jeans-feminina-flare-cos-alto-empina-bumbum-modeladora-_jm",
-    "titulo": "PRECINHO NA CALÇA JEANS FLARE CINTURA ALTA PRA ELAS",
-    "loja": "Mercado Livre",
-    "preco": 44,
-    "precoAntigo": 107.65,
-    "cupom": "CLIENTETOP",
-    "link": "https://produto.mercadolivre.com.br/MLB-2182188042-calca-jeans-feminina-flare-cos-alto-empina-bumbum-modeladora-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/5caa2134a67e38ec.jpg",
-    "data": "2026-11-28T12:24:11.729Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07dtnb6sy",
-    "titulo": "CIF PRA LIMPEZA PESADA",
-    "loja": "Amazon",
-    "preco": 11.39,
-    "precoAntigo": 22,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07DTNB6SY?tag=achadin022061-20",
-    "imagem": "img/0c1185b915dda980.jpg",
-    "data": "2026-11-28T12:24:10.152Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-vulcan-feu-french-avenue-edp-100ml-masculino-feminino-com-nf/p/mlb80630141",
-    "titulo": "INSPIRADO NO GOD OF FIRE, corre que o cupom acaba rápido",
-    "loja": "Mercado Livre",
-    "preco": 35,
-    "precoAntigo": 499,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/perfume-arabe-vulcan-feu-french-avenue-edp-100ml-masculino-feminino-com-nf/p/MLB80630141?pdp_filters=item_id%3AMLB6785015658&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/19b5de7e9f83cabe.jpg",
-    "data": "2026-11-28T12:19:54.570Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-cameras-seguranca-ip-interna-externa-wifi-icsee-infravermelho-prova-dagua-hw/p/mlb46836439",
-    "titulo": "74 CONTO CADA CÂMERA DE SEGURANÇA",
-    "loja": "Mercado Livre",
-    "preco": 148,
-    "precoAntigo": 349,
-    "cupom": "M2JMELI",
-    "link": "https://www.mercadolivre.com.br/kit-2-cameras-seguranca-ip-interna-externa-wifi-icsee-infravermelho-prova-dagua-hw/p/MLB46836439?pdp_filters=item_id%3AMLB5735296442&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/5118f7ae73bafe31.jpg",
-    "data": "2026-11-28T12:19:53.049Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bvzy7bm6",
-    "titulo": "MEU CAFÉ DA MANHÃ FOI ESSE",
-    "loja": "Amazon",
-    "preco": 35,
-    "precoAntigo": 65,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BVZY7BM6?tag=achadin022061-20",
-    "imagem": "img/220b19d992ec4594.jpg",
-    "data": "2026-11-28T12:13:56.186Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lavadora-de-alta-pressao-compacta-wap-wl-1800-1400w-1500psi-360lh-220v/p/mlb53860589",
-    "titulo": "SEU GOL BOLINHA MERECE U TRATO",
-    "loja": "Mercado Livre",
-    "preco": 234.56,
-    "precoAntigo": null,
-    "cupom": "MELIGVN",
-    "link": "https://www.mercadolivre.com.br/lavadora-de-alta-pressao-compacta-wap-wl-1800-1400w-1500psi-360lh-220v/p/MLB53860589?pdp_filters=item_id%3AMLB5599132594&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/e70ca72a26318b23.jpg",
-    "data": "2026-11-28T12:13:52.847Z"
   }
 ]
