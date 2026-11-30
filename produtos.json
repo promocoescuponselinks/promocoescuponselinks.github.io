@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hjbbzx16",
+    "titulo": "S26 FE 256GB VOLTOU NO PREÇÃO",
+    "loja": "Amazon",
+    "preco": 3598,
+    "precoAntigo": 6499,
+    "cupom": "SAMSUNG200",
+    "link": "https://www.amazon.com.br/dp/B0HJBBZX16?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hjbbzx16",
+    "imagem": "img/dbf9b37ec5b29793.jpg",
+    "data": "2026-11-30T23:14:13.831Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-ecko-freemont-unissex-preto-branco/up/mlbu3931324930",
+    "titulo": "ECKO FREEMONT: PRETO E BRANCO QUE COMBINA COM TUDO",
+    "loja": "Mercado Livre",
+    "preco": 16.8,
+    "precoAntigo": 229.99,
+    "cupom": "",
+    "link": "https://meli.la/11tcpdX",
+    "produto": "https://www.mercadolivre.com.br/tenis-ecko-freemont-unissex-preto-branco/up/mlbu3931324930",
+    "imagem": "img/1e8809b4d865fc91.jpg",
+    "data": "2026-11-30T23:13:44.909Z"
+  },
+  {
+    "id": "ae:1005007038638226",
+    "titulo": "Fones de Ouvido Sem Fio Lenovo LP40 Pro Bluetooth 5.4 TWS com Controle por Toque, Headset ",
+    "loja": "AliExpress",
+    "preco": 37.39,
+    "precoAntigo": 80.4,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4mFOCHf",
+    "produto": "ae:1005007038638226",
+    "imagem": "img/2e3c86bb4e52f5c0.jpg",
+    "data": "2026-11-30T23:09:23.000Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creatina-integralmedica-monohidratada-hardcore-em-po-sabor-morango-x-350g/p/mlb58885190",
+    "titulo": "CREATINA HARDCORE SABORIZADA",
+    "loja": "Mercado Livre",
+    "preco": 30,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://meli.la/1ojqjXj",
+    "produto": "https://www.mercadolivre.com.br/creatina-integralmedica-monohidratada-hardcore-em-po-sabor-morango-x-350g/p/mlb58885190",
+    "imagem": "img/e832321b9770c9e6.jpg",
+    "data": "2026-11-30T23:07:42.490Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5958247444-tnis-lacoste-baseshot-original-_jm",
     "titulo": "LACOSTE BASESHOT: O CROCODILO NO PÉ 🐊",
     "loja": "Mercado Livre",
@@ -3326,49 +3374,5 @@
     "link": "https://produto.mercadolivre.com.br/MLB-3622246707-kit-4-calcas-jeans-masculina-tradicional-corte-reto-basica-_JM?matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/5e0b4c7a73784bbb.jpg",
     "data": "2026-11-28T13:28:09.996Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/amaciante-downy-ver%c3%a3o-tropical-rende/dp/b0fldf8c1p",
-    "titulo": "3 LITROS DE AMACIANTE DOWNY",
-    "loja": "Amazon",
-    "preco": 37,
-    "precoAntigo": 39,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FLDF8C1P?tag=achadin022061-20",
-    "imagem": "img/c14b49b583bea3a4.jpg",
-    "data": "2026-11-28T13:26:44.101Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-monohidratada-1kg-100-pura-dark-lab/p/mlb25929487",
-    "titulo": "1KG DE CREATINA VALENDO MUITO",
-    "loja": "Mercado Livre",
-    "preco": 53,
-    "precoAntigo": 169,
-    "cupom": "CUPOMAQUI",
-    "link": "https://www.mercadolivre.com.br/creatina-monohidratada-1kg-100-pura-dark-lab/p/MLB25929487?pdp_filters=item_id%3AMLB4812130742&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/32be477d79d420fa.jpg",
-    "data": "2026-11-28T13:24:23.844Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/mlb80076113",
-    "titulo": "SÓ 1 MONITOR JA NÃO É MAIS SUFICIENTE",
-    "loja": "Mercado Livre",
-    "preco": 458.15,
-    "precoAntigo": null,
-    "cupom": "LGNOMELI",
-    "link": "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB80076113?pdp_filters=item_id%3AMLB7827955676&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/db75f1c1f89f6ed9.jpg",
-    "data": "2026-11-28T13:23:38.539Z"
-  },
-  {
-    "id": "ae:1005010706574985",
-    "titulo": "Baseus Bass EP10 NC -43dB com cancelamento de ruído ANC True Wireless Fones de ouvido Blue",
-    "loja": "AliExpress",
-    "preco": 75.09,
-    "precoAntigo": 162.34,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3W5nZCz",
-    "imagem": "img/0bd3b16b74c8e17e.jpg",
-    "data": "2026-11-28T13:22:09.092Z"
   }
 ]
