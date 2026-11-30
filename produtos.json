@@ -1,5 +1,16 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b078mpp5gq",
+    "titulo": "VC JA TEM AONDE DORMIR NO ANO NOVO",
+    "loja": "Amazon",
+    "preco": 99,
+    "precoAntigo": 363,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B078MPP5GQ?tag=achadin022061-20",
+    "imagem": "img/2c249c55735f1938.jpg",
+    "data": "2026-11-30T17:07:38.835Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/refil-locao-hidratante-corporal-3-ceramidas-120h-cerave-237ml/p/mlb35505202",
     "titulo": "BAIXOU O REFIL DO CERAVE",
     "loja": "Mercado Livre",
@@ -3287,16 +3298,5 @@
     "link": "https://www.amazon.com.br/dp/B0G4SL3W21?tag=achadin022061-20",
     "imagem": "img/4097ddfd358df141.jpg",
     "data": "2026-11-27T19:56:17.472Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1343318906/47060418366",
-    "titulo": "REVEZAR O CONTROLE EM 2026 NÃO EXISTE",
-    "loja": "Shopee",
-    "preco": 270.66,
-    "precoAntigo": null,
-    "cupom": "C4RR1NH070",
-    "link": "https://shopee.com.br/opaanlp/1343318906/47060418366?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "imagem": "img/4f9b6f83f720f1bc.jpg",
-    "data": "2026-11-27T19:54:46.910Z"
   }
 ]
