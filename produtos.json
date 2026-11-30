@@ -1,5 +1,27 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4002919471-capa-protetora-colcho-box-casal-padro-matelado-impermeavel-_jm",
+    "titulo": "EU SEI QUE VOCÊ FAZ XIXI NA CAMA",
+    "loja": "Mercado Livre",
+    "preco": 26,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://produto.mercadolivre.com.br/MLB-4002919471-capa-protetora-colcho-box-casal-padro-matelado-impermeavel-_JM?matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/fff9efa6bb3e8421.jpg",
+    "data": "2026-11-30T19:54:22.231Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hfb7x39y",
+    "titulo": "POTE DE VIDRO NUNCA É DEMAIS",
+    "loja": "Amazon",
+    "preco": 82,
+    "precoAntigo": 174,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HFB7X39Y?tag=achadin022061-20",
+    "imagem": "img/e9474d199bc8a6b4.jpg",
+    "data": "2026-11-30T19:51:23.269Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b097byxgxn",
     "titulo": "14 CONTO NO KG DE HEINZ, tá maluco aqui eu estoquei",
     "loja": "Amazon",
@@ -3276,27 +3298,5 @@
     "link": "https://www.amazon.com.br/dp/B077SYYBVZ?tag=achadin022061-20",
     "imagem": "img/cd05d1517874b8b5.jpg",
     "data": "2026-11-27T23:48:33.796Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07w8x4f48",
-    "titulo": "CHEGA DE CULPAR ESSE SEU MOUSE VÉIO",
-    "loja": "Amazon",
-    "preco": 300.1,
-    "precoAntigo": null,
-    "cupom": "SONHOBLACK10",
-    "link": "https://www.amazon.com.br/dp/B07W8X4F48?tag=achadin022061-20",
-    "imagem": "img/15d5f84a846b29e4.jpg",
-    "data": "2026-11-27T23:47:01.763Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4096917772-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida-_jm",
-    "titulo": "SHORT 2 BOLSOS COM ZÍPER: SEGURANÇA E FRESCOR NO VERÃO",
-    "loja": "Mercado Livre",
-    "preco": 29.7,
-    "precoAntigo": 44.99,
-    "cupom": "",
-    "link": "https://produto.mercadolivre.com.br/MLB-4096917772-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/41d2526aae670b66.jpg",
-    "data": "2026-11-27T23:46:46.890Z"
   }
 ]
