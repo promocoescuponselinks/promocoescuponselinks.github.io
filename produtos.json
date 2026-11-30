@@ -1,5 +1,38 @@
 [
   {
+    "id": "https://www.amazon.com.br/heooq-maionese-hellmanns-unidades-pague/dp/b097bt4r97",
+    "titulo": "1KG DE MAIONESE HELLMANN'S",
+    "loja": "Amazon",
+    "preco": 15,
+    "precoAntigo": 28,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B097BT4R97?tag=achadin022061-20",
+    "imagem": "img/0e7e804162e60d86.jpg",
+    "data": "2026-11-30T19:32:38.035Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/pulverizador-de-espuma-automatico-eletrico-2l-uso-prolongado-sem-cansaco-na-lavagem/p/mlb82390041",
+    "titulo": "PARE DE GASTAR COM LAVA-JATO",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/pulverizador-de-espuma-automatico-eletrico-2l-uso-prolongado-sem-cansaco-na-lavagem/p/MLB82390041?pdp_filters=item_id%3AMLB7988692444&matt_word=guifariass&matt_tool=11659451",
+    "imagem": "img/caf987713286bd14.jpg",
+    "data": "2026-11-30T19:31:54.011Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cgy8djpf",
+    "titulo": "TOME SEU PRÉ TREINO",
+    "loja": "Amazon",
+    "preco": 23.75,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CGY8DJPF?tag=achadin022061-20",
+    "imagem": "img/5ba6bab7a1f51380.jpg",
+    "data": "2026-11-30T19:31:52.840Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/astronauta-para-quarto-com-luz-nebulosa-e-galaxia/p/mlb46159912",
     "titulo": "PRA DORMIR OLHANDO PRAS ESTRELAS",
     "loja": "Mercado Livre",
@@ -3265,38 +3298,5 @@
     "link": "https://www.amazon.com.br/dp/B079VXJK79?tag=achadin022061-20",
     "imagem": "img/b517bacc9af4f64d.jpg",
     "data": "2026-11-27T23:43:17.216Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/whisky-chivas-regal-12-anos/dp/b075qhv5ld",
-    "titulo": "COORREEE MENOR PREÇO NESSE WHISKY CHIVAS, oferta exclusiva Prime",
-    "loja": "Amazon",
-    "preco": 72,
-    "precoAntigo": 178,
-    "cupom": "SONHOBLACK10",
-    "link": "https://www.amazon.com.br/dp/B075QHV5LD?tag=achadin022061-20",
-    "imagem": "img/f7587f01a146a44a.jpg",
-    "data": "2026-11-27T23:42:32.117Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0f1c3mrmf",
-    "titulo": "VAMO TROCAR ESSE HEADSET TODO REMENDADO",
-    "loja": "Amazon",
-    "preco": 119.99,
-    "precoAntigo": null,
-    "cupom": "SONHOBLACK10",
-    "link": "https://www.amazon.com.br/dp/B0F1C3MRMF?tag=achadin022061-20",
-    "imagem": "img/d63aabe1cdb2a1ff.jpg",
-    "data": "2026-11-27T23:41:46.952Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-brae-stages-nutrition-shampoocondmasc-essential-60ml/p/mlb50949075",
-    "titulo": "KIT BRAÉ STAGES NUTRITION: CABELO NUTRIDO DA RAIZ ÀS PONTAS 🧡",
-    "loja": "Mercado Livre",
-    "preco": 112.84,
-    "precoAntigo": 293.9,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/kit-brae-stages-nutrition-shampoocondmasc-essential-60ml/p/MLB50949075?pdp_filters=item_id%3AMLB8059226760&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/9b63a760f68119d1.jpg",
-    "data": "2026-11-27T23:40:47.310Z"
   }
 ]
