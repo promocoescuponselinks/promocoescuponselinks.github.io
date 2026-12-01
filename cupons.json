@@ -1,5 +1,61 @@
 [
   {
+    "codigo": "OBRAPRO",
+    "desconto": "10% OFF",
+    "info": [
+      "Indústria e Comércio",
+      "Compra mínima: R$129 | Desconto máx: R$40"
+    ],
+    "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T13:31:43.668Z"
+  },
+  {
+    "codigo": "LARCOMESTILO",
+    "desconto": "8% OFF",
+    "info": [
+      "Casa & Decor",
+      "Compra mínima: R$129 | Desconto máx: R$30"
+    ],
+    "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T13:31:43.668Z"
+  },
+  {
+    "codigo": "RODALIVRE",
+    "desconto": "8% OFF",
+    "info": [
+      "Acessórios para Veículos",
+      "Compra mínima: R$129 | Desconto máx: R$30"
+    ],
+    "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T13:31:43.668Z"
+  },
+  {
+    "codigo": "CUIDADOESSENCIAL",
+    "desconto": "10% OFF",
+    "info": [
+      "Saúde",
+      "Compra mínima: R$129 | Desconto máx: R$50"
+    ],
+    "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T13:31:43.668Z"
+  },
+  {
+    "codigo": "MUNDOINFANTIL",
+    "desconto": "12% OFF",
+    "info": [
+      "Brinquedos e Bebês",
+      "Compra mínima: R$129 | Desconto máx: R$50",
+      "Válido até 06.12, ou enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/21rttoy",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T13:31:43.668Z"
+  },
+  {
     "codigo": "HOMETECH",
     "desconto": "10% OFF",
     "info": [
