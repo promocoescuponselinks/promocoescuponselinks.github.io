@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-3-camisetas-algodao-dia-dia-sandrini-basica-conforto/up/mlbu3171302579",
+    "titulo": "AS BÁSICAS DA SANDRINI",
+    "loja": "Mercado Livre",
+    "preco": 56,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1KRSpMN",
+    "produto": "https://www.mercadolivre.com.br/kit-3-camisetas-algodao-dia-dia-sandrini-basica-conforto/up/mlbu3171302579",
+    "imagem": "img/9bc37ba67b709a43.jpg",
+    "data": "2026-12-01T18:21:44.202Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-5-toalhas-de-rosto-uau-enxoval-luxo-100-algodao/up/mlbu3207265113",
+    "titulo": "TOALHAS DE ROSTO NO PRECINHO 🤏",
+    "loja": "Mercado Livre",
+    "preco": 46,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/24EnNQu",
+    "produto": "https://www.mercadolivre.com.br/kit-5-toalhas-de-rosto-uau-enxoval-luxo-100-algodao/up/mlbu3207265113",
+    "imagem": "img/eeab465467ec7bd9.jpg",
+    "data": "2026-12-01T18:19:31.714Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/motosserra-eletrica-12-polegadas-1050w-portatil-brushless-sem-fio-com-2-baterias-e-kit-de-acessorios/p/mlb73083998",
+    "titulo": "PREÇÃO NA MOTOSSERRA",
+    "loja": "Mercado Livre",
+    "preco": 207,
+    "precoAntigo": 399,
+    "cupom": "OBRAPRO",
+    "link": "https://meli.la/1ZPBGzR",
+    "produto": "https://www.mercadolivre.com.br/motosserra-eletrica-12-polegadas-1050w-portatil-brushless-sem-fio-com-2-baterias-e-kit-de-acessorios/p/mlb73083998",
+    "imagem": "img/93847918b339c103.jpg",
+    "data": "2026-12-01T18:19:29.625Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4307051603-tnis-fila-masculino-racer-comet-2-esportivo-corrida-treino-_jm",
+    "titulo": "FILA COMET NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 175,
+    "precoAntigo": 499,
+    "cupom": "MODODIVA",
+    "link": "https://meli.la/1Ujytvy",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4307051603-tnis-fila-masculino-racer-comet-2-esportivo-corrida-treino-_jm",
+    "imagem": "img/54c1a20e2fedb3fa.jpg",
+    "data": "2026-12-01T18:15:44.266Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/aspirador-de-po-robo-philco-3-em-1-pas23-com-mop-preto/p/mlb45423603",
+    "titulo": "2K27 CHEGANDO E TU AINDA TÁ USANDO VASSOURA",
+    "loja": "Mercado Livre",
+    "preco": 306.72,
+    "precoAntigo": 505,
+    "cupom": "",
+    "link": "https://meli.la/1cdB3EH",
+    "produto": "https://www.mercadolivre.com.br/aspirador-de-po-robo-philco-3-em-1-pas23-com-mop-preto/p/mlb45423603",
+    "imagem": "img/4c1ff11e5cf87433.jpg",
+    "data": "2026-12-01T18:15:15.177Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/lixeira-inteligente-16l-automatica-3-modos-sensor-infravermelho-usb-c/p/mlb26631845",
     "titulo": "LIXEIRA COM SENSOR É ELITE",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fones-de-ouvido-para-jogos-sem-fio-redragon-h510-pro-h510-pro-pretos-com-luz-led/p/mlb49653023",
     "imagem": "img/90e936d6030074b3.jpg",
     "data": "2026-11-30T21:32:13.118Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0djcjp1pb",
-    "titulo": "DUPLA MELHOR QUE BEBETO E ROMÁRIO",
-    "loja": "Amazon",
-    "preco": 19.47,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DJCJP1PB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0djcjp1pb",
-    "imagem": "img/29361c61f1995a7f.jpg",
-    "data": "2026-11-30T21:31:42.081Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-aws-eb-05-w-earbud-branco-aiwa-bivolt-branco/p/mlb47521452",
-    "titulo": "FONEZIN DA AIWA POR 80 CONTO",
-    "loja": "Mercado Livre",
-    "preco": 79,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://meli.la/1YAJLet",
-    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-aws-eb-05-w-earbud-branco-aiwa-bivolt-branco/p/mlb47521452",
-    "imagem": "img/9299c490185d5e78.jpg",
-    "data": "2026-11-30T21:29:26.906Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-elseve-colageno-lifter-sh-cond-masc-resgate-de-massa/p/mlb67567004",
-    "titulo": "KIT ELSEVE COLÁGENO LIFTER: VOLUME QUE DURA",
-    "loja": "Mercado Livre",
-    "preco": 6.7,
-    "precoAntigo": 89.99,
-    "cupom": "",
-    "link": "https://meli.la/1n8XPcH",
-    "produto": "https://www.mercadolivre.com.br/kit-elseve-colageno-lifter-sh-cond-masc-resgate-de-massa/p/mlb67567004",
-    "imagem": "img/b1ef308562a1cb47.jpg",
-    "data": "2026-11-30T21:26:13.167Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5937227400-tnis-fila-masculino-speed-lite-esportivo-treino-original-_jm",
-    "titulo": "FILA PRA CORRIDINHAS LEVES",
-    "loja": "Mercado Livre",
-    "preco": 184,
-    "precoAntigo": 399,
-    "cupom": "CYBERMODA",
-    "link": "https://meli.la/1EodCyB",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5937227400-tnis-fila-masculino-speed-lite-esportivo-treino-original-_jm",
-    "imagem": "img/f37afbcd8b88793f.jpg",
-    "data": "2026-11-30T21:25:41.888Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/natura-biografia-assinatura-edt-100ml-para-masculino/p/mlb18425643",
-    "titulo": "NACIONAL ABSURDO, lembra demais o sauvage",
-    "loja": "Mercado Livre",
-    "preco": 209,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2n2P29j",
-    "produto": "https://www.mercadolivre.com.br/natura-biografia-assinatura-edt-100ml-para-masculino/p/mlb18425643",
-    "imagem": "img/33bdf05e2aec9792.jpg",
-    "data": "2026-11-30T21:24:57.182Z"
   }
 ]
