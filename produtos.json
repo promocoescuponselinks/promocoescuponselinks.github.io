@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005012650227040",
+    "titulo": "Cabo Carregador Turbo Rápido USB Tipo C 120W 6A para Xiaomi 14 13 12 11 Redmi Note 14 13 1",
+    "loja": "AliExpress",
+    "preco": 26.41,
+    "precoAntigo": 56.81,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4Lqhv3J",
+    "produto": "ae:1005012650227040",
+    "imagem": "img/190d7422425ec780.jpg",
+    "data": "2026-12-01T06:22:58.074Z"
+  },
+  {
     "id": "ae:1005010332420382",
     "titulo": "Pulseira magnética para Apple Watch Ultra 3 2 49mm 40mm 44mm 41mm 46mm 45mm 42mm Bracelete",
     "loja": "AliExpress",
@@ -3418,16 +3430,5 @@
     "link": "https://www.amazon.com.br/dp/B0HGB63BRM?tag=achadin022061-20",
     "imagem": "img/83346f937b1b7acd.jpg",
     "data": "2026-11-30T16:57:08.782Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bvrzl3zj",
-    "titulo": "TÁ VALENDO ESSA LAVA-LOUÇAS",
-    "loja": "Amazon",
-    "preco": 1519,
-    "precoAntigo": 2154,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BVRZL3ZJ?tag=achadin022061-20",
-    "imagem": "img/0cba9b6c0397626c.jpg",
-    "data": "2026-11-30T16:55:38.728Z"
   }
 ]
