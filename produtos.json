@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005009121599323",
+    "titulo": "Estojo de Lápis para Volta às Aulas - Organizador de Grande Capacidade com Múltiplos Compa",
+    "loja": "AliExpress",
+    "preco": 25.39,
+    "precoAntigo": 54.02,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c37zozQd",
+    "produto": "ae:1005009121599323",
+    "imagem": "img/88fc612333a6a625.jpg",
+    "data": "2026-12-01T07:52:58.353Z"
+  },
+  {
     "id": "ae:1005012650227040",
     "titulo": "Cabo Carregador Turbo Rápido USB Tipo C 120W 6A para Xiaomi 14 13 12 11 Redmi Note 14 13 1",
     "loja": "AliExpress",
@@ -3419,16 +3431,5 @@
     "link": "https://www.amazon.com.br/dp/B0BS4F9DTG?tag=achadin022061-20",
     "imagem": "img/7aca7411fa1ec530.jpg",
     "data": "2026-11-30T16:57:54.015Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hgb63brm",
-    "titulo": "CORRE, DESPENCOU ESSA WAP",
-    "loja": "Amazon",
-    "preco": 209,
-    "precoAntigo": 499,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HGB63BRM?tag=achadin022061-20",
-    "imagem": "img/83346f937b1b7acd.jpg",
-    "data": "2026-11-30T16:57:08.782Z"
   }
 ]
