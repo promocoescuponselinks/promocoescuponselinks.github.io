@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cr1x354h",
+    "titulo": "GIGANTE DA LG POR MENOS DE 4K",
+    "loja": "Amazon",
+    "preco": 3699,
+    "precoAntigo": 4209,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CR1X354H?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cr1x354h",
+    "imagem": "img/3b65332c95112df1.jpg",
+    "data": "2026-12-01T11:40:15.328Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07hwwty3k",
+    "titulo": "ORFEU É CAFÉ DE QUALIDADE",
+    "loja": "Amazon",
+    "preco": 105,
+    "precoAntigo": 169,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07HWWTY3K?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07hwwty3k",
+    "imagem": "img/34eed800f7be12f8.jpg",
+    "data": "2026-12-01T11:34:14.261Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cesto-de-roupa-bambu-retangular-de-72l-com-tampa-e-forro-de-linho/p/mlb66267207",
     "titulo": "CORRE, 55 CONTO NO CESTO DE ROUPA BAMBU 72L",
     "loja": "Mercado Livre",
@@ -3419,27 +3443,5 @@
     "link": "https://www.mercadolivre.com.br/tenis-masculino-olympikus-gama/up/MLBU3790186330?matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/7c64ddf410345bfc.jpg",
     "data": "2026-11-30T17:15:39.642Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4085597457-camiseta-light-t-shirt-insider-masculino-_jm",
-    "titulo": "LIGHT T-SHIRT INSIDER POR 65 CONTO",
-    "loja": "Mercado Livre",
-    "preco": 65,
-    "precoAntigo": 189,
-    "cupom": "",
-    "link": "https://produto.mercadolivre.com.br/MLB-4085597457-camiseta-light-t-shirt-insider-masculino-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/c5f57a4bc688a5e3.jpg",
-    "data": "2026-11-30T17:15:38.180Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b078mpp5gq",
-    "titulo": "VC JA TEM AONDE DORMIR NO ANO NOVO",
-    "loja": "Amazon",
-    "preco": 99,
-    "precoAntigo": 363,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B078MPP5GQ?tag=achadin022061-20",
-    "imagem": "img/2c249c55735f1938.jpg",
-    "data": "2026-11-30T17:07:38.835Z"
   }
 ]
