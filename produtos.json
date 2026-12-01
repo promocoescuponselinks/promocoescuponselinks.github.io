@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gp36nxcm",
+    "titulo": "PREÇÃO NESSE HEADSET GAMER",
+    "loja": "Amazon",
+    "preco": 141,
+    "precoAntigo": 219,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GP36NXCM?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gp36nxcm",
+    "imagem": "img/59cfb3837749cc8d.jpg",
+    "data": "2026-12-01T00:13:52.637Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4192351581-kit-3-pares-meia-antiderrapante-esportiva-futebol-treino-_jm",
+    "titulo": "MEIA ANTIDERRAPANTE: FIRMEZA NA ARRANCADA ⚽",
+    "loja": "Mercado Livre",
+    "preco": 26.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1S1KMbY",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4192351581-kit-3-pares-meia-antiderrapante-esportiva-futebol-treino-_jm",
+    "imagem": "img/55f576b40aff45c8.jpg",
+    "data": "2026-12-01T00:09:07.897Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/fogao-itatiaia-star-new-4-bocas-mesa-inox-forno-48l-bivolt/p/mlb38478684",
     "titulo": "PRA ASSAR O PERU DE NATAL",
     "loja": "Mercado Livre",
@@ -3368,27 +3392,5 @@
     "link": "https://www.mercadolivre.com.br/fone-de-ouvido-sem-fio-tws-philips-tat1109wt00-na-cor-branca-com-bluetooth-microfone-tecnologia-ipx4/p/MLB46051336?pdp_filters=item_id%3AMLB5306087580&matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/ad7839c320d26e74.jpg",
     "data": "2026-11-28T13:56:10.111Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b076jrk1xq",
-    "titulo": "Resgate cupom do anúncio de 60%",
-    "loja": "Amazon",
-    "preco": 100.98,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B076JRK1XQ?tag=achadin022061-20",
-    "imagem": "img/e3c69482b2a4161b.jpg",
-    "data": "2026-11-28T13:54:25.105Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/power-bank-i2go-plus-10000mah-usb-c-preto/p/mlb21030521",
-    "titulo": "CARREGADOR PORTÁTIL PRA NÃO FICAR SEM BATERIA NO DIA A DIA",
-    "loja": "Mercado Livre",
-    "preco": 48.93,
-    "precoAntigo": 149.9,
-    "cupom": "GARANTIDO",
-    "link": "https://www.mercadolivre.com.br/power-bank-i2go-plus-10000mah-usb-c-preto/p/MLB21030521?pdp_filters=item_id%3AMLB4806315152&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/c69e6010d9ef3f87.jpg",
-    "data": "2026-11-28T13:54:09.488Z"
   }
 ]
