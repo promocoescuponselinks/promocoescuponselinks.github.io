@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-ear-cuff-sem-fio-philips-bluetooth-preto-taq2000bk/p/mlb53538776",
+    "titulo": "PHILIPS EAR CUFF: ENCAIXE PERFEITO 🎧",
+    "loja": "Mercado Livre",
+    "preco": 125.13,
+    "precoAntigo": 239,
+    "cupom": "",
+    "link": "https://meli.la/11YCnCZ",
+    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-ear-cuff-sem-fio-philips-bluetooth-preto-taq2000bk/p/mlb53538776",
+    "imagem": "img/322cfc0ba95c160f.jpg",
+    "data": "2026-12-01T20:31:15.300Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/guaran%c3%a1-antarctica-lata-sabor-outro/dp/b01lwrfflp",
+    "titulo": "NADA MELHOR QUE UM GUARANÁ GELADO",
+    "loja": "Amazon",
+    "preco": 30.89,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B01LWRFFLP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/guaran%c3%a1-antarctica-lata-sabor-outro/dp/b01lwrfflp",
+    "imagem": "img/6615e0c1b719a28a.jpg",
+    "data": "2026-12-01T20:30:44.756Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/loreal-paris-elseve-collagen-lifter-mascara-de-tratamento-condicionante-efeito-teia-para-resgate-de-massa-com-peptideos-de-colageno-reconstroi-a-fibra-e-da-volume-por-72h-300g/p/mlb64176719",
+    "titulo": "ELSEVE COLLAGEN LIFTER: RESGATE DE MASSA POR MENOS DE 25",
+    "loja": "Mercado Livre",
+    "preco": 24.6,
+    "precoAntigo": 45.49,
+    "cupom": "",
+    "link": "https://meli.la/1d38LCP",
+    "produto": "https://www.mercadolivre.com.br/loreal-paris-elseve-collagen-lifter-mascara-de-tratamento-condicionante-efeito-teia-para-resgate-de-massa-com-peptideos-de-colageno-reconstroi-a-fibra-e-da-volume-por-72h-300g/p/mlb64176719",
+    "imagem": "img/1f19d99749cfcae7.jpg",
+    "data": "2026-12-01T20:27:14.863Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07lffkw7z",
+    "titulo": "PREÇÃO NO CLEAR MEN DE 400ML",
+    "loja": "Amazon",
+    "preco": 18,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07LFFKW7Z?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07lffkw7z",
+    "imagem": "img/3495a9cec90145a9.jpg",
+    "data": "2026-12-01T20:24:44.753Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-8-pecas-dry-fit-4-camisetas-4-shorts-academia-sandrini/up/mlbu3865814036",
     "titulo": "SÃO 4 CONJUNTOS NO PRECINHO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mochila-reforcada-jiesipote-para-viagem-com-compartimento-para-notebook-156-e-prova-dagua/p/mlb80245753",
     "imagem": "img/d69b52a6f7eb8456.jpg",
     "data": "2026-11-30T22:54:14.687Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cafeteira-arno-new-element-cfne/p/mlb19063748",
-    "titulo": "CAFÉ FRESCO NA SUA MÃO SEM GASTAR MUITO",
-    "loja": "Mercado Livre",
-    "preco": 36.75,
-    "precoAntigo": 664,
-    "cupom": "ELETROPORTATEIS",
-    "link": "https://meli.la/2ifgRdC",
-    "produto": "https://www.mercadolivre.com.br/cafeteira-arno-new-element-cfne/p/mlb19063748",
-    "imagem": "img/8114e1ff251a7256.jpg",
-    "data": "2026-11-30T22:54:13.109Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0d31w14kx",
-    "titulo": "SABONETE COALA É MUITO CHEIROSO",
-    "loja": "Amazon",
-    "preco": 13,
-    "precoAntigo": 27,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0D31W14KX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0d31w14kx",
-    "imagem": "img/8cf43ede2656c5a1.jpg",
-    "data": "2026-11-30T22:51:12.545Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ar-condicionado-samsung-inverter-windfree-ai-pro-12000-btus-frio-ar60h12d1awnaz/p/mlb80593129",
-    "titulo": "CORREEEEE ESSE AQUI É MUITO ECONÔMICO",
-    "loja": "Mercado Livre",
-    "preco": 2417,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/334txrT",
-    "produto": "https://www.mercadolivre.com.br/ar-condicionado-samsung-inverter-windfree-ai-pro-12000-btus-frio-ar60h12d1awnaz/p/mlb80593129",
-    "imagem": "img/90e471273b543810.jpg",
-    "data": "2026-11-30T22:50:13.056Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smartphone-motorola-edge-60-fusion-5g-256gb-8gb-ram8gb-ram-boost-50mp-sony-ai-camera-ip68-nfc-cinza-vegan-leather/p/mlb47245501",
-    "titulo": "EDGE 60 FUSION 256GB: CELULAR TOP SEM PESAR NO BOLSO",
-    "loja": "Mercado Livre",
-    "preco": 189.9,
-    "precoAntigo": 3299,
-    "cupom": "",
-    "link": "https://meli.la/1JnCQnS",
-    "produto": "https://www.mercadolivre.com.br/smartphone-motorola-edge-60-fusion-5g-256gb-8gb-ram8gb-ram-boost-50mp-sony-ai-camera-ip68-nfc-cinza-vegan-leather/p/mlb47245501",
-    "imagem": "img/5faeda8fd1e1e4b0.jpg",
-    "data": "2026-11-30T22:48:12.947Z"
   }
 ]
