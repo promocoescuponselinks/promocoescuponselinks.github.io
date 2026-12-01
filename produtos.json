@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5312090728-sapateira-organizador-sapatos-empilhavel-vertical-6-andares-_jm",
+    "titulo": "PRECINHO NA SAPATEIRA MAIS QUERIDA",
+    "loja": "Mercado Livre",
+    "preco": 118.84,
+    "precoAntigo": 212,
+    "cupom": "LARCOMESTILO",
+    "link": "https://meli.la/2hHE97v",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5312090728-sapateira-organizador-sapatos-empilhavel-vertical-6-andares-_jm",
+    "imagem": "img/6b8bf4f02e48e59f.jpg",
+    "data": "2026-12-01T22:25:15.124Z"
+  },
+  {
+    "id": "ae:1005006861003121",
+    "titulo": "Carregador de Parede Rápido 67W 6A com Cabo USB Tipo C para Xiaomi 13T 12 Lite 11 10 Redmi",
+    "loja": "AliExpress",
+    "preco": 25.59,
+    "precoAntigo": 55.02,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4WqXGvf",
+    "produto": "ae:1005006861003121",
+    "imagem": "img/f66e705ec1732653.jpg",
+    "data": "2026-12-01T22:23:15.281Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mini-ventiiador-soprador-ar-turbo-130000rpm-eietrico-sem-fio-recarregavel-portatil-usb-c-3-niveis-3-muitiuso-iimpeza-carro-moto-acendedor-de-churrasqueira-preto-nixzen/p/mlb80173715",
     "titulo": "MINI SOPRADOR, MINI PRECINHO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0fqfjkbmx",
     "imagem": "img/97a02cd775d5e878.jpg",
     "data": "2026-12-01T00:17:39.403Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/uber-gift-card-r50-digital/p/mlb63220587",
-    "titulo": "CUPOM DE 20% EM ENTREGAS FULL",
-    "loja": "Mercado Livre",
-    "preco": 2,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/18t7UV5",
-    "produto": "https://www.mercadolivre.com.br/uber-gift-card-r50-digital/p/mlb63220587",
-    "imagem": "img/245e207f327f9fa9.jpg",
-    "data": "2026-12-01T00:17:37.379Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gp36nxcm",
-    "titulo": "PREÇÃO NESSE HEADSET GAMER",
-    "loja": "Amazon",
-    "preco": 141,
-    "precoAntigo": 219,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GP36NXCM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gp36nxcm",
-    "imagem": "img/59cfb3837749cc8d.jpg",
-    "data": "2026-12-01T00:13:52.637Z"
   }
 ]
