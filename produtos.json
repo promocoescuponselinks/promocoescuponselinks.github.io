@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/sanduicheira-el%c3%a9trica-cadence-click-220v/dp/b0cdj4l7cz",
+    "titulo": "A SANDUICHEIRA FAMOSINHA EM PROMO",
+    "loja": "Amazon",
+    "preco": 71,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CDJ4L7CZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/sanduicheira-el%c3%a9trica-cadence-click-220v/dp/b0cdj4l7cz",
+    "imagem": "img/626ec5d46cebd07c.jpg",
+    "data": "2026-12-01T12:19:13.863Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/aquecedor-britania-2-em-1-ab1500p-3-niveis-de-potencia-127v-1500w-preto/up/mlbu3290912627",
+    "titulo": "AQUECEDOR PRA ESQUENTAR O QUARTO NOS DIAS MAIS FRIOS",
+    "loja": "Mercado Livre",
+    "preco": 75,
+    "precoAntigo": 191,
+    "cupom": "",
+    "link": "https://meli.la/1tpVrHu",
+    "produto": "https://www.mercadolivre.com.br/aquecedor-britania-2-em-1-ab1500p-3-niveis-de-potencia-127v-1500w-preto/up/mlbu3290912627",
+    "imagem": "img/0ca3006cae6e50f3.jpg",
+    "data": "2026-12-01T12:16:58.922Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0fl4n5rg6",
+    "titulo": "75\" QLED NO PREÇÃO",
+    "loja": "Amazon",
+    "preco": 3518,
+    "precoAntigo": 5699,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FL4N5RG6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fl4n5rg6",
+    "imagem": "img/982b0c1fb1658ce6.jpg",
+    "data": "2026-12-01T12:16:13.927Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5144922448-bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-_jm",
     "titulo": "SÓ PRA QUEM TEM ESTILO",
     "loja": "Mercado Livre",
@@ -3421,38 +3457,5 @@
     "link": "https://www.amazon.com.br/dp/B0GNNJ386S?tag=achadin022061-20",
     "imagem": "img/26121550b2ffc0ac.jpg",
     "data": "2026-11-30T17:25:39.291Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-gamer-bluetooth-it-blue-rgb-grave-potente-hd-le-2456-cor-preto/p/mlb52158418",
-    "titulo": "FONE GAMER BLUETOOTH PRA TU DETONAR NO EL HERO",
-    "loja": "Mercado Livre",
-    "preco": 7,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/fone-gamer-bluetooth-it-blue-rgb-grave-potente-hd-le-2456-cor-preto/p/MLB52158418?pdp_filters=item_id%3AMLB4960344549&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/aeac03452c147a75.jpg",
-    "data": "2026-11-30T17:25:38.433Z"
-  },
-  {
-    "id": "ae:1005009926833649",
-    "titulo": "Baseus bc1 clipe de orelha fones de ouvido aberto sem fio bluetooth 6.0 clipe em fones de ",
-    "loja": "AliExpress",
-    "preco": 117.6,
-    "precoAntigo": 298.65,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4dnBoG9",
-    "imagem": "img/0004e8ed9067cec0.jpg",
-    "data": "2026-11-30T17:25:38.254Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit2-body-splash-arabe-masculino-fragrancias-marcantes-luxo/p/mlb80505243",
-    "titulo": "BODY SPLASH ÁRABE NOVO NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 46,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/kit2-body-splash-arabe-masculino-fragrancias-marcantes-luxo/p/MLB80505243?pdp_filters=item_id%3AMLB7805283858&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/3715c93ef8ad2928.jpg",
-    "data": "2026-11-30T17:24:07.839Z"
   }
 ]
