@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08jr464lb",
+    "titulo": "SEM MEU CAFÉ EU NEM LEVANTO DA CAMA...",
+    "loja": "Amazon",
+    "preco": 318.15,
+    "precoAntigo": null,
+    "cupom": "IMPERDIVEL30",
+    "link": "https://www.amazon.com.br/dp/B08JR464LB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08jr464lb",
+    "imagem": "img/018220cb2ea02e22.jpg",
+    "data": "2026-12-01T11:20:43.795Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07dfyh9bd",
+    "titulo": "TOMA, TO SENTINDO O CHEIRO DAQUI",
+    "loja": "Amazon",
+    "preco": 14.24,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DFYH9BD?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07dfyh9bd",
+    "imagem": "img/dbeb592c86f0027a.jpg",
+    "data": "2026-12-01T11:19:14.331Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-10-pote-de-vidro-marmita-hermetico-640ml-freezer-fitness-vitrex/p/mlb65269789",
     "titulo": "PRECINHO NOS 10 POTES DE VIDRO PRA MARMITA",
     "loja": "Mercado Livre",
@@ -3416,27 +3440,5 @@
     "link": "https://www.mercadolivre.com.br/refil-locao-hidratante-corporal-3-ceramidas-120h-cerave-237ml/p/MLB35505202?pdp_filters=item_id%3AMLB4755939250&matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/6de0833aec0c1a32.jpg",
     "data": "2026-11-30T17:04:38.002Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3848954419-cascata-400-led-8-funcoes-10m-110v-bfbq-l-lena-_jm",
-    "titulo": "JÁ DECOROU SUA FACHADA?",
-    "loja": "Mercado Livre",
-    "preco": 56,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://produto.mercadolivre.com.br/MLB-3848954419-cascata-400-led-8-funcoes-10m-110v-bfbq-l-lena-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/20fa031cc65f5094.jpg",
-    "data": "2026-11-30T17:03:52.600Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5223814662-kit-2-top-academia-puma-treino-fitness-esportivo-algodo-_jm",
-    "titulo": "2 TOPS DA PUMA PRA ACADEMIA",
-    "loja": "Mercado Livre",
-    "preco": 74,
-    "precoAntigo": 163,
-    "cupom": "",
-    "link": "https://produto.mercadolivre.com.br/MLB-5223814662-kit-2-top-academia-puma-treino-fitness-esportivo-algodo-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/d3a8fa240dbce755.jpg",
-    "data": "2026-11-30T17:03:38.257Z"
   }
 ]
