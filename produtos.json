@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b09jzbtwv1",
+    "titulo": "COQUINHA GELADINHA NÃO TEM COMO RESISTIR",
+    "loja": "Amazon",
+    "preco": 20.99,
+    "precoAntigo": 24.24,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09JZBTWV1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09jzbtwv1",
+    "imagem": "img/7950df383f0b2555.jpg",
+    "data": "2026-12-01T23:27:16.653Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/aparelho-de-pressao-digital-medidor-de-pressao-arterial-de-braco-automatico-aparelho-de-medir-pressao-com-manguito-bracadeira-ajustavel-monitor-cardiaco-uso-domestico-para-adultos-ou-criancas-bahrein/p/mlb45184632",
+    "titulo": "A IDADE CHEGA E A PRESSÃO SOBE",
+    "loja": "Mercado Livre",
+    "preco": 36.79,
+    "precoAntigo": 79.9,
+    "cupom": "",
+    "link": "https://meli.la/31ZZgTN",
+    "produto": "https://www.mercadolivre.com.br/aparelho-de-pressao-digital-medidor-de-pressao-arterial-de-braco-automatico-aparelho-de-medir-pressao-com-manguito-bracadeira-ajustavel-monitor-cardiaco-uso-domestico-para-adultos-ou-criancas-bahrein/p/mlb45184632",
+    "imagem": "img/6e0f5aa00f938193.jpg",
+    "data": "2026-12-01T23:25:15.438Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/balanca-digital-davely-cook-para-cozinha-com-funcao-tara-e-10-kg-de-capacidade-uso-domestico-e-profissional-fitness/p/mlb62997555",
     "titulo": "BALANÇA DAVELY COOK: SEM ERRO NAS MEDIDAS DA DIETA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5293449654-kit-3-camisas-gola-polo-masculina-lisa-c-elastano-basica-_jm",
     "imagem": "img/e7e704bee1fca6ce.jpg",
     "data": "2026-12-01T00:36:22.488Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fqhrd3md",
-    "titulo": "PREÇÃO NO IPHONE AIR",
-    "loja": "Amazon",
-    "preco": 6119,
-    "precoAntigo": null,
-    "cupom": "IMPERDIVEL25",
-    "link": "https://www.amazon.com.br/dp/B0FQHRD3MD?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fqhrd3md",
-    "imagem": "img/30894b13f13abfa9.jpg",
-    "data": "2026-12-01T00:36:22.152Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gygfrxsy",
-    "titulo": "APP - Fritadeira Air Fryer Octo Fry Elgin 8 Litros 1.800W 110 ou 220",
-    "loja": "Amazon",
-    "preco": 143.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GYGFRXSY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gygfrxsy",
-    "imagem": "img/5890dff3dbd2bbdc.jpg",
-    "data": "2026-12-01T00:34:07.018Z"
   }
 ]
