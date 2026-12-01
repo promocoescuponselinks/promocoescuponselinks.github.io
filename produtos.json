@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5144922448-bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-_jm",
+    "titulo": "SÓ PRA QUEM TEM ESTILO",
+    "loja": "Mercado Livre",
+    "preco": 47,
+    "precoAntigo": 89,
+    "cupom": "MELISUPERCLUB",
+    "link": "https://meli.la/18kdeG8",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5144922448-bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-_jm",
+    "imagem": "img/79e87668dd71235a.jpg",
+    "data": "2026-12-01T12:10:58.470Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0gs3ttj1p",
+    "titulo": "PRECINHO NA AIR FRYER DE 12L",
+    "loja": "Amazon",
+    "preco": 275.29,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GS3TTJ1P?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gs3ttj1p",
+    "imagem": "img/63ac7eed17b53628.jpg",
+    "data": "2026-12-01T12:08:43.633Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jogo-de-chaves-e-soquetes-allen-kit-46-ferramentas-com-maleta/p/mlb45123280",
     "titulo": "PREÇÃO NO KIT DE CHAVES",
     "loja": "Mercado Livre",
@@ -3430,27 +3454,5 @@
     "link": "https://www.mercadolivre.com.br/kit2-body-splash-arabe-masculino-fragrancias-marcantes-luxo/p/MLB80505243?pdp_filters=item_id%3AMLB7805283858&matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/3715c93ef8ad2928.jpg",
     "data": "2026-11-30T17:24:07.839Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-esteira-porta-copo-porta-controle-braco-sofa-preto-mdf/up/mlbu1739145765",
-    "titulo": "AGORA VOCÊ PARA DE PERDER O CONTROLE NO SOFÁ",
-    "loja": "Mercado Livre",
-    "preco": 28.49,
-    "precoAntigo": 50,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/kit-esteira-porta-copo-porta-controle-braco-sofa-preto-mdf/up/MLBU1739145765?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/c847bb726b9f7863.jpg",
-    "data": "2026-11-30T17:23:38.606Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3800842215-camiseta-dry-fit-preta-caveira-unisex-dark-lab-_jm",
-    "titulo": "CORRE, 28 CONTO NESSA DRY FIT DARK LAB",
-    "loja": "Mercado Livre",
-    "preco": 20,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://produto.mercadolivre.com.br/MLB-3800842215-camiseta-dry-fit-preta-caveira-unisex-dark-lab-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/818e5452450beeea.jpg",
-    "data": "2026-11-30T17:21:39.796Z"
   }
 ]
