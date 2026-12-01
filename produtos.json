@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/camisa-dri-fit-nike-park-masculina/up/mlbu3971629078",
+    "titulo": "CAMISA NIKE PARK DRI-FIT: SEQUINHA ATÉ O APITO FINAL",
+    "loja": "Mercado Livre",
+    "preco": 70,
+    "precoAntigo": 129.99,
+    "cupom": "",
+    "link": "https://meli.la/1iDKk7P",
+    "produto": "https://www.mercadolivre.com.br/camisa-dri-fit-nike-park-masculina/up/mlbu3971629078",
+    "imagem": "img/2d1caa1e546d27ce.jpg",
+    "data": "2026-12-01T00:52:23.083Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-3-bermuda-masculina-treino-academia-dry-fit-confortavel/up/mlbu3911280289",
+    "titulo": "KIT 3 BERMUDAS DRY FIT PRA TREINAR DE BOA A SEMANA TODA",
+    "loja": "Mercado Livre",
+    "preco": 23.27,
+    "precoAntigo": 189.9,
+    "cupom": "",
+    "link": "https://meli.la/2TYLVZQ",
+    "produto": "https://www.mercadolivre.com.br/kit-3-bermuda-masculina-treino-academia-dry-fit-confortavel/up/mlbu3911280289",
+    "imagem": "img/d517e394e31915ea.jpg",
+    "data": "2026-12-01T00:48:22.124Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/creatina-max-titanium-em-po-sem-sabor-x-300g-2-un/p/mlb24081502",
     "titulo": "Creatina Max Titanium em pó Sem sabor x 300g 2 un",
     "loja": "Mercado Livre",
@@ -3384,27 +3408,5 @@
     "link": "https://www.mercadolivre.com.br/creatina-dark-lab-premium-em-capsula-sem-sabor-de-120-un/p/MLB23181844?pdp_filters=item_id%3AMLB3754478745&matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/7ce8a98e59f33d3a.jpg",
     "data": "2026-11-30T16:10:03.353Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cnh9wk1h",
-    "titulo": "CUPOM ESGOTANDO, menos de 90 conto no powerbank",
-    "loja": "Amazon",
-    "preco": 82,
-    "precoAntigo": 199,
-    "cupom": "ESGOTANDO",
-    "link": "https://www.amazon.com.br/dp/B0CNH9WK1H?tag=achadin022061-20",
-    "imagem": "img/988918196fd17976.jpg",
-    "data": "2026-11-30T16:10:01.641Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/gallo-azeitonas-verdes-fatiadas-24x160g/p/mlb74824005",
-    "titulo": "Gallo Azeitonas Verdes Fatiadas 24x160g",
-    "loja": "Mercado Livre",
-    "preco": 9.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/gallo-azeitonas-verdes-fatiadas-24x160g/p/MLB74824005?pdp_filters=item_id%3AMLB7087876960&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/99a453b4cde0c301.jpg",
-    "data": "2026-11-30T16:07:36.686Z"
   }
 ]
