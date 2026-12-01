@@ -1,5 +1,45 @@
 [
   {
+    "codigo": "MAISPORMENOS30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2frkBr6",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T17:04:51.317Z"
+  },
+  {
+    "codigo": "OFFPRAVC25",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2diYTuf",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T17:04:51.317Z"
+  },
+  {
+    "codigo": "PEGAESSA25",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2j1kJqL",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T17:04:51.317Z"
+  },
+  {
+    "codigo": "PEGUEISEU25",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1mXq8Bn",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T17:04:51.317Z"
+  },
+  {
     "codigo": "OBRAPRO",
     "desconto": "10% OFF",
     "info": [
