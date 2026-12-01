@@ -1,5 +1,51 @@
 [
   {
+    "codigo": "HOMETECH",
+    "desconto": "10% OFF",
+    "info": [
+      "Eletrônicos e Tecnologia",
+      "Compra mínima: R$199 | Desconto máx: R$150",
+      "Válido somente hoje, enquanto durarem os estoques, em até 90% da categoria."
+    ],
+    "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T13:02:57.871Z"
+  },
+  {
+    "codigo": "CASAINTELIGENTE",
+    "desconto": "8% OFF",
+    "info": [
+      "Tecnologia",
+      "Compra mínima: R$199 | Desconto máx: R$100",
+      "Válido somente hoje, enquanto durarem os estoques, em até 90% da categoria."
+    ],
+    "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T13:02:57.871Z"
+  },
+  {
+    "codigo": "GLOWUP",
+    "desconto": "10% OFF",
+    "info": [
+      "Beleza",
+      "Compra mínima: R$129 | Desconto máx: R$20"
+    ],
+    "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T13:02:57.871Z"
+  },
+  {
+    "codigo": "MODODIVA",
+    "desconto": "10% OFF",
+    "info": [
+      "Moda",
+      "Compra mínima: R$79 | Desconto máx: R$30"
+    ],
+    "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T13:02:57.871Z"
+  },
+  {
     "codigo": "CORREAQUIML30",
     "desconto": "30% OFF",
     "info": [],
