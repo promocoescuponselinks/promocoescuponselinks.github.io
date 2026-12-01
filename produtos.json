@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07gbc52q5",
+    "titulo": "PRESENTE BARATO PRA SUA MULHER",
+    "loja": "Amazon",
+    "preco": 10,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07GBC52Q5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07gbc52q5",
+    "imagem": "img/b79483a2db8a221c.jpg",
+    "data": "2026-12-01T22:37:30.395Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5312090728-sapateira-organizador-sapatos-empilhavel-vertical-6-andares-_jm",
     "titulo": "PRECINHO NA SAPATEIRA MAIS QUERIDA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cadeira-gamer-lancer-preta-e-branca-healer/p/mlb19069354",
     "imagem": "img/58fe4aa72350d01a.jpg",
     "data": "2026-12-01T00:26:22.174Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fqfjkbmx",
-    "titulo": "PRECINHO NO APPLE WATCH 11",
-    "loja": "Amazon",
-    "preco": 2598,
-    "precoAntigo": 4799,
-    "cupom": "IMPERDIVEL25",
-    "link": "https://www.amazon.com.br/dp/B0FQFJKBMX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fqfjkbmx",
-    "imagem": "img/97a02cd775d5e878.jpg",
-    "data": "2026-12-01T00:17:39.403Z"
   }
 ]
