@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/whey-protein-mu-chocowheyfer-em-barra-de-cereais-sabor-mix-x-300g-12-un/p/mlb41102051",
+    "titulo": "NÃO VAI DURAR 2 DIAS AQUI EM CASA",
+    "loja": "Mercado Livre",
+    "preco": 51,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/2BYKC6W",
+    "produto": "https://www.mercadolivre.com.br/whey-protein-mu-chocowheyfer-em-barra-de-cereais-sabor-mix-x-300g-12-un/p/mlb41102051",
+    "imagem": "img/3fa25b86240ec846.jpg",
+    "data": "2026-12-01T23:45:00.501Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-converse-all-star-cano-alto-lona-diversas-cores-nf/up/mlbu5064544141",
+    "titulo": "CONVERSE ALL STAR: O CLÁSSICO QUE NUNCA SAI DE MODA",
+    "loja": "Mercado Livre",
+    "preco": 205.2,
+    "precoAntigo": 279.9,
+    "cupom": "MODODIVA",
+    "link": "https://meli.la/1Y53RMm",
+    "produto": "https://www.mercadolivre.com.br/tenis-converse-all-star-cano-alto-lona-diversas-cores-nf/up/mlbu5064544141",
+    "imagem": "img/ec7aa1f77eeea8c4.jpg",
+    "data": "2026-12-01T23:43:15.680Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1896345030/58216051997",
     "titulo": "CAMISETA ELEVO OS MEUS OLHOS PARA OS MONTES",
     "loja": "Shopee",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/chuteira-campo-striker-nova-adulto-trava-original-uzze/up/mlbu3793790237",
     "imagem": "img/c78836428768c4bc.jpg",
     "data": "2026-12-01T00:38:22.345Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/al-wataniah-attar-wesal-100ml/dp/b093zmf9jp",
-    "titulo": "CORRE, ÁRABE ABSURDO",
-    "loja": "Amazon",
-    "preco": 134,
-    "precoAntigo": 293,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B093ZMF9JP?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/al-wataniah-attar-wesal-100ml/dp/b093zmf9jp",
-    "imagem": "img/ad8ebdd97f0763b9.jpg",
-    "data": "2026-12-01T00:37:52.374Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/reposi%c3%a7%c3%a3o-originais-oneblade-inoxid%c3%a1vel-contornar/dp/b00t5avd0c",
-    "titulo": "MUNIÇÃO PRA SUA ONEBLADE",
-    "loja": "Amazon",
-    "preco": 80.1,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00T5AVD0C?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/reposi%c3%a7%c3%a3o-originais-oneblade-inoxid%c3%a1vel-contornar/dp/b00t5avd0c",
-    "imagem": "img/f6d94a281d949aae.jpg",
-    "data": "2026-12-01T00:37:07.132Z"
   }
 ]
