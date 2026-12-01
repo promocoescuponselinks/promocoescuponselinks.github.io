@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tasty-whey-3w-gourmet-912g-adaptogen-sabor-brigadeiro/p/mlb53586075",
+    "titulo": "TASTY WHEY: SOBREMESA QUE VIRA PROTEÍNA 🍫",
+    "loja": "Mercado Livre",
+    "preco": 201.65,
+    "precoAntigo": 659,
+    "cupom": "CUIDADOESSENCIAL",
+    "link": "https://meli.la/2FAZVTN",
+    "produto": "https://www.mercadolivre.com.br/tasty-whey-3w-gourmet-912g-adaptogen-sabor-brigadeiro/p/mlb53586075",
+    "imagem": "img/ee79f211a124007b.jpg",
+    "data": "2026-12-01T21:31:15.427Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b08nvml21r",
+    "titulo": "A FORMÚLA PRA JUVENTUDE É ESSA",
+    "loja": "Amazon",
+    "preco": 35,
+    "precoAntigo": 63,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08NVML21R?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08nvml21r",
+    "imagem": "img/41a83f14e708073f.jpg",
+    "data": "2026-12-01T21:30:00.093Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-casual-street-polo-wear/up/mlbu3967531600",
+    "titulo": "POLO WEAR STREET: CASUAL COM ASSINATURA",
+    "loja": "Mercado Livre",
+    "preco": 153,
+    "precoAntigo": 249.99,
+    "cupom": "MODODIVA",
+    "link": "https://meli.la/1tWvX26",
+    "produto": "https://www.mercadolivre.com.br/tenis-casual-street-polo-wear/up/mlbu3967531600",
+    "imagem": "img/56332b94a76e89a8.jpg",
+    "data": "2026-12-01T21:27:15.398Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/ventilador-de-mesa-30cm-super-power-mondial-60w-vsp-30-b/p/mlb18932156",
     "titulo": "VENTILADOR MONDIAL SUPER POWER: VENTO FORTE NO CALORÃO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-arabe-feminino-sabah-eau-de-parfum-100ml/p/mlb84227842",
     "imagem": "img/32dc5f71f6dc1d85.jpg",
     "data": "2026-11-30T23:27:46.499Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dxr1m87b",
-    "titulo": "ESSE QUE É O TRIDENT GAMER?",
-    "loja": "Amazon",
-    "preco": 43,
-    "precoAntigo": 83,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DXR1M87B?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dxr1m87b",
-    "imagem": "img/34edd582dac5b5f0.jpg",
-    "data": "2026-11-30T23:26:58.955Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-32-philco-p32vik-roku-led-dolby-audio-hdr-wi-fi-110220v/p/mlb63036814",
-    "titulo": "SMART TV PHILCO 32\": STREAMING NO QUARTO 📺",
-    "loja": "Mercado Livre",
-    "preco": 106.41,
-    "precoAntigo": 1499,
-    "cupom": "",
-    "link": "https://meli.la/1RuaJpQ",
-    "produto": "https://www.mercadolivre.com.br/smart-tv-32-philco-p32vik-roku-led-dolby-audio-hdr-wi-fi-110220v/p/mlb63036814",
-    "imagem": "img/23771b29e1552236.jpg",
-    "data": "2026-11-30T23:25:46.357Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5189942698-kit-2-camisola-sexy-sem-bojo-com-calcinha-renda-pijama-baby-_jm",
-    "titulo": "PERFEITA PRA DORMIR BRIGADA COM O MARIDO",
-    "loja": "Mercado Livre",
-    "preco": 36,
-    "precoAntigo": 80,
-    "cupom": "",
-    "link": "https://meli.la/1hCF4sZ",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5189942698-kit-2-camisola-sexy-sem-bojo-com-calcinha-renda-pijama-baby-_jm",
-    "imagem": "img/5609c02e704930ee.jpg",
-    "data": "2026-11-30T23:23:13.569Z"
   }
 ]
