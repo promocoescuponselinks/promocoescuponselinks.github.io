@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1896345030/58216051997",
+    "titulo": "CAMISETA ELEVO OS MEUS OLHOS PARA OS MONTES",
+    "loja": "Shopee",
+    "preco": 39.9,
+    "precoAntigo": 69.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1896345030/58216051997?__mobile__=1&exp_group=rollout&lang=pt-BR&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1896345030/58216051997",
+    "imagem": "img/49232bc0fbc3de71.jpg",
+    "data": "2026-12-01T23:39:25.220Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b09jzbtwv1",
     "titulo": "COQUINHA GELADINHA NÃO TEM COMO RESISTIR",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/reposi%c3%a7%c3%a3o-originais-oneblade-inoxid%c3%a1vel-contornar/dp/b00t5avd0c",
     "imagem": "img/f6d94a281d949aae.jpg",
     "data": "2026-12-01T00:37:07.132Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5293449654-kit-3-camisas-gola-polo-masculina-lisa-c-elastano-basica-_jm",
-    "titulo": "KIT 3 POLOS COM ELASTANO: CAIMENTO QUE ACOMPANHA O CORPO",
-    "loja": "Mercado Livre",
-    "preco": 29.7,
-    "precoAntigo": 109.99,
-    "cupom": "",
-    "link": "https://meli.la/2Z6chvW",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5293449654-kit-3-camisas-gola-polo-masculina-lisa-c-elastano-basica-_jm",
-    "imagem": "img/e7e704bee1fca6ce.jpg",
-    "data": "2026-12-01T00:36:22.488Z"
   }
 ]
