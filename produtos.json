@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/casio-masculino-ae-1300wh-8avcf-iluminador-mostrador/dp/b00iyuyafy",
+    "titulo": "ESSE CASIO TÁ BONITO D+",
+    "loja": "Amazon",
+    "preco": 184,
+    "precoAntigo": 296,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00IYUYAFY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/casio-masculino-ae-1300wh-8avcf-iluminador-mostrador/dp/b00iyuyafy",
+    "imagem": "img/4f47815ec8b25dbb.jpg",
+    "data": "2026-12-01T01:22:52.347Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5396883034-calca-cargo-feminina-wide-leg-cintura-alta-jeans-stillger-_jm",
+    "titulo": "ATENÇÃO MENINAS, na zara custa 2 rins",
+    "loja": "Mercado Livre",
+    "preco": 56,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1hcHXbv",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5396883034-calca-cargo-feminina-wide-leg-cintura-alta-jeans-stillger-_jm",
+    "imagem": "img/3afc5126ca5205d3.jpg",
+    "data": "2026-12-01T01:19:08.796Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-reserva-go-horizon-social-elegante-escritorio-trabalho/up/mlbu4508708220",
+    "titulo": "RESERVA GO HORIZON: SOCIAL COM CONFORTO",
+    "loja": "Mercado Livre",
+    "preco": 18.93,
+    "precoAntigo": 299.99,
+    "cupom": "",
+    "link": "https://meli.la/2mDTbze",
+    "produto": "https://www.mercadolivre.com.br/tenis-reserva-go-horizon-social-elegante-escritorio-trabalho/up/mlbu4508708220",
+    "imagem": "img/86f487525b5522b1.jpg",
+    "data": "2026-12-01T01:16:24.093Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-4-blusas-regata-feminina-suplex-tshirt-basica-casual/up/mlbu4436110855",
+    "titulo": "KIT 4 REGATAS SUPLEX: UMA COR PRA CADA LOOK",
+    "loja": "Mercado Livre",
+    "preco": 52.15,
+    "precoAntigo": 119.9,
+    "cupom": "",
+    "link": "https://meli.la/1wray2F",
+    "produto": "https://www.mercadolivre.com.br/kit-4-blusas-regata-feminina-suplex-tshirt-basica-casual/up/mlbu4436110855",
+    "imagem": "img/79fd6d95e95a0443.jpg",
+    "data": "2026-12-01T01:16:22.560Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/barra-whey-grego-40g-display-com-12-unidades-mousse-de-maracuja-nutrata/p/mlb18723723",
     "titulo": "4 CONTO CADA BARRINHA NUTRATA",
     "loja": "Mercado Livre",
@@ -3369,49 +3417,5 @@
     "link": "https://www.mercadolivre.com.br/kit-perfume-cascao-25ml-estojo-4-sabonetes-chico-bento/up/MLBU5855751461?matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/ce9f90177885d39d.jpg",
     "data": "2026-11-30T16:35:38.331Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-3-bermuda-mauricinho-masculina-tactel-esportiva-verao/up/mlbu5487668831",
-    "titulo": "22 CONTO CADA BERMA TACTEL",
-    "loja": "Mercado Livre",
-    "preco": 66,
-    "precoAntigo": 144,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/kit-3-bermuda-mauricinho-masculina-tactel-esportiva-verao/up/MLBU5487668831?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/4b89dbf7f617553f.jpg",
-    "data": "2026-11-30T16:34:38.586Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/vitamina-b12-growth-supplements-vitaminas-vit-b12-em-capsula-sem-sabor-x-100g-de-120-un/p/mlb43780745",
-    "titulo": "VITAMINA B12 DA GROWTH",
-    "loja": "Mercado Livre",
-    "preco": 27,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/vitamina-b12-growth-supplements-vitaminas-vit-b12-em-capsula-sem-sabor-x-100g-de-120-un/p/MLB43780745?pdp_filters=item_id%3AMLB4458414551&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/86994fac5f78a0c6.jpg",
-    "data": "2026-11-30T16:33:52.831Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-c2-travesseiros-antialergico-impermeavel-50x70-lavavel-branco/p/mlb63873462",
-    "titulo": "TRAVESSEIRO DE HOTEL",
-    "loja": "Mercado Livre",
-    "preco": 31,
-    "precoAntigo": 99,
-    "cupom": "OFERTAS35",
-    "link": "https://www.mercadolivre.com.br/kit-c2-travesseiros-antialergico-impermeavel-50x70-lavavel-branco/p/MLB63873462?pdp_filters=item_id%3AMLB6129061748&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/adcc4509879ba28c.jpg",
-    "data": "2026-11-30T16:30:07.516Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1676656446-kit-5-camisetas-masculinas-basicas-algodo-dia-a-dia-casual-_jm",
-    "titulo": "5 CAMISETAS DE ALGODÃO PRO DIA A DIA",
-    "loja": "Mercado Livre",
-    "preco": 99.99,
-    "precoAntigo": 249,
-    "cupom": "",
-    "link": "https://produto.mercadolivre.com.br/MLB-1676656446-kit-5-camisetas-masculinas-basicas-algodo-dia-a-dia-casual-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/a29ce1e2790a730a.jpg",
-    "data": "2026-11-30T16:25:39.815Z"
   }
 ]
