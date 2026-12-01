@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://promocoescuponselinks.github.io/sitemap.xml
+Sitemap: https://promocoescuponselinks.github.io/sitemap-noticias.xml
