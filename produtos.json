@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/ventilador-de-mesa-30cm-super-power-mondial-60w-vsp-30-b/p/mlb18932156",
+    "titulo": "VENTILADOR MONDIAL SUPER POWER: VENTO FORTE NO CALORÃO",
+    "loja": "Mercado Livre",
+    "preco": 120.51,
+    "precoAntigo": 153.76,
+    "cupom": "",
+    "link": "https://meli.la/1sqwjtS",
+    "produto": "https://www.mercadolivre.com.br/ventilador-de-mesa-30cm-super-power-mondial-60w-vsp-30-b/p/mlb18932156",
+    "imagem": "img/d23006ba950c627b.jpg",
+    "data": "2026-12-01T21:21:15.346Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0h1j4hs4z",
     "titulo": "LANCHE SECO NÃO DESCE",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5189942698-kit-2-camisola-sexy-sem-bojo-com-calcinha-renda-pijama-baby-_jm",
     "imagem": "img/5609c02e704930ee.jpg",
     "data": "2026-11-30T23:23:13.569Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gnyyryk3",
-    "titulo": "Oferta",
-    "loja": "Amazon",
-    "preco": 5,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GNYYRYK3?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gnyyryk3",
-    "imagem": "img/629c1c021d538e72.jpg",
-    "data": "2026-11-30T23:22:28.541Z"
   }
 ]
