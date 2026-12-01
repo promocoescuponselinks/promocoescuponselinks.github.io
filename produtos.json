@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/top-nike-indy-feminino/up/mlbu5701913791",
+    "titulo": "PRECINHO NO TOP DA NIKE",
+    "loja": "Mercado Livre",
+    "preco": 112,
+    "precoAntigo": 199,
+    "cupom": "MODODIVA",
+    "link": "https://meli.la/1HzyQ4i",
+    "produto": "https://www.mercadolivre.com.br/top-nike-indy-feminino/up/mlbu5701913791",
+    "imagem": "img/4c9a0864fb8db17e.jpg",
+    "data": "2026-12-01T19:41:59.413Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/corda-de-pular-speed-rope-3m-profissional-academia-fit-com-rolamento-duplo-cabo-de-aco-e-pegadores-emborrachados-ajustavel/p/mlb57465316",
+    "titulo": "CARDIO OU CASTIGO?",
+    "loja": "Mercado Livre",
+    "preco": 19,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2suXkbL",
+    "produto": "https://www.mercadolivre.com.br/corda-de-pular-speed-rope-3m-profissional-academia-fit-com-rolamento-duplo-cabo-de-aco-e-pegadores-emborrachados-ajustavel/p/mlb57465316",
+    "imagem": "img/a0881f26b344d102.jpg",
+    "data": "2026-12-01T19:37:29.891Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/sbp-el%c3%a9trico-liquido/dp/b07dyxrvlk",
+    "titulo": "CHEGA DE LEVAR PICADA A NOITE TODA",
+    "loja": "Amazon",
+    "preco": 15,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DYXRVLK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/sbp-el%c3%a9trico-liquido/dp/b07dyxrvlk",
+    "imagem": "img/88443a2821abc3a3.jpg",
+    "data": "2026-12-01T19:36:44.838Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/pacote-de-bombom-sonho-de-valsa-chocolate-lacta-1kg/p/mlb21836683",
+    "titulo": "Cupom Mercado Livre",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1txwVMf",
+    "produto": "https://www.mercadolivre.com.br/pacote-de-bombom-sonho-de-valsa-chocolate-lacta-1kg/p/mlb21836683",
+    "imagem": "img/7d644252b16a6f3a.jpg",
+    "data": "2026-12-01T19:34:30.880Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4936826180-bermuda-cargo-curta-streetwear-casual-short-sarja-slim-bolso-_jm",
+    "titulo": "BERMUDA CARGO ESTILEIRA",
+    "loja": "Mercado Livre",
+    "preco": 51,
+    "precoAntigo": 99,
+    "cupom": "EXCLUSIVONOMELI",
+    "link": "https://meli.la/2Wr5nob",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4936826180-bermuda-cargo-curta-streetwear-casual-short-sarja-slim-bolso-_jm",
+    "imagem": "img/8e04dbf3924e9bd2.jpg",
+    "data": "2026-12-01T19:33:44.735Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4062400969-jaqueta-masculina-courino-punho-elastico-casaco-impermeavel-_jm",
     "titulo": "EU DE JAQUETA ME ACHO O BRAD PITT",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/faqueiro-inox-24-pecas-essenciale-haushop-jogo-de-talheres-conjunto-mesa-posta-premium-resistente/p/mlb74580964",
     "imagem": "img/7fcb8c6af4116808.jpg",
     "data": "2026-11-30T22:24:13.068Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-feminino-zenboost-adidas/up/mlbu3938407461",
-    "titulo": "PRECINHO NO ADIDAS ZENBOOST",
-    "loja": "Mercado Livre",
-    "preco": 249,
-    "precoAntigo": 699,
-    "cupom": "OFERTAS20",
-    "link": "https://meli.la/1YrJRQN",
-    "produto": "https://www.mercadolivre.com.br/tenis-feminino-zenboost-adidas/up/mlbu3938407461",
-    "imagem": "img/7e28a32ab6224b6f.jpg",
-    "data": "2026-11-30T22:22:42.126Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gg4wyrnm",
-    "titulo": "PREÇÃO NA BIKE ERGOMÉTRICA",
-    "loja": "Amazon",
-    "preco": 336,
-    "precoAntigo": 899,
-    "cupom": "ULTIMOBLACK",
-    "link": "https://www.amazon.com.br/dp/B0GG4WYRNM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gg4wyrnm",
-    "imagem": "img/2396a823724057a9.jpg",
-    "data": "2026-11-30T22:20:27.274Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dkjktpwj",
-    "titulo": "PRECINHO NO WAVE BUDS 2",
-    "loja": "Amazon",
-    "preco": 159,
-    "precoAntigo": 369,
-    "cupom": "ULTIMOBLACK",
-    "link": "https://www.amazon.com.br/dp/B0DKJKTPWJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dkjktpwj",
-    "imagem": "img/aa7983861b16869f.jpg",
-    "data": "2026-11-30T22:18:57.582Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5004194280-mochila-tatica-impermeavel-militar-reforcada-grande-50litros-_jm",
-    "titulo": "HOJE NINGUÉM FICA SEM MOCHILA",
-    "loja": "Mercado Livre",
-    "preco": 75,
-    "precoAntigo": 189,
-    "cupom": "CYBERMODA",
-    "link": "https://meli.la/11Zu9ge",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5004194280-mochila-tatica-impermeavel-militar-reforcada-grande-50litros-_jm",
-    "imagem": "img/7489c03621c45669.jpg",
-    "data": "2026-11-30T22:18:12.217Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bvbxd6wx",
-    "titulo": "CORREEE, 4 CONTO CADA MEIA PUMA",
-    "loja": "Amazon",
-    "preco": 39,
-    "precoAntigo": 199,
-    "cupom": "ULTIMOBLACK",
-    "link": "https://www.amazon.com.br/dp/B0BVBXD6WX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bvbxd6wx",
-    "imagem": "img/be14c05f4b50c3b8.jpg",
-    "data": "2026-11-30T22:17:27.247Z"
   }
 ]
