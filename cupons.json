@@ -1,5 +1,36 @@
 [
   {
+    "codigo": "BOMDEMAIS30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://lista.mercadolivre.com.br/_Container_aff-list-22?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T17:30:49.460Z"
+  },
+  {
+    "codigo": "COMMELI30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://lista.mercadolivre.com.br/_Container_aff-list-23?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T17:30:49.460Z"
+  },
+  {
+    "codigo": "LEVEAGORA35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 10.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://lista.mercadolivre.com.br/_Container_aff-list-73?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-01T17:30:49.460Z"
+  },
+  {
     "codigo": "MAISPORMENOS30",
     "desconto": "30% OFF",
     "info": [
