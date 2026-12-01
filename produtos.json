@@ -1,5 +1,101 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fjfzk3kn",
+    "titulo": "PARA OS AMANTES DE CAFÉ EXPRESSO! ☕️🔥",
+    "loja": "Amazon",
+    "preco": 493,
+    "precoAntigo": 743,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FJFZK3KN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fjfzk3kn",
+    "imagem": "img/c9961dde17958308.jpg",
+    "data": "2026-12-01T16:06:10.731Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/antena-starlink-mini-internet-via-satelite-portatil-wi-fi-5/p/mlb40656539",
+    "titulo": "INTERNET VIA SATÉLITE ONDE VOCÊ ESTIVER! 🛰️📶",
+    "loja": "Mercado Livre",
+    "preco": 378,
+    "precoAntigo": 420,
+    "cupom": "HOMETECH",
+    "link": "https://meli.la/2g6g3cU",
+    "produto": "https://www.mercadolivre.com.br/antena-starlink-mini-internet-via-satelite-portatil-wi-fi-5/p/mlb40656539",
+    "imagem": "img/cab0f55b297b2bb6.jpg",
+    "data": "2026-12-01T16:04:11.434Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/marmita-eletrica-preta-bivolt-portatil-domestica-110220v-veicular-1224v-lancheira-15l-com-divisorias-esquenta-rapido-refeicoes-praticas-trabalho-casa-carro-caminhao-viagem-faculdade-woosh/p/mlb37955040",
+    "titulo": "NÃO VAI MAIS PRECISAR COMER MARMITA FRIA",
+    "loja": "Mercado Livre",
+    "preco": 44,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/2oQL4fk",
+    "produto": "https://www.mercadolivre.com.br/marmita-eletrica-preta-bivolt-portatil-domestica-110220v-veicular-1224v-lancheira-15l-com-divisorias-esquenta-rapido-refeicoes-praticas-trabalho-casa-carro-caminhao-viagem-faculdade-woosh/p/mlb37955040",
+    "imagem": "img/57875f3efdd7bbbb.jpg",
+    "data": "2026-12-01T16:00:55.712Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/notebook-asus-tuf-gaming-f16-rtx3050-core-5-8-gb-512-gb-keep/up/mlbu5844343585",
+    "titulo": "NOTEBOOK GAMER ASUS COM RTX 3050 PRA JOGAR EM QUALQUER CANTO",
+    "loja": "Mercado Livre",
+    "preco": 4498,
+    "precoAntigo": null,
+    "cupom": "HOMETECH",
+    "link": "https://meli.la/2HjidmC",
+    "produto": "https://www.mercadolivre.com.br/notebook-asus-tuf-gaming-f16-rtx3050-core-5-8-gb-512-gb-keep/up/mlbu5844343585",
+    "imagem": "img/39ceda263e5a8aca.jpg",
+    "data": "2026-12-01T15:58:51.885Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/micro-ondas-britania-modelo-bmo38-preto-e-branco/p/mlb36704027",
+    "titulo": "NINGUÉM MERECE COMER MARMITA GELADA",
+    "loja": "Mercado Livre",
+    "preco": 420,
+    "precoAntigo": 746.9,
+    "cupom": "HOMETECH",
+    "link": "https://meli.la/2wXi7iX",
+    "produto": "https://www.mercadolivre.com.br/micro-ondas-britania-modelo-bmo38-preto-e-branco/p/mlb36704027",
+    "imagem": "img/473598b072332e58.jpg",
+    "data": "2026-12-01T15:58:50.298Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-response-runner-2-adidas/up/mlbu5174978911",
+    "titulo": "DEU ATÉ VONTADE DE SAIR CORRENDO AGORA",
+    "loja": "Mercado Livre",
+    "preco": 213,
+    "precoAntigo": 499,
+    "cupom": "MODODIVA",
+    "link": "https://meli.la/2VCX1e2",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-response-runner-2-adidas/up/mlbu5174978911",
+    "imagem": "img/fb8e0ae83db0f396.jpg",
+    "data": "2026-12-01T15:58:18.367Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/mop-giratorio-flash-limp-cinza/dp/b07nq9pfkn",
+    "titulo": "ESSE AQUI É UTILIDADE EXTREMA",
+    "loja": "Amazon",
+    "preco": 39,
+    "precoAntigo": 139,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07NQ9PFKN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/mop-giratorio-flash-limp-cinza/dp/b07nq9pfkn",
+    "imagem": "img/8a969ff67d63fa42.jpg",
+    "data": "2026-12-01T15:57:33.883Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5648205698-kit-2-shorts-linho-masculina-bermuda-estilo-mauricinho-leve-_jm",
+    "titulo": "2 SHORTS DE LINHO PRA ENCARAR O CALOR!",
+    "loja": "Mercado Livre",
+    "preco": 40,
+    "precoAntigo": 75.9,
+    "cupom": "VANTAGEMMELI",
+    "link": "https://meli.la/1Ak22Nk",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5648205698-kit-2-shorts-linho-masculina-bermuda-estilo-mauricinho-leve-_jm",
+    "imagem": "img/1f786d343c45f070.jpg",
+    "data": "2026-12-01T15:56:50.227Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4021335373-tnis-puma-court-lally-bdp-feminino-_jm",
     "titulo": "PUMA CASUAL PRAS MENINAS",
     "loja": "Mercado Livre",
@@ -3456,93 +3552,5 @@
     "link": "https://produto.mercadolivre.com.br/MLB-3904619415-chinelo-havaianas-power-20-massageadora-original-_JM?matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/a1b8bb5a16bc8c91.jpg",
     "data": "2026-11-30T20:22:07.543Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-oversized-larga-passeio-treino-100-algodao-premium/up/mlbu5794494786",
-    "titulo": "AURA + EGO INFINITO",
-    "loja": "Mercado Livre",
-    "preco": 35,
-    "precoAntigo": 70,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/camiseta-oversized-larga-passeio-treino-100-algodao-premium/up/MLBU5794494786?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/3a87dfe79ac039ab.jpg",
-    "data": "2026-11-30T20:16:53.508Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5186402308-kit-com-4-cuecas-boxer-microfibra-mash-box-sem-costura-_jm",
-    "titulo": "PREÇÃO NAS CUECAS MASH",
-    "loja": "Mercado Livre",
-    "preco": 53,
-    "precoAntigo": 154,
-    "cupom": "CYBERMODA",
-    "link": "https://produto.mercadolivre.com.br/MLB-5186402308-kit-com-4-cuecas-boxer-microfibra-mash-box-sem-costura-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/e7c52d70ca87f027.jpg",
-    "data": "2026-11-30T20:16:52.608Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4008700429-conjunto-masculino-linho-camisa-shorts-mauricinho-com-bolso-_jm",
-    "titulo": "CONJUTO OFICIAL DO CAFAJESTE",
-    "loja": "Mercado Livre",
-    "preco": 56,
-    "precoAntigo": 159,
-    "cupom": "CYBERMODA",
-    "link": "https://produto.mercadolivre.com.br/MLB-4008700429-conjunto-masculino-linho-camisa-shorts-mauricinho-com-bolso-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/b9abb73787e06e01.jpg",
-    "data": "2026-11-30T20:16:07.323Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2854127850-camiseta-feminina-daily-insider-_jm",
-    "titulo": "INSIDER É PERFEITA PRO DIA A DIA",
-    "loja": "Mercado Livre",
-    "preco": 61,
-    "precoAntigo": 149,
-    "cupom": "CYBERMODA",
-    "link": "https://produto.mercadolivre.com.br/MLB-2854127850-camiseta-feminina-daily-insider-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/00944099583f52fa.jpg",
-    "data": "2026-11-30T20:14:38.396Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jbl-caixa-de-som-xtreme-5-bluetooth-prova-dagua-bivolt-azul-azul-marinho-bivolt/p/mlb70302585",
-    "titulo": "CAIXA DA JBL NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 1277,
-    "precoAntigo": 1699,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/jbl-caixa-de-som-xtreme-5-bluetooth-prova-dagua-bivolt-azul-azul-marinho-bivolt/p/MLB70302585?pdp_filters=item_id%3AMLB7159198682&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/449a0ccc5db2f7d1.jpg",
-    "data": "2026-11-30T20:14:37.364Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-com-2-camisetas-masculina-crew-neck-calvin-klein/up/mlbu3134393148",
-    "titulo": "73 CONTO CADA CAMISETA DA CK",
-    "loja": "Mercado Livre",
-    "preco": 146,
-    "precoAntigo": 289,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/kit-com-2-camisetas-masculina-crew-neck-calvin-klein/up/MLBU3134393148?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/487042c02003889c.jpg",
-    "data": "2026-11-30T20:12:22.310Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5207502472-camiseta-algodo-essentials-trs-listras-adidas-_jm",
-    "titulo": "CAMISETA ADIDAS PRA ELAS",
-    "loja": "Mercado Livre",
-    "preco": 66,
-    "precoAntigo": 149,
-    "cupom": "CYBERMODA",
-    "link": "https://produto.mercadolivre.com.br/MLB-5207502472-camiseta-algodo-essentials-trs-listras-adidas-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/2f9cc723e803248a.jpg",
-    "data": "2026-11-30T20:11:39.192Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4799992516-legging-train-essentials-big-logo-full-length-adidas-_jm",
-    "titulo": "LEGGING ADIDAS NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 103,
-    "precoAntigo": 199,
-    "cupom": "CYBERMODA",
-    "link": "https://produto.mercadolivre.com.br/MLB-4799992516-legging-train-essentials-big-logo-full-length-adidas-_JM?matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/82f780fc26211f37.jpg",
-    "data": "2026-11-30T20:11:37.496Z"
   }
 ]
