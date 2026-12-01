@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/jogo-de-jantar-10-pecas-ryo-maresia/p/mlb64883205",
+    "titulo": "PRA SERVIR AQUELE MIOJO COM ELEGANCIA",
+    "loja": "Mercado Livre",
+    "preco": 183.91,
+    "precoAntigo": null,
+    "cupom": "LARCOMESTILO",
+    "link": "https://meli.la/2VodmJk",
+    "produto": "https://www.mercadolivre.com.br/jogo-de-jantar-10-pecas-ryo-maresia/p/mlb64883205",
+    "imagem": "img/58f803330412feff.jpg",
+    "data": "2026-12-01T15:15:17.418Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/sanduicheira-grill-2-em-1-kian-preta-eletrica-750w-cor-pretoseu-mixto-quente-ultra-rapido-e-outros-petiscos/p/mlb35276826",
     "titulo": "SANDUICHEIRA GRILL PRA PREPARAR LANCHES QUENTES E PETISCOS EM MINUTOS",
     "loja": "Mercado Livre",
@@ -3512,16 +3524,5 @@
     "link": "https://www.mercadolivre.com.br/aparelho-medidor-de-pressao-digital-de-braco-bsp11-g-tech/p/MLB24000050?pdp_filters=item_id%3AMLB4709963870&matt_word=guifariass&matt_tool=11659451",
     "imagem": "img/8562cb184185b6f9.jpg",
     "data": "2026-11-30T19:22:52.177Z"
-  },
-  {
-    "id": "ae:1005007010457279",
-    "titulo": "Carregador de Cabo USB Tipo C Xiaomi 6A 120W Turbo Tipo Carregamento Rápido para Redmi 13 ",
-    "loja": "AliExpress",
-    "preco": 12.89,
-    "precoAntigo": 27.72,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3JzKBiz",
-    "imagem": "img/35a759c907cddc0a.jpg",
-    "data": "2026-11-30T19:20:42.191Z"
   }
 ]
