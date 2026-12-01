@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/cesto-de-roupa-bambu-retangular-de-72l-com-tampa-e-forro-de-linho/p/mlb66267207",
+    "titulo": "CORRE, 55 CONTO NO CESTO DE ROUPA BAMBU 72L",
+    "loja": "Mercado Livre",
+    "preco": 55,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2anY32L",
+    "produto": "https://www.mercadolivre.com.br/cesto-de-roupa-bambu-retangular-de-72l-com-tampa-e-forro-de-linho/p/mlb66267207",
+    "imagem": "img/421fa86ff7df3080.jpg",
+    "data": "2026-12-01T11:30:59.588Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b08jr464lb",
     "titulo": "SEM MEU CAFÉ EU NEM LEVANTO DA CAMA...",
     "loja": "Amazon",
@@ -3429,16 +3441,5 @@
     "link": "https://www.amazon.com.br/dp/B078MPP5GQ?tag=achadin022061-20",
     "imagem": "img/2c249c55735f1938.jpg",
     "data": "2026-11-30T17:07:38.835Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/refil-locao-hidratante-corporal-3-ceramidas-120h-cerave-237ml/p/mlb35505202",
-    "titulo": "BAIXOU O REFIL DO CERAVE",
-    "loja": "Mercado Livre",
-    "preco": 47,
-    "precoAntigo": 74,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/refil-locao-hidratante-corporal-3-ceramidas-120h-cerave-237ml/p/MLB35505202?pdp_filters=item_id%3AMLB4755939250&matt_word=guifariass&matt_tool=11659451",
-    "imagem": "img/6de0833aec0c1a32.jpg",
-    "data": "2026-11-30T17:04:38.002Z"
   }
 ]
