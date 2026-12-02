@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4319239617-garrafa-termica-parede-dupla-500ml-academia-para-agua-e-cafe-_jm",
+    "titulo": "GARRAFA TÉRMICA 500ML: GELADA OU QUENTINHA",
+    "loja": "Mercado Livre",
+    "preco": 34.39,
+    "precoAntigo": 85.99,
+    "cupom": "",
+    "link": "https://meli.la/2gQaKYH",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4319239617-garrafa-termica-parede-dupla-500ml-academia-para-agua-e-cafe-_jm",
+    "imagem": "img/72475eb996b22809.jpg",
+    "data": "2026-12-02T21:35:17.182Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/escova-secadora-britania-bivolt-1300w-soft-bec07r-original/p/mlb19694427",
     "titulo": "ESCOVA SECADORA BRITÂNIA 💁‍♀️",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0cb716llz",
     "imagem": "img/b158bb03f1319221.jpg",
     "data": "2026-12-01T19:57:44.765Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-5-cuecas-boxer-masculina-cavalera-sem-costura-poliamida/up/mlbu4457876881",
-    "titulo": "CUECAS DA CAVALERA",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/1wxDpWX",
-    "produto": "https://www.mercadolivre.com.br/kit-5-cuecas-boxer-masculina-cavalera-sem-costura-poliamida/up/mlbu4457876881",
-    "imagem": "img/135ecf0b2aac144c.jpg",
-    "data": "2026-12-01T19:56:14.853Z"
   }
 ]
