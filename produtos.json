@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d9wxjlhg",
+    "titulo": "NA FÁRMACIA CUSTA O DOBRO",
+    "loja": "Amazon",
+    "preco": 20,
+    "precoAntigo": 45,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D9WXJLHG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d9wxjlhg",
+    "imagem": "img/a544ac6b390d6200.jpg",
+    "data": "2026-12-02T23:49:21.276Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hg4ft6tf",
+    "titulo": "TV 85 POLEGADAS + SOUNDBAR PARCELADAS, NEM CABE NA MINHA PAREDE",
+    "loja": "Amazon",
+    "preco": 7799,
+    "precoAntigo": 8999,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HG4FT6TF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hg4ft6tf",
+    "imagem": "img/c0dfe5eab43e75f1.jpg",
+    "data": "2026-12-02T23:47:07.284Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5278655092-kit-6-pares-meias-invisivel-puma-sapatilha-adulto-original-_jm",
+    "titulo": "MEIA SOQUETE DO TIGRINHO",
+    "loja": "Mercado Livre",
+    "preco": 45,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/1PgcVHu",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5278655092-kit-6-pares-meias-invisivel-puma-sapatilha-adulto-original-_jm",
+    "imagem": "img/fe9d87e8e0391ab3.jpg",
+    "data": "2026-12-02T23:43:20.584Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5575569320-camiseta-daily-t-shirt-insider-_jm",
     "titulo": "CAMISETA INSIDER BÁSICA QUE NUNCA FALHA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-10-calcinha-microfibra-feminina-calcinhas-algodao-tanga/up/mlbu1975493564",
     "imagem": "img/54723410494685fc.jpg",
     "data": "2026-12-01T22:14:14.677Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-philips-50-qled-4k-50pqg781178-sem-bordas-hdr10-dolby-atmos-e-comando-de-voz/p/mlb82650208",
-    "titulo": "QLED 50' DA PHILIPS POR MENOS DE 2K",
-    "loja": "Mercado Livre",
-    "preco": 1999,
-    "precoAntigo": 2849,
-    "cupom": "",
-    "link": "https://meli.la/1dQTvAA",
-    "produto": "https://www.mercadolivre.com.br/smart-tv-philips-50-qled-4k-50pqg781178-sem-bordas-hdr10-dolby-atmos-e-comando-de-voz/p/mlb82650208",
-    "imagem": "img/f065884b19f5e34a.jpg",
-    "data": "2026-12-01T21:51:45.004Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0ckjncz8p",
-    "titulo": "MELHOR AMIGO DO SEU CELULAR",
-    "loja": "Amazon",
-    "preco": 50,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CKJNCZ8P?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0ckjncz8p",
-    "imagem": "img/807c1ec645de0999.jpg",
-    "data": "2026-12-01T21:48:00.106Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-teclado-e-mouse-mk120-usb-logitech-preto/p/mlb18611116",
-    "titulo": "KIT LOGITECH MK120: O BÁSICO QUE NUNCA FALHA",
-    "loja": "Mercado Livre",
-    "preco": 87.16,
-    "precoAntigo": 119.9,
-    "cupom": "",
-    "link": "https://meli.la/2GX5mvx",
-    "produto": "https://www.mercadolivre.com.br/kit-teclado-e-mouse-mk120-usb-logitech-preto/p/mlb18611116",
-    "imagem": "img/f2851a6a10d6f1c4.jpg",
-    "data": "2026-12-01T21:47:15.275Z"
   }
 ]
