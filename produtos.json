@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/achocolatado-cc3a1psula-nescafc3a9-kopenhagen-cc3a1psulas/dp/b0fdclcbzb",
+    "titulo": "PRA QUEM TA ENJOADO DO CAFÉ PADRÃO",
+    "loja": "Amazon",
+    "preco": 17.97,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FDCLCBZB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/achocolatado-cc3a1psula-nescafc3a9-kopenhagen-cc3a1psulas/dp/b0fdclcbzb",
+    "imagem": "img/fd010f17c6249988.jpg",
+    "data": "2026-12-02T18:22:34.153Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/gel-de-limpeza-cerave-control-60g/up/mlbu5417719838",
+    "titulo": "GALAXY WATCH8 NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 810,
+    "precoAntigo": 2707,
+    "cupom": "CASAELUZ",
+    "link": "https://meli.la/2EnQMXi",
+    "produto": "https://www.mercadolivre.com.br/gel-de-limpeza-cerave-control-60g/up/mlbu5417719838",
+    "imagem": "img/5edfecb90aa65d4b.jpg",
+    "data": "2026-12-02T18:21:16.761Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3079764623-chinelo-kenner-new-summer-masculino-dgx-gel-_jm",
     "titulo": "KENNER É RELÍQUIA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-7253285418-calca-masculina-modelo-balo-streetwear-jeans-skatista-calca-_jm",
     "imagem": "img/4e681f36988febad.jpg",
     "data": "2026-12-01T17:33:04.936Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mala-10kg-bordo-medida-anac-rodas-360-rigida-55x35x25/up/mlbu3970979783",
-    "titulo": "NOVOS CUPONS MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/mala-10kg-bordo-medida-anac-rodas-360-rigida-55x35x25/up/MLBU3970979783?matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://www.mercadolivre.com.br/mala-10kg-bordo-medida-anac-rodas-360-rigida-55x35x25/up/mlbu3970979783",
-    "imagem": "img/7372e7a56c85c250.jpg",
-    "data": "2026-12-01T17:32:49.953Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-dri-fit-nike-manga-longa-uv-miler-masculina/up/mlbu3882523550",
-    "titulo": "MANGA LONGA DA NIKE COM PROTEÇÃO",
-    "loja": "Mercado Livre",
-    "preco": 94,
-    "precoAntigo": 199,
-    "cupom": "MODODIVA",
-    "link": "https://www.mercadolivre.com.br/camiseta-dri-fit-nike-manga-longa-uv-miler-masculina/up/MLBU3882523550?matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://www.mercadolivre.com.br/camiseta-dri-fit-nike-manga-longa-uv-miler-masculina/up/mlbu3882523550",
-    "imagem": "img/a3e5bd735858024a.jpg",
-    "data": "2026-12-01T17:30:05.724Z"
   }
 ]
