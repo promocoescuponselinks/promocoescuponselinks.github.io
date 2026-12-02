@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/escova-secadora-britania-bivolt-1300w-soft-bec07r-original/p/mlb19694427",
+    "titulo": "ESCOVA SECADORA BRITÂNIA 💁‍♀️",
+    "loja": "Mercado Livre",
+    "preco": 99.9,
+    "precoAntigo": 139.9,
+    "cupom": "",
+    "link": "https://meli.la/2obithj",
+    "produto": "https://www.mercadolivre.com.br/escova-secadora-britania-bivolt-1300w-soft-bec07r-original/p/mlb19694427",
+    "imagem": "img/6c0a7b9cd3b9c10a.jpg",
+    "data": "2026-12-02T21:29:16.701Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07xqr5lr6",
+    "titulo": "SEU MELHOR AMIGO NO VERÃO",
+    "loja": "Amazon",
+    "preco": 279,
+    "precoAntigo": 599,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07XQR5LR6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07xqr5lr6",
+    "imagem": "img/c19d019cd34421d8.jpg",
+    "data": "2026-12-02T21:25:34.894Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/hidratante-corporal-neutrogena-hidrata-repara-400ml/p/mlb19152893",
     "titulo": "NEUTROGENA HIDRATA & REPARA: PELE MACIA O DIA TODO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-5-cuecas-boxer-masculina-cavalera-sem-costura-poliamida/up/mlbu4457876881",
     "imagem": "img/135ecf0b2aac144c.jpg",
     "data": "2026-12-01T19:56:14.853Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/attack-shark-l90-headset-gamer-sem-fio-71-rgb-40mm-driver/up/mlbu5118176334",
-    "titulo": "ATTACK SHARK L90: SOM 7.1 SEM FIO PRA JOGATINA",
-    "loja": "Mercado Livre",
-    "preco": 294.4,
-    "precoAntigo": 320,
-    "cupom": "CASAINTELIGENTE",
-    "link": "https://meli.la/1EFspby",
-    "produto": "https://www.mercadolivre.com.br/attack-shark-l90-headset-gamer-sem-fio-71-rgb-40mm-driver/up/mlbu5118176334",
-    "imagem": "img/18184a1e49156117.jpg",
-    "data": "2026-12-01T19:53:14.989Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bolsa-phase-small-sports-puma/p/mlb46272361",
-    "titulo": "SUA NOVA BOLSA DE TREINO",
-    "loja": "Mercado Livre",
-    "preco": 143,
-    "precoAntigo": 229,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/1jS11sH",
-    "produto": "https://www.mercadolivre.com.br/bolsa-phase-small-sports-puma/p/mlb46272361",
-    "imagem": "img/9df837a8c3667317.jpg",
-    "data": "2026-12-01T19:51:44.467Z"
   }
 ]
