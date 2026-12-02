@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0058gvp9q",
+    "titulo": "JÁ ESTOU COM O PÉ NA SEXTA",
+    "loja": "Amazon",
+    "preco": 69,
+    "precoAntigo": 139,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0058GVP9Q?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0058gvp9q",
+    "imagem": "img/6fec824b5c015957.jpg",
+    "data": "2026-12-02T15:40:33.198Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jean-paul-scandal-absolu-parfum-perfume-feminino-30ml-volume-da-unidade-30-ml/p/mlb37347119",
+    "titulo": "SCANDAL ABSOLU PRA ELAS",
+    "loja": "Mercado Livre",
+    "preco": 361,
+    "precoAntigo": 598,
+    "cupom": "AOPLFFKWFJIOQWFN",
+    "link": "https://meli.la/1qiC8h9",
+    "produto": "https://www.mercadolivre.com.br/jean-paul-scandal-absolu-parfum-perfume-feminino-30ml-volume-da-unidade-30-ml/p/mlb37347119",
+    "imagem": "img/9b883ca798f4afef.jpg",
+    "data": "2026-12-02T15:33:48.024Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/chave-de-impacto-a-bateria-21v-bivolt-brushless-profissional/up/mlbu3703228227",
     "titulo": "TODO MUNDO PRECISA DE UMA DESSA EM CASA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/ar-condicionado-split-electrolux-maxcomfort-inverter-frio-12000-btus-ni12fne12f/p/mlb79043249",
     "imagem": "img/b17e1896232d8190.jpg",
     "data": "2026-12-01T15:48:51.770Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/conjunto-de-6-pecas-de-xicara-de-cafe-de-camada-dupla-80ml/p/mlb63705176",
-    "titulo": "JOGO LINDASSO COM 6 XÍCARAS DE PAREDE DUPLA",
-    "loja": "Mercado Livre",
-    "preco": 65,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2GzdZf1",
-    "produto": "https://www.mercadolivre.com.br/conjunto-de-6-pecas-de-xicara-de-cafe-de-camada-dupla-80ml/p/mlb63705176",
-    "imagem": "img/8b881a7543df35f7.jpg",
-    "data": "2026-12-01T15:48:50.105Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/marinex-conjunto-de-assadeiras-oval-opaline-3-pecas-branco/p/mlb27410145",
-    "titulo": "JÁ PODE ORGANIZAR A CEIA DE NATAL JÁ?",
-    "loja": "Mercado Livre",
-    "preco": 62,
-    "precoAntigo": 69.9,
-    "cupom": "",
-    "link": "https://meli.la/2N6KuHG",
-    "produto": "https://www.mercadolivre.com.br/marinex-conjunto-de-assadeiras-oval-opaline-3-pecas-branco/p/mlb27410145",
-    "imagem": "img/cf21198a841f6db6.jpg",
-    "data": "2026-12-01T15:46:58.119Z"
   }
 ]
