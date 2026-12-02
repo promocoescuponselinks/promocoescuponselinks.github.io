@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/ar-condicionado-inverter-midea-ecomaster-24000-btu-frio/p/mlb53045972",
+    "titulo": "AR MIDEA ECOMASTER: CASA GELADINHA NO VERÃO",
+    "loja": "Mercado Livre",
+    "preco": 4289,
+    "precoAntigo": 4439,
+    "cupom": "CASAELUZ",
+    "link": "https://meli.la/1rU8RpJ",
+    "produto": "https://www.mercadolivre.com.br/ar-condicionado-inverter-midea-ecomaster-24000-btu-frio/p/mlb53045972",
+    "imagem": "img/73bedc8c79b374ed.jpg",
+    "data": "2026-12-02T22:59:16.774Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5159817994-shorts-esportivo-masculino-slim-fit-com-elastano-poliamida-_jm",
+    "titulo": "ZÍPER NO BOLSO PRA NÃO PERDER O CELULAR",
+    "loja": "Mercado Livre",
+    "preco": 36,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://meli.la/11Mhvix",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5159817994-shorts-esportivo-masculino-slim-fit-com-elastano-poliamida-_jm",
+    "imagem": "img/aec940543ff4e080.jpg",
+    "data": "2026-12-02T22:57:04.632Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-hocks-skate-pop-lite-sky-blue-camurca-original/up/mlbu748192833",
     "titulo": "HOCKS POP LITE: ESTILO SKATE NO PÉ",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tasty-whey-3w-gourmet-912g-adaptogen-sabor-brigadeiro/p/mlb53586075",
     "imagem": "img/ee79f211a124007b.jpg",
     "data": "2026-12-01T21:31:15.427Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08nvml21r",
-    "titulo": "A FORMÚLA PRA JUVENTUDE É ESSA",
-    "loja": "Amazon",
-    "preco": 35,
-    "precoAntigo": 63,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08NVML21R?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08nvml21r",
-    "imagem": "img/41a83f14e708073f.jpg",
-    "data": "2026-12-01T21:30:00.093Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-casual-street-polo-wear/up/mlbu3967531600",
-    "titulo": "POLO WEAR STREET: CASUAL COM ASSINATURA",
-    "loja": "Mercado Livre",
-    "preco": 153,
-    "precoAntigo": 249.99,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/1tWvX26",
-    "produto": "https://www.mercadolivre.com.br/tenis-casual-street-polo-wear/up/mlbu3967531600",
-    "imagem": "img/56332b94a76e89a8.jpg",
-    "data": "2026-12-01T21:27:15.398Z"
   }
 ]
