@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/product/b001zddjiq",
+    "titulo": "SEM CAFÉ O DIA NEM COMEÇA",
+    "loja": "Amazon",
+    "preco": 17.81,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B001ZDDJIQ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b001zddjiq",
+    "imagem": "img/be35dfc2064dd9b0.jpg",
+    "data": "2026-12-02T18:42:04.431Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/alfajor-dr-peanut-cookies-cream-kit-com-12-unidades-de-35g/p/mlb65754686",
+    "titulo": "ESSE AQUI TÁ LIBERADO NA DIETA",
+    "loja": "Mercado Livre",
+    "preco": 78,
+    "precoAntigo": 140,
+    "cupom": "",
+    "link": "https://meli.la/2qaJ1SQ",
+    "produto": "https://www.mercadolivre.com.br/alfajor-dr-peanut-cookies-cream-kit-com-12-unidades-de-35g/p/mlb65754686",
+    "imagem": "img/994df1671d2c9dd4.jpg",
+    "data": "2026-12-02T18:37:34.009Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/cama-box-bau-e-colchao-airtech-molas-ensacadas-casal-ortobom/up/mlbu5657585903",
+    "titulo": "BOX BAÚ E COLCHÃO CASAL ORTOBOM PARCELADO",
+    "loja": "Mercado Livre",
+    "preco": 1289,
+    "precoAntigo": 2358,
+    "cupom": "",
+    "link": "https://meli.la/1tiWPsH",
+    "produto": "https://www.mercadolivre.com.br/cama-box-bau-e-colchao-airtech-molas-ensacadas-casal-ortobom/up/mlbu5657585903",
+    "imagem": "img/2ac5e890ccd1926a.jpg",
+    "data": "2026-12-02T18:36:04.346Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/pipoqueira-el%c3%a9trica-mallory-gourmet-antiderrapantes/dp/b0gqj6b8lb",
+    "titulo": "HOJE MEU ALMOÇO FOI PIPOCA",
+    "loja": "Amazon",
+    "preco": 132,
+    "precoAntigo": 269,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GQJ6B8LB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/pipoqueira-el%c3%a9trica-mallory-gourmet-antiderrapantes/dp/b0gqj6b8lb",
+    "imagem": "img/37d95bb18e0bcb76.jpg",
+    "data": "2026-12-02T18:35:19.244Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/lampada-camera-plug-tomada-hair-trimmer-wi-fi-visao-noturna-casa-hd-cor-branco/p/mlb22431114",
+    "titulo": "PRECINHO NESSA CÂMERA LÂMPADA",
+    "loja": "Mercado Livre",
+    "preco": 67,
+    "precoAntigo": 103,
+    "cupom": "",
+    "link": "https://meli.la/1xLCuWc",
+    "produto": "https://www.mercadolivre.com.br/lampada-camera-plug-tomada-hair-trimmer-wi-fi-visao-noturna-casa-hd-cor-branco/p/mlb22431114",
+    "imagem": "img/db36737e3ac0504d.jpg",
+    "data": "2026-12-02T18:34:34.120Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/pulverizador-eletrico-alta-pressao-para-lavagem-automotivo-limpeza-detalhamento-jardim-uso-geral-hibrido-cor-cinza/p/mlb75682582",
     "titulo": "EU VOU TOMAR BANHO COM ESSE",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/combo-serra-marmore-furadeira-e-esmerilhadeira-discos/up/mlbu721968650",
     "imagem": "img/08b69406b517904e.jpg",
     "data": "2026-12-01T17:51:05.637Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-response-runner-2-adidas/up/mlbu5211249878",
-    "titulo": "MENOS DE 200TAO NO ADIDAS RESPONSÁVEL",
-    "loja": "Mercado Livre",
-    "preco": 196,
-    "precoAntigo": 399,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/2WpvF8R",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-response-runner-2-adidas/up/mlbu5211249878",
-    "imagem": "img/4114091f190c5357.jpg",
-    "data": "2026-12-01T17:47:20.370Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camisa-termica-masculina-segunda-pele-manga-longa-com-ziper/up/mlbu4002690247",
-    "titulo": "TÉRMICA COM ZÍPER",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/camisa-termica-masculina-segunda-pele-manga-longa-com-ziper/up/MLBU4002690247?matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://www.mercadolivre.com.br/camisa-termica-masculina-segunda-pele-manga-longa-com-ziper/up/mlbu4002690247",
-    "imagem": "img/b4fdc8683536453a.jpg",
-    "data": "2026-12-01T17:42:05.142Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/organizador-de-temperos-cozinha-clear-9-pecas-hermeticos-ou/p/mlb23072150",
-    "titulo": "ORGANIZADOR DE TEMPEROS PRA COZINHA FICAR IMPECÁVEL!",
-    "loja": "Mercado Livre",
-    "preco": 119.94,
-    "precoAntigo": 159,
-    "cupom": "LARCOMESTILO",
-    "link": "https://meli.la/1qzFYz9",
-    "produto": "https://www.mercadolivre.com.br/organizador-de-temperos-cozinha-clear-9-pecas-hermeticos-ou/p/mlb23072150",
-    "imagem": "img/06872773352e9386.jpg",
-    "data": "2026-12-01T17:40:52.459Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/multivitaminico-60-caps-growth-supplements-sem-sabor/up/mlbu3821712913",
-    "titulo": "26 CONTO NO MULTIVITAMÍNICO DA GROWTH",
-    "loja": "Mercado Livre",
-    "preco": 26,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/multivitaminico-60-caps-growth-supplements-sem-sabor/up/MLBU3821712913?matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://www.mercadolivre.com.br/multivitaminico-60-caps-growth-supplements-sem-sabor/up/mlbu3821712913",
-    "imagem": "img/3e9968c110ea1ab7.jpg",
-    "data": "2026-12-01T17:40:50.355Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/maquina-de-gelo-turbo-ice-premium-mondial-130w-mg-12-gi/p/mlb34968647",
-    "titulo": "VOU ABRIR UMA FÁBRICA DE GELO",
-    "loja": "Mercado Livre",
-    "preco": 530,
-    "precoAntigo": 1109,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/maquina-de-gelo-turbo-ice-premium-mondial-130w-mg-12-gi/p/MLB34968647?pdp_filters=item_id%3AMLB3959810627&matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://www.mercadolivre.com.br/maquina-de-gelo-turbo-ice-premium-mondial-130w-mg-12-gi/p/mlb34968647",
-    "imagem": "img/7af94f8cf610bf75.jpg",
-    "data": "2026-12-01T17:39:06.181Z"
   }
 ]
