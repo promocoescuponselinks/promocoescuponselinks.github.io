@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/product/b07y3wxdtn",
+    "titulo": "O MELHOR COMBO QUE EXISTE",
+    "loja": "Amazon",
+    "preco": 24,
+    "precoAntigo": 42,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07Y3WXDTN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b07y3wxdtn",
+    "imagem": "img/ea5dbc7c770722a5.jpg",
+    "data": "2026-12-02T12:08:21.702Z"
+  },
+  {
+    "id": "https://shopee.com.br/m/12-12-v9",
+    "titulo": "SHOPEE RENOVOU OS CUPONS DO ESQUENTA 12.12",
+    "loja": "Shopee",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/12-12-v9?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/12-12-v9",
+    "imagem": "img/6aa0eb9d678abe40.jpg",
+    "data": "2026-12-02T12:08:19.630Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/bone-puma-ess-no-1-logo-bb-preto/up/mlbu5359582580",
+    "titulo": "NOVOS CUPONS NO ML",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "UPGRADEHOME",
+    "link": "https://meli.la/1ahrcMR",
+    "produto": "https://www.mercadolivre.com.br/bone-puma-ess-no-1-logo-bb-preto/up/mlbu5359582580",
+    "imagem": "img/24a8b06a310f0622.jpg",
+    "data": "2026-12-02T12:07:31.813Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/purificador-de-agua-vivax-branco-ibbl-com-refil/p/mlb43829094",
+    "titulo": "PURIFICADOR PRA TU NÃO BEBER AGUA DA TORNEIRA",
+    "loja": "Mercado Livre",
+    "preco": 179,
+    "precoAntigo": 208,
+    "cupom": "",
+    "link": "https://meli.la/2XNNZnh",
+    "produto": "https://www.mercadolivre.com.br/purificador-de-agua-vivax-branco-ibbl-com-refil/p/mlb43829094",
+    "imagem": "img/709825332bdbe963.jpg",
+    "data": "2026-12-02T12:07:16.120Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/bone-ess-no1-logo-baseball-puma/up/mlbu5694831535",
+    "titulo": "BONÉ CLÁSSICO DA PUMA",
+    "loja": "Mercado Livre",
+    "preco": 66,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/31DpD5a",
+    "produto": "https://www.mercadolivre.com.br/bone-ess-no1-logo-baseball-puma/up/mlbu5694831535",
+    "imagem": "img/c5fc65122bf9e69e.jpg",
+    "data": "2026-12-02T12:04:33.488Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/varal-dobravel-de-chao-vertical-3-andares-de-roupas-grande-com-rodinha-resistente-ate-40kg-duravel-starhouse/p/mlb79501652",
     "titulo": "PRA QUEM TEM POUCO ESPAÇO",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-6448442404-kit-5-camisetas-basica-hering-algodo-masculina-original-_jm",
     "imagem": "img/7d2e3e321d8e5460.jpg",
     "data": "2026-12-01T12:43:00.448Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6279373068-kit-4-baby-doll-conjunto-pijama-feminino-estampados-_jm",
-    "titulo": "4 PIJAMINHAS PRA DORMIR COM CONFORTO! 😴",
-    "loja": "Mercado Livre",
-    "preco": 33,
-    "precoAntigo": 120,
-    "cupom": "APROVEITAMELI",
-    "link": "https://meli.la/2jb5fhA",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6279373068-kit-4-baby-doll-conjunto-pijama-feminino-estampados-_jm",
-    "imagem": "img/76c97ad31593534c.jpg",
-    "data": "2026-12-01T12:40:58.757Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b09j1wpysb",
-    "titulo": "SENSODYNE É BOM D+",
-    "loja": "Amazon",
-    "preco": 23,
-    "precoAntigo": 36,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09J1WPYSB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b09j1wpysb",
-    "imagem": "img/2135741e1a7b23ea.jpg",
-    "data": "2026-12-01T12:40:15.496Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/oculos-de-sol-hexagonal-premium-protecao-uv400-flexivel-moda-vintage-kit-case-brinde-tendencia-cacife-brand-acetato-italiano/p/mlb48930701",
-    "titulo": "ÓCULOS DE HERDEIRO COM PREÇO DE CLT",
-    "loja": "Mercado Livre",
-    "preco": 67,
-    "precoAntigo": 139,
-    "cupom": "FORTUNADEZEMBRO",
-    "link": "https://meli.la/2twtixx",
-    "produto": "https://www.mercadolivre.com.br/oculos-de-sol-hexagonal-premium-protecao-uv400-flexivel-moda-vintage-kit-case-brinde-tendencia-cacife-brand-acetato-italiano/p/mlb48930701",
-    "imagem": "img/da0743d29033aa38.jpg",
-    "data": "2026-12-01T12:34:16.198Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/galaxy-a57-5g-128gb-cinza-galaxy-watch8-bt-40mm-grafite/p/mlb84230036",
-    "titulo": "COMBÃO DA SAMSUNG",
-    "loja": "Mercado Livre",
-    "preco": 2383,
-    "precoAntigo": null,
-    "cupom": "HOMETECH",
-    "link": "https://meli.la/1tXcS2E",
-    "produto": "https://www.mercadolivre.com.br/galaxy-a57-5g-128gb-cinza-galaxy-watch8-bt-40mm-grafite/p/mlb84230036",
-    "imagem": "img/15086c7a59a8d561.jpg",
-    "data": "2026-12-01T12:34:13.495Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/versace-versense-perfume-fem-edt-100ml/up/mlbu1393717680",
-    "titulo": "PERFUME FEMININO DA VERSACE🌬️✨",
-    "loja": "Mercado Livre",
-    "preco": 417.99,
-    "precoAntigo": 838,
-    "cupom": "GLOWUP",
-    "link": "https://meli.la/2dz6v3a",
-    "produto": "https://www.mercadolivre.com.br/versace-versense-perfume-fem-edt-100ml/up/mlbu1393717680",
-    "imagem": "img/0342aa1ddf0bf416.jpg",
-    "data": "2026-12-01T12:32:58.621Z"
   }
 ]
