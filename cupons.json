@@ -1,5 +1,47 @@
 [
   {
+    "codigo": "CASAELUZ",
+    "desconto": "10% OFF",
+    "info": [
+      "Eletrodoméstico",
+      "Compra mínima: R$199 | Desconto máx: R$150"
+    ],
+    "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-02T13:03:16.182Z"
+  },
+  {
+    "codigo": "UPGRADEHOME",
+    "desconto": "8% OFF",
+    "info": [
+      "Tech",
+      "Compra mínima: R$199 | Desconto máx: R$100"
+    ],
+    "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-02T13:03:16.182Z"
+  },
+  {
+    "codigo": "MELIOFF35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1PftfLt",
+    "loja": "Mercado Livre",
+    "data": "2026-12-02T13:03:16.182Z"
+  },
+  {
+    "codigo": "MELIVIP35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1NVzvLq",
+    "loja": "Mercado Livre",
+    "data": "2026-12-02T13:03:16.182Z"
+  },
+  {
     "codigo": "BOMDEMAIS30",
     "desconto": "30% OFF",
     "info": [
