@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/product/b0cqd3cqhy",
+    "titulo": "O MONSTER OFICIAL DOS RATOS DE ACADEMIA",
+    "loja": "Amazon",
+    "preco": 46.79,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CQD3CQHY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b0cqd3cqhy",
+    "imagem": "img/f2d74d1cb3781329.jpg",
+    "data": "2026-12-02T10:57:04.113Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/hidratante-corporal-neutrogena-intensive-hidrata/dp/b096fxgx1y",
+    "titulo": "HIDRATA ESSAS CANELA RUSSA",
+    "loja": "Amazon",
+    "preco": 22.32,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B096FXGX1Y?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/hidratante-corporal-neutrogena-intensive-hidrata/dp/b096fxgx1y",
+    "imagem": "img/1db380191dc75b38.jpg",
+    "data": "2026-12-02T10:53:19.185Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b08vcp7gmd",
     "titulo": "MUNIÇÃO PRA SUA GILETTE",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07hwwty3k",
     "imagem": "img/34eed800f7be12f8.jpg",
     "data": "2026-12-01T11:34:14.261Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cesto-de-roupa-bambu-retangular-de-72l-com-tampa-e-forro-de-linho/p/mlb66267207",
-    "titulo": "CORRE, 55 CONTO NO CESTO DE ROUPA BAMBU 72L",
-    "loja": "Mercado Livre",
-    "preco": 55,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2anY32L",
-    "produto": "https://www.mercadolivre.com.br/cesto-de-roupa-bambu-retangular-de-72l-com-tampa-e-forro-de-linho/p/mlb66267207",
-    "imagem": "img/421fa86ff7df3080.jpg",
-    "data": "2026-12-01T11:30:59.588Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08jr464lb",
-    "titulo": "SEM MEU CAFÉ EU NEM LEVANTO DA CAMA...",
-    "loja": "Amazon",
-    "preco": 318.15,
-    "precoAntigo": null,
-    "cupom": "IMPERDIVEL30",
-    "link": "https://www.amazon.com.br/dp/B08JR464LB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08jr464lb",
-    "imagem": "img/018220cb2ea02e22.jpg",
-    "data": "2026-12-01T11:20:43.795Z"
   }
 ]
