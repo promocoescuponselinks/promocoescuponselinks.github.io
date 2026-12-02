@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gyk5wcg3",
+    "titulo": "CHEGA DE FICAR VIGIANDO A PANELA",
+    "loja": "Amazon",
+    "preco": 129.5,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GYK5WCG3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gyk5wcg3",
+    "imagem": "img/e5a0817cab467b9c.jpg",
+    "data": "2026-12-02T22:19:17.693Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0h31gblmt",
+    "titulo": "PANELINHA DE ARROZ 🤏",
+    "loja": "Amazon",
+    "preco": 129,
+    "precoAntigo": 209,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H31GBLMT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h31gblmt",
+    "imagem": "img/f02f4ad80ed817fb.jpg",
+    "data": "2026-12-02T22:18:04.758Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/gp/product/b0gyk5wcg3",
+    "titulo": "CHEGA DE FICAR VIGIANDO A PANELA",
+    "loja": "Amazon",
+    "preco": 129.5,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GYK5WCG3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b0gyk5wcg3",
+    "imagem": "img/735202a3b2d5b38c.jpg",
+    "data": "2026-12-02T22:13:34.732Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-1858445728-chinelo-havaianas-masculino-power-20-anatmica-massageadora-_jm",
+    "titulo": "HAVAIANAS POWER 2.0, MASSAGEM A CADA PASSO 🩴",
+    "loja": "Mercado Livre",
+    "preco": 59.99,
+    "precoAntigo": 119.99,
+    "cupom": "",
+    "link": "https://meli.la/1G7YzM6",
+    "produto": "https://produto.mercadolivre.com.br/mlb-1858445728-chinelo-havaianas-masculino-power-20-anatmica-massageadora-_jm",
+    "imagem": "img/e67af5e77a9ea96d.jpg",
+    "data": "2026-12-02T22:13:16.524Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/ducha-eletronica-intense-fame-5400w-preta-e-inox-cor-preto-potencia/p/mlb39457109",
     "titulo": "CHUVEIRO DE RICO NA PROMO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5136589984-tenis-masculino-sapatenis-polo-feet-sapato-casual-promoco-_jm",
     "imagem": "img/774a999134179982.jpg",
     "data": "2026-12-01T20:35:15.046Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-ear-cuff-sem-fio-philips-bluetooth-preto-taq2000bk/p/mlb53538776",
-    "titulo": "PHILIPS EAR CUFF: ENCAIXE PERFEITO 🎧",
-    "loja": "Mercado Livre",
-    "preco": 125.13,
-    "precoAntigo": 239,
-    "cupom": "",
-    "link": "https://meli.la/11YCnCZ",
-    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-ear-cuff-sem-fio-philips-bluetooth-preto-taq2000bk/p/mlb53538776",
-    "imagem": "img/322cfc0ba95c160f.jpg",
-    "data": "2026-12-01T20:31:15.300Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/guaran%c3%a1-antarctica-lata-sabor-outro/dp/b01lwrfflp",
-    "titulo": "NADA MELHOR QUE UM GUARANÁ GELADO",
-    "loja": "Amazon",
-    "preco": 30.89,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B01LWRFFLP?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/guaran%c3%a1-antarctica-lata-sabor-outro/dp/b01lwrfflp",
-    "imagem": "img/6615e0c1b719a28a.jpg",
-    "data": "2026-12-01T20:30:44.756Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/loreal-paris-elseve-collagen-lifter-mascara-de-tratamento-condicionante-efeito-teia-para-resgate-de-massa-com-peptideos-de-colageno-reconstroi-a-fibra-e-da-volume-por-72h-300g/p/mlb64176719",
-    "titulo": "ELSEVE COLLAGEN LIFTER: RESGATE DE MASSA POR MENOS DE 25",
-    "loja": "Mercado Livre",
-    "preco": 24.6,
-    "precoAntigo": 45.49,
-    "cupom": "",
-    "link": "https://meli.la/1d38LCP",
-    "produto": "https://www.mercadolivre.com.br/loreal-paris-elseve-collagen-lifter-mascara-de-tratamento-condicionante-efeito-teia-para-resgate-de-massa-com-peptideos-de-colageno-reconstroi-a-fibra-e-da-volume-por-72h-300g/p/mlb64176719",
-    "imagem": "img/1f19d99749cfcae7.jpg",
-    "data": "2026-12-01T20:27:14.863Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07lffkw7z",
-    "titulo": "PREÇÃO NO CLEAR MEN DE 400ML",
-    "loja": "Amazon",
-    "preco": 18,
-    "precoAntigo": 39,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07LFFKW7Z?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07lffkw7z",
-    "imagem": "img/3495a9cec90145a9.jpg",
-    "data": "2026-12-01T20:24:44.753Z"
   }
 ]
