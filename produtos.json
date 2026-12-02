@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/forno-pratic-mondial-fr-09-preto/dp/b076x6lhpf",
+    "titulo": "150 CONTO NO FORNO ELÉTRICO DE 6L",
+    "loja": "Amazon",
+    "preco": 156,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B076X6LHPF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/forno-pratic-mondial-fr-09-preto/dp/b076x6lhpf",
+    "imagem": "img/f0890ddba51b6167.jpg",
+    "data": "2026-12-02T10:41:17.243Z"
+  },
+  {
     "id": "ae:1005009648930864",
     "titulo": "Kerui ao ar livre à prova dwaterproof água 6mp 4g sim wifi câmera solar lente dupla painel",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07dfyh9bd",
     "imagem": "img/dbeb592c86f0027a.jpg",
     "data": "2026-12-01T11:19:14.331Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-10-pote-de-vidro-marmita-hermetico-640ml-freezer-fitness-vitrex/p/mlb65269789",
-    "titulo": "PRECINHO NOS 10 POTES DE VIDRO PRA MARMITA",
-    "loja": "Mercado Livre",
-    "preco": 92,
-    "precoAntigo": 174,
-    "cupom": "",
-    "link": "https://meli.la/1ZhQyXd",
-    "produto": "https://www.mercadolivre.com.br/kit-10-pote-de-vidro-marmita-hermetico-640ml-freezer-fitness-vitrex/p/mlb65269789",
-    "imagem": "img/1b1873d00b1677f0.jpg",
-    "data": "2026-12-01T10:58:59.323Z"
   }
 ]
