@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/melatonina-em-gomas-fini-morango-dr-good/p/mlb19764739",
+    "titulo": "VOCÊ MERECE UM SONINHO DE BELEZA",
+    "loja": "Mercado Livre",
+    "preco": 38,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://meli.la/2gphjWw",
+    "produto": "https://www.mercadolivre.com.br/melatonina-em-gomas-fini-morango-dr-good/p/mlb19764739",
+    "imagem": "img/ea410d20fe5b87c4.jpg",
+    "data": "2026-12-02T15:51:03.394Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07bkbtmly",
+    "titulo": "PRECINHO NAS CABECINHAS DE MACH3",
+    "loja": "Amazon",
+    "preco": 42,
+    "precoAntigo": 68,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07BKBTMLY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07bkbtmly",
+    "imagem": "img/f6b27437aa0d0d1b.jpg",
+    "data": "2026-12-02T15:47:18.896Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0058gvp9q",
     "titulo": "JÁ ESTOU COM O PÉ NA SEXTA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4021335373-tnis-puma-court-lally-bdp-feminino-_jm",
     "imagem": "img/3db343ad9e3b7299.jpg",
     "data": "2026-12-01T15:54:33.425Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cs3rhbzq",
-    "titulo": "AGORA POSSO TREINAR OUVINDO ALDAIR PLAYBOY",
-    "loja": "Amazon",
-    "preco": 112.1,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CS3RHBZQ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cs3rhbzq",
-    "imagem": "img/c37d537c52441f46.jpg",
-    "data": "2026-12-01T15:49:19.088Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ar-condicionado-split-electrolux-maxcomfort-inverter-frio-12000-btus-ni12fne12f/p/mlb79043249",
-    "titulo": "1,5K NO AR CONDICIONADO 12.000 BTUS ELECTROLUX",
-    "loja": "Mercado Livre",
-    "preco": 1615,
-    "precoAntigo": null,
-    "cupom": "HOMETECH",
-    "link": "https://meli.la/1UGYfEA",
-    "produto": "https://www.mercadolivre.com.br/ar-condicionado-split-electrolux-maxcomfort-inverter-frio-12000-btus-ni12fne12f/p/mlb79043249",
-    "imagem": "img/b17e1896232d8190.jpg",
-    "data": "2026-12-01T15:48:51.770Z"
   }
 ]
