@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08vcp7gmd",
+    "titulo": "MUNIÇÃO PRA SUA GILETTE",
+    "loja": "Amazon",
+    "preco": 84.12,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08VCP7GMD?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08vcp7gmd",
+    "imagem": "img/56e4082c696f544d.jpg",
+    "data": "2026-12-02T10:44:17.402Z"
+  },
+  {
     "id": "https://www.amazon.com.br/forno-pratic-mondial-fr-09-preto/dp/b076x6lhpf",
     "titulo": "150 CONTO NO FORNO ELÉTRICO DE 6L",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b08jr464lb",
     "imagem": "img/018220cb2ea02e22.jpg",
     "data": "2026-12-01T11:20:43.795Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07dfyh9bd",
-    "titulo": "TOMA, TO SENTINDO O CHEIRO DAQUI",
-    "loja": "Amazon",
-    "preco": 14.24,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07DFYH9BD?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07dfyh9bd",
-    "imagem": "img/dbeb592c86f0027a.jpg",
-    "data": "2026-12-01T11:19:14.331Z"
   }
 ]
