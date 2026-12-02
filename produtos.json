@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b079vqjzjr",
+    "titulo": "JÁ SEPARA PRO VERÃO",
+    "loja": "Amazon",
+    "preco": 40,
+    "precoAntigo": 66,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B079VQJZJR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b079vqjzjr",
+    "imagem": "img/af2c99ad085debea.jpg",
+    "data": "2026-12-02T15:56:18.549Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/melatonina-em-gomas-fini-morango-dr-good/p/mlb19764739",
     "titulo": "VOCÊ MERECE UM SONINHO DE BELEZA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5648205698-kit-2-shorts-linho-masculina-bermuda-estilo-mauricinho-leve-_jm",
     "imagem": "img/1f786d343c45f070.jpg",
     "data": "2026-12-01T15:56:50.227Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4021335373-tnis-puma-court-lally-bdp-feminino-_jm",
-    "titulo": "PUMA CASUAL PRAS MENINAS",
-    "loja": "Mercado Livre",
-    "preco": 206,
-    "precoAntigo": 359,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/1WosN6q",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4021335373-tnis-puma-court-lally-bdp-feminino-_jm",
-    "imagem": "img/3db343ad9e3b7299.jpg",
-    "data": "2026-12-01T15:54:33.425Z"
   }
 ]
