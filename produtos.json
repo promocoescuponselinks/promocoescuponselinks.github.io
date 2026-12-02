@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a08-128gb-4gb-ram-6000mah-67-verde/p/mlb79122898",
+    "titulo": "CELULAR PRA MANDAR FAKENEWS",
+    "loja": "Mercado Livre",
+    "preco": 744,
+    "precoAntigo": 1399,
+    "cupom": "UPGRADEHOME",
+    "link": "https://meli.la/1syHCsK",
+    "produto": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a08-128gb-4gb-ram-6000mah-67-verde/p/mlb79122898",
+    "imagem": "img/c0847dc47e02d561.jpg",
+    "data": "2026-12-02T20:42:04.670Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/soldiers-nutrition-whey-protein-primal/dp/b0dfhcj1d4",
+    "titulo": "HIPERCALÓRICO DISFARÇADO",
+    "loja": "Amazon",
+    "preco": 73,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DFHCJ1D4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/soldiers-nutrition-whey-protein-primal/dp/b0dfhcj1d4",
+    "imagem": "img/a5ae0573358c64fd.jpg",
+    "data": "2026-12-02T20:36:04.761Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1337417367/58214685287",
+    "titulo": "18 CONTO CADA PEITA ALPHA",
+    "loja": "Shopee",
+    "preco": 91,
+    "precoAntigo": 249,
+    "cupom": "ULT1M0D0D14",
+    "link": "https://shopee.com.br/opaanlp/1337417367/58214685287?__mobile__=1&credential_token=3fbCuxANXURcHY7jd3DycMw3un6ZMhrdtcx5vLhdgPQbq&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1337417367/58214685287",
+    "imagem": "img/255f41c2cddf760f.jpg",
+    "data": "2026-12-02T20:35:28.660Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07yn9m2mh",
     "titulo": "TÁ LIBERADO COLOCAR TUDO NA PIZZA",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/pacote-de-bombom-sonho-de-valsa-chocolate-lacta-1kg/p/mlb21836683",
     "imagem": "img/7d644252b16a6f3a.jpg",
     "data": "2026-12-01T19:34:30.880Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4936826180-bermuda-cargo-curta-streetwear-casual-short-sarja-slim-bolso-_jm",
-    "titulo": "BERMUDA CARGO ESTILEIRA",
-    "loja": "Mercado Livre",
-    "preco": 51,
-    "precoAntigo": 99,
-    "cupom": "EXCLUSIVONOMELI",
-    "link": "https://meli.la/2Wr5nob",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4936826180-bermuda-cargo-curta-streetwear-casual-short-sarja-slim-bolso-_jm",
-    "imagem": "img/8e04dbf3924e9bd2.jpg",
-    "data": "2026-12-01T19:33:44.735Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4062400969-jaqueta-masculina-courino-punho-elastico-casaco-impermeavel-_jm",
-    "titulo": "EU DE JAQUETA ME ACHO O BRAD PITT",
-    "loja": "Mercado Livre",
-    "preco": 62,
-    "precoAntigo": 199,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/1QKqsAN",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4062400969-jaqueta-masculina-courino-punho-elastico-casaco-impermeavel-_jm",
-    "imagem": "img/fc0d69b9547d2843.jpg",
-    "data": "2026-12-01T19:29:59.497Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-de-panelas-antiaderente-10-pecas-ceramica-e-utensilios-preto/p/mlb68578758",
-    "titulo": "AQUI VOCÊ ECONOMIZOU COM IFOOD",
-    "loja": "Mercado Livre",
-    "preco": 255,
-    "precoAntigo": 384,
-    "cupom": "LARCOMESTILO",
-    "link": "https://meli.la/1KnuPY7",
-    "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-antiaderente-10-pecas-ceramica-e-utensilios-preto/p/mlb68578758",
-    "imagem": "img/2932244b1962db70.jpg",
-    "data": "2026-12-01T19:29:15.357Z"
   }
 ]
