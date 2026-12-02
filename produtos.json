@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0czs2lgfd",
+    "titulo": "AZEITE EXTRA VIRGEM PRA CAPRICHAR NA SALADA! 🫒✨",
+    "loja": "Amazon",
+    "preco": 28.9,
+    "precoAntigo": 39.9,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CZS2LGFD?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0czs2lgfd",
+    "imagem": "img/e8c90289b30f0df2.jpg",
+    "data": "2026-12-02T17:09:16.639Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/855448900/22898218673",
+    "titulo": "CORRE PREÇÃO NA BIKE ERGOMÉTRICA",
+    "loja": "Shopee",
+    "preco": 312,
+    "precoAntigo": 899,
+    "cupom": "70D3D3SC0NT0",
+    "link": "https://shopee.com.br/opaanlp/855448900/22898218673?__mobile__=1&credential_token=3fbCuxANX4j1iQy8h9juMJdtq53PmWpwW5p3Qm4owh4VV&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/855448900/22898218673",
+    "imagem": "img/17b5b2316cd39373.jpg",
+    "data": "2026-12-02T17:07:35.408Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/proteina-black-skull-whey-100-hd-em-po-sabor-baunilha-x-900g/p/mlb19549827",
+    "titulo": "86 CONTO NO WHEY 100% DA BLACK SKULL",
+    "loja": "Mercado Livre",
+    "preco": 86,
+    "precoAntigo": 109,
+    "cupom": "",
+    "link": "https://meli.la/1g9YQs4",
+    "produto": "https://www.mercadolivre.com.br/proteina-black-skull-whey-100-hd-em-po-sabor-baunilha-x-900g/p/mlb19549827",
+    "imagem": "img/7d0bc7fdc91597f1.jpg",
+    "data": "2026-12-02T17:07:18.198Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-charged-skyline-5-under-armour/up/mlbu4044209080",
+    "titulo": "TÊNIS UNDER ARMOUR PRA TREINAR COM ESTABILIDADE E CONFORTO",
+    "loja": "Mercado Livre",
+    "preco": 254.76,
+    "precoAntigo": 499.99,
+    "cupom": "MODODIVA",
+    "link": "https://meli.la/1QsZzpG",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-charged-skyline-5-under-armour/up/mlbu4044209080",
+    "imagem": "img/2aaf62ec762e1cd9.jpg",
+    "data": "2026-12-02T17:07:16.372Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07dtls9m7",
+    "titulo": "AMACIANTE COMFORT PRA ROUPA CHEIROSA O DIA TODO! 🧺✨",
+    "loja": "Amazon",
+    "preco": 16.14,
+    "precoAntigo": 23.99,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DTLS9M7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07dtls9m7",
+    "imagem": "img/fb00b01429506b50.jpg",
+    "data": "2026-12-02T17:05:17.167Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/camera-externa-tudo-forte-resolucao-full-hd-protecao-ip66/up/mlbu4679994634",
     "titulo": "CÂMERA EXTERNA PRA MONITORAR O QUINTAL DE QUALQUER LUGAR",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/espelho-redondo-40cm-alca-banheiro-lavabo-sala-quarto-hall/up/mlbu3092223182",
     "imagem": "img/c54ff8f0a0df6178.jpg",
     "data": "2026-12-01T16:48:51.971Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/body-splash-masculino-blunn-200ml-by-primacial-perfume-floral-citrico/p/mlb70511371",
-    "titulo": "40 CONTO NO BODY SPLASH DOS MANOS",
-    "loja": "Mercado Livre",
-    "preco": 41,
-    "precoAntigo": 69,
-    "cupom": "SEMPREMELI",
-    "link": "https://meli.la/1hAz7AH",
-    "produto": "https://www.mercadolivre.com.br/body-splash-masculino-blunn-200ml-by-primacial-perfume-floral-citrico/p/mlb70511371",
-    "imagem": "img/84a599dfe5f8373e.jpg",
-    "data": "2026-12-01T16:48:50.324Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/12-pares-de-meias-masculinas-cano-alto-grossa-algodao-oferta/up/mlbu3898325167",
-    "titulo": "12 PARES DE MEIAS CANO LONGO POR 38 CONTO",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 89,
-    "cupom": "",
-    "link": "https://meli.la/2H12VYb",
-    "produto": "https://www.mercadolivre.com.br/12-pares-de-meias-masculinas-cano-alto-grossa-algodao-oferta/up/mlbu3898325167",
-    "imagem": "img/03d77a51dacfc19a.jpg",
-    "data": "2026-12-01T16:46:50.500Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/chinelo-masculino-havaianas-top-athletic-sandalia-original/up/mlbu5755634912",
-    "titulo": "PRA ANDAR BONITO ATÉ DE CHINELO",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/2Nfz19T",
-    "produto": "https://www.mercadolivre.com.br/chinelo-masculino-havaianas-top-athletic-sandalia-original/up/mlbu5755634912",
-    "imagem": "img/05ec2157e1f4887a.jpg",
-    "data": "2026-12-01T16:45:51.765Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/macaquinho-feminino-fitness-academia-zero-transparencia/up/mlbu5114577949",
-    "titulo": "MACAQUINHO FITNESS PRA ENTRAR NO SHAPE ANTES DO NATAL! 🏋️‍♀️🎄",
-    "loja": "Mercado Livre",
-    "preco": 35.79,
-    "precoAntigo": 64.9,
-    "cupom": "",
-    "link": "https://meli.la/1nLPrxE",
-    "produto": "https://www.mercadolivre.com.br/macaquinho-feminino-fitness-academia-zero-transparencia/up/mlbu5114577949",
-    "imagem": "img/8931222d73bc54ff.jpg",
-    "data": "2026-12-01T16:44:50.545Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6946710064-painel-organizador-59x35-gaveteiro-suporte-porta-alicate-_jm",
-    "titulo": "ORGANIZAÇÃO PARA SUAS FERRAMENTAS",
-    "loja": "Mercado Livre",
-    "preco": 65,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/2RBia6A",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6946710064-painel-organizador-59x35-gaveteiro-suporte-porta-alicate-_jm",
-    "imagem": "img/a6b66787c8009d93.jpg",
-    "data": "2026-12-01T16:42:50.544Z"
   }
 ]
