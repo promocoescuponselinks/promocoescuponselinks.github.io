@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dgmfw4vb",
+    "titulo": "IPHONE 16 PLUS PARCELADINHO",
+    "loja": "Amazon",
+    "preco": 5999,
+    "precoAntigo": 9299,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DGMFW4VB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dgmfw4vb",
+    "imagem": "img/26986a412b0802b3.jpg",
+    "data": "2026-12-02T14:06:48.416Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1896345030/58266077393",
+    "titulo": "PROCURADOS POR SEREM FOFOS DEMAIS🐱🖤",
+    "loja": "Shopee",
+    "preco": 39.9,
+    "precoAntigo": 69.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1896345030/58266077393?__mobile__=1&exp_group=rollout&lang=pt-BR&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1896345030/58266077393",
+    "imagem": "img/90265ec3d6e999e0.jpg",
+    "data": "2026-12-02T14:05:18.262Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/bomba-eletrica-portatil-digital-para-encher-pneu-de-carro-moto-bicicleta-inflador-automotivo-cor-preto/p/mlb57468779",
     "titulo": "VOU SALVAR SUA VIDA COM ISSO AQUI",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/aparelho-de-barbear-eletrico-a-prova-dagua-usb-profissional-cor-verde-lima/p/mlb19723930",
     "imagem": "img/be8c67781fe2501f.jpg",
     "data": "2026-12-01T14:33:03.961Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07kyvskwr",
-    "titulo": "Gel De Limpeza Facial Effaclar Concentrado 300g La Roche Posay",
-    "loja": "Amazon",
-    "preco": 69,
-    "precoAntigo": 139,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07KYVSKWR?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07kyvskwr",
-    "imagem": "img/8e068afc9666212a.jpg",
-    "data": "2026-12-01T14:29:35.392Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/integralm%c3%a9dica-creatina-monohidratada-suplemento-performance/dp/b07l5vs2hj",
-    "titulo": "MENOR PREÇO NA CREATINA EM CÁPSULAS",
-    "loja": "Amazon",
-    "preco": 18,
-    "precoAntigo": 58,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07L5VS2HJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/integralm%c3%a9dica-creatina-monohidratada-suplemento-performance/dp/b07l5vs2hj",
-    "imagem": "img/657f85681d8ca8f4.jpg",
-    "data": "2026-12-01T14:29:33.399Z"
   }
 ]
