@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-versace-eros-masculino-50ml/p/mlb17891731",
+    "titulo": "VERSACE EROS 50ML: ASSINATURA DE QUEM CHEGA",
+    "loja": "Mercado Livre",
+    "preco": 342,
+    "precoAntigo": 650.85,
+    "cupom": "",
+    "link": "https://meli.la/1j6k2E1",
+    "produto": "https://www.mercadolivre.com.br/perfume-versace-eros-masculino-50ml/p/mlb17891731",
+    "imagem": "img/ec8720905c22ff35.jpg",
+    "data": "2026-12-02T21:45:17.782Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4319239617-garrafa-termica-parede-dupla-500ml-academia-para-agua-e-cafe-_jm",
     "titulo": "GARRAFA TÉRMICA 500ML: GELADA OU QUENTINHA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-2724704393-camisa-tommy-hilfiger-regular-oxford-masculina-branca-_jm",
     "imagem": "img/83a710bfb7f25b74.jpg",
     "data": "2026-12-01T19:59:59.545Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cb716llz",
-    "titulo": "REFIL DO MELHOR HIDRATANTE FACIAL",
-    "loja": "Amazon",
-    "preco": 34,
-    "precoAntigo": 72,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CB716LLZ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cb716llz",
-    "imagem": "img/b158bb03f1319221.jpg",
-    "data": "2026-12-01T19:57:44.765Z"
   }
 ]
