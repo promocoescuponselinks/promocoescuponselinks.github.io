@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/versace-bright-crystal-absolu-feminino/dp/b00gzp05v8",
+    "titulo": "VERSACE PARCELADINHO PRA ELAS",
+    "loja": "Amazon",
+    "preco": 249,
+    "precoAntigo": 397,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00GZP05V8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/versace-bright-crystal-absolu-feminino/dp/b00gzp05v8",
+    "imagem": "img/ab52124c86cfcf57.jpg",
+    "data": "2026-12-02T15:09:49.283Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-camisetas-aramis-basic-lisa-brancaazul/up/mlbu5314992245",
+    "titulo": "MENOS DE 90 CONTO EM CADA ARAMIS",
+    "loja": "Mercado Livre",
+    "preco": 170,
+    "precoAntigo": 499,
+    "cupom": "MODODIVA",
+    "link": "https://meli.la/1RW6SmC",
+    "produto": "https://www.mercadolivre.com.br/kit-camisetas-aramis-basic-lisa-brancaazul/up/mlbu5314992245",
+    "imagem": "img/51ac80d0d9d8e1a0.jpg",
+    "data": "2026-12-02T15:07:32.820Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dc74428b",
+    "titulo": "O ÓLEO DE BANHO MAIS VENDIDO",
+    "loja": "Amazon",
+    "preco": 26,
+    "precoAntigo": 42,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DC74428B?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dc74428b",
+    "imagem": "img/50d49eab136a1f01.jpg",
+    "data": "2026-12-02T15:05:18.278Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b08kz1bvzc",
+    "titulo": "LENDÁRIO NA VERSÃO PARFUM",
+    "loja": "Amazon",
+    "preco": 449,
+    "precoAntigo": 879,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08KZ1BVZC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08kz1bvzc",
+    "imagem": "img/edd08797e69cfc39.jpg",
+    "data": "2026-12-02T15:03:48.494Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-6-pote-vidro-porta-temperos-hermetico-cozinha-organiza/up/mlbu3259870167",
     "titulo": "NOVO CUPOM MERCADO LIVRE",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fone-bluetooth-para-capacete-de-moto-v10-a-prova-dagua/p/mlb54242764",
     "imagem": "img/b824ea7ca5bf7b4d.jpg",
     "data": "2026-12-01T15:32:52.626Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mini-ventilador-ventisol-de-mesa-clip-portatil-3-pas-20cm-plastico/p/mlb59183860",
-    "titulo": "MINI VENTILADOR PRA REFRESCAR NESSE CALORZASSO",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/15x17pG",
-    "produto": "https://www.mercadolivre.com.br/mini-ventilador-ventisol-de-mesa-clip-portatil-3-pas-20cm-plastico/p/mlb59183860",
-    "imagem": "img/9ddfaa12062cc83f.jpg",
-    "data": "2026-12-01T15:32:50.618Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camisa-masculina-slim-fit-polo-wear/up/mlbu3751242397",
-    "titulo": "PRA VOCÊ FICAR ARRUMADINHO",
-    "loja": "Mercado Livre",
-    "preco": 89,
-    "precoAntigo": 179,
-    "cupom": "MODADIVA",
-    "link": "https://meli.la/1nVXvTq",
-    "produto": "https://www.mercadolivre.com.br/camisa-masculina-slim-fit-polo-wear/up/mlbu3751242397",
-    "imagem": "img/ab518f2f39641b3d.jpg",
-    "data": "2026-12-01T15:31:18.528Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4109531316-oculos-de-sol-masculino-redondo-uv400-steampunk-_jm",
-    "titulo": "PRA VOCÊ CURTIR NA TOMORROWLAND",
-    "loja": "Mercado Livre",
-    "preco": 54,
-    "precoAntigo": 114,
-    "cupom": "",
-    "link": "https://meli.la/2DMfGuM",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4109531316-oculos-de-sol-masculino-redondo-uv400-steampunk-_jm",
-    "imagem": "img/811a8779c06d636f.jpg",
-    "data": "2026-12-01T15:24:17.449Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mochila-termica-cooler-grande-impermeavel-para-cervejas-e-bebidas-camping-praia-viagem-cor-preto/p/mlb73838371",
-    "titulo": "MOCHILA TÉRMICA GRANDE E BARATINHA",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 89,
-    "cupom": "",
-    "link": "https://meli.la/1MWNiun",
-    "produto": "https://www.mercadolivre.com.br/mochila-termica-cooler-grande-impermeavel-para-cervejas-e-bebidas-camping-praia-viagem-cor-preto/p/mlb73838371",
-    "imagem": "img/027866b4cc4340a2.jpg",
-    "data": "2026-12-01T15:21:03.478Z"
   }
 ]
