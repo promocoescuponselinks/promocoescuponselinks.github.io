@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/ar-condicionado-electrolux-18000btu-coloradapt-f-ji18fje18f/up/mlbu3531659024",
+    "titulo": "ELECTROLUX DE 18K MUITO ECONÔMICO",
+    "loja": "Mercado Livre",
+    "preco": 2449,
+    "precoAntigo": 3021,
+    "cupom": "TECHMELI",
+    "link": "https://meli.la/2g24RrU",
+    "produto": "https://www.mercadolivre.com.br/ar-condicionado-electrolux-18000btu-coloradapt-f-ji18fje18f/up/mlbu3531659024",
+    "imagem": "img/6b5150b1a7f613ab.jpg",
+    "data": "2026-12-02T19:33:04.216Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-3-bermuda-masculina-poliester-pra-academia-caminhada/up/mlbu3890134584",
+    "titulo": "KIT 3 BERMUDAS POLIÉSTER: LEVES PRA CAMINHADA DIÁRIA",
+    "loja": "Mercado Livre",
+    "preco": 49.99,
+    "precoAntigo": 69.99,
+    "cupom": "",
+    "link": "https://meli.la/1QiBfhH",
+    "produto": "https://www.mercadolivre.com.br/kit-3-bermuda-masculina-poliester-pra-academia-caminhada/up/mlbu3890134584",
+    "imagem": "img/f4aa7899207bdd97.jpg",
+    "data": "2026-12-02T19:27:17.882Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/notebook-acer-aspire-5-a515-45-r2a3-amd-ryzen-5-5500u-windows-11-home-8gb-512gb-ssd-156-full-hd/p/mlb22246671",
+    "titulo": "NOVO CUPOM NO MELI",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "TECHMELI",
+    "link": "https://meli.la/1r1jyy9",
+    "produto": "https://www.mercadolivre.com.br/notebook-acer-aspire-5-a515-45-r2a3-amd-ryzen-5-5500u-windows-11-home-8gb-512gb-ssd-156-full-hd/p/mlb22246671",
+    "imagem": "img/0f141514ef3906f6.jpg",
+    "data": "2026-12-02T19:25:33.964Z"
+  },
+  {
+    "id": "ae:1005012434153826",
+    "titulo": "Carregador Xiaomi 67W Tipo C Mi Hyper Turbo, Adaptador de Carregamento Rápido 67W para Xia",
+    "loja": "AliExpress",
+    "preco": 32.99,
+    "precoAntigo": 72.48,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3Giqz17",
+    "produto": "ae:1005012434153826",
+    "imagem": "img/22b369ee4dc9ce21.jpg",
+    "data": "2026-12-02T19:23:15.119Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/camiseta-masculina-ess-logo-tee-puma/up/mlbu3319159780",
     "titulo": "BASICA QUE FUNCIONA",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/lanterna-tatica-recarregavel-atualizada-led-commlite-visor-digital-zoom-telescopico-abs-3-modos-iluminacao-usb-display-digital-zoom-potente-alta-potencia/p/mlb76427437",
     "imagem": "img/e584baf66602e1ca.jpg",
     "data": "2026-12-01T18:36:44.438Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-response-runner-2-adidas/up/mlbu5183757255",
-    "titulo": "ADIDAS RESPONSE RUNNER 2: CONFORTO PRA CORRER MAIS LONGE",
-    "loja": "Mercado Livre",
-    "preco": 196.65,
-    "precoAntigo": 399.99,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/2JYmNYf",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-response-runner-2-adidas/up/mlbu5183757255",
-    "imagem": "img/f645360416a7b8b8.jpg",
-    "data": "2026-12-01T18:29:16.726Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-grand-court-base-30-adidas/up/mlbu3950142182",
-    "titulo": "PRA QUEM TEM PÉ TAM 41 e 42",
-    "loja": "Mercado Livre",
-    "preco": 170,
-    "precoAntigo": 349,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/2cCfGf6",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-grand-court-base-30-adidas/up/mlbu3950142182",
-    "imagem": "img/9aaec843573415c5.jpg",
-    "data": "2026-12-01T18:29:16.509Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-camisetas-tommy-hilfiger-corestack-azul-marinhopreta/up/mlbu4958026357",
-    "titulo": "TOMMY TEM MUITA QUALIDADE",
-    "loja": "Mercado Livre",
-    "preco": 215,
-    "precoAntigo": 519,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/2Lp7bko",
-    "produto": "https://www.mercadolivre.com.br/kit-camisetas-tommy-hilfiger-corestack-azul-marinhopreta/up/mlbu4958026357",
-    "imagem": "img/3e4ca3a23be9dfc6.jpg",
-    "data": "2026-12-01T18:29:14.699Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1894079521-kit-5-camisetas-masculinas-slim-basicas-coloridas-premium-_jm",
-    "titulo": "KIT 5 CAMISETAS SLIM: SEMANA RESOLVIDA NUM CLIQUE",
-    "loja": "Mercado Livre",
-    "preco": 100.38,
-    "precoAntigo": 239,
-    "cupom": "",
-    "link": "https://meli.la/2uAEGmM",
-    "produto": "https://produto.mercadolivre.com.br/mlb-1894079521-kit-5-camisetas-masculinas-slim-basicas-coloridas-premium-_jm",
-    "imagem": "img/82e4bdc5fc0a4bdd.jpg",
-    "data": "2026-12-01T18:25:16.582Z"
   }
 ]
