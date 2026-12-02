@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s26-fe-128gb-8gb-ram-tela-67-azul-cobalto/p/mlb78877504",
+    "titulo": "VOOLTOU, aproveita antes que o cupom esgote",
+    "loja": "Mercado Livre",
+    "preco": 2973,
+    "precoAntigo": 5499,
+    "cupom": "TECHMELI",
+    "link": "https://meli.la/1sBpuAd",
+    "produto": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s26-fe-128gb-8gb-ram-tela-67-azul-cobalto/p/mlb78877504",
+    "imagem": "img/4bb22207751ac4f5.jpg",
+    "data": "2026-12-02T19:56:19.436Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/air-fryer-oven-britania-11l-8-funcoes-1800w-painel-digital-baf11a/p/mlb62391404",
     "titulo": "GRANDONA DA BRITÂNIA COM PAINEL DIGITAL",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0hcpbrctt",
     "imagem": "img/30376e8ff2fe91d8.jpg",
     "data": "2026-12-01T19:18:44.890Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-dri-fit-nike-bench-press-masculina/up/mlbu5701796905",
-    "titulo": "DRI FIT DIFERENCIADA",
-    "loja": "Mercado Livre",
-    "preco": 94,
-    "precoAntigo": 199,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/1JEt6Rv",
-    "produto": "https://www.mercadolivre.com.br/camiseta-dri-fit-nike-bench-press-masculina/up/mlbu5701796905",
-    "imagem": "img/4c2db4bb85f39788.jpg",
-    "data": "2026-12-01T19:17:59.843Z"
   }
 ]
