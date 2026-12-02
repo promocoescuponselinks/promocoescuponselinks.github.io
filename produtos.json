@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/smart-tv-hisense-hi-qled-4k-75-polegadas-com-dolby-atmos-dolby-gaming-e-alexa-75q6qv/p/mlb65460134",
+    "titulo": "75\" QLED NO PREÇÃO",
+    "loja": "Mercado Livre",
+    "preco": 3800,
+    "precoAntigo": 5699,
+    "cupom": "",
+    "link": "https://meli.la/2qm2TQu",
+    "produto": "https://www.mercadolivre.com.br/smart-tv-hisense-hi-qled-4k-75-polegadas-com-dolby-atmos-dolby-gaming-e-alexa-75q6qv/p/mlb65460134",
+    "imagem": "img/1d2b25185d8c62d5.jpg",
+    "data": "2026-12-02T11:17:17.336Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-adidas-adizero-corrida-energy-drive-rc-leve-rods-azul/up/mlbu4277905698",
+    "titulo": "ADIZERO É O GOAT DA CORRIDA",
+    "loja": "Mercado Livre",
+    "preco": 529,
+    "precoAntigo": 899,
+    "cupom": "",
+    "link": "https://meli.la/1MVW9qN",
+    "produto": "https://www.mercadolivre.com.br/tenis-adidas-adizero-corrida-energy-drive-rc-leve-rods-azul/up/mlbu4277905698",
+    "imagem": "img/a14d999600d6be01.jpg",
+    "data": "2026-12-02T11:15:02.787Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/vittak-kit-10-potes-vidro-hermetico-com-4-travas-marmita-microondas-freezer-transparente-640ml/p/mlb49746627",
+    "titulo": "10 POTES DE VIDRO 640ML PRAS SUAS MARMITAS",
+    "loja": "Mercado Livre",
+    "preco": 95,
+    "precoAntigo": 174,
+    "cupom": "",
+    "link": "https://meli.la/2YjjzaH",
+    "produto": "https://www.mercadolivre.com.br/vittak-kit-10-potes-vidro-hermetico-com-4-travas-marmita-microondas-freezer-transparente-640ml/p/mlb49746627",
+    "imagem": "img/f1205c18cf9fd295.jpg",
+    "data": "2026-12-02T11:13:17.342Z"
+  },
+  {
     "id": "https://www.amazon.com.br/gp/product/b0cqd3cqhy",
     "titulo": "O MONSTER OFICIAL DOS RATOS DE ACADEMIA",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/heemli-torneira-cozinha-flexivel-parede-chuveirinho-trompete/up/mlbu3134582877",
     "imagem": "img/cb7f685912c9d154.jpg",
     "data": "2026-12-01T11:43:58.860Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/eudora-pulse-power-colonia-100ml/p/mlb48969189",
-    "titulo": "50 CONTO NO PERFUME EUDORA",
-    "loja": "Mercado Livre",
-    "preco": 50,
-    "precoAntigo": 94,
-    "cupom": "",
-    "link": "https://meli.la/2v4HjuM",
-    "produto": "https://www.mercadolivre.com.br/eudora-pulse-power-colonia-100ml/p/mlb48969189",
-    "imagem": "img/ebccdd37e28b17c1.jpg",
-    "data": "2026-12-01T11:43:13.704Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cr1x354h",
-    "titulo": "GIGANTE DA LG POR MENOS DE 4K",
-    "loja": "Amazon",
-    "preco": 3699,
-    "precoAntigo": 4209,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CR1X354H?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cr1x354h",
-    "imagem": "img/3b65332c95112df1.jpg",
-    "data": "2026-12-01T11:40:15.328Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07hwwty3k",
-    "titulo": "ORFEU É CAFÉ DE QUALIDADE",
-    "loja": "Amazon",
-    "preco": 105,
-    "precoAntigo": 169,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07HWWTY3K?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07hwwty3k",
-    "imagem": "img/34eed800f7be12f8.jpg",
-    "data": "2026-12-01T11:34:14.261Z"
   }
 ]
