@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005007170841697",
+    "titulo": "1 Rolo de Fita de Luz LED de Baixa Tensão 5V 5050 RGB Colorida com Controlador Simples de ",
+    "loja": "AliExpress",
+    "preco": 11.9,
+    "precoAntigo": 25.6,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3ZhJz8t",
+    "produto": "ae:1005007170841697",
+    "imagem": "img/4a6b7d2d376fcc59.jpg",
+    "data": "2026-12-02T04:23:16.408Z"
+  },
+  {
     "id": "https://shopee.com.br/m/12-12",
     "titulo": "COMEÇOU O 12.12 NA SHOPEE",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-4-travesseiros50x70-toque-de-pluma-medio-antialergico/p/mlb44160351",
     "imagem": "img/7314d95963dc81ea.jpg",
     "data": "2026-12-01T10:38:59.282Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b0cbcrp3bs",
-    "titulo": "SEGUIDOR COM ROUPA SUJA EU NÃO QUERO",
-    "loja": "Amazon",
-    "preco": 22.79,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CBCRP3BS?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b0cbcrp3bs",
-    "imagem": "img/d7bfdbbd23041152.jpg",
-    "data": "2026-12-01T10:36:28.712Z"
   }
 ]
