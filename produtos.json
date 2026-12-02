@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07dz7jp8l",
+    "titulo": "PRA DEIXAR SUA CASA CHEIROSINHA",
+    "loja": "Amazon",
+    "preco": 10,
+    "precoAntigo": 23,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DZ7JP8L?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07dz7jp8l",
+    "imagem": "img/802e274d521a85b6.jpg",
+    "data": "2026-12-02T14:30:03.301Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dwvlwxlx",
+    "titulo": "CABO DE IPHONE NO PREÇÃO",
+    "loja": "Amazon",
+    "preco": 143,
+    "precoAntigo": 219,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DWVLWXLX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dwvlwxlx",
+    "imagem": "img/91e2fa082ff64a84.jpg",
+    "data": "2026-12-02T14:25:33.132Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5897515914-camiseta-polo-lisa-masculina-piquet-diversas-cores-vero-_jm",
     "titulo": "28 CONTO TÁ DADA A POLO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/finish-p%c3%b3-power-powder/dp/b07dz8vxqn",
     "imagem": "img/728854d5eed3c85e.jpg",
     "data": "2026-12-01T14:42:17.704Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/escrivaninha-mesa-home-office-de-escritorio-para-notebook-computador-pc-com-prateleira-e-porta-star-paris-cor-preto-canela/p/mlb50182029",
-    "titulo": "ESCRIVANINHA COM PRATELEIRA E PORTA PRA ORGANIZAR SEU HOME OFFICE",
-    "loja": "Mercado Livre",
-    "preco": 174,
-    "precoAntigo": 399,
-    "cupom": "LARCOMESTILO",
-    "link": "https://meli.la/2thH2AP",
-    "produto": "https://www.mercadolivre.com.br/escrivaninha-mesa-home-office-de-escritorio-para-notebook-computador-pc-com-prateleira-e-porta-star-paris-cor-preto-canela/p/mlb50182029",
-    "imagem": "img/f6a9dfada012ef12.jpg",
-    "data": "2026-12-01T14:41:04.191Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bzjdb39z",
-    "titulo": "OVEN GIGANTE NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 431,
-    "precoAntigo": 529,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BZJDB39Z?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bzjdb39z",
-    "imagem": "img/1580e907b1d849c4.jpg",
-    "data": "2026-12-01T14:37:47.688Z"
   }
 ]
