@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5575569320-camiseta-daily-t-shirt-insider-_jm",
+    "titulo": "CAMISETA INSIDER BÁSICA QUE NUNCA FALHA",
+    "loja": "Mercado Livre",
+    "preco": 73.95,
+    "precoAntigo": 139,
+    "cupom": "",
+    "link": "https://meli.la/2sHUqXC",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5575569320-camiseta-daily-t-shirt-insider-_jm",
+    "imagem": "img/f71901435be4f840.jpg",
+    "data": "2026-12-02T23:35:06.948Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/oculos-de-sol-redondo-masculino-feminino-fortuna-old-money/up/mlbu5522670495",
+    "titulo": "REPOSIÇÃO DO ÓCULOS DE HERDEIRO",
+    "loja": "Mercado Livre",
+    "preco": 67,
+    "precoAntigo": 199,
+    "cupom": "FORTUNADEZEMBRO",
+    "link": "https://meli.la/2BfsxaM",
+    "produto": "https://www.mercadolivre.com.br/oculos-de-sol-redondo-masculino-feminino-fortuna-old-money/up/mlbu5522670495",
+    "imagem": "img/7a25d9fdee3d8308.jpg",
+    "data": "2026-12-02T23:35:05.722Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/monitor-gamer-samsung-odyssey-g5-32-qhd-165hz1mshdmidp-preto/p/mlb46196451",
     "titulo": "ODYSSEY G5: IMERSÃO TOTAL NA JOGATINA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-teclado-e-mouse-mk120-usb-logitech-preto/p/mlb18611116",
     "imagem": "img/f2851a6a10d6f1c4.jpg",
     "data": "2026-12-01T21:47:15.275Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-de-chave-boca-e-estrela-combinada-12-pcs-aco-6-22-mm-cromada-profissional-tkch12-the-black-tools/p/mlb65763694",
-    "titulo": "KIT OBRIGATÓRIO EM TODA CASA",
-    "loja": "Mercado Livre",
-    "preco": 54,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/2NsRqc4",
-    "produto": "https://www.mercadolivre.com.br/jogo-de-chave-boca-e-estrela-combinada-12-pcs-aco-6-22-mm-cromada-profissional-tkch12-the-black-tools/p/mlb65763694",
-    "imagem": "img/cdab6563a9471766.jpg",
-    "data": "2026-12-01T21:38:59.923Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/organizador-lavanderia-revestimento-capacidade-durabilidade/dp/b0gwk8ty69",
-    "titulo": "É DIFÍCIL JOGAR ROUPA NO CESTO 😔",
-    "loja": "Amazon",
-    "preco": 47,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GWK8TY69?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/organizador-lavanderia-revestimento-capacidade-durabilidade/dp/b0gwk8ty69",
-    "imagem": "img/23a98ab5c8f6eadc.jpg",
-    "data": "2026-12-01T21:37:30.829Z"
   }
 ]
