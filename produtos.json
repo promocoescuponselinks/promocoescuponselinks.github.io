@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005007171155840",
+    "titulo": "Teclado Mecânico Sem Fio AULA F75 75% Hot Swappable com Teclas Pré-lubrificadas e Switches",
+    "loja": "AliExpress",
+    "preco": 337.6,
+    "precoAntigo": 737.93,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4nVk4vB",
+    "produto": "ae:1005007171155840",
+    "imagem": "img/6e20f74e09d14937.jpg",
+    "data": "2026-12-02T08:53:15.986Z"
+  },
+  {
     "id": "ae:1005007476166643",
     "titulo": "Mouse Sem Fio UGREEN Hyper-Fast Scroll Bluetooth 5.4 2.4G Ergonômico 5000DPI para MacBook,",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0fldf8c1p",
     "imagem": "img/b646b6fe89f7468b.jpg",
     "data": "2026-12-01T10:58:13.484Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0b6lg6c73",
-    "titulo": "SUA DIETA AGRADECE 👍",
-    "loja": "Amazon",
-    "preco": 14.14,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0B6LG6C73?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0b6lg6c73",
-    "imagem": "img/3029556443194676.jpg",
-    "data": "2026-12-01T10:53:43.329Z"
   }
 ]
