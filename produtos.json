@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://shopee.com.br/oficial",
+    "titulo": "PRECINHO NESSE KIT DA ELSEVE",
+    "loja": "Shopee",
+    "preco": 50,
+    "precoAntigo": 55.92,
+    "cupom": "",
+    "link": "https://shopee.com.br/oficial?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/oficial",
+    "imagem": "img/e447b7f1e5fdb336.jpg",
+    "data": "2026-12-02T13:21:49.494Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-feminino-la-rive-miss-dream-edp-100ml/p/mlb68336829",
+    "titulo": "PERFUME LA RIVE PRA UM CHEIRO DOCE E JOVIAL O DIA TODO",
+    "loja": "Mercado Livre",
+    "preco": 63,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/23p95tR",
+    "produto": "https://www.mercadolivre.com.br/perfume-feminino-la-rive-miss-dream-edp-100ml/p/mlb68336829",
+    "imagem": "img/439b299d4efd4e12.jpg",
+    "data": "2026-12-02T13:19:16.149Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/armario-de-cozinha-completa-aereo-7-portas-e-2-gavetas-planejada-suspenso-branco-off-white-ripado-3d-carvalho-nature-amadeirado-juliana/p/mlb47436166",
+    "titulo": "RENOVE SUA COZINHA POR MENOS DE 400 REAIS",
+    "loja": "Mercado Livre",
+    "preco": 359,
+    "precoAntigo": 799,
+    "cupom": "LARCOMESTILO",
+    "link": "https://meli.la/14JkhNg",
+    "produto": "https://www.mercadolivre.com.br/armario-de-cozinha-completa-aereo-7-portas-e-2-gavetas-planejada-suspenso-branco-off-white-ripado-3d-carvalho-nature-amadeirado-juliana/p/mlb47436166",
+    "imagem": "img/b406785968c1290d.jpg",
+    "data": "2026-12-02T13:18:03.240Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/barraca-camping-iglu-para-ate-4-pessoas-mor/p/mlb23113041",
+    "titulo": "PRAS FÉRIAS ACAMPANDO",
+    "loja": "Mercado Livre",
+    "preco": 86,
+    "precoAntigo": 196,
+    "cupom": "",
+    "link": "https://meli.la/2Fsy7ba",
+    "produto": "https://www.mercadolivre.com.br/barraca-camping-iglu-para-ate-4-pessoas-mor/p/mlb23113041",
+    "imagem": "img/027d4186aa60dea5.jpg",
+    "data": "2026-12-02T13:16:34.296Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/monitor-gamer-samsung-odyssey-g5-32-qhd-165hz/up/mlbu3017084897",
+    "titulo": "CHEGA DE BOTAR A CULPA NO MONITOR",
+    "loja": "Mercado Livre",
+    "preco": 927.66,
+    "precoAntigo": null,
+    "cupom": "UPGRADEHOME",
+    "link": "https://meli.la/1i8dpDJ",
+    "produto": "https://www.mercadolivre.com.br/monitor-gamer-samsung-odyssey-g5-32-qhd-165hz/up/mlbu3017084897",
+    "imagem": "img/3f8b2f1d6fa12162.jpg",
+    "data": "2026-12-02T13:16:32.462Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cooktop-5-bocas-a-gas-electrolux-mesa-de-vidro-efficient-grade-de-aco-fosco-ke5gr-bivolt/p/mlb50374350",
     "titulo": "COOKTOP PRA COZINHAR TUDO AO MESMO TEMPO COM ACABAMENTO DE VIDRO",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-inducao-antiaderente-ceramica-10-pecas-ppg-pfoa-free-baunilha/p/mlb62276296",
     "imagem": "img/5431a9a317477e5b.jpg",
     "data": "2026-12-01T13:43:05.955Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/colonia-kaiak-oceano-masculino-vai-dar-onda-100-ml/p/mlb68485601",
-    "titulo": "COLÔNIA KAIAK COM CHEIRINHO DE MAR",
-    "loja": "Mercado Livre",
-    "preco": 102,
-    "precoAntigo": 189.9,
-    "cupom": "",
-    "link": "https://meli.la/1kNuT5f",
-    "produto": "https://www.mercadolivre.com.br/colonia-kaiak-oceano-masculino-vai-dar-onda-100-ml/p/mlb68485601",
-    "imagem": "img/c33f430520eac9a5.jpg",
-    "data": "2026-12-01T13:43:03.824Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-technos-masculino-racer-de-quartzo-com-pulseira-preta-de-silicone/p/mlb42084302",
-    "titulo": "RELÓGIO TECHNOS BONITASSO",
-    "loja": "Mercado Livre",
-    "preco": 338,
-    "precoAntigo": 599,
-    "cupom": "",
-    "link": "https://meli.la/1zhpwhR",
-    "produto": "https://www.mercadolivre.com.br/relogio-technos-masculino-racer-de-quartzo-com-pulseira-preta-de-silicone/p/mlb42084302",
-    "imagem": "img/cfa1c89b098c6056.jpg",
-    "data": "2026-12-01T13:41:05.807Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/churrasqueira-eletrica-inma-bbq-prime-com-deposito-de-gordura-e-termostato-ajustavel/p/mlb58472284",
-    "titulo": "PRA FAZER CHURRASCO NO SEU APARTAMENTO! 🥩🔥",
-    "loja": "Mercado Livre",
-    "preco": 98,
-    "precoAntigo": 160.9,
-    "cupom": "",
-    "link": "https://meli.la/1BBccLG",
-    "produto": "https://www.mercadolivre.com.br/churrasqueira-eletrica-inma-bbq-prime-com-deposito-de-gordura-e-termostato-ajustavel/p/mlb58472284",
-    "imagem": "img/75115107e4caa5b0.jpg",
-    "data": "2026-12-01T13:41:03.915Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/airfryer-wap-prosdocimo-af01-45-litros-visor-e-luz-interna/p/mlb67328409",
-    "titulo": "AIR FRYER WAP PARCELADINHA",
-    "loja": "Mercado Livre",
-    "preco": 242,
-    "precoAntigo": 398,
-    "cupom": "",
-    "link": "https://meli.la/1HA9Tpx",
-    "produto": "https://www.mercadolivre.com.br/airfryer-wap-prosdocimo-af01-45-litros-visor-e-luz-interna/p/mlb67328409",
-    "imagem": "img/33d07865fc74a214.jpg",
-    "data": "2026-12-01T13:39:17.534Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-8-pecas-dry-fit-4-camisetas-4-shorts-academia-sandrini/up/mlbu3864644354",
-    "titulo": "KIT COMPLETO DA SANDRINI PRA TREINAR A SEMANA TODA",
-    "loja": "Mercado Livre",
-    "preco": 116,
-    "precoAntigo": 310,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/2edUqPk",
-    "produto": "https://www.mercadolivre.com.br/kit-8-pecas-dry-fit-4-camisetas-4-shorts-academia-sandrini/up/mlbu3864644354",
-    "imagem": "img/669ed0c64ff5b519.jpg",
-    "data": "2026-12-01T13:39:03.922Z"
   }
 ]
