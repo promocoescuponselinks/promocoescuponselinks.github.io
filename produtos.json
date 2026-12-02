@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dbmndcs9",
+    "titulo": "PREÇÃO NESSE PERFUMAÇO PRA ELAS",
+    "loja": "Amazon",
+    "preco": 442,
+    "precoAntigo": 799,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DBMNDCS9?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dbmndcs9",
+    "imagem": "img/01212d55edf1425e.jpg",
+    "data": "2026-12-02T11:30:02.719Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hj9xlzg5",
+    "titulo": "S26 FE VOLTOU POR MENOS DE 3K",
+    "loja": "Amazon",
+    "preco": 2998,
+    "precoAntigo": 5499,
+    "cupom": "SAMSUNG200",
+    "link": "https://www.amazon.com.br/dp/B0HJ9XLZG5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hj9xlzg5",
+    "imagem": "img/2662dc2b5f791ab1.jpg",
+    "data": "2026-12-02T11:28:32.468Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/caf%c3%a9-gourmet-gr%c3%a3o-santa-monica/dp/b01c5wcnpa",
+    "titulo": "CAFÉ GOURMET É TUDO DE BOM",
+    "loja": "Amazon",
+    "preco": 109,
+    "precoAntigo": 145,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B01C5WCNPA?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/caf%c3%a9-gourmet-gr%c3%a3o-santa-monica/dp/b01c5wcnpa",
+    "imagem": "img/703297ed65d17f3f.jpg",
+    "data": "2026-12-02T11:27:48.636Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/marmita-eletrica-termica-portatil-15l-bivolt-para-carro-e-tomada-indobest/p/mlb58370971",
+    "titulo": "46 CONTO NA MARMITA ELÉTRICA PORTÁTIL",
+    "loja": "Mercado Livre",
+    "preco": 46,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1QJg88R",
+    "produto": "https://www.mercadolivre.com.br/marmita-eletrica-termica-portatil-15l-bivolt-para-carro-e-tomada-indobest/p/mlb58370971",
+    "imagem": "img/d0eb5f5d581d1bf4.jpg",
+    "data": "2026-12-02T11:25:16.337Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/coqueteleira-shaker-academia-bpa-free-600ml/p/mlb37809946",
+    "titulo": "9 DA MATINA, O DIA TÁ PRA COMEÇAR",
+    "loja": "Mercado Livre",
+    "preco": 19,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2gfJDBP",
+    "produto": "https://www.mercadolivre.com.br/coqueteleira-shaker-academia-bpa-free-600ml/p/mlb37809946",
+    "imagem": "img/d0fc36fec5c093b0.jpg",
+    "data": "2026-12-02T11:24:47.491Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/smart-tv-hisense-hi-qled-4k-75-polegadas-com-dolby-atmos-dolby-gaming-e-alexa-75q6qv/p/mlb65460134",
     "titulo": "75\" QLED NO PREÇÃO",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/creatina-integralmedica-monohidratada-hardcore-em-po-sem-sabor-300g/p/mlb6204289",
     "imagem": "img/26888697f8cef102.jpg",
     "data": "2026-12-01T11:49:13.719Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/ouvido-headset-fuxi-h3-wireless-bluetooth/dp/b0chjxcjtw",
-    "titulo": "HAVIT É O REI DO CxB",
-    "loja": "Amazon",
-    "preco": 114.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CHJXCJTW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/ouvido-headset-fuxi-h3-wireless-bluetooth/dp/b0chjxcjtw",
-    "imagem": "img/70a6c266e34bb940.jpg",
-    "data": "2026-12-01T11:48:28.669Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-camisetas-brasa-stoned-e-pica-pau-guitarra-reserva/up/mlbu6009853159",
-    "titulo": "64 CONTO CADA CAMISETA RESERVA",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": 187,
-    "cupom": "",
-    "link": "https://meli.la/1m5ARdV",
-    "produto": "https://www.mercadolivre.com.br/kit-2-camisetas-brasa-stoned-e-pica-pau-guitarra-reserva/up/mlbu6009853159",
-    "imagem": "img/1e268b45c68c3989.jpg",
-    "data": "2026-12-01T11:47:45.058Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1930141978/58221872410",
-    "titulo": "ATENÇÃO FÃS DA NINTENDO",
-    "loja": "Shopee",
-    "preco": 1659,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1930141978/58221872410?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1930141978/58221872410",
-    "imagem": "img/96fedb450494966e.jpg",
-    "data": "2026-12-01T11:45:31.703Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/suplemento-em-pasta-dr-peanut-melhor-pasta-de-amendoim-amentoim-cremosa-sabor-cookies-and-cream-x-600g/p/mlb23377541",
-    "titulo": "PASTA DE AMENDOIM QUE NEM DOCE 🤤",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 62,
-    "cupom": "",
-    "link": "https://meli.la/1yuxvh8",
-    "produto": "https://www.mercadolivre.com.br/suplemento-em-pasta-dr-peanut-melhor-pasta-de-amendoim-amentoim-cremosa-sabor-cookies-and-cream-x-600g/p/mlb23377541",
-    "imagem": "img/affa00dfafe20143.jpg",
-    "data": "2026-12-01T11:44:45.222Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/heemli-torneira-cozinha-flexivel-parede-chuveirinho-trompete/up/mlbu3134582877",
-    "titulo": "TORNEIRA MAIS FLEXÍVEL QUE VOCÊ",
-    "loja": "Mercado Livre",
-    "preco": 28,
-    "precoAntigo": 112,
-    "cupom": "DESCOTOSMELI",
-    "link": "https://meli.la/2HC4Lok",
-    "produto": "https://www.mercadolivre.com.br/heemli-torneira-cozinha-flexivel-parede-chuveirinho-trompete/up/mlbu3134582877",
-    "imagem": "img/cb7f685912c9d154.jpg",
-    "data": "2026-12-01T11:43:58.860Z"
   }
 ]
