@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3965059663-jogo-de-lencol-400-fios-ponto-palito-cama-queen-3-pcs-saldo-_jm",
+    "titulo": "JOGO DE LENÇOL PRA DAR UMA RENOVADA",
+    "loja": "Mercado Livre",
+    "preco": 31,
+    "precoAntigo": 49,
+    "cupom": "",
+    "link": "https://meli.la/1zjm56B",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3965059663-jogo-de-lencol-400-fios-ponto-palito-cama-queen-3-pcs-saldo-_jm",
+    "imagem": "img/f3df4a7939afd933.jpg",
+    "data": "2026-12-02T12:47:16.399Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tp-link-tapo-c210-camera-de-seguranca-wi-fi-interna-2k-3mp-rotacao-360-baba-eletronica-com-deteccao-de-choro-visao-noturna-ate-9-m-audio-bidirecional-e-microsd-ate-512-gb/p/mlb19663400",
+    "titulo": "SEGURANÇA NUNCA É DEMAIS",
+    "loja": "Mercado Livre",
+    "preco": 104,
+    "precoAntigo": 219,
+    "cupom": "",
+    "link": "https://meli.la/1GpajA8",
+    "produto": "https://www.mercadolivre.com.br/tp-link-tapo-c210-camera-de-seguranca-wi-fi-interna-2k-3mp-rotacao-360-baba-eletronica-com-deteccao-de-choro-visao-noturna-ate-9-m-audio-bidirecional-e-microsd-ate-512-gb/p/mlb19663400",
+    "imagem": "img/ef477bcac4fd12f8.jpg",
+    "data": "2026-12-02T12:43:32.631Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/811879342/22296095229",
     "titulo": "PODE DESCANSAR SUA MÃO SOFRIDA",
     "loja": "Shopee",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-presente-lily-acetinado-natal-2026-lily/p/mlb80865040",
     "imagem": "img/7e902c72497c7afc.jpg",
     "data": "2026-12-01T13:22:28.723Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3751983147-palmilha-de-altissimo-conforto-4d-tnis-sapatos-ortopedica-_jm",
-    "titulo": "PALMILHA 4D PRA VOCÊ ANDAR PISANDO NAS NUVENS! ☁️👟",
-    "loja": "Mercado Livre",
-    "preco": 24,
-    "precoAntigo": 58.9,
-    "cupom": "",
-    "link": "https://meli.la/1frtFVJ",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3751983147-palmilha-de-altissimo-conforto-4d-tnis-sapatos-ortopedica-_jm",
-    "imagem": "img/fb91a226168a4080.jpg",
-    "data": "2026-12-01T13:19:45.357Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/cerveja-heineken-lata-269ml-unidades/dp/b0cmxwjl44",
-    "titulo": "JÁ TÁ PODENDO?",
-    "loja": "Amazon",
-    "preco": 54,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CMXWJL44?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/cerveja-heineken-lata-269ml-unidades/dp/b0cmxwjl44",
-    "imagem": "img/871b004722623d7d.jpg",
-    "data": "2026-12-01T13:11:45.264Z"
   }
 ]
