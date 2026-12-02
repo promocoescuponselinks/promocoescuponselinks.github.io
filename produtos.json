@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07g7jwll1",
+    "titulo": "isso aqui tá dado demais",
+    "loja": "Amazon",
+    "preco": 22,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07G7JWLL1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07g7jwll1",
+    "imagem": "img/d3a1acf459f77542.jpg",
+    "data": "2026-12-02T12:21:47.862Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0fpyzd4y5",
+    "titulo": "GALAXY A17 NO PREÇÃO PARCELADO",
+    "loja": "Amazon",
+    "preco": 749,
+    "precoAntigo": 1599,
+    "cupom": "15IMPERDIVEL",
+    "link": "https://www.amazon.com.br/dp/B0FPYZD4Y5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fpyzd4y5",
+    "imagem": "img/de0f8b2b82cf30bd.jpg",
+    "data": "2026-12-02T12:16:32.801Z"
+  },
+  {
     "id": "https://www.amazon.com.br/gp/product/b07y3wxdtn",
     "titulo": "O MELHOR COMBO QUE EXISTE",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/notebook-positivo-vision-c14-lumina-bar-celeron-8gb-ram-128gb-emmc-windows-11-tela-14-polegadas-hd-antirreflexo-tecla-link-cinza/p/mlb56724643",
     "imagem": "img/46082ed6d5c6b8ba.jpg",
     "data": "2026-12-01T12:56:59.054Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pneu-20555r16-91v-powercontact-2-original-mercedes-classe-b/up/mlbu1510945293",
-    "titulo": "EU SEI QUE SUA RODA TÁ TODA GASTA",
-    "loja": "Mercado Livre",
-    "preco": 329,
-    "precoAntigo": 577,
-    "cupom": "RODALIVRE",
-    "link": "https://meli.la/1wRWcVK",
-    "produto": "https://www.mercadolivre.com.br/pneu-20555r16-91v-powercontact-2-original-mercedes-classe-b/up/mlbu1510945293",
-    "imagem": "img/897952892fd29c7f.jpg",
-    "data": "2026-12-01T12:46:58.801Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6448442404-kit-5-camisetas-basica-hering-algodo-masculina-original-_jm",
-    "titulo": "5 CAMISAS HERING QUE COMBINAM COM TUDO!",
-    "loja": "Mercado Livre",
-    "preco": 26.49,
-    "precoAntigo": 154.9,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/1c72Kbi",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6448442404-kit-5-camisetas-basica-hering-algodo-masculina-original-_jm",
-    "imagem": "img/7d2e3e321d8e5460.jpg",
-    "data": "2026-12-01T12:43:00.448Z"
   }
 ]
