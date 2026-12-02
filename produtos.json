@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07yn9m2mh",
+    "titulo": "TÁ LIBERADO COLOCAR TUDO NA PIZZA",
+    "loja": "Amazon",
+    "preco": 9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07YN9M2MH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07yn9m2mh",
+    "imagem": "img/91f236a9ccb2a8ac.jpg",
+    "data": "2026-12-02T20:32:19.602Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/conjunto-calca-e-blusa-de-moletom-liso-masculino-unissex/up/mlbu3063802253",
+    "titulo": "TÁ DADO ESSE CONJUNTO",
+    "loja": "Mercado Livre",
+    "preco": 48,
+    "precoAntigo": 198,
+    "cupom": "ECONOMIZE",
+    "link": "https://meli.la/1xKgHVs",
+    "produto": "https://www.mercadolivre.com.br/conjunto-calca-e-blusa-de-moletom-liso-masculino-unissex/up/mlbu3063802253",
+    "imagem": "img/364b85f7e2c10a5f.jpg",
+    "data": "2026-12-02T20:24:04.116Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-a11-128gb-6gb-ram-tela-de-11-camera-traseira-8mp-wifi-android-16/p/mlb64090053",
+    "titulo": "GALAXY TAB A11+: TELA GRANDE PRA TUDO",
+    "loja": "Mercado Livre",
+    "preco": 1209.1,
+    "precoAntigo": 2048.02,
+    "cupom": "UPGRADEHOME",
+    "link": "https://meli.la/2qLaUp6",
+    "produto": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-a11-128gb-6gb-ram-tela-de-11-camera-traseira-8mp-wifi-android-16/p/mlb64090053",
+    "imagem": "img/54b424b111c77ae7.jpg",
+    "data": "2026-12-02T20:23:16.974Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/bicicleta-ergometrica-bike-spinning-6kg-sensacao-inercia-fitness-preto-e-vermelho-sevenfit-para-cardio/p/mlb42978348",
     "titulo": "BIKE SPINNING SEVENFIT: CARDIO SEM SAIR DE CASA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-antiaderente-10-pecas-ceramica-e-utensilios-preto/p/mlb68578758",
     "imagem": "img/2932244b1962db70.jpg",
     "data": "2026-12-01T19:29:15.357Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/armario-de-cozinha-compacta-modulada-com-balcao-e-aereo-140-cm-10-portas-e-2-gavetas-ripado-3d-cinza-grafite/p/mlb70281123",
-    "titulo": "COZINHA NOVA GASTANDO POUCO",
-    "loja": "Mercado Livre",
-    "preco": 459.9,
-    "precoAntigo": 999.99,
-    "cupom": "LARCOMESTILO",
-    "link": "https://meli.la/1SsKMfL",
-    "produto": "https://www.mercadolivre.com.br/armario-de-cozinha-compacta-modulada-com-balcao-e-aereo-140-cm-10-portas-e-2-gavetas-ripado-3d-cinza-grafite/p/mlb70281123",
-    "imagem": "img/283d91756ab26a7c.jpg",
-    "data": "2026-12-01T19:29:14.854Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4197016433-kit-7-camisetas-basica-lisa-algodo-premium-masculina-_jm",
-    "titulo": "14 CONTO CADA CAMISETA, uma pra cada dia da semana",
-    "loja": "Mercado Livre",
-    "preco": 104,
-    "precoAntigo": 249,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/2rZaxLq",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4197016433-kit-7-camisetas-basica-lisa-algodo-premium-masculina-_jm",
-    "imagem": "img/7786a4ba28b8d15a.jpg",
-    "data": "2026-12-01T19:28:29.536Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/protetor-facial-lor%c3%a9al-paris-expertise/dp/b0fxm6mshk",
-    "titulo": "O PROTETOR MAIS FAMOSO DA LOREAL",
-    "loja": "Amazon",
-    "preco": 39,
-    "precoAntigo": 63,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FXM6MSHK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/protetor-facial-lor%c3%a9al-paris-expertise/dp/b0fxm6mshk",
-    "imagem": "img/7426dc1cf4a19aac.jpg",
-    "data": "2026-12-01T19:27:44.641Z"
   }
 ]
