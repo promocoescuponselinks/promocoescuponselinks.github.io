@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/varal-dobravel-de-chao-vertical-3-andares-de-roupas-grande-com-rodinha-resistente-ate-40kg-duravel-starhouse/p/mlb79501652",
+    "titulo": "PRA QUEM TEM POUCO ESPAÇO",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/2E7T4Q1",
+    "produto": "https://www.mercadolivre.com.br/varal-dobravel-de-chao-vertical-3-andares-de-roupas-grande-com-rodinha-resistente-ate-40kg-duravel-starhouse/p/mlb79501652",
+    "imagem": "img/33a2b584ab5bc6e6.jpg",
+    "data": "2026-12-02T11:54:47.277Z"
+  },
+  {
+    "id": "ae:1005012011141446",
+    "titulo": "Caixa de armazenamento portátil para o porta-malas do carro, bolsa para guardar acessórios",
+    "loja": "AliExpress",
+    "preco": 17.29,
+    "precoAntigo": 36.01,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4kv3NXB",
+    "produto": "ae:1005012011141446",
+    "imagem": "img/e6458903dbb74412.jpg",
+    "data": "2026-12-02T11:53:15.834Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/espremedor-premium-mondial-30w-e-02/p/mlb19307438",
     "titulo": "ALGUÉM ACEITA UM SUQUINHO?",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/versace-versense-perfume-fem-edt-100ml/up/mlbu1393717680",
     "imagem": "img/0342aa1ddf0bf416.jpg",
     "data": "2026-12-01T12:32:58.621Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-hisense-hi-qled-4k-85-polegadas-com-processador-ai-dolby-atmos-e-compatibilidade-alexa-85q6qvv/p/mlb72153518",
-    "titulo": "TÁ PODENDO POSTAR TELA DE CINEMA?",
-    "loja": "Mercado Livre",
-    "preco": 5489,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2MtUYaZ",
-    "produto": "https://www.mercadolivre.com.br/smart-tv-hisense-hi-qled-4k-85-polegadas-com-processador-ai-dolby-atmos-e-compatibilidade-alexa-85q6qvv/p/mlb72153518",
-    "imagem": "img/bd2b38b3f82de714.jpg",
-    "data": "2026-12-01T12:28:13.513Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hpl61nsq",
-    "titulo": "PRECINHO NA DE 50\" PARCELADA EM 12X",
-    "loja": "Amazon",
-    "preco": 2198,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HPL61NSQ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hpl61nsq",
-    "imagem": "img/9bad67da4ba73005.jpg",
-    "data": "2026-12-01T12:24:28.518Z"
   }
 ]
