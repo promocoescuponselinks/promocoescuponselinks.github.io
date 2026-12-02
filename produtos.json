@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/purificador-de-agua-compressor-fr600-exclusive-preto-ibbl/p/mlb58787054",
+    "titulo": "ESSE TÁ DIFERENCIADO DEMAIS",
+    "loja": "Mercado Livre",
+    "preco": 758,
+    "precoAntigo": 1069,
+    "cupom": "CASAELUZ",
+    "link": "https://meli.la/1ftgphE",
+    "produto": "https://www.mercadolivre.com.br/purificador-de-agua-compressor-fr600-exclusive-preto-ibbl/p/mlb58787054",
+    "imagem": "img/0cce5b8451ea0f51.jpg",
+    "data": "2026-12-02T14:39:02.944Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0776w3tv2",
+    "titulo": "DESPENCOU E VAI ACABAR RÁPIDO",
+    "loja": "Amazon",
+    "preco": 77,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0776W3TV2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0776w3tv2",
+    "imagem": "img/b09aa3627a5ddc6f.jpg",
+    "data": "2026-12-02T14:37:33.014Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/monitor-gamer-phillips-de-238-full-hd-ips-com-200hz/p/mlb67500776",
+    "titulo": "MONITOR PHILIPS 200Hz PRA TU PEGAR O TOKEN NO FORTNITE",
+    "loja": "Mercado Livre",
+    "preco": 574,
+    "precoAntigo": 1155,
+    "cupom": "CASAELUZ",
+    "link": "https://meli.la/1M4NPhX",
+    "produto": "https://www.mercadolivre.com.br/monitor-gamer-phillips-de-238-full-hd-ips-com-200hz/p/mlb67500776",
+    "imagem": "img/503ca590b47c3584.jpg",
+    "data": "2026-12-02T14:33:17.385Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07dz7jp8l",
     "titulo": "PRA DEIXAR SUA CASA CHEIROSINHA",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07p5fhqgq",
     "imagem": "img/418db5b45049cc4d.jpg",
     "data": "2026-12-01T14:49:49.264Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-compartilhavel-effervescent-100-ml-lab-8-niche/p/mlb79265463",
-    "titulo": "BRABÍSSIMO DA LAB 8, dupe do sospiro vibrato",
-    "loja": "Mercado Livre",
-    "preco": 155,
-    "precoAntigo": 249,
-    "cupom": "",
-    "link": "https://meli.la/21mKYU2",
-    "produto": "https://www.mercadolivre.com.br/perfume-compartilhavel-effervescent-100-ml-lab-8-niche/p/mlb79265463",
-    "imagem": "img/f8cfa5b1f2273c6d.jpg",
-    "data": "2026-12-01T14:49:02.483Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cadeira-escritorio-ergonomica-giratoria-apoio-lombar-syber-preta/p/mlb62670347",
-    "titulo": "200 CONTO NA CADEIRA DE ESCRITÓRIO ERGONÔMICA",
-    "loja": "Mercado Livre",
-    "preco": 211,
-    "precoAntigo": null,
-    "cupom": "LARCOMESTILO",
-    "link": "https://meli.la/1uUigdq",
-    "produto": "https://www.mercadolivre.com.br/cadeira-escritorio-ergonomica-giratoria-apoio-lombar-syber-preta/p/mlb62670347",
-    "imagem": "img/7d7770a3f0bf21c8.jpg",
-    "data": "2026-12-01T14:47:04.084Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/finish-p%c3%b3-power-powder/dp/b07dz8vxqn",
-    "titulo": "JÁ VIU O PREÇO DESSE NO MERCADO?",
-    "loja": "Amazon",
-    "preco": 36,
-    "precoAntigo": 83,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07DZ8VXQN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/finish-p%c3%b3-power-powder/dp/b07dz8vxqn",
-    "imagem": "img/728854d5eed3c85e.jpg",
-    "data": "2026-12-01T14:42:17.704Z"
   }
 ]
