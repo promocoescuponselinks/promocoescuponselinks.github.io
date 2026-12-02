@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07fn1mzbh",
+    "titulo": "CONTROLE DE PS4 POR MENSO DE 200 CONTO PARCELADO",
+    "loja": "Amazon",
+    "preco": 199,
+    "precoAntigo": 349,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07FN1MZBH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07fn1mzbh",
+    "imagem": "img/d193de2139b32a80.jpg",
+    "data": "2026-12-02T01:18:45.879Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-nautica-for-her-jasmine-coast-eau-de-parfum-feminino-50ml/p/mlb54151700",
+    "titulo": "NAUTICA JASMINE COAST: FLORAL LEVE COMO BRISA DO MAR",
+    "loja": "Mercado Livre",
+    "preco": 88.19,
+    "precoAntigo": 169.99,
+    "cupom": "",
+    "link": "https://meli.la/2gDdmPH",
+    "produto": "https://www.mercadolivre.com.br/perfume-nautica-for-her-jasmine-coast-eau-de-parfum-feminino-50ml/p/mlb54151700",
+    "imagem": "img/2e69c555e05684ff.jpg",
+    "data": "2026-12-02T01:17:15.196Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cxjlk24y",
+    "titulo": "MAIOR INIMIGO DO TODDYNHO",
+    "loja": "Amazon",
+    "preco": 48.51,
+    "precoAntigo": 74.9,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CXJLK24Y?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cxjlk24y",
+    "imagem": "img/a208070b94979b36.jpg",
+    "data": "2026-12-02T01:15:15.950Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/monitor-gamer-samsung-27-fhd120-hz-hdmi-preto-s3/p/mlb53838786",
     "titulo": "MONITOR SAMSUNG 27\" S3: TELA GRANDE COM CORES VIVAS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/teclado-mecanico-titorion-gamer-60-com-switch-marrom-e-layout-abnt2/p/mlb54035519",
     "imagem": "img/9c3e0d8fc9e15ae2.jpg",
     "data": "2026-12-01T01:43:52.618Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-4-short-praia-masculino-bermuda-tactel-verao-academia/up/mlbu1993483730",
-    "titulo": "KIT 4 SHORTS TACTEL: UM PRA CADA DIA DE CALOR",
-    "loja": "Mercado Livre",
-    "preco": 61.73,
-    "precoAntigo": 131.48,
-    "cupom": "",
-    "link": "https://meli.la/2akJsrw",
-    "produto": "https://www.mercadolivre.com.br/kit-4-short-praia-masculino-bermuda-tactel-verao-academia/up/mlbu1993483730",
-    "imagem": "img/817e888e204b91d1.jpg",
-    "data": "2026-12-01T01:41:51.802Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/sabonete-l%c3%adquido-nivea-%c3%8dntimo-suave/dp/b07f3dk2ck",
-    "titulo": "TOME OS DEVIDOS CUIDADOS...",
-    "loja": "Amazon",
-    "preco": 13.85,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07F3DK2CK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/sabonete-l%c3%adquido-nivea-%c3%8dntimo-suave/dp/b07f3dk2ck",
-    "imagem": "img/ee289b678646dbf2.jpg",
-    "data": "2026-12-01T01:28:52.406Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/casio-masculino-ae-1300wh-8avcf-iluminador-mostrador/dp/b00iyuyafy",
-    "titulo": "ESSE CASIO TÁ BONITO D+",
-    "loja": "Amazon",
-    "preco": 184,
-    "precoAntigo": 296,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00IYUYAFY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/casio-masculino-ae-1300wh-8avcf-iluminador-mostrador/dp/b00iyuyafy",
-    "imagem": "img/4f47815ec8b25dbb.jpg",
-    "data": "2026-12-01T01:22:52.347Z"
   }
 ]
