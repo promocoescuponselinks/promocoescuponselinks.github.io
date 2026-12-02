@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0g1ts4k54",
+    "titulo": "O JOGO DO MIRANHA EU JA TENHO",
+    "loja": "Amazon",
+    "preco": 236,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0G1TS4K54?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0g1ts4k54",
+    "imagem": "img/9ad9ed1c388222e7.jpg",
+    "data": "2026-12-02T17:22:33.772Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5240182556-tnis-nike-run-swift-3-feminino-_jm",
+    "titulo": "PISANTE DA NIKE PRA PERDER A BARRIGUINHA ATÉ O NATAL",
+    "loja": "Mercado Livre",
+    "preco": 285,
+    "precoAntigo": 349,
+    "cupom": "MODODIVA",
+    "link": "https://meli.la/2RiCpnd",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5240182556-tnis-nike-run-swift-3-feminino-_jm",
+    "imagem": "img/1a4af54d63c8f387.jpg",
+    "data": "2026-12-02T17:19:16.331Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dpnj7q9z",
+    "titulo": "IDÔLE POWER NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 254,
+    "precoAntigo": 759,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DPNJ7Q9Z?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dpnj7q9z",
+    "imagem": "img/4ad7ee99969cbf9e.jpg",
+    "data": "2026-12-02T17:17:18.901Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/hipercalorico-dark-mass-3kg-chocolate-branco-c-morango-dark-lab/p/mlb19451610",
+    "titulo": "3KG DE HIPERCALÓRICO DA DARK LAB 💪🏻",
+    "loja": "Mercado Livre",
+    "preco": 75,
+    "precoAntigo": 249,
+    "cupom": "",
+    "link": "https://meli.la/2VaUVzs",
+    "produto": "https://www.mercadolivre.com.br/hipercalorico-dark-mass-3kg-chocolate-branco-c-morango-dark-lab/p/mlb19451610",
+    "imagem": "img/29003e551c98cf26.jpg",
+    "data": "2026-12-02T17:17:16.576Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/processador-amd-ryzen-5-5500-36ghz-42ghz-max-turbo-cache-16mb-am4/p/mlb19444510",
+    "titulo": "RYZEN 5 5500 COM PREÇÃO, AGORA O PC GAMER VEM",
+    "loja": "Mercado Livre",
+    "preco": 504,
+    "precoAntigo": 623,
+    "cupom": "UPGRADEHOME",
+    "link": "https://meli.la/1ULQdVM",
+    "produto": "https://www.mercadolivre.com.br/processador-amd-ryzen-5-5500-36ghz-42ghz-max-turbo-cache-16mb-am4/p/mlb19444510",
+    "imagem": "img/c09df5e945009e0b.jpg",
+    "data": "2026-12-02T17:13:16.387Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0czs2lgfd",
     "titulo": "AZEITE EXTRA VIRGEM PRA CAPRICHAR NA SALADA! 🫒✨",
     "loja": "Amazon",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-masculino-jpg-le-beau-narcisse-edp-75-ml/p/mlb72184372",
     "imagem": "img/113021c832d5e23d.jpg",
     "data": "2026-12-01T16:56:51.721Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/calca-jeans-wide-leg-feminina-cintura-alta-pantalona/up/mlbu3387021403",
-    "titulo": "60 CONTO NA CALÇA JEANS WIDE LEG CINTURA ALTA",
-    "loja": "Mercado Livre",
-    "preco": 64,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://meli.la/22iAmiA",
-    "produto": "https://www.mercadolivre.com.br/calca-jeans-wide-leg-feminina-cintura-alta-pantalona/up/mlbu3387021403",
-    "imagem": "img/cd01a1ae9729686d.jpg",
-    "data": "2026-12-01T16:52:50.722Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-de-treino-feminino-rapidmove-go-adidas/up/mlbu3992091082",
-    "titulo": "PERFEITO PRO CROSSFIT MULHERADA",
-    "loja": "Mercado Livre",
-    "preco": 346,
-    "precoAntigo": 599,
-    "cupom": "",
-    "link": "https://meli.la/2EYNLMm",
-    "produto": "https://www.mercadolivre.com.br/tenis-de-treino-feminino-rapidmove-go-adidas/up/mlbu3992091082",
-    "imagem": "img/05e460a53ecddceb.jpg",
-    "data": "2026-12-01T16:51:50.498Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4000556395-short-saia-jeans-feminino-cintura-alta-com-lycra-stillger-_jm",
-    "titulo": "PRA ELAS, SHORT SAIA JEANS COM CINTURA ALTA E CONFORTO",
-    "loja": "Mercado Livre",
-    "preco": 50,
-    "precoAntigo": 89,
-    "cupom": "",
-    "link": "https://meli.la/1Bs2DrY",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4000556395-short-saia-jeans-feminino-cintura-alta-com-lycra-stillger-_jm",
-    "imagem": "img/21da0c5a1a37af40.jpg",
-    "data": "2026-12-01T16:48:55.393Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-de-pulso-masculino-minimalista-old-money-fortuna/up/mlbu5332527720",
-    "titulo": "RELÓGIO MASCULINO OLD MONEY NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 79,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/2169x2S",
-    "produto": "https://www.mercadolivre.com.br/relogio-de-pulso-masculino-minimalista-old-money-fortuna/up/mlbu5332527720",
-    "imagem": "img/481774f50432f5b5.jpg",
-    "data": "2026-12-01T16:48:53.660Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/espelho-redondo-40cm-alca-banheiro-lavabo-sala-quarto-hall/up/mlbu3092223182",
-    "titulo": "40 CONTO NO ESPELHO REDONDO COM ALÇA",
-    "loja": "Mercado Livre",
-    "preco": 43,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2ExUA4N",
-    "produto": "https://www.mercadolivre.com.br/espelho-redondo-40cm-alca-banheiro-lavabo-sala-quarto-hall/up/mlbu3092223182",
-    "imagem": "img/c54ff8f0a0df6178.jpg",
-    "data": "2026-12-01T16:48:51.971Z"
   }
 ]
