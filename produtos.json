@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/m/12-12",
+    "titulo": "COMEÇOU O 12.12 NA SHOPEE",
+    "loja": "Shopee",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/12-12?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/12-12",
+    "imagem": "img/b119aff775cedb60.jpg",
+    "data": "2026-12-02T03:06:10.973Z"
+  },
+  {
     "id": "ae:1005012847614465",
     "titulo": "Kit com 6 Escovas Mágicas para Limpeza de Vidros, Removedor Poderoso de Manchas de Água e ",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/gp/product/b0cbcrp3bs",
     "imagem": "img/d7bfdbbd23041152.jpg",
     "data": "2026-12-01T10:36:28.712Z"
-  },
-  {
-    "id": "ae:1005013424006089",
-    "titulo": "Forma para cozinhar ovos no micro-ondas, de plástico de qualidade alimentar, reutilizável,",
-    "loja": "AliExpress",
-    "preco": 14.02,
-    "precoAntigo": 28.05,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3ZlV9cD",
-    "produto": "ae:1005013424006089",
-    "imagem": "img/784b09e19f8a7403.jpg",
-    "data": "2026-12-01T09:22:58.885Z"
   }
 ]
