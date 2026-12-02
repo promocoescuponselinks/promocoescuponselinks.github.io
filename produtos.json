@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/copo-termico-para-cerveja-stanley-pint-adventure-twilight-354ml/p/mlb64383777",
+    "titulo": "STANLEY PINT TWILIGHT: GELADO ATÉ O ÚLTIMO GOLE",
+    "loja": "Mercado Livre",
+    "preco": 87.49,
+    "precoAntigo": 135,
+    "cupom": "",
+    "link": "https://meli.la/14HaLzp",
+    "produto": "https://www.mercadolivre.com.br/copo-termico-para-cerveja-stanley-pint-adventure-twilight-354ml/p/mlb64383777",
+    "imagem": "img/c3be041a88a82bd5.jpg",
+    "data": "2026-12-02T00:37:15.435Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/aparador-bivolt-mondial-bg-03-pequeno/dp/b07dp2s4pc",
+    "titulo": "CUIDADO COM AS ESFERAS DO DRAGÃO",
+    "loja": "Amazon",
+    "preco": 88.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DP2S4PC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/aparador-bivolt-mondial-bg-03-pequeno/dp/b07dp2s4pc",
+    "imagem": "img/ae849848bb33a80f.jpg",
+    "data": "2026-12-02T00:35:15.593Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/robo-aspirador-amvox-3-funcoes-asp-018-black-bivolt/p/mlb47357891",
     "titulo": "ROBÔ ASPIRADOR AMVOX: CHÃO LIMPO SEM ESFORÇO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/barra-whey-grego-40g-display-com-12-unidades-mousse-de-maracuja-nutrata/p/mlb18723723",
     "imagem": "img/25683b5392f1749d.jpg",
     "data": "2026-12-01T01:13:09.234Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/micro-ondas-philco-preto-acabamento-pmo38t/dp/b0ffbk9wvy",
-    "titulo": "PREÇÃO NESSE MICRO-ONDAS GRANDE",
-    "loja": "Amazon",
-    "preco": 409,
-    "precoAntigo": 812,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FFBK9WVY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/micro-ondas-philco-preto-acabamento-pmo38t/dp/b0ffbk9wvy",
-    "imagem": "img/b1132660814c3b3c.jpg",
-    "data": "2026-12-01T01:13:07.293Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4699948630-camiseta-red-nose-classica-_jm",
-    "titulo": "CAMISETA RED NOSE: ESTILO DE RUA NO BÁSICO",
-    "loja": "Mercado Livre",
-    "preco": 47.4,
-    "precoAntigo": 59.9,
-    "cupom": "",
-    "link": "https://meli.la/1DFfE2x",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4699948630-camiseta-red-nose-classica-_jm",
-    "imagem": "img/aab79edadace80a0.jpg",
-    "data": "2026-12-01T01:10:22.247Z"
   }
 ]
