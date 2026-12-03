@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b079vpddbf",
+    "titulo": "SÓ ÁGUA NÃO BASTA MINHA CARNICINHA",
+    "loja": "Amazon",
+    "preco": 13.16,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B079VPDDBF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b079vpddbf",
+    "imagem": "img/d2357a584af22f25.jpg",
+    "data": "2026-12-03T20:43:00.443Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-conjunto-feminino-fitness-top-nadador-legging-short/up/mlbu5308441537",
+    "titulo": "KIT FITNESS 3 PEÇAS: LOOK COMPLETO PRO TREINO",
+    "loja": "Mercado Livre",
+    "preco": 76.9,
+    "precoAntigo": 144.9,
+    "cupom": "",
+    "link": "https://meli.la/339Rmqr",
+    "produto": "https://www.mercadolivre.com.br/kit-conjunto-feminino-fitness-top-nadador-legging-short/up/mlbu5308441537",
+    "imagem": "img/f61dd914d2443006.jpg",
+    "data": "2026-12-03T20:29:21.394Z"
+  },
+  {
+    "id": "ae:1005007168815248",
+    "titulo": "Carregador XIAOMI 67W Adaptador de Carga Rápida Hyper Turbo 67W Cabo de Carregamento Rápid",
+    "loja": "AliExpress",
+    "preco": 40.39,
+    "precoAntigo": 89.26,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3WVl96v",
+    "produto": "ae:1005007168815248",
+    "imagem": "img/8cd71b25c505c743.jpg",
+    "data": "2026-12-03T20:27:21.440Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/carrinho-controle-remoto-maxi-toys-climb-car-azul-bateria-recarregavel-infantil/p/mlb60357476",
     "titulo": "VOU FAZER A FELICIDADE DA SUA CRIA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/hipercalorico-dark-mass-3kg-chocolate-branco-c-morango-dark-lab/p/mlb19451610",
     "imagem": "img/29003e551c98cf26.jpg",
     "data": "2026-12-02T17:17:16.576Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/processador-amd-ryzen-5-5500-36ghz-42ghz-max-turbo-cache-16mb-am4/p/mlb19444510",
-    "titulo": "RYZEN 5 5500 COM PREÇÃO, AGORA O PC GAMER VEM",
-    "loja": "Mercado Livre",
-    "preco": 504,
-    "precoAntigo": 623,
-    "cupom": "UPGRADEHOME",
-    "link": "https://meli.la/1ULQdVM",
-    "produto": "https://www.mercadolivre.com.br/processador-amd-ryzen-5-5500-36ghz-42ghz-max-turbo-cache-16mb-am4/p/mlb19444510",
-    "imagem": "img/c09df5e945009e0b.jpg",
-    "data": "2026-12-02T17:13:16.387Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0czs2lgfd",
-    "titulo": "AZEITE EXTRA VIRGEM PRA CAPRICHAR NA SALADA! 🫒✨",
-    "loja": "Amazon",
-    "preco": 28.9,
-    "precoAntigo": 39.9,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CZS2LGFD?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0czs2lgfd",
-    "imagem": "img/e8c90289b30f0df2.jpg",
-    "data": "2026-12-02T17:09:16.639Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/855448900/22898218673",
-    "titulo": "CORRE PREÇÃO NA BIKE ERGOMÉTRICA",
-    "loja": "Shopee",
-    "preco": 312,
-    "precoAntigo": 899,
-    "cupom": "70D3D3SC0NT0",
-    "link": "https://shopee.com.br/opaanlp/855448900/22898218673?__mobile__=1&credential_token=3fbCuxANX4j1iQy8h9juMJdtq53PmWpwW5p3Qm4owh4VV&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/855448900/22898218673",
-    "imagem": "img/17b5b2316cd39373.jpg",
-    "data": "2026-12-02T17:07:35.408Z"
   }
 ]
