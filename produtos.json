@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5287119628-tnis-casual-academia-feminino-e-masculino-skate-sneakers-_jm",
+    "titulo": "TÊNIS CASUAL PRA ACADEMIA E O DIA A DIA COM ESTILO",
+    "loja": "Mercado Livre",
+    "preco": 58,
+    "precoAntigo": 74,
+    "cupom": "",
+    "link": "https://meli.la/2sqR8Ni",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5287119628-tnis-casual-academia-feminino-e-masculino-skate-sneakers-_jm",
+    "imagem": "img/a0c31b0223736ac5.jpg",
+    "data": "2026-12-03T13:49:13.979Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/the-blend-bourbon-eau-de-parfum-100ml-o-boticario/up/mlbu5343839970",
+    "titulo": "O MELHOR DA LINHA THE BLEND",
+    "loja": "Mercado Livre",
+    "preco": 297,
+    "precoAntigo": 449,
+    "cupom": "MELIMX",
+    "link": "https://meli.la/2F8Qryk",
+    "produto": "https://www.mercadolivre.com.br/the-blend-bourbon-eau-de-parfum-100ml-o-boticario/up/mlbu5343839970",
+    "imagem": "img/0da287f194737637.jpg",
+    "data": "2026-12-03T13:43:28.519Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-7770166304-polo-piquet-com-boto-polo-wear-_jm",
+    "titulo": "POLO WEAR É QUALIDADE",
+    "loja": "Mercado Livre",
+    "preco": 84,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://meli.la/1bZ2SMD",
+    "produto": "https://produto.mercadolivre.com.br/mlb-7770166304-polo-piquet-com-boto-polo-wear-_jm",
+    "imagem": "img/ada4829e55271d5c.jpg",
+    "data": "2026-12-03T13:41:13.892Z"
+  },
+  {
+    "id": "ae:1005006904646242",
+    "titulo": "Mouse Gamer Ergonômico Sem Fio com Luz RGB, Compatível com USB, Recarregável, Silencioso, ",
+    "loja": "AliExpress",
+    "preco": 18.7,
+    "precoAntigo": 39.77,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4o621T3",
+    "produto": "ae:1005006904646242",
+    "imagem": "img/0916af5306404894.jpg",
+    "data": "2026-12-03T13:41:13.658Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-7853466364-bermuda-sarja-masculina-polo-wear-_jm",
     "titulo": "PRA FICAR TRAJADO DE POLO WEAR",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.amazon.com.br/gp/product/b07y3wxdtn",
     "imagem": "img/ea5dbc7c770722a5.jpg",
     "data": "2026-12-02T12:08:21.702Z"
-  },
-  {
-    "id": "https://shopee.com.br/m/12-12-v9",
-    "titulo": "SHOPEE RENOVOU OS CUPONS DO ESQUENTA 12.12",
-    "loja": "Shopee",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://shopee.com.br/m/12-12-v9?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/m/12-12-v9",
-    "imagem": "img/6aa0eb9d678abe40.jpg",
-    "data": "2026-12-02T12:08:19.630Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bone-puma-ess-no-1-logo-bb-preto/up/mlbu5359582580",
-    "titulo": "NOVOS CUPONS NO ML",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "UPGRADEHOME",
-    "link": "https://meli.la/1ahrcMR",
-    "produto": "https://www.mercadolivre.com.br/bone-puma-ess-no-1-logo-bb-preto/up/mlbu5359582580",
-    "imagem": "img/24a8b06a310f0622.jpg",
-    "data": "2026-12-02T12:07:31.813Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/purificador-de-agua-vivax-branco-ibbl-com-refil/p/mlb43829094",
-    "titulo": "PURIFICADOR PRA TU NÃO BEBER AGUA DA TORNEIRA",
-    "loja": "Mercado Livre",
-    "preco": 179,
-    "precoAntigo": 208,
-    "cupom": "",
-    "link": "https://meli.la/2XNNZnh",
-    "produto": "https://www.mercadolivre.com.br/purificador-de-agua-vivax-branco-ibbl-com-refil/p/mlb43829094",
-    "imagem": "img/709825332bdbe963.jpg",
-    "data": "2026-12-02T12:07:16.120Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bone-ess-no1-logo-baseball-puma/up/mlbu5694831535",
-    "titulo": "BONÉ CLÁSSICO DA PUMA",
-    "loja": "Mercado Livre",
-    "preco": 66,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/31DpD5a",
-    "produto": "https://www.mercadolivre.com.br/bone-ess-no1-logo-baseball-puma/up/mlbu5694831535",
-    "imagem": "img/c5fc65122bf9e69e.jpg",
-    "data": "2026-12-02T12:04:33.488Z"
   }
 ]
