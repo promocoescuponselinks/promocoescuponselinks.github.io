@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/ssd-m2-1tb-sandisk-plus-nvme-2280/p/mlb32362095",
+    "titulo": "SSD NVMe DE 1TB PRA DEIXAR O PC VOANDO! 💾",
+    "loja": "Mercado Livre",
+    "preco": 854,
+    "precoAntigo": 1199,
+    "cupom": "CASAMELI",
+    "link": "https://meli.la/1tTdMEk",
+    "produto": "https://www.mercadolivre.com.br/ssd-m2-1tb-sandisk-plus-nvme-2280/p/mlb32362095",
+    "imagem": "img/ff6df364f3351e09.jpg",
+    "data": "2026-12-03T12:47:13.335Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fonte-alimentacao-xpg-kyber-750w-80-plus-gold-com-cabo-preto/p/mlb72990943",
+    "titulo": "PRA ALIMENTAR ESSE SEU MONSTRO",
+    "loja": "Mercado Livre",
+    "preco": 335.61,
+    "precoAntigo": null,
+    "cupom": "CASAMELI",
+    "link": "https://meli.la/1CqqqvL",
+    "produto": "https://www.mercadolivre.com.br/fonte-alimentacao-xpg-kyber-750w-80-plus-gold-com-cabo-preto/p/mlb72990943",
+    "imagem": "img/4f060b365b1ab073.jpg",
+    "data": "2026-12-03T12:46:28.270Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/pinceis-profissionais-maquiagem-7un-macrilan-ed009/p/mlb19690986",
+    "titulo": "KIT DE PINCÉIS PRA MAKE FICAR PROFISSIONAL! 💄",
+    "loja": "Mercado Livre",
+    "preco": 78,
+    "precoAntigo": 109,
+    "cupom": "",
+    "link": "https://meli.la/1BecaMh",
+    "produto": "https://www.mercadolivre.com.br/pinceis-profissionais-maquiagem-7un-macrilan-ed009/p/mlb19690986",
+    "imagem": "img/f6e0b89c256e85ab.jpg",
+    "data": "2026-12-03T12:45:12.064Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/lavadora-de-alta-pressao-krcher-pratica-black-1500-psi-1400w-300lh-com-aplicador-de-detergente-e-lanca-regulavel/p/mlb47944518",
     "titulo": "LAVADORA DE ALTA PRESSÃO PARCELADINHA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/marmita-eletrica-termica-portatil-15l-bivolt-para-carro-e-tomada-indobest/p/mlb58370971",
     "imagem": "img/d0eb5f5d581d1bf4.jpg",
     "data": "2026-12-02T11:25:16.337Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/coqueteleira-shaker-academia-bpa-free-600ml/p/mlb37809946",
-    "titulo": "9 DA MATINA, O DIA TÁ PRA COMEÇAR",
-    "loja": "Mercado Livre",
-    "preco": 19,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2gfJDBP",
-    "produto": "https://www.mercadolivre.com.br/coqueteleira-shaker-academia-bpa-free-600ml/p/mlb37809946",
-    "imagem": "img/d0fc36fec5c093b0.jpg",
-    "data": "2026-12-02T11:24:47.491Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-hisense-hi-qled-4k-75-polegadas-com-dolby-atmos-dolby-gaming-e-alexa-75q6qv/p/mlb65460134",
-    "titulo": "75\" QLED NO PREÇÃO",
-    "loja": "Mercado Livre",
-    "preco": 3800,
-    "precoAntigo": 5699,
-    "cupom": "",
-    "link": "https://meli.la/2qm2TQu",
-    "produto": "https://www.mercadolivre.com.br/smart-tv-hisense-hi-qled-4k-75-polegadas-com-dolby-atmos-dolby-gaming-e-alexa-75q6qv/p/mlb65460134",
-    "imagem": "img/1d2b25185d8c62d5.jpg",
-    "data": "2026-12-02T11:17:17.336Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-adidas-adizero-corrida-energy-drive-rc-leve-rods-azul/up/mlbu4277905698",
-    "titulo": "ADIZERO É O GOAT DA CORRIDA",
-    "loja": "Mercado Livre",
-    "preco": 529,
-    "precoAntigo": 899,
-    "cupom": "",
-    "link": "https://meli.la/1MVW9qN",
-    "produto": "https://www.mercadolivre.com.br/tenis-adidas-adizero-corrida-energy-drive-rc-leve-rods-azul/up/mlbu4277905698",
-    "imagem": "img/a14d999600d6be01.jpg",
-    "data": "2026-12-02T11:15:02.787Z"
   }
 ]
