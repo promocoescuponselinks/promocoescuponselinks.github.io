@@ -1,5 +1,25 @@
 [
   {
+    "codigo": "SUPERPROMO35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1pJVZv4",
+    "loja": "Mercado Livre",
+    "data": "2026-12-03T17:05:20.858Z"
+  },
+  {
+    "codigo": "OFERTAJA35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2Yxw4jK",
+    "loja": "Mercado Livre",
+    "data": "2026-12-03T17:05:20.858Z"
+  },
+  {
     "codigo": "DESCONTODOML22",
     "desconto": "22% OFF",
     "info": [
@@ -395,17 +415,6 @@
     "info": [
       "Compra mín: R$1.199 | Desconto máx: R$350",
       "Válido somente hoje, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://lista.mercadolivre.com.br/_Container_aff-list-80?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-28T00:04:44.679Z"
-  },
-  {
-    "codigo": "OFERTAJA35",
-    "desconto": "35% OFF",
-    "info": [
-      "Compra mín: R$1 | Desconto máx: R$500",
-      "Válido até 23.12, enquanto durarem os estoques, em produtos elegíveis."
     ],
     "link": "https://lista.mercadolivre.com.br/_Container_aff-list-80?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
