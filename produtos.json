@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0bthq4gzg",
+    "titulo": "QUENCHER PARCECLADINHA",
+    "loja": "Amazon",
+    "preco": 125,
+    "precoAntigo": 319,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BTHQ4GZG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0bthq4gzg",
+    "imagem": "img/3a4e605fec4a6ea4.jpg",
+    "data": "2026-12-03T01:23:57.032Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/fritadeira-eletrica-air-fryer-quad-fry-42-litros-1400w-preto-elgin/p/mlb52868715",
     "titulo": "FRITANDO SEM ÓLEO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-converse-all-star-cano-alto-lona-diversas-cores-nf/up/mlbu5064544141",
     "imagem": "img/ec7aa1f77eeea8c4.jpg",
     "data": "2026-12-01T23:43:15.680Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1896345030/58216051997",
-    "titulo": "CAMISETA ELEVO OS MEUS OLHOS PARA OS MONTES",
-    "loja": "Shopee",
-    "preco": 39.9,
-    "precoAntigo": 69.9,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1896345030/58216051997?__mobile__=1&exp_group=rollout&lang=pt-BR&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1896345030/58216051997",
-    "imagem": "img/49232bc0fbc3de71.jpg",
-    "data": "2026-12-01T23:39:25.220Z"
   }
 ]
