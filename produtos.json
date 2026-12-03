@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/eau-de-parfum-ekos-fava-50ml/p/mlb79128328",
+    "titulo": "PERFUME EKOS FAVA PRA UM CHEIRO ACONCHEGANTE E MARCANTE",
+    "loja": "Mercado Livre",
+    "preco": 259,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://meli.la/1VVHy8z",
+    "produto": "https://www.mercadolivre.com.br/eau-de-parfum-ekos-fava-50ml/p/mlb79128328",
+    "imagem": "img/dc8429a9d2075ea5.jpg",
+    "data": "2026-12-03T14:43:12.461Z"
+  },
+  {
     "id": "https://www.amazon.com.br/nautica-voyage-sport-toilette-l%c3%adquida/dp/b01ht60gu6",
     "titulo": "O ESPORTIVO DA NAUTICA",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cooktop-5-bocas-a-gas-electrolux-mesa-de-vidro-efficient-grade-de-aco-fosco-ke5gr-bivolt/p/mlb50374350",
     "imagem": "img/aab71dcb5fde4aac.jpg",
     "data": "2026-12-02T13:09:15.848Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5048420616-camiseta-basica-masculina-slim-koenig-100-algodo-atacado-_jm",
-    "titulo": "CAMISETA BÁSICA 100% ALGODÃO NO PRECINHO!",
-    "loja": "Mercado Livre",
-    "preco": 22.7,
-    "precoAntigo": 49.9,
-    "cupom": "GARIMPEI",
-    "link": "https://meli.la/1uRNCVh",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5048420616-camiseta-basica-masculina-slim-koenig-100-algodo-atacado-_jm",
-    "imagem": "img/701faed70267713f.jpg",
-    "data": "2026-12-02T13:03:20.191Z"
   }
 ]
