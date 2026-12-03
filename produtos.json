@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08dhf2bk9",
+    "titulo": "ATÉ OS FARIA LIMERS BEBEM CHIMARRÃO AGORA",
+    "loja": "Amazon",
+    "preco": 75.65,
+    "precoAntigo": null,
+    "cupom": "TERMICOS15",
+    "link": "https://www.amazon.com.br/dp/B08DHF2BK9?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08dhf2bk9",
+    "imagem": "img/bb69334880db1787.jpg",
+    "data": "2026-12-03T01:09:41.773Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3986358867-bermuda-esportiva-masculina-futebol-short-treino-academia-_jm",
     "titulo": "NA RENNER CUSTA O TRIPLO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/aparelho-de-pressao-digital-medidor-de-pressao-arterial-de-braco-automatico-aparelho-de-medir-pressao-com-manguito-bracadeira-ajustavel-monitor-cardiaco-uso-domestico-para-adultos-ou-criancas-bahrein/p/mlb45184632",
     "imagem": "img/6e0f5aa00f938193.jpg",
     "data": "2026-12-01T23:25:15.438Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/balanca-digital-davely-cook-para-cozinha-com-funcao-tara-e-10-kg-de-capacidade-uso-domestico-e-profissional-fitness/p/mlb62997555",
-    "titulo": "BALANÇA DAVELY COOK: SEM ERRO NAS MEDIDAS DA DIETA",
-    "loja": "Mercado Livre",
-    "preco": 19.99,
-    "precoAntigo": 38.9,
-    "cupom": "",
-    "link": "https://meli.la/2xdzZ54",
-    "produto": "https://www.mercadolivre.com.br/balanca-digital-davely-cook-para-cozinha-com-funcao-tara-e-10-kg-de-capacidade-uso-domestico-e-profissional-fitness/p/mlb62997555",
-    "imagem": "img/2d26693972acfda9.jpg",
-    "data": "2026-12-01T23:11:15.115Z"
   }
 ]
