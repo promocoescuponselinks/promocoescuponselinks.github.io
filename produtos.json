@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/fritadeira-eletrica-air-fryer-quad-fry-42-litros-1400w-preto-elgin/p/mlb52868715",
+    "titulo": "FRITANDO SEM ÓLEO",
+    "loja": "Mercado Livre",
+    "preco": 189.9,
+    "precoAntigo": 299,
+    "cupom": "",
+    "link": "https://meli.la/2RbxtWq",
+    "produto": "https://www.mercadolivre.com.br/fritadeira-eletrica-air-fryer-quad-fry-42-litros-1400w-preto-elgin/p/mlb52868715",
+    "imagem": "img/5f909130fe336dab.jpg",
+    "data": "2026-12-03T01:11:13.707Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/projetor-portatil-4k-hd-android-110-smart-wifi-5g-bluetooth/up/mlbu767944712",
+    "titulo": "SEU CINEMA PARTICULAR CABE EM QUALQUER LUGAR",
+    "loja": "Mercado Livre",
+    "preco": 165.51,
+    "precoAntigo": 349,
+    "cupom": "UPGRADEHOME",
+    "link": "https://meli.la/1V19joa",
+    "produto": "https://www.mercadolivre.com.br/projetor-portatil-4k-hd-android-110-smart-wifi-5g-bluetooth/up/mlbu767944712",
+    "imagem": "img/2cb58a8d13b6953b.jpg",
+    "data": "2026-12-03T01:11:11.975Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b08dhf2bk9",
     "titulo": "ATÉ OS FARIA LIMERS BEBEM CHIMARRÃO AGORA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/1896345030/58216051997",
     "imagem": "img/49232bc0fbc3de71.jpg",
     "data": "2026-12-01T23:39:25.220Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09jzbtwv1",
-    "titulo": "COQUINHA GELADINHA NÃO TEM COMO RESISTIR",
-    "loja": "Amazon",
-    "preco": 20.99,
-    "precoAntigo": 24.24,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09JZBTWV1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09jzbtwv1",
-    "imagem": "img/7950df383f0b2555.jpg",
-    "data": "2026-12-01T23:27:16.653Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/aparelho-de-pressao-digital-medidor-de-pressao-arterial-de-braco-automatico-aparelho-de-medir-pressao-com-manguito-bracadeira-ajustavel-monitor-cardiaco-uso-domestico-para-adultos-ou-criancas-bahrein/p/mlb45184632",
-    "titulo": "A IDADE CHEGA E A PRESSÃO SOBE",
-    "loja": "Mercado Livre",
-    "preco": 36.79,
-    "precoAntigo": 79.9,
-    "cupom": "",
-    "link": "https://meli.la/31ZZgTN",
-    "produto": "https://www.mercadolivre.com.br/aparelho-de-pressao-digital-medidor-de-pressao-arterial-de-braco-automatico-aparelho-de-medir-pressao-com-manguito-bracadeira-ajustavel-monitor-cardiaco-uso-domestico-para-adultos-ou-criancas-bahrein/p/mlb45184632",
-    "imagem": "img/6e0f5aa00f938193.jpg",
-    "data": "2026-12-01T23:25:15.438Z"
   }
 ]
