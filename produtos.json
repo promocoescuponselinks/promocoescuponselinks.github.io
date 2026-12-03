@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-arabe-asad-bourbon-100ml-marca-isabelle-la-belle-fixacao-intensa-notas-amadeiradas-marcantes-e-elegancia-masculina/up/mlbu3142068675",
+    "titulo": "OUTRO ÁRABE ABSURDAMENTE CHEIROSO",
+    "loja": "Mercado Livre",
+    "preco": 78,
+    "precoAntigo": 187,
+    "cupom": "",
+    "link": "https://meli.la/2teHgD4",
+    "produto": "https://www.mercadolivre.com.br/perfume-arabe-asad-bourbon-100ml-marca-isabelle-la-belle-fixacao-intensa-notas-amadeiradas-marcantes-e-elegancia-masculina/up/mlbu3142068675",
+    "imagem": "img/72d45c3220adc56b.jpg",
+    "data": "2026-12-03T18:46:05.659Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0chshn67g",
+    "titulo": "SEM CAFÉ EU NÃO VIVO",
+    "loja": "Amazon",
+    "preco": 102.76,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CHSHN67G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0chshn67g",
+    "imagem": "img/c814b4eb0a7664de.jpg",
+    "data": "2026-12-03T18:45:22.401Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-eudora-siage-cica-therapy-shampoo-250ml-mascara-250g/p/mlb32387819",
     "titulo": "O KIT FAVORITO DAS MENINAS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/micro-ondas-philco-20l-branco-pintura-limpa-facil-1100w-pmo24b-127v/p/mlb75880612",
     "imagem": "img/51857266870fe2b3.jpg",
     "data": "2026-12-02T15:19:15.403Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-rabanne-olympea-eau-de-parfum-80ml-for-women/p/mlb41178466",
-    "titulo": "JÁ SEPAROU O PRESENTE DE NATAL? não deixe pra última hora",
-    "loja": "Mercado Livre",
-    "preco": 451,
-    "precoAntigo": 868,
-    "cupom": "AOPLFFKWFJIOQWFN",
-    "link": "https://www.mercadolivre.com.br/perfume-rabanne-olympea-eau-de-parfum-80ml-for-women/p/MLB41178466?pdp_filters=item_id%3AMLB3633593199&matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://www.mercadolivre.com.br/perfume-rabanne-olympea-eau-de-parfum-80ml-for-women/p/mlb41178466",
-    "imagem": "img/9c35a7e29e57a53a.jpg",
-    "data": "2026-12-02T15:18:47.613Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit2-calca-moletom-masculina-academia-corrida-chimpa-esporte/up/mlbu1483324108",
-    "titulo": "HORA DE RENOVAR O ESTOQUE DA ACADEMIA",
-    "loja": "Mercado Livre",
-    "preco": 56,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/1Jg3YmB",
-    "produto": "https://www.mercadolivre.com.br/kit2-calca-moletom-masculina-academia-corrida-chimpa-esporte/up/mlbu1483324108",
-    "imagem": "img/f576175266259545.jpg",
-    "data": "2026-12-02T15:18:03.381Z"
   }
 ]
