@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0f6b9j986",
+    "titulo": "JÁ GARANTE PRO PRÓXIMO ROLE",
+    "loja": "Amazon",
+    "preco": 69,
+    "precoAntigo": 117,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F6B9J986?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f6b9j986",
+    "imagem": "img/c90f44596798634f.jpg",
+    "data": "2026-12-03T19:46:50.934Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-2-garrafas-galao-de-agua-dagg-tank-2l-academia-treino/p/mlb44685753",
     "titulo": "QUERO TODO MUNDO HIDRATADO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5541273438-camiseta-calvin-klein-jeans-new-mono-logo-re-issue-preta-_jm",
     "imagem": "img/221e1b8681045797.jpg",
     "data": "2026-12-02T16:28:33.483Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smartwatch-s10-serie-10-relogio-digital-masculino-feminino-resistente-a-agua-caixa-preta-com-2-pulseiras-smartwatch-completo-compativel-android-e-ios-monitor-atividades-3-tech-preto-liso/p/mlb64997788",
-    "titulo": "SMARTWATCH CUSTOxBENEFÍCIO",
-    "loja": "Mercado Livre",
-    "preco": 68,
-    "precoAntigo": 183,
-    "cupom": "",
-    "link": "https://meli.la/2Q6EGkw",
-    "produto": "https://www.mercadolivre.com.br/smartwatch-s10-serie-10-relogio-digital-masculino-feminino-resistente-a-agua-caixa-preta-com-2-pulseiras-smartwatch-completo-compativel-android-e-ios-monitor-atividades-3-tech-preto-liso/p/mlb64997788",
-    "imagem": "img/69102395b5bd6e7a.jpg",
-    "data": "2026-12-02T16:23:18.532Z"
   }
 ]
