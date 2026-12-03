@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cqkk5v35",
+    "titulo": "PRECINHO NA AIR FRYER BRITÂNIA",
+    "loja": "Amazon",
+    "preco": 175,
+    "precoAntigo": 405,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CQKK5V35?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cqkk5v35",
+    "imagem": "img/277412435cd6fe5c.jpg",
+    "data": "2026-12-03T18:13:50.671Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/varal-dobravel-com-40-prendedores-roupas-meias-aikino-prateado/p/mlb79366597",
+    "titulo": "PRA PENDURAR SUAS MEIAS FURADA",
+    "loja": "Mercado Livre",
+    "preco": 21,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://meli.la/2TzZkfy",
+    "produto": "https://www.mercadolivre.com.br/varal-dobravel-com-40-prendedores-roupas-meias-aikino-prateado/p/mlb79366597",
+    "imagem": "img/85cd2c2b29722d8c.jpg",
+    "data": "2026-12-03T18:07:51.147Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-27-ips-200hz-1ms-gtg-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-premium-srgb-99-preto-27g523b/p/mlb79071532",
     "titulo": "VOLTOU O ULTRAGEAR DE 200HZ NO PREÇÃO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b09m97m1c9",
     "imagem": "img/3a09eb1effd6deb5.jpg",
     "data": "2026-12-02T15:13:33.126Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/versace-bright-crystal-absolu-feminino/dp/b00gzp05v8",
-    "titulo": "VERSACE PARCELADINHO PRA ELAS",
-    "loja": "Amazon",
-    "preco": 249,
-    "precoAntigo": 397,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00GZP05V8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/versace-bright-crystal-absolu-feminino/dp/b00gzp05v8",
-    "imagem": "img/ab52124c86cfcf57.jpg",
-    "data": "2026-12-02T15:09:49.283Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-camisetas-aramis-basic-lisa-brancaazul/up/mlbu5314992245",
-    "titulo": "MENOS DE 90 CONTO EM CADA ARAMIS",
-    "loja": "Mercado Livre",
-    "preco": 170,
-    "precoAntigo": 499,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/1RW6SmC",
-    "produto": "https://www.mercadolivre.com.br/kit-camisetas-aramis-basic-lisa-brancaazul/up/mlbu5314992245",
-    "imagem": "img/51ac80d0d9d8e1a0.jpg",
-    "data": "2026-12-02T15:07:32.820Z"
   }
 ]
