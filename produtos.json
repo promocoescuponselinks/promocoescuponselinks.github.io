@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/smart-tv-32-led-hd-wifi-32wdsnbx-100240v-android-14-tv/up/mlbu3447434072",
+    "titulo": "730 CONTO NA SMART TV",
+    "loja": "Mercado Livre",
+    "preco": 732,
+    "precoAntigo": 1299,
+    "cupom": "CASAMELI",
+    "link": "https://meli.la/23Cx59q",
+    "produto": "https://www.mercadolivre.com.br/smart-tv-32-led-hd-wifi-32wdsnbx-100240v-android-14-tv/up/mlbu3447434072",
+    "imagem": "img/0099e1fc4967699d.jpg",
+    "data": "2026-12-03T16:55:35.323Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1896345030/58266059860",
+    "titulo": "TUDO POSSO NAQUELE QUE ME FORTALECE! 🙏🏻",
+    "loja": "Shopee",
+    "preco": 39.9,
+    "precoAntigo": 69.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1896345030/58266059860?__mobile__=1&exp_group=rollout&lang=pt-BR&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1896345030/58266059860",
+    "imagem": "img/c9b644daa433f8d9.jpg",
+    "data": "2026-12-03T16:55:32.207Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0d2ry5lfk",
+    "titulo": "MENOR VALOR POSTADO NESSE JOGO DA TRAMONTINA",
+    "loja": "Amazon",
+    "preco": 187.67,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D2RY5LFK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d2ry5lfk",
+    "imagem": "img/8fc7fbcb414295cf.jpg",
+    "data": "2026-12-03T16:52:05.697Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/parafusadeirafuradeira-2-baterias-12v-bivolt-lith/up/mlbu3291386969",
     "titulo": "O KIT BÁSICO PRA TODA CASA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07dz7jp8l",
     "imagem": "img/802e274d521a85b6.jpg",
     "data": "2026-12-02T14:30:03.301Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dwvlwxlx",
-    "titulo": "CABO DE IPHONE NO PREÇÃO",
-    "loja": "Amazon",
-    "preco": 143,
-    "precoAntigo": 219,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DWVLWXLX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dwvlwxlx",
-    "imagem": "img/91e2fa082ff64a84.jpg",
-    "data": "2026-12-02T14:25:33.132Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5897515914-camiseta-polo-lisa-masculina-piquet-diversas-cores-vero-_jm",
-    "titulo": "28 CONTO TÁ DADA A POLO",
-    "loja": "Mercado Livre",
-    "preco": 28,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://meli.la/2bkY988",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5897515914-camiseta-polo-lisa-masculina-piquet-diversas-cores-vero-_jm",
-    "imagem": "img/165dc7012b41e41c.jpg",
-    "data": "2026-12-02T14:22:33.002Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bfg1dgdr",
-    "titulo": "LAVA E SECA 11KG DA SAMSUNG",
-    "loja": "Amazon",
-    "preco": 3514,
-    "precoAntigo": 4192,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BFG1DGDR?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bfg1dgdr",
-    "imagem": "img/00122f53b9d7730c.jpg",
-    "data": "2026-12-02T14:19:34.473Z"
   }
 ]
