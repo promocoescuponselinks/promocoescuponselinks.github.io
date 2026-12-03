@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dcdlvzrc",
+    "titulo": "POTINHO DO DR NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 19,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DCDLVZRC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dcdlvzrc",
+    "imagem": "img/ef7a2db57814e33d.jpg",
+    "data": "2026-12-03T19:16:51.019Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-2-travesseiro-pena-pluma-de-ganso-sintetica-siliconada-lavavel-toque-macio-70x50cm/p/mlb42976203",
+    "titulo": "MENOS DE 15 CONTO CADA TRAVESSEIRO",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 44,
+    "cupom": "",
+    "link": "https://meli.la/1wuc2ho",
+    "produto": "https://www.mercadolivre.com.br/kit-2-travesseiro-pena-pluma-de-ganso-sintetica-siliconada-lavavel-toque-macio-70x50cm/p/mlb42976203",
+    "imagem": "img/238704af250fc3aa.jpg",
+    "data": "2026-12-03T19:14:35.643Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creatina-monohidratada-sabor-citrus-300g-3vs-nutrition/p/mlb23314191",
+    "titulo": "PREÇÃO NA CREATINA DA 3VS",
+    "loja": "Mercado Livre",
+    "preco": 27,
+    "precoAntigo": 89,
+    "cupom": "ECONOMIZE",
+    "link": "https://meli.la/1S2LvrG",
+    "produto": "https://www.mercadolivre.com.br/creatina-monohidratada-sabor-citrus-300g-3vs-nutrition/p/mlb23314191",
+    "imagem": "img/93c921fe3b2c1a7b.jpg",
+    "data": "2026-12-03T19:13:50.906Z"
+  },
+  {
     "id": "ae:1005007937953912",
     "titulo": "Para samsung galaxy watch 7/6/6 clássico/5/5 pro/4/4 carregadores clássicos USB-C carregad",
     "loja": "AliExpress",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/eps-6905-balanca-inteligente-bluetooth-com-app-tela-lcd-vidro-temperado-180kg-eps-6905-preto-epsilon/p/mlb65374941",
     "imagem": "img/b502641f2417cc9d.jpg",
     "data": "2026-12-02T16:03:17.489Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b079vqjzjr",
-    "titulo": "JÁ SEPARA PRO VERÃO",
-    "loja": "Amazon",
-    "preco": 40,
-    "precoAntigo": 66,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B079VQJZJR?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b079vqjzjr",
-    "imagem": "img/af2c99ad085debea.jpg",
-    "data": "2026-12-02T15:56:18.549Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/melatonina-em-gomas-fini-morango-dr-good/p/mlb19764739",
-    "titulo": "VOCÊ MERECE UM SONINHO DE BELEZA",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://meli.la/2gphjWw",
-    "produto": "https://www.mercadolivre.com.br/melatonina-em-gomas-fini-morango-dr-good/p/mlb19764739",
-    "imagem": "img/ea410d20fe5b87c4.jpg",
-    "data": "2026-12-02T15:51:03.394Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07bkbtmly",
-    "titulo": "PRECINHO NAS CABECINHAS DE MACH3",
-    "loja": "Amazon",
-    "preco": 42,
-    "precoAntigo": 68,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07BKBTMLY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07bkbtmly",
-    "imagem": "img/f6b27437aa0d0d1b.jpg",
-    "data": "2026-12-02T15:47:18.896Z"
   }
 ]
