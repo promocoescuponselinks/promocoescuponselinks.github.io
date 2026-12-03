@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07frkjrrp",
+    "titulo": "TOMA, TO SENTINDO O CHEIRO DAQUI",
+    "loja": "Amazon",
+    "preco": 29.82,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07FRKJRRP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07frkjrrp",
+    "imagem": "img/06855f84827592a8.jpg",
+    "data": "2026-12-03T00:23:56.776Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/controle-joystick-sem-fio-sony-playstation-5-midnight-black-preto/p/mlb18010993",
     "titulo": "DUALSENSE, CONTROLE TOTAL NA PARTIDA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5312090728-sapateira-organizador-sapatos-empilhavel-vertical-6-andares-_jm",
     "imagem": "img/6b8bf4f02e48e59f.jpg",
     "data": "2026-12-01T22:25:15.124Z"
-  },
-  {
-    "id": "ae:1005006861003121",
-    "titulo": "Carregador de Parede Rápido 67W 6A com Cabo USB Tipo C para Xiaomi 13T 12 Lite 11 10 Redmi",
-    "loja": "AliExpress",
-    "preco": 25.59,
-    "precoAntigo": 55.02,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4WqXGvf",
-    "produto": "ae:1005006861003121",
-    "imagem": "img/f66e705ec1732653.jpg",
-    "data": "2026-12-01T22:23:15.281Z"
   }
 ]
