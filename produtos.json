@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07nd7sgst",
+    "titulo": "GILLETTE MACH3 NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 64,
+    "precoAntigo": 122,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07ND7SGST?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07nd7sgst",
+    "imagem": "img/c04d3ace976cc32c.jpg",
+    "data": "2026-12-03T12:19:28.641Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/garrafa-termica-stanley-quick-flip-rose-quartz-710ml/p/mlb46076551",
+    "titulo": "STANLEY QUICK FLIP NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 139,
+    "precoAntigo": 269,
+    "cupom": "",
+    "link": "https://meli.la/1u8Hfoe",
+    "produto": "https://www.mercadolivre.com.br/garrafa-termica-stanley-quick-flip-rose-quartz-710ml/p/mlb46076551",
+    "imagem": "img/9a229a62d261ef64.jpg",
+    "data": "2026-12-03T12:17:58.225Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a08-128gb-4gb-ram-6000mah-azul-escuro/p/mlb79122909",
+    "titulo": "PERFEITO PRO SEU PRIMO ZERAR O SUBWAY SURFERS",
+    "loja": "Mercado Livre",
+    "preco": 728.19,
+    "precoAntigo": null,
+    "cupom": "CASAMELI",
+    "link": "https://meli.la/2tgvgdz",
+    "produto": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a08-128gb-4gb-ram-6000mah-azul-escuro/p/mlb79122909",
+    "imagem": "img/abf98191b206a4fa.jpg",
+    "data": "2026-12-03T12:14:58.334Z"
+  },
+  {
+    "id": "ae:1005010011213872",
+    "titulo": "50 pçs cor misturada lagosta fecho cabos cinta encantos cordão corda de pulso para telefon",
+    "loja": "AliExpress",
+    "preco": 11.18,
+    "precoAntigo": 28.97,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4WaKXYv",
+    "produto": "ae:1005010011213872",
+    "imagem": "img/ecfcd9cba8eaa44e.jpg",
+    "data": "2026-12-03T12:11:12.661Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-free/up/mlbu3121525960",
     "titulo": "CHEGA DE BOTAR A CULPA NO MONITOR",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://shopee.com.br/m/12-12",
     "imagem": "img/b119aff775cedb60.jpg",
     "data": "2026-12-02T03:06:10.973Z"
-  },
-  {
-    "id": "ae:1005012847614465",
-    "titulo": "Kit com 6 Escovas Mágicas para Limpeza de Vidros, Removedor Poderoso de Manchas de Água e ",
-    "loja": "AliExpress",
-    "preco": 14.01,
-    "precoAntigo": 34.84,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3iAVETj",
-    "produto": "ae:1005012847614465",
-    "imagem": "img/0a6731576bfa1c27.jpg",
-    "data": "2026-12-02T02:53:15.189Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/varal-portatil-para-apartamento-secador-de-roupas-para-janela-wow-world-of-wonders/p/mlb54025684",
-    "titulo": "VARAL PORTÁTIL DE JANELA 👕",
-    "loja": "Mercado Livre",
-    "preco": 28.99,
-    "precoAntigo": 39.98,
-    "cupom": "",
-    "link": "https://meli.la/15nY8bz",
-    "produto": "https://www.mercadolivre.com.br/varal-portatil-para-apartamento-secador-de-roupas-para-janela-wow-world-of-wonders/p/mlb54025684",
-    "imagem": "img/2d4eafacbc58c322.jpg",
-    "data": "2026-12-02T02:01:14.983Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1896345030/58266071358",
-    "titulo": "CAMISETA FÉ ACIMA DO MEDO: CORAGEM ESTAMPADA NO PEITO",
-    "loja": "Shopee",
-    "preco": 39.9,
-    "precoAntigo": 69.9,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1896345030/58266071358?__mobile__=1&exp_group=rollout&lang=pt-BR&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1896345030/58266071358",
-    "imagem": "img/6a60f117dc6c6bd3.jpg",
-    "data": "2026-12-02T01:55:16.994Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5548127674-garrafa-termica-de-agua-e-cafe-inox-500ml-com-3-xicaras-_jm",
-    "titulo": "GARRAFA TÉRMICA COM 3 XÍCARAS PRA DIVIDIR",
-    "loja": "Mercado Livre",
-    "preco": 36.69,
-    "precoAntigo": 45,
-    "cupom": "",
-    "link": "https://meli.la/11Ew6En",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5548127674-garrafa-termica-de-agua-e-cafe-inox-500ml-com-3-xicaras-_jm",
-    "imagem": "img/6ccde394141aa305.jpg",
-    "data": "2026-12-02T01:53:17.760Z"
   }
 ]
