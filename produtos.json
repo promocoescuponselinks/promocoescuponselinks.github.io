@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5292275479-short-vlei-logo-polo-wear-lateral-_jm",
+    "titulo": "SHORTINHO DA POLO WEAR",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 89,
+    "cupom": "",
+    "link": "https://meli.la/298Te95",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5292275479-short-vlei-logo-polo-wear-lateral-_jm",
+    "imagem": "img/5bafdcd4269b8a96.jpg",
+    "data": "2026-12-03T15:50:58.838Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/invictus-de-rabanne-eau-de-toilette-100-ml/p/mlb48897709",
     "titulo": "PERFUME INVICTUS PRA DEIXAR SUA PRESENÇA FARMANDA AURA AUTOMATICAMENTE",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/perfume-nautica-colors-toilette-100ml/dp/b0f8p16k2l",
     "imagem": "img/06011ff7eb159086.jpg",
     "data": "2026-12-02T13:29:17.940Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/escova-cadence-secadora-alisadora-volumizadora-esc710-biv-cinza/p/mlb22616604",
-    "titulo": "ESCOVA SECADORA PRA SAIR DE CASA COM O CABELO PERFEITO!",
-    "loja": "Mercado Livre",
-    "preco": 85.78,
-    "precoAntigo": 176,
-    "cupom": "",
-    "link": "https://meli.la/1DNvbFg",
-    "produto": "https://www.mercadolivre.com.br/escova-cadence-secadora-alisadora-volumizadora-esc710-biv-cinza/p/mlb22616604",
-    "imagem": "img/f2f96818384b8cf2.jpg",
-    "data": "2026-12-02T13:27:16.696Z"
   }
 ]
