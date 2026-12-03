@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/ballantines-whisky-finest-1l/dp/b01erttv5o",
+    "titulo": "SEU FINAL DE ANO MERECE",
+    "loja": "Amazon",
+    "preco": 64,
+    "precoAntigo": 105,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B01ERTTV5O?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/ballantines-whisky-finest-1l/dp/b01erttv5o",
+    "imagem": "img/f8f7c5a14fc03ee2.jpg",
+    "data": "2026-12-03T14:01:28.778Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0b3241kvw",
     "titulo": "MENOS DE 5 CONTO CADA BARRINHA DA MAX",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/refletor-solar-led-3-cabecas-ajustavel-sensor-movimento-50w/up/mlbu3720925824",
     "imagem": "img/a90ae1f4eb600c1e.jpg",
     "data": "2026-12-02T12:27:16.560Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/batedeira-mondial-pratica-b-44/p/mlb16016316",
-    "titulo": "BATEDEIRA MONDIAL PRA FAZER AQUELE BOLO DE FIM DE ANO! 🎂",
-    "loja": "Mercado Livre",
-    "preco": 82,
-    "precoAntigo": 154,
-    "cupom": "",
-    "link": "https://meli.la/2nr5f7P",
-    "produto": "https://www.mercadolivre.com.br/batedeira-mondial-pratica-b-44/p/mlb16016316",
-    "imagem": "img/00bc0d942df56001.jpg",
-    "data": "2026-12-02T12:23:17.246Z"
   }
 ]
