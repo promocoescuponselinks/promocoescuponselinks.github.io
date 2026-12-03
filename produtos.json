@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b09j1lczl2",
+    "titulo": "PRA VOCÊ FAZER SUA VITAMINA DE ABACATE",
+    "loja": "Amazon",
+    "preco": 80,
+    "precoAntigo": 269,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09J1LCZL2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09j1lczl2",
+    "imagem": "img/91641124e60cca76.jpg",
+    "data": "2026-12-03T11:17:59.410Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07y3wxdtn",
     "titulo": "PRA VC QUE ENCHE A PIZZA DE MOLHO 🍕",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0cxjlk24y",
     "imagem": "img/a208070b94979b36.jpg",
     "data": "2026-12-02T01:15:15.950Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/monitor-gamer-samsung-27-fhd120-hz-hdmi-preto-s3/p/mlb53838786",
-    "titulo": "MONITOR SAMSUNG 27\" S3: TELA GRANDE COM CORES VIVAS",
-    "loja": "Mercado Livre",
-    "preco": 712.08,
-    "precoAntigo": 999,
-    "cupom": "CASAINTELIGENTE",
-    "link": "https://meli.la/2zTneD2",
-    "produto": "https://www.mercadolivre.com.br/monitor-gamer-samsung-27-fhd120-hz-hdmi-preto-s3/p/mlb53838786",
-    "imagem": "img/0de0e6a1d12445ea.jpg",
-    "data": "2026-12-02T01:07:15.446Z"
   }
 ]
