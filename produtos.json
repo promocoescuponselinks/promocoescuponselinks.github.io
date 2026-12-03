@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07y3wxdtn",
+    "titulo": "PRA VC QUE ENCHE A PIZZA DE MOLHO 🍕",
+    "loja": "Amazon",
+    "preco": 24.7,
+    "precoAntigo": 38,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07Y3WXDTN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07y3wxdtn",
+    "imagem": "img/ce853839f4a92c07.jpg",
+    "data": "2026-12-03T11:05:13.184Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0b7k8jcl6",
     "titulo": "PRA GRELHAR LANCHES E CARNES EM CASA COM PRATICIDADE",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/monitor-gamer-samsung-27-fhd120-hz-hdmi-preto-s3/p/mlb53838786",
     "imagem": "img/0de0e6a1d12445ea.jpg",
     "data": "2026-12-02T01:07:15.446Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2074901464-moletom-masculino-e-feminino-blusa-de-frio-canguru-promoco-_jm",
-    "titulo": "MUITO FRIO PRA VC SAIR SEM SE AGASALHAR",
-    "loja": "Mercado Livre",
-    "preco": 32.77,
-    "precoAntigo": null,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/214Sibs",
-    "produto": "https://produto.mercadolivre.com.br/mlb-2074901464-moletom-masculino-e-feminino-blusa-de-frio-canguru-promoco-_jm",
-    "imagem": "img/7b630f925bd377bf.jpg",
-    "data": "2026-12-02T01:06:45.472Z"
   }
 ]
