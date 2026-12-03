@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005013266022903",
+    "titulo": "Esponja Mágica Nano para Limpeza Doméstica, Pano de Limpeza para Cozinha, Utensílio para L",
+    "loja": "AliExpress",
+    "preco": 10.59,
+    "precoAntigo": 23.4,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4lOgRBr",
+    "produto": "ae:1005013266022903",
+    "imagem": "img/5bb2849506f85120.jpg",
+    "data": "2026-12-03T07:41:12.726Z"
+  },
+  {
     "id": "ae:1005012382436424",
     "titulo": "2 Conjuntos de Organizadores Modulares para Cabos e Dados, Design Modular DIY, Adequado pa",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/copo-termico-para-cerveja-stanley-pint-adventure-twilight-354ml/p/mlb64383777",
     "imagem": "img/c3be041a88a82bd5.jpg",
     "data": "2026-12-02T00:37:15.435Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/aparador-bivolt-mondial-bg-03-pequeno/dp/b07dp2s4pc",
-    "titulo": "CUIDADO COM AS ESFERAS DO DRAGÃO",
-    "loja": "Amazon",
-    "preco": 88.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07DP2S4PC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/aparador-bivolt-mondial-bg-03-pequeno/dp/b07dp2s4pc",
-    "imagem": "img/ae849848bb33a80f.jpg",
-    "data": "2026-12-02T00:35:15.593Z"
   }
 ]
