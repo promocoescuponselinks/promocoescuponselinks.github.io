@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0bytlphbc",
+    "titulo": "FACILMENTE O MELHOR SABOR DE MONSTER",
+    "loja": "Amazon",
+    "preco": 51.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BYTLPHBC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0bytlphbc",
+    "imagem": "img/79b90b7ec1baeec7.jpg",
+    "data": "2026-12-03T01:53:12.405Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-2-toalhas-de-rosto-algodao-felpudas/up/mlbu3707520005",
+    "titulo": "DUAS TOALHAS POR MENOS DE 20 REAIS",
+    "loja": "Mercado Livre",
+    "preco": 19.82,
+    "precoAntigo": 35.99,
+    "cupom": "",
+    "link": "https://meli.la/2nNnd96",
+    "produto": "https://www.mercadolivre.com.br/kit-2-toalhas-de-rosto-algodao-felpudas/up/mlbu3707520005",
+    "imagem": "img/05b5e69d0fc2bccc.jpg",
+    "data": "2026-12-03T01:53:11.990Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/pulverizador-de-espuma-eletrico-2l-74v-usb-c-para-lavagem-e-limpeza-automotiva/p/mlb82389361",
+    "titulo": "PRA LIMPAR SEU CARRINHO",
+    "loja": "Mercado Livre",
+    "preco": 58,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://meli.la/2tv8nEp",
+    "produto": "https://www.mercadolivre.com.br/pulverizador-de-espuma-eletrico-2l-74v-usb-c-para-lavagem-e-limpeza-automotiva/p/mlb82389361",
+    "imagem": "img/796f45b34175ae37.jpg",
+    "data": "2026-12-03T01:51:12.456Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/chuteira-futsal-masculina-kick-umbro/up/mlbu3730729925",
     "titulo": "FUI CAMPEÃO DO INTERCLASSE USANDO ESSA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/headset-gamer-redragon-zeus-lite-preto-drivers-53mm-com-microfone-removivel/p/mlb48468943",
     "imagem": "img/6edfbb8ff14e8a1c.jpg",
     "data": "2026-12-02T00:09:15.438Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2041445883-kit-3-camiseta-manga-curta-masculina-algodo-premium-_jm",
-    "titulo": "KIT 3 CAMISETAS ZAROC: ALGODÃO PREMIUM NO BÁSICO",
-    "loja": "Mercado Livre",
-    "preco": 64.77,
-    "precoAntigo": 78.99,
-    "cupom": "",
-    "link": "https://meli.la/1ciGEP5",
-    "produto": "https://produto.mercadolivre.com.br/mlb-2041445883-kit-3-camiseta-manga-curta-masculina-algodo-premium-_jm",
-    "imagem": "img/8c609c1c54ba7aa2.jpg",
-    "data": "2026-12-02T00:05:15.601Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/parafusadeira-furadeira-sem-fio-a-bateria-12v-38-10mm-com-maleta-e-acessorios-cor-amarelo-the-black-tools/p/mlb53896935",
-    "titulo": "PARAFUSADEIRA BLACK TOOLS: REPARO SEM ESFORÇO",
-    "loja": "Mercado Livre",
-    "preco": 94.9,
-    "precoAntigo": 209.9,
-    "cupom": "",
-    "link": "https://meli.la/2gNZ4xH",
-    "produto": "https://www.mercadolivre.com.br/parafusadeira-furadeira-sem-fio-a-bateria-12v-38-10mm-com-maleta-e-acessorios-cor-amarelo-the-black-tools/p/mlb53896935",
-    "imagem": "img/290d05f735813514.jpg",
-    "data": "2026-12-02T00:01:16.335Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/macaquinho-feminino-fitness-academia-zero-transparencia/up/mlbu5114583619",
-    "titulo": "MACAQUINHO SEVEN LINE: VESTE E VAI PRO TREINO 💪",
-    "loja": "Mercado Livre",
-    "preco": 46.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1YjEKKA",
-    "produto": "https://www.mercadolivre.com.br/macaquinho-feminino-fitness-academia-zero-transparencia/up/mlbu5114583619",
-    "imagem": "img/13751936dc457743.jpg",
-    "data": "2026-12-01T23:59:15.358Z"
   }
 ]
