@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0b3241kvw",
+    "titulo": "MENOS DE 5 CONTO CADA BARRINHA DA MAX",
+    "loja": "Amazon",
+    "preco": 58,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0B3241KVW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0b3241kvw",
+    "imagem": "img/ffab34b3da4fea24.jpg",
+    "data": "2026-12-03T13:57:43.799Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-yves-saint-laurent-ysl-masculino-edt-100ml-amadeirado-aromatico/p/mlb27407227",
+    "titulo": "PERFUME YSL AMADEIRADO PRA UM CHEIRO MARCANTE E SOFISTICADO",
+    "loja": "Mercado Livre",
+    "preco": 536,
+    "precoAntigo": 630,
+    "cupom": "IKMELI",
+    "link": "https://meli.la/2bfJTvL",
+    "produto": "https://www.mercadolivre.com.br/perfume-yves-saint-laurent-ysl-masculino-edt-100ml-amadeirado-aromatico/p/mlb27407227",
+    "imagem": "img/94703910a0d2bced.jpg",
+    "data": "2026-12-03T13:57:12.744Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-jada-feminino-puma/p/mlb65646918",
+    "titulo": "MENOS DE 200 CONTO NO TÊNIS PUMA JADA PARCELADINHO",
+    "loja": "Mercado Livre",
+    "preco": 195,
+    "precoAntigo": 249,
+    "cupom": "MELIMX",
+    "link": "https://meli.la/114WN56",
+    "produto": "https://www.mercadolivre.com.br/tenis-jada-feminino-puma/p/mlb65646918",
+    "imagem": "img/bf83882b790fb047.jpg",
+    "data": "2026-12-03T13:53:12.679Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5287119628-tnis-casual-academia-feminino-e-masculino-skate-sneakers-_jm",
     "titulo": "TÊNIS CASUAL PRA ACADEMIA E O DIA A DIA COM ESTILO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/batedeira-mondial-pratica-b-44/p/mlb16016316",
     "imagem": "img/00bc0d942df56001.jpg",
     "data": "2026-12-02T12:23:17.246Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07g7jwll1",
-    "titulo": "isso aqui tá dado demais",
-    "loja": "Amazon",
-    "preco": 22,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07G7JWLL1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07g7jwll1",
-    "imagem": "img/d3a1acf459f77542.jpg",
-    "data": "2026-12-02T12:21:47.862Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fpyzd4y5",
-    "titulo": "GALAXY A17 NO PREÇÃO PARCELADO",
-    "loja": "Amazon",
-    "preco": 749,
-    "precoAntigo": 1599,
-    "cupom": "15IMPERDIVEL",
-    "link": "https://www.amazon.com.br/dp/B0FPYZD4Y5?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fpyzd4y5",
-    "imagem": "img/de0f8b2b82cf30bd.jpg",
-    "data": "2026-12-02T12:16:32.801Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b07y3wxdtn",
-    "titulo": "O MELHOR COMBO QUE EXISTE",
-    "loja": "Amazon",
-    "preco": 24,
-    "precoAntigo": 42,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07Y3WXDTN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b07y3wxdtn",
-    "imagem": "img/ea5dbc7c770722a5.jpg",
-    "data": "2026-12-02T12:08:21.702Z"
   }
 ]
