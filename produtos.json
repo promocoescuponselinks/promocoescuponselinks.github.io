@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-7853466364-bermuda-sarja-masculina-polo-wear-_jm",
+    "titulo": "PRA FICAR TRAJADO DE POLO WEAR",
+    "loja": "Mercado Livre",
+    "preco": 113,
+    "precoAntigo": 179,
+    "cupom": "MELIMX",
+    "link": "https://meli.la/1QXe1xi",
+    "produto": "https://produto.mercadolivre.com.br/mlb-7853466364-bermuda-sarja-masculina-polo-wear-_jm",
+    "imagem": "img/fa79e55fe22ce71c.jpg",
+    "data": "2026-12-03T13:40:29.296Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/escova-secadora-britania-nanoceramica-1300w-infrared-bes24p-bivolt/p/mlb19758350",
+    "titulo": "ESCOVA SECADORA PRA DEIXAR O CABELO LISO E SEDOSO EM POUCOS MINUTOS",
+    "loja": "Mercado Livre",
+    "preco": 85,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/1QZxgSz",
+    "produto": "https://www.mercadolivre.com.br/escova-secadora-britania-nanoceramica-1300w-infrared-bes24p-bivolt/p/mlb19758350",
+    "imagem": "img/3b774556e28ae8f3.jpg",
+    "data": "2026-12-03T13:33:13.062Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-pele-sensivel-cicaplast-baume-b5-40ml-la-roche-posay-gel-effaclar-300g-la-roche-posay/up/mlbu4264881138",
     "titulo": "COMBÃO DA LA ROCHE POSAYY",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/bone-ess-no1-logo-baseball-puma/up/mlbu5694831535",
     "imagem": "img/c5fc65122bf9e69e.jpg",
     "data": "2026-12-02T12:04:33.488Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/varal-dobravel-de-chao-vertical-3-andares-de-roupas-grande-com-rodinha-resistente-ate-40kg-duravel-starhouse/p/mlb79501652",
-    "titulo": "PRA QUEM TEM POUCO ESPAÇO",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/2E7T4Q1",
-    "produto": "https://www.mercadolivre.com.br/varal-dobravel-de-chao-vertical-3-andares-de-roupas-grande-com-rodinha-resistente-ate-40kg-duravel-starhouse/p/mlb79501652",
-    "imagem": "img/33a2b584ab5bc6e6.jpg",
-    "data": "2026-12-02T11:54:47.277Z"
-  },
-  {
-    "id": "ae:1005012011141446",
-    "titulo": "Caixa de armazenamento portátil para o porta-malas do carro, bolsa para guardar acessórios",
-    "loja": "AliExpress",
-    "preco": 17.29,
-    "precoAntigo": 36.01,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4kv3NXB",
-    "produto": "ae:1005012011141446",
-    "imagem": "img/e6458903dbb74412.jpg",
-    "data": "2026-12-02T11:53:15.834Z"
   }
 ]

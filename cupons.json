@@ -1,5 +1,46 @@
 [
   {
+    "codigo": "DESCONTODOML22",
+    "desconto": "22% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1jukQTz",
+    "loja": "Mercado Livre",
+    "data": "2026-12-03T13:31:13.126Z"
+  },
+  {
+    "codigo": "OFFPRAVC30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2L1qACm",
+    "loja": "Mercado Livre",
+    "data": "2026-12-03T13:31:13.126Z"
+  },
+  {
+    "codigo": "PEGAESSA30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2vTBQBB",
+    "loja": "Mercado Livre",
+    "data": "2026-12-03T13:31:13.126Z"
+  },
+  {
+    "codigo": "SOECONOMIA25",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 21.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/1EcY96U",
+    "loja": "Mercado Livre",
+    "data": "2026-12-03T13:31:13.126Z"
+  },
+  {
     "codigo": "CASAMELI",
     "desconto": "10% OFF",
     "info": [
