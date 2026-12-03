@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/pasta-de-amendoim-integral-torrado-1kg-growth-supplements-natural/p/mlb79160404",
+    "titulo": "1KG DE PASTA DA GROWTH",
+    "loja": "Mercado Livre",
+    "preco": 42,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://meli.la/2mDrnAe",
+    "produto": "https://www.mercadolivre.com.br/pasta-de-amendoim-integral-torrado-1kg-growth-supplements-natural/p/mlb79160404",
+    "imagem": "img/885dac4757263e37.jpg",
+    "data": "2026-12-03T21:24:15.349Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4329880807-conjunto-fitness-academia-top-shorts-meia-coxa-cintura-alta-_jm",
+    "titulo": "TÁ DADO ESSE CONJUNTINHO MENINAS",
+    "loja": "Mercado Livre",
+    "preco": 38,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1TRgJof",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4329880807-conjunto-fitness-academia-top-shorts-meia-coxa-cintura-alta-_jm",
+    "imagem": "img/16cb20c3895e89c5.jpg",
+    "data": "2026-12-03T21:17:30.125Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/suplemento-em-po-max-titanium-dr-peanut-whey-protein-concentrado-wpc-pote-900g-sabor-bombom-italiano/p/mlb46446309",
+    "titulo": "FACILMENTE O WHEY MAIS GOSTOSO",
+    "loja": "Mercado Livre",
+    "preco": 134,
+    "precoAntigo": 229,
+    "cupom": "CUIDADOESSENCIAL",
+    "link": "https://meli.la/13riJCP",
+    "produto": "https://www.mercadolivre.com.br/suplemento-em-po-max-titanium-dr-peanut-whey-protein-concentrado-wpc-pote-900g-sabor-bombom-italiano/p/mlb46446309",
+    "imagem": "img/b8ad09a76a07e2b8.jpg",
+    "data": "2026-12-03T21:16:00.239Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b079vpddbf",
     "titulo": "SÓ ÁGUA NÃO BASTA MINHA CARNICINHA",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0g1ts4k54",
     "imagem": "img/9ad9ed1c388222e7.jpg",
     "data": "2026-12-02T17:22:33.772Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5240182556-tnis-nike-run-swift-3-feminino-_jm",
-    "titulo": "PISANTE DA NIKE PRA PERDER A BARRIGUINHA ATÉ O NATAL",
-    "loja": "Mercado Livre",
-    "preco": 285,
-    "precoAntigo": 349,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/2RiCpnd",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5240182556-tnis-nike-run-swift-3-feminino-_jm",
-    "imagem": "img/1a4af54d63c8f387.jpg",
-    "data": "2026-12-02T17:19:16.331Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dpnj7q9z",
-    "titulo": "IDÔLE POWER NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 254,
-    "precoAntigo": 759,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DPNJ7Q9Z?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dpnj7q9z",
-    "imagem": "img/4ad7ee99969cbf9e.jpg",
-    "data": "2026-12-02T17:17:18.901Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/hipercalorico-dark-mass-3kg-chocolate-branco-c-morango-dark-lab/p/mlb19451610",
-    "titulo": "3KG DE HIPERCALÓRICO DA DARK LAB 💪🏻",
-    "loja": "Mercado Livre",
-    "preco": 75,
-    "precoAntigo": 249,
-    "cupom": "",
-    "link": "https://meli.la/2VaUVzs",
-    "produto": "https://www.mercadolivre.com.br/hipercalorico-dark-mass-3kg-chocolate-branco-c-morango-dark-lab/p/mlb19451610",
-    "imagem": "img/29003e551c98cf26.jpg",
-    "data": "2026-12-02T17:17:16.576Z"
   }
 ]
