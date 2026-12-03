@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5219595450-camisetas-raglan-proteco-uv-termica-camisas-dry-fit-_jm",
+    "titulo": "A BRABA DA VOKER DRY FIT",
+    "loja": "Mercado Livre",
+    "preco": 32,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://meli.la/18AVnGL",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5219595450-camisetas-raglan-proteco-uv-termica-camisas-dry-fit-_jm",
+    "imagem": "img/18b14b7529cc6052.jpg",
+    "data": "2026-12-03T17:47:35.617Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/gel-de-limpeza-facial-para-pele-normal-a-oleosa-454g-cerave/up/mlbu1097931078",
     "titulo": "MENOS DE 80 CONTO NO GEL DE LIMPEZA CERAVE",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-6-pote-vidro-porta-temperos-hermetico-cozinha-organiza/up/mlbu3259870167",
     "imagem": "img/ce66dbc409305c26.jpg",
     "data": "2026-12-02T15:02:18.652Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dczxvfzt",
-    "titulo": "MEU NOVO PERFUME É ESSE",
-    "loja": "Amazon",
-    "preco": 14,
-    "precoAntigo": 22,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DCZXVFZT?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dczxvfzt",
-    "imagem": "img/fe0a094b37cee352.jpg",
-    "data": "2026-12-02T15:00:48.079Z"
   }
 ]
