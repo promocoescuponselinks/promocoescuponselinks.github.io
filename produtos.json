@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3141412477-jaqueta-casaco-corta-vento-rock-saints-liso-_jm",
+    "titulo": "NEM NO BRÁS ENCONTRA ESSE PREÇO",
+    "loja": "Mercado Livre",
+    "preco": 41,
+    "precoAntigo": 99,
+    "cupom": "MELISUPERCLUB",
+    "link": "https://meli.la/2aNZMYu",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3141412477-jaqueta-casaco-corta-vento-rock-saints-liso-_jm",
+    "imagem": "img/1b2ff9fea8037928.jpg",
+    "data": "2026-12-03T21:27:59.898Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/pasta-de-amendoim-integral-torrado-1kg-growth-supplements-natural/p/mlb79160404",
     "titulo": "1KG DE PASTA DA GROWTH",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/hidrabene-protetor-solar-facial-textura-ultra-leve-fps90-50g/p/mlb41892904",
     "imagem": "img/a2e873d6f5385b21.jpg",
     "data": "2026-12-02T17:23:16.385Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0g1ts4k54",
-    "titulo": "O JOGO DO MIRANHA EU JA TENHO",
-    "loja": "Amazon",
-    "preco": 236,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0G1TS4K54?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0g1ts4k54",
-    "imagem": "img/9ad9ed1c388222e7.jpg",
-    "data": "2026-12-02T17:22:33.772Z"
   }
 ]
