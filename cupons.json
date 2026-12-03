@@ -1,5 +1,27 @@
 [
   {
+    "codigo": "CASAMELI",
+    "desconto": "10% OFF",
+    "info": [
+      "Eletrodomésticos",
+      "Compra mínima: R$199 | Desconto máx: R$150"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-03T13:05:11.257Z"
+  },
+  {
+    "codigo": "CONECTAMELI",
+    "desconto": "8% OFF",
+    "info": [
+      "Tecnologia",
+      "Compra mínima: R$199 | Desconto máx: R$100"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-03T13:05:11.257Z"
+  },
+  {
     "codigo": "TECHMELI",
     "desconto": "R$250 OFF",
     "info": [
