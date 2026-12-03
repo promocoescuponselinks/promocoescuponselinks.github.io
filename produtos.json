@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005010439303641",
+    "titulo": "Kit de Luzes Internas para Carro 18 em 1 Symphony, Faixa de Acrílico Oculta LED RGB Univer",
+    "loja": "AliExpress",
+    "preco": 201.99,
+    "precoAntigo": 446.36,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4TSGrG1",
+    "produto": "ae:1005010439303641",
+    "imagem": "img/85ca81ff1313a4e8.jpg",
+    "data": "2026-12-03T10:41:14.062Z"
+  },
+  {
     "id": "ae:1005013266058832",
     "titulo": "1/5/10 pçs faca utilitária de aço inoxidável caixa de corte de papel kit de ferramentas de",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07dp2s4pc",
     "imagem": "img/3e6ffc952fc28376.jpg",
     "data": "2026-12-02T00:59:15.724Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-esportivo-masculino-fluir-olympikus/up/mlbu789130146",
-    "titulo": "OLYMPIKUS FLUIR: PISADA LEVE NO TREINO",
-    "loja": "Mercado Livre",
-    "preco": 148.5,
-    "precoAntigo": 259.99,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/2NYR8W1",
-    "produto": "https://www.mercadolivre.com.br/tenis-esportivo-masculino-fluir-olympikus/up/mlbu789130146",
-    "imagem": "img/7bd84c8de55555c9.jpg",
-    "data": "2026-12-02T00:53:15.294Z"
   }
 ]
