@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/luminaria-emergencia-2-farol-pro-20w-luz-fria-40-leds/p/mlb72876058",
+    "titulo": "APAGÃO NUNCA MAIS TE PEGA NO ESCURO",
+    "loja": "Mercado Livre",
+    "preco": 42.9,
+    "precoAntigo": 65,
+    "cupom": "",
+    "link": "https://meli.la/1SS54V9",
+    "produto": "https://www.mercadolivre.com.br/luminaria-emergencia-2-farol-pro-20w-luz-fria-40-leds/p/mlb72876058",
+    "imagem": "img/44aae01f4db50ed4.jpg",
+    "data": "2026-12-03T23:07:47.095Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0c2j8xtyy",
+    "titulo": "TROQUE AS LÂMINAS DA SUA ONEBLADE",
+    "loja": "Amazon",
+    "preco": 116,
+    "precoAntigo": 239,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C2J8XTYY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0c2j8xtyy",
+    "imagem": "img/bf23d1e5d83050e9.jpg",
+    "data": "2026-12-03T23:07:01.973Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/refletor-led-200w-holofote-bivolt-prova-dagua-cor-branco-frio-6500k/p/mlb53880377",
     "titulo": "14 CONTO CADA REFLETOR",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/garrafa-termica-de-800-ml-com-dupla-parede-de-inox-e-alca/p/mlb74351069",
     "imagem": "img/82b92a6f1b6e4d93.jpg",
     "data": "2026-12-02T17:46:38.579Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1670999424/58252712719",
-    "titulo": "POLO WEAR NO PRECINHO",
-    "loja": "Shopee",
-    "preco": 85,
-    "precoAntigo": 179,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1670999424/58252712719?__mobile__=1&credential_token=3fbCuxANXURcHuE3h2svuVwYpecd8u8FGWRDjvth7bhLb&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1670999424/58252712719",
-    "imagem": "img/61903c82316e3d4e.jpg",
-    "data": "2026-12-02T17:46:36.790Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/top-calvin-klein-regata-fitness-cotton-conforto-original/up/mlbu3906359061",
-    "titulo": "TOPZINHO DA CK PRA ELAS",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/1A2zBMj",
-    "produto": "https://www.mercadolivre.com.br/top-calvin-klein-regata-fitness-cotton-conforto-original/up/mlbu3906359061",
-    "imagem": "img/fa8b8b6f31e3862d.jpg",
-    "data": "2026-12-02T17:45:03.818Z"
   }
 ]
