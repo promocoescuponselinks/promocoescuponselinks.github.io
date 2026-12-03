@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/aparelho-barbear-gillette-sensitive-cargas/dp/b07nd7sgst",
+    "titulo": "SÓ VAI COMPRAR DE NOVO NO ANO QUE VEM",
+    "loja": "Amazon",
+    "preco": 64.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07ND7SGST?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/aparelho-barbear-gillette-sensitive-cargas/dp/b07nd7sgst",
+    "imagem": "img/b8473530f1007d50.jpg",
+    "data": "2026-12-03T11:35:58.504Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1462595809/51417153718",
+    "titulo": "FALTA SÓ CONECTAR COM A ALEXA",
+    "loja": "Shopee",
+    "preco": 43.2,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1462595809/51417153718?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1462595809/51417153718",
+    "imagem": "img/266f8f9e44d7bf97.jpg",
+    "data": "2026-12-03T11:35:23.823Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kaiak-sonar-deo-colonia-natura-feminino-100-ml/p/mlb39016424",
     "titulo": "MENOR VALOR NESSE KAIAK PRA ELAS, exclusivo Meli+",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cacheador-britania-25mm-revestimento-ceramico-bece01/p/mlb40674473",
     "imagem": "img/17a3f0f715d6e674.jpg",
     "data": "2026-12-02T01:25:15.067Z"
-  },
-  {
-    "id": "ae:1005011624799021",
-    "titulo": "Moedor de carne manual, portátil, para preparar carnes, vegetais, frutas e nozes, ideal pa",
-    "loja": "AliExpress",
-    "preco": 33.39,
-    "precoAntigo": 68.5,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4VSs0j3",
-    "produto": "ae:1005011624799021",
-    "imagem": "img/a2142c44b98b5859.jpg",
-    "data": "2026-12-02T01:23:15.594Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-all-star-day-one-original-cano-baixo-preto/up/mlbu3995193848",
-    "titulo": "ALL STAR DAY ONE: O CLÁSSICO NO PÉ ⭐",
-    "loja": "Mercado Livre",
-    "preco": 179.91,
-    "precoAntigo": 229.9,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/1EkdrgE",
-    "produto": "https://www.mercadolivre.com.br/tenis-all-star-day-one-original-cano-baixo-preto/up/mlbu3995193848",
-    "imagem": "img/fc87b5a653d99e78.jpg",
-    "data": "2026-12-02T01:23:15.131Z"
   }
 ]
