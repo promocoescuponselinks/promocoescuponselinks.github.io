@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/penteadeira-camarim-lume-freijo-off-white-com-espelho-e-led/p/mlb80554790",
+    "titulo": "PENTEADEIRA COM LED ESTILO CAMARIM",
+    "loja": "Mercado Livre",
+    "preco": 774,
+    "precoAntigo": 1999,
+    "cupom": "",
+    "link": "https://meli.la/2ELd7Nc",
+    "produto": "https://www.mercadolivre.com.br/penteadeira-camarim-lume-freijo-off-white-com-espelho-e-led/p/mlb80554790",
+    "imagem": "img/5d89bff5a902f6b3.jpg",
+    "data": "2026-12-03T11:48:44.740Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/armani-beauty-perfume-masculino-stronger-with-you-parfum-100ml/p/mlb46401428",
+    "titulo": "VERSÃO PARFUM PARCELADINHA",
+    "loja": "Mercado Livre",
+    "preco": 551,
+    "precoAntigo": 959,
+    "cupom": "",
+    "link": "https://meli.la/2ZKDgHt",
+    "produto": "https://www.mercadolivre.com.br/armani-beauty-perfume-masculino-stronger-with-you-parfum-100ml/p/mlb46401428",
+    "imagem": "img/c01eb3ba89917335.jpg",
+    "data": "2026-12-03T11:46:28.389Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b09crhzv85",
+    "titulo": "CAFÉ DA MANHÃ DE CABRA MACHO",
+    "loja": "Amazon",
+    "preco": 21.07,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09CRHZV85?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09crhzv85",
+    "imagem": "img/25ebf6081387cd97.jpg",
+    "data": "2026-12-03T11:41:58.718Z"
+  },
+  {
     "id": "https://www.amazon.com.br/aparelho-barbear-gillette-sensitive-cargas/dp/b07nd7sgst",
     "titulo": "SÓ VAI COMPRAR DE NOVO NO ANO QUE VEM",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/espelho-corpo-inteiro-organico-90x40-quarto-pinterest-grande/up/mlbu3937384271",
     "imagem": "img/e39972b07bd6a867.jpg",
     "data": "2026-12-02T01:35:17.233Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07yn9zy51",
-    "titulo": "NÃO PODE FALTAR NA GELADEIRA",
-    "loja": "Amazon",
-    "preco": 8.91,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07YN9ZY51?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07yn9zy51",
-    "imagem": "img/1b1e2dcd44450795.jpg",
-    "data": "2026-12-02T01:30:00.588Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-4-top-com-bojo-fitness-academia-sem-costura-poliamida/up/mlbu3784092884",
-    "titulo": "KIT 4 TOPS SEM COSTURA, UM PRA CADA TREINO DA SEMANA",
-    "loja": "Mercado Livre",
-    "preco": 55.83,
-    "precoAntigo": 78.9,
-    "cupom": "",
-    "link": "https://meli.la/1xNVjQ1",
-    "produto": "https://www.mercadolivre.com.br/kit-4-top-com-bojo-fitness-academia-sem-costura-poliamida/up/mlbu3784092884",
-    "imagem": "img/49293c3eba4d793e.jpg",
-    "data": "2026-12-02T01:29:15.017Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cacheador-britania-25mm-revestimento-ceramico-bece01/p/mlb40674473",
-    "titulo": "CACHOS DEFINIDOS EM MINUTOS COM ESSE CACHEADOR BRITÂNIA",
-    "loja": "Mercado Livre",
-    "preco": 62.9,
-    "precoAntigo": 79.9,
-    "cupom": "",
-    "link": "https://meli.la/1mrvAPr",
-    "produto": "https://www.mercadolivre.com.br/cacheador-britania-25mm-revestimento-ceramico-bece01/p/mlb40674473",
-    "imagem": "img/17a3f0f715d6e674.jpg",
-    "data": "2026-12-02T01:25:15.067Z"
   }
 ]
