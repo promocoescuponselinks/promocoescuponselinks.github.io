@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0bbxpr65r",
+    "titulo": "PARE DE OUVIR A PLAYLIST DA ACADEMIA",
+    "loja": "Amazon",
+    "preco": 87,
+    "precoAntigo": 179,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BBXPR65R?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0bbxpr65r",
+    "imagem": "img/71c47b11d08b7cca.jpg",
+    "data": "2026-12-03T21:58:00.836Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4169689055-kit-12-pares-meia-soquete-cano-curto-algodo-anti-chule-_jm",
     "titulo": "NÃO EXISTE MELHOR CxB QUE ESSAS AQUI",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0hfy8x9jd",
     "imagem": "img/a64aa10f6ce402e9.jpg",
     "data": "2026-12-02T17:27:16.787Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4964855758-kit-4-short-linho-mauricinho-masculino-bermuda-esporte-fino-_jm",
-    "titulo": "KITZÃO COM 4 BERMUDAS DE LINHO",
-    "loja": "Mercado Livre",
-    "preco": 111,
-    "precoAntigo": 239,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/29VnxTJ",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4964855758-kit-4-short-linho-mauricinho-masculino-bermuda-esporte-fino-_jm",
-    "imagem": "img/b3d9d1a22f3da1e6.jpg",
-    "data": "2026-12-02T17:25:16.403Z"
   }
 ]
