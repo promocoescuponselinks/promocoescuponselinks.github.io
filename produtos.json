@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0b7k8jcl6",
+    "titulo": "PRA GRELHAR LANCHES E CARNES EM CASA COM PRATICIDADE",
+    "loja": "Amazon",
+    "preco": 99.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0B7K8JCL6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0b7k8jcl6",
+    "imagem": "img/fdf2edd2f4836a5d.jpg",
+    "data": "2026-12-03T10:59:12.964Z"
+  },
+  {
     "id": "ae:1005010439303641",
     "titulo": "Kit de Luzes Internas para Carro 18 em 1 Symphony, Faixa de Acrílico Oculta LED RGB Univer",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-2074901464-moletom-masculino-e-feminino-blusa-de-frio-canguru-promoco-_jm",
     "imagem": "img/7b630f925bd377bf.jpg",
     "data": "2026-12-02T01:06:45.472Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07dp2s4pc",
-    "titulo": "APARADOR DE PELOS SUPER GROOM",
-    "loja": "Amazon",
-    "preco": 88.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07DP2S4PC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07dp2s4pc",
-    "imagem": "img/3e6ffc952fc28376.jpg",
-    "data": "2026-12-02T00:59:15.724Z"
   }
 ]
