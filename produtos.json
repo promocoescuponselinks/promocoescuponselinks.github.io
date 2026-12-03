@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/forno-de-embutir-eletrico-electrolux-80l-oe8el/p/mlb59197873",
+    "titulo": "FORNO DE EMBUTIR ELECTROLUX 80L PRA COZINHA PLANEJADA!",
+    "loja": "Mercado Livre",
+    "preco": 1474,
+    "precoAntigo": 2169,
+    "cupom": "CASAMELI",
+    "link": "https://www.mercadolivre.com.br/forno-de-embutir-eletrico-electrolux-80l-oe8el/p/MLB59197873?pdp_filters=item_id%3AMLB5780388464&matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://www.mercadolivre.com.br/forno-de-embutir-eletrico-electrolux-80l-oe8el/p/mlb59197873",
+    "imagem": "img/fa923e28afe88df6.jpg",
+    "data": "2026-12-03T17:15:22.077Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cxfc8cyt",
+    "titulo": "PANELA DE PRESSÃO ELÉTRICA PRA COZINHAR SEM SUSTO!",
+    "loja": "Amazon",
+    "preco": 218,
+    "precoAntigo": 355,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CXFC8CYT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cxfc8cyt",
+    "imagem": "img/6b7b000e5eb5973e.jpg",
+    "data": "2026-12-03T17:13:22.158Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-12-utensilios-de-cozinha-em-silicone-e-cabo-de-madeira/up/mlbu5159694419",
+    "titulo": "PRA NÃO RISCAR SUAS PANELAS ANTIADERENTES!",
+    "loja": "Mercado Livre",
+    "preco": 30.6,
+    "precoAntigo": 59,
+    "cupom": "",
+    "link": "https://meli.la/2gQgkB3",
+    "produto": "https://www.mercadolivre.com.br/kit-12-utensilios-de-cozinha-em-silicone-e-cabo-de-madeira/up/mlbu5159694419",
+    "imagem": "img/952da4d24b24632c.jpg",
+    "data": "2026-12-03T17:07:21.612Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/moto-g47-5g-256-gb-e-4-ram-dual-sim-grafite/p/mlb68697601",
     "titulo": "INTERMEDIÁRIO DA MOTOROLA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07dtn9w36",
     "imagem": "img/27b68d89fa133ac3.jpg",
     "data": "2026-12-02T14:49:33.076Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1931982151-kit-com-10-cuecas-boxer-algodo-cotton-masculina-adulto-mash-_jm",
-    "titulo": "CUECA DA MASH É QUALIDADE",
-    "loja": "Mercado Livre",
-    "preco": 136,
-    "precoAntigo": 330,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/1zV3aY3",
-    "produto": "https://produto.mercadolivre.com.br/mlb-1931982151-kit-com-10-cuecas-boxer-algodo-cotton-masculina-adulto-mash-_jm",
-    "imagem": "img/278183a8b95a470a.jpg",
-    "data": "2026-12-02T14:46:32.682Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/purificador-de-agua-compressor-fr600-exclusive-preto-ibbl/p/mlb58787054",
-    "titulo": "ESSE TÁ DIFERENCIADO DEMAIS",
-    "loja": "Mercado Livre",
-    "preco": 758,
-    "precoAntigo": 1069,
-    "cupom": "CASAELUZ",
-    "link": "https://meli.la/1ftgphE",
-    "produto": "https://www.mercadolivre.com.br/purificador-de-agua-compressor-fr600-exclusive-preto-ibbl/p/mlb58787054",
-    "imagem": "img/0cce5b8451ea0f51.jpg",
-    "data": "2026-12-02T14:39:02.944Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0776w3tv2",
-    "titulo": "DESPENCOU E VAI ACABAR RÁPIDO",
-    "loja": "Amazon",
-    "preco": 77,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0776W3TV2?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0776w3tv2",
-    "imagem": "img/b09aa3627a5ddc6f.jpg",
-    "data": "2026-12-02T14:37:33.014Z"
   }
 ]
