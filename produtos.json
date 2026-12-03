@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3925474800-shorts-jeans-feminino-cordo-cintura-alta-levanta-bumbum-_jm",
+    "titulo": "SHORTS JEANS NARAKA: ESTILO PRO DIA INTEIRO ✨",
+    "loja": "Mercado Livre",
+    "preco": 53.25,
+    "precoAntigo": 99.9,
+    "cupom": "",
+    "link": "https://meli.la/2MfhD37",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3925474800-shorts-jeans-feminino-cordo-cintura-alta-levanta-bumbum-_jm",
+    "imagem": "img/5c27f9426cebeb03.jpg",
+    "data": "2026-12-03T22:13:30.797Z"
+  },
+  {
+    "id": "ae:1005011822691924",
+    "titulo": "Carregador XIAOMI 45W 33W com carregamento turbo rápido, cabo USB-C e adaptador de viagem ",
+    "loja": "AliExpress",
+    "preco": 42.3,
+    "precoAntigo": 93.49,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4BbiYql",
+    "produto": "ae:1005011822691924",
+    "imagem": "img/adccce6989d39cbc.jpg",
+    "data": "2026-12-03T22:05:34.760Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0bbxpr65r",
     "titulo": "PARE DE OUVIR A PLAYLIST DA ACADEMIA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-3-potes-de-vidro-1040ml-com-divisoria-e-tampa-hermetica-borossilicato-pitia/p/mlb75667882",
     "imagem": "img/4eb0f4d3e21d21c9.jpg",
     "data": "2026-12-02T17:33:16.829Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-camisetas-tommy-hilfiger-stacksmall-logo-brancapreta/up/mlbu4957935245",
-    "titulo": "UMA DE CADA PRA ANDAR TRAJADO",
-    "loja": "Mercado Livre",
-    "preco": 213,
-    "precoAntigo": 619,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/1Ge5o9b",
-    "produto": "https://www.mercadolivre.com.br/kit-camisetas-tommy-hilfiger-stacksmall-logo-brancapreta/up/mlbu4957935245",
-    "imagem": "img/a5102e8a3a2628d9.jpg",
-    "data": "2026-12-02T17:29:18.619Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hfy8x9jd",
-    "titulo": "DEIXA SEU CABELO BRILHOSO E MACIO! 🤌🏻",
-    "loja": "Amazon",
-    "preco": 58.65,
-    "precoAntigo": 81.99,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HFY8X9JD?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hfy8x9jd",
-    "imagem": "img/a64aa10f6ce402e9.jpg",
-    "data": "2026-12-02T17:27:16.787Z"
   }
 ]
