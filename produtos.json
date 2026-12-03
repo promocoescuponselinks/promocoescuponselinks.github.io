@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3443829616-kit-3-bermudas-lisas-amarraco-shorts-academia-treino-praia-_jm",
+    "titulo": "BERMA DA VOKER PRO DIA A DIA",
+    "loja": "Mercado Livre",
+    "preco": 67,
+    "precoAntigo": 117,
+    "cupom": "",
+    "link": "https://meli.la/1MzYe5F",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3443829616-kit-3-bermudas-lisas-amarraco-shorts-academia-treino-praia-_jm",
+    "imagem": "img/8dc2bed062875626.jpg",
+    "data": "2026-12-03T20:10:51.013Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3792649671-calca-alfaiataria-feminina-wide-leg-social-cintura-alta-_jm",
+    "titulo": "CALÇA WIDE LEG PRAS MOÇAS ELEGANTES",
+    "loja": "Mercado Livre",
+    "preco": 40.8,
+    "precoAntigo": 73.9,
+    "cupom": "",
+    "link": "https://meli.la/1KxrMPf",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3792649671-calca-alfaiataria-feminina-wide-leg-social-cintura-alta-_jm",
+    "imagem": "img/f8f7ae25256764ee.jpg",
+    "data": "2026-12-03T20:09:21.426Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0763w2sn6",
+    "titulo": "NA TERCEIRA DOSE JÁ VIRA FLUENTE",
+    "loja": "Amazon",
+    "preco": 79,
+    "precoAntigo": 120,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0763W2SN6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0763w2sn6",
+    "imagem": "img/b6f49454260c0812.jpg",
+    "data": "2026-12-03T20:08:35.986Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0ft58h2qp",
     "titulo": "TIREM AS CRIANÇAS DA SALA, PROMOÇÃO +18",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07dtls9m7",
     "imagem": "img/fb00b01429506b50.jpg",
     "data": "2026-12-02T17:05:17.167Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camera-externa-tudo-forte-resolucao-full-hd-protecao-ip66/up/mlbu4679994634",
-    "titulo": "CÂMERA EXTERNA PRA MONITORAR O QUINTAL DE QUALQUER LUGAR",
-    "loja": "Mercado Livre",
-    "preco": 72,
-    "precoAntigo": 107,
-    "cupom": "",
-    "link": "https://meli.la/17woP5F",
-    "produto": "https://www.mercadolivre.com.br/camera-externa-tudo-forte-resolucao-full-hd-protecao-ip66/up/mlbu4679994634",
-    "imagem": "img/671046178d316db4.jpg",
-    "data": "2026-12-02T16:59:17.309Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1929663743/58269931079",
-    "titulo": "CORRE PREÇÃO NO KIT STARLINK",
-    "loja": "Shopee",
-    "preco": 340,
-    "precoAntigo": 799,
-    "cupom": "70D3D3SC0NT0",
-    "link": "https://shopee.com.br/opaanlp/1929663743/58269931079?__mobile__=1&credential_token=3fbCuxANXURcHzf7o96HYCtqTC5tKoBDfdBUHxkrFUt4o&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1929663743/58269931079",
-    "imagem": "img/07380e778a7cbd2d.jpg",
-    "data": "2026-12-02T16:57:50.327Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b075y72phz",
-    "titulo": "PRA VOCÊ TRABALHADOR E ESTUDANTE",
-    "loja": "Amazon",
-    "preco": 62,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B075Y72PHZ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b075y72phz",
-    "imagem": "img/6754a005b865d7c1.jpg",
-    "data": "2026-12-02T16:57:03.878Z"
   }
 ]
