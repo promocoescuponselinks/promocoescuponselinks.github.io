@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/nautica-voyage-sport-toilette-l%c3%adquida/dp/b01ht60gu6",
+    "titulo": "O ESPORTIVO DA NAUTICA",
+    "loja": "Amazon",
+    "preco": 85,
+    "precoAntigo": 153,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B01HT60GU6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/nautica-voyage-sport-toilette-l%c3%adquida/dp/b01ht60gu6",
+    "imagem": "img/515b1b3b14bc3286.jpg",
+    "data": "2026-12-03T14:36:43.800Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-carolina-herrera-good-girl-blush-eau-de-parfum-150ml-feminino/p/mlb36574973",
     "titulo": "PREÇÃO NESSE GOOD GIRL PRA ELAS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5048420616-camiseta-basica-masculina-slim-koenig-100-algodo-atacado-_jm",
     "imagem": "img/701faed70267713f.jpg",
     "data": "2026-12-02T13:03:20.191Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/robo-aspirador-de-po-pratic-clean-mondial-preto-bivolt-rb-12-st-bl/p/mlb77725252",
-    "titulo": "ESSE NÃO VAI TIRAR FÉRIAS NO FINAL DE ANO",
-    "loja": "Mercado Livre",
-    "preco": 377,
-    "precoAntigo": 658,
-    "cupom": "CASAELUZ",
-    "link": "https://meli.la/2Zyfqv5",
-    "produto": "https://www.mercadolivre.com.br/robo-aspirador-de-po-pratic-clean-mondial-preto-bivolt-rb-12-st-bl/p/mlb77725252",
-    "imagem": "img/eb0bbe5e01b5acb0.jpg",
-    "data": "2026-12-02T13:03:02.535Z"
   }
 ]
