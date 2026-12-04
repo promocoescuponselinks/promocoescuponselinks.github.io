@@ -1,5 +1,29 @@
 [
   {
+    "id": "ae:1005010439268790",
+    "titulo": "Nova câmera de 800w ai óculos masculino mudança de cor óculos de tradução inteligente foto",
+    "loja": "AliExpress",
+    "preco": 292.64,
+    "precoAntigo": 609.67,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4muW8H3",
+    "produto": "ae:1005010439268790",
+    "imagem": "img/5800fc5e83e67c9c.jpg",
+    "data": "2026-12-04T14:17:58.775Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/shampoo-antigrasa-equilibrante-natura-lumina-300-ml/p/mlb65521346",
+    "titulo": "SHAMPOO PRA DEIXAR O CABELO LEVE E EQUILIBRADO SEM OLEOSIDADE",
+    "loja": "Mercado Livre",
+    "preco": 34.14,
+    "precoAntigo": 56.9,
+    "cupom": "",
+    "link": "https://meli.la/2TmAySm",
+    "produto": "https://www.mercadolivre.com.br/shampoo-antigrasa-equilibrante-natura-lumina-300-ml/p/mlb65521346",
+    "imagem": "img/90f923fea7432f3c.jpg",
+    "data": "2026-12-04T14:17:58.316Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-feminino-eudora-kiss-me-now-colonia-floriental-50ml/up/mlbu3971396837",
     "titulo": "PERFUMASSO EUDORA KISS ME BARATINHO D+",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b09j1lczl2",
     "imagem": "img/91641124e60cca76.jpg",
     "data": "2026-12-03T11:17:59.410Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07y3wxdtn",
-    "titulo": "PRA VC QUE ENCHE A PIZZA DE MOLHO 🍕",
-    "loja": "Amazon",
-    "preco": 24.7,
-    "precoAntigo": 38,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07Y3WXDTN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07y3wxdtn",
-    "imagem": "img/ce853839f4a92c07.jpg",
-    "data": "2026-12-03T11:05:13.184Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0b7k8jcl6",
-    "titulo": "PRA GRELHAR LANCHES E CARNES EM CASA COM PRATICIDADE",
-    "loja": "Amazon",
-    "preco": 99.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0B7K8JCL6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0b7k8jcl6",
-    "imagem": "img/fdf2edd2f4836a5d.jpg",
-    "data": "2026-12-03T10:59:12.964Z"
   }
 ]
