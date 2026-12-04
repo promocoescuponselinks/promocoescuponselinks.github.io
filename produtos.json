@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/bermuda-alive-jeans-classic-stone/up/mlbu4665418509",
+    "titulo": "BERMUDA ALIVE JEANS: ESTILO SKATE NO DIA A DIA",
+    "loja": "Mercado Livre",
+    "preco": 99,
+    "precoAntigo": 289,
+    "cupom": "",
+    "link": "https://meli.la/1eLRqTQ",
+    "produto": "https://www.mercadolivre.com.br/bermuda-alive-jeans-classic-stone/up/mlbu4665418509",
+    "imagem": "img/bc2bbc2b6b34fbe9.jpg",
+    "data": "2026-12-04T00:59:58.450Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-fran-choco-eyes-mascara-marrom-by-franciny-ehlke/p/mlb52860605",
     "titulo": "MÁSCARA CHOCO EYES: OLHAR MARCANTE NA HORA 👁️👄👁️",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07v53cwfc",
     "imagem": "img/3c268dc9b99165c8.jpg",
     "data": "2026-12-02T19:22:33.847Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fp8t2rdc",
-    "titulo": "PRA ESCUTAR AUDIO DA AMANTE ESCONDIDO",
-    "loja": "Amazon",
-    "preco": 173.4,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FP8T2RDC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fp8t2rdc",
-    "imagem": "img/6b6eee97d938d0af.jpg",
-    "data": "2026-12-02T19:14:19.252Z"
   }
 ]
