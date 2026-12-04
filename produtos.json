@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/jogo-de-talheres-aco-inox-e-madeira-12-pecas-tramontina-22399-cor-marrom/p/mlb32486600",
+    "titulo": "OLHA O PREÇO NA LOJA FÍSICA",
+    "loja": "Mercado Livre",
+    "preco": 71,
+    "precoAntigo": 83,
+    "cupom": "",
+    "link": "https://meli.la/25thS1W",
+    "produto": "https://www.mercadolivre.com.br/jogo-de-talheres-aco-inox-e-madeira-12-pecas-tramontina-22399-cor-marrom/p/mlb32486600",
+    "imagem": "img/9b58ac26f4e7c54a.jpg",
+    "data": "2026-12-04T19:54:45.501Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/short-volei-masculino-polo-wear/up/mlbu3740932845",
+    "titulo": "O FAMOSO SHORTINHO DA POLO WEAR",
+    "loja": "Mercado Livre",
+    "preco": 54,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/18gh4Dn",
+    "produto": "https://www.mercadolivre.com.br/short-volei-masculino-polo-wear/up/mlbu3740932845",
+    "imagem": "img/12f744cf1d079e40.jpg",
+    "data": "2026-12-04T19:51:44.816Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-sedutor-arabe-sabah-100ml-original-feminino/up/mlbu3054985330",
     "titulo": "PERFUME SABAH: PERFUME ÁRABE DE RESPEITO ✨",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b081vvj9fw",
     "imagem": "img/d79cf175e7f8f458.jpg",
     "data": "2026-12-03T18:47:35.931Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-asad-bourbon-100ml-marca-isabelle-la-belle-fixacao-intensa-notas-amadeiradas-marcantes-e-elegancia-masculina/up/mlbu3142068675",
-    "titulo": "OUTRO ÁRABE ABSURDAMENTE CHEIROSO",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 187,
-    "cupom": "",
-    "link": "https://meli.la/2teHgD4",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-asad-bourbon-100ml-marca-isabelle-la-belle-fixacao-intensa-notas-amadeiradas-marcantes-e-elegancia-masculina/up/mlbu3142068675",
-    "imagem": "img/72d45c3220adc56b.jpg",
-    "data": "2026-12-03T18:46:05.659Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0chshn67g",
-    "titulo": "SEM CAFÉ EU NÃO VIVO",
-    "loja": "Amazon",
-    "preco": 102.76,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CHSHN67G?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0chshn67g",
-    "imagem": "img/c814b4eb0a7664de.jpg",
-    "data": "2026-12-03T18:45:22.401Z"
   }
 ]
