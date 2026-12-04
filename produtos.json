@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07dz8vxqn",
+    "titulo": "MUNIÇÃO PRA SUA LAVA LOUÇAS",
+    "loja": "Amazon",
+    "preco": 34.93,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DZ8VXQN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07dz8vxqn",
+    "imagem": "img/0b93e25857cbf9a0.jpg",
+    "data": "2026-12-04T23:36:45.912Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0bg33d8n7",
+    "titulo": "EU AMO ESSE DOTÔ",
+    "loja": "Amazon",
+    "preco": 19,
+    "precoAntigo": 24,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BG33D8N7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0bg33d8n7",
+    "imagem": "img/e8cd8674ce608d2f.jpg",
+    "data": "2026-12-04T23:35:16.533Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-1345158978-sapatenis-masculino-polo-em-tecido-casual-leve-e-confortavel-_jm",
+    "titulo": "SAPATÊNIS POLO: CASUAL CHIQUE SEM APERTO",
+    "loja": "Mercado Livre",
+    "preco": 74.29,
+    "precoAntigo": 131.5,
+    "cupom": "",
+    "link": "https://meli.la/2Gc7t7W",
+    "produto": "https://produto.mercadolivre.com.br/mlb-1345158978-sapatenis-masculino-polo-em-tecido-casual-leve-e-confortavel-_jm",
+    "imagem": "img/21d02b6b9127c9d0.jpg",
+    "data": "2026-12-04T23:33:58.965Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5619521524-kit-3-regata-dryfit-camiseta-masculina-academia-treino-voker-_jm",
+    "titulo": "KIT 3 REGATAS VOKER: TREINO FRESQUINHO SEMPRE",
+    "loja": "Mercado Livre",
+    "preco": 99.9,
+    "precoAntigo": 129.99,
+    "cupom": "",
+    "link": "https://meli.la/1uSQvTJ",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5619521524-kit-3-regata-dryfit-camiseta-masculina-academia-treino-voker-_jm",
+    "imagem": "img/3b6b8867b2a4966a.jpg",
+    "data": "2026-12-04T23:31:59.003Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/opk-original-relogio-masculino-quartzo-prova-dagua-6003/up/mlbu2908216854",
     "titulo": "RELÓGIO OPK: ESTILO QUE ENCARA ATÉ A CHUVA",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/luminaria-emergencia-2-farol-pro-20w-luz-fria-40-leds/p/mlb72876058",
     "imagem": "img/44aae01f4db50ed4.jpg",
     "data": "2026-12-03T23:07:47.095Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0c2j8xtyy",
-    "titulo": "TROQUE AS LÂMINAS DA SUA ONEBLADE",
-    "loja": "Amazon",
-    "preco": 116,
-    "precoAntigo": 239,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C2J8XTYY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0c2j8xtyy",
-    "imagem": "img/bf23d1e5d83050e9.jpg",
-    "data": "2026-12-03T23:07:01.973Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/refletor-led-200w-holofote-bivolt-prova-dagua-cor-branco-frio-6500k/p/mlb53880377",
-    "titulo": "14 CONTO CADA REFLETOR",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://meli.la/1nzeWXD",
-    "produto": "https://www.mercadolivre.com.br/refletor-led-200w-holofote-bivolt-prova-dagua-cor-branco-frio-6500k/p/mlb53880377",
-    "imagem": "img/aa3dda14c3145720.jpg",
-    "data": "2026-12-03T22:49:46.389Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pre-treino-adaptogen-panic-de-po-300g-sabor-manga-e-laranja/p/mlb30147793",
-    "titulo": "ESSE PRÉ TREINO VEIO NERVOSO",
-    "loja": "Mercado Livre",
-    "preco": 61,
-    "precoAntigo": 89,
-    "cupom": "PAGUEMENOS",
-    "link": "https://meli.la/1u2HKXL",
-    "produto": "https://www.mercadolivre.com.br/pre-treino-adaptogen-panic-de-po-300g-sabor-manga-e-laranja/p/mlb30147793",
-    "imagem": "img/7b13271da4e42082.jpg",
-    "data": "2026-12-03T22:49:01.291Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0c1hss2lq",
-    "titulo": "ISSO CAUSA MAIS DIVÓRCIOS DO QUE TRAIÇÃO",
-    "loja": "Amazon",
-    "preco": 93,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C1HSS2LQ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0c1hss2lq",
-    "imagem": "img/e5303874c798d5cf.jpg",
-    "data": "2026-12-03T22:47:31.934Z"
   }
 ]
