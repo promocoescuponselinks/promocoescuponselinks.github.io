@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b008s5icj0",
+    "titulo": "SONHO DE VALSA É BOM DEMAIS🤤",
+    "loja": "Amazon",
+    "preco": 49,
+    "precoAntigo": 94,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B008S5ICJ0?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b008s5icj0",
+    "imagem": "img/5c362cf7f2055d4c.jpg",
+    "data": "2026-12-04T17:06:44.981Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/lustre-sala-de-jantar-lustre-pendente-moderno-cozinha-luxo/up/mlbu4844287912",
+    "titulo": "PELO MENOS O LUSTRE VAI SER DE RICO",
+    "loja": "Mercado Livre",
+    "preco": 103,
+    "precoAntigo": 309,
+    "cupom": "MELISUPERCLUB",
+    "link": "https://meli.la/22dZpAd",
+    "produto": "https://www.mercadolivre.com.br/lustre-sala-de-jantar-lustre-pendente-moderno-cozinha-luxo/up/mlbu4844287912",
+    "imagem": "img/f98f1bda5aaa8190.jpg",
+    "data": "2026-12-04T16:58:29.054Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-sandrini-aero-rush-academia-confortavel/up/mlbu5521654555",
     "titulo": "SANDRINI PRA CORRER",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-new-balance-fresh-foam-x-more-v6-masculino-original/up/mlbu3922340154",
     "imagem": "img/a2aca4bed5123362.jpg",
     "data": "2026-12-03T14:25:14.167Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-parafusadeira-furadeira-21v-sem-fio-bateria-profissional/up/mlbu5811080401",
-    "titulo": "PRECINHO! PARAFUSADEIRA 21V POR MENOS DE 80 CONTO! 🔧🔥",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 249,
-    "cupom": "",
-    "link": "https://meli.la/33UUvLh",
-    "produto": "https://www.mercadolivre.com.br/kit-parafusadeira-furadeira-21v-sem-fio-bateria-profissional/up/mlbu5811080401",
-    "imagem": "img/5070e5db7e4f7ff6.jpg",
-    "data": "2026-12-03T14:25:12.626Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smartphone-samsung-galaxy-s26-5g-256gb-violeta-com-12gb-ram-e-galaxy-ai/p/mlb65559887",
-    "titulo": "S26 PLUS DE 256GB, somente a cor violeta",
-    "loja": "Mercado Livre",
-    "preco": 4164,
-    "precoAntigo": null,
-    "cupom": "CASAMELI",
-    "link": "https://meli.la/17zczX8",
-    "produto": "https://www.mercadolivre.com.br/smartphone-samsung-galaxy-s26-5g-256gb-violeta-com-12gb-ram-e-galaxy-ai/p/mlb65559887",
-    "imagem": "img/fd73141d8ecc48a0.jpg",
-    "data": "2026-12-03T14:23:58.891Z"
   }
 ]

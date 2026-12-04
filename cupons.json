@@ -1,5 +1,25 @@
 [
   {
+    "codigo": "MELIVIP18",
+    "desconto": "18% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1c15BwN",
+    "loja": "Mercado Livre",
+    "data": "2026-12-04T17:01:57.443Z"
+  },
+  {
+    "codigo": "APROVEITA22",
+    "desconto": "22% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1r2qkHc",
+    "loja": "Mercado Livre",
+    "data": "2026-12-04T17:01:57.443Z"
+  },
+  {
     "codigo": "PROMOTECHCASA",
     "desconto": "10% OFF",
     "info": [
@@ -27,26 +47,6 @@
       "Compra mín.: R$1 | Desconto máx: R$500"
     ],
     "link": "https://meli.la/2KpdYnu",
-    "loja": "Mercado Livre",
-    "data": "2026-12-04T13:01:59.820Z"
-  },
-  {
-    "codigo": "MELIVIP18",
-    "desconto": "18% OFF",
-    "info": [
-      "Compra mín.: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/1c15BwN",
-    "loja": "Mercado Livre",
-    "data": "2026-12-04T13:01:59.820Z"
-  },
-  {
-    "codigo": "APROVEITA22",
-    "desconto": "22% OFF",
-    "info": [
-      "Compra mín.: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/1r2qkHc",
     "loja": "Mercado Livre",
     "data": "2026-12-04T13:01:59.820Z"
   },
