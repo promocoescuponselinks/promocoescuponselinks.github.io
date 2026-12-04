@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/jogo-de-panelas-ceramico-triplo-inducao-tuut-ecoglid-8-pecas-cor-baunilha/p/mlb58369191",
+    "titulo": "JOGO DE PANELAS CERÂMICO",
+    "loja": "Mercado Livre",
+    "preco": 299.5,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1JGShL2",
+    "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-ceramico-triplo-inducao-tuut-ecoglid-8-pecas-cor-baunilha/p/mlb58369191",
+    "imagem": "img/df84e5efca1a57f5.jpg",
+    "data": "2026-12-04T01:51:58.297Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/6550970407",
+    "titulo": "CLÁSSICO POR 18 CONTO",
+    "loja": "Amazon",
+    "preco": 18,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/6550970407?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/6550970407",
+    "imagem": "img/d170235b4c71b54c.jpg",
+    "data": "2026-12-04T01:51:01.087Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/coqueteleira-shaker-amarelo-academia-600ml-3vs-nutrition/p/mlb50031199",
+    "titulo": "TO VENDO VOCÊ FAZENDO CAIPIRINHA NESSA",
+    "loja": "Mercado Livre",
+    "preco": 13,
+    "precoAntigo": 29,
+    "cupom": "MELIOFF35",
+    "link": "https://meli.la/1poCqVK",
+    "produto": "https://www.mercadolivre.com.br/coqueteleira-shaker-amarelo-academia-600ml-3vs-nutrition/p/mlb50031199",
+    "imagem": "img/3394bc355137ecbd.jpg",
+    "data": "2026-12-04T01:50:12.167Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jogo-de-lencol-queen-3-pecas-micropercal-400-fios-com-elastico-fronhas-ponto-palito-toque-macio-acetinado-premium/p/mlb78388541",
     "titulo": "CONTEI E TEM 400 FIOS MESMO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/smart-tv-pro-lg-55-4k-ultra-hd-ai-55un85c/p/mlb75681377",
     "imagem": "img/eab02fb806ebe66d.jpg",
     "data": "2026-12-02T19:42:49.216Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/geladeira-electrolux-frost-free-inverter-480l-com-3-portas-inox-look-im7s/p/mlb39954242",
-    "titulo": "GELADEIRA DE RICO PARCELADA",
-    "loja": "Mercado Livre",
-    "preco": 5049,
-    "precoAntigo": null,
-    "cupom": "TECHMELI",
-    "link": "https://meli.la/1m3EGgL",
-    "produto": "https://www.mercadolivre.com.br/geladeira-electrolux-frost-free-inverter-480l-com-3-portas-inox-look-im7s/p/mlb39954242",
-    "imagem": "img/36189723ea29dd47.jpg",
-    "data": "2026-12-02T19:39:05.521Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-camisetas-tommy-hilfiger-big-logo-est1985-pretabranca/up/mlbu6023596805",
-    "titulo": "PREÇÃO NA PEITA DA TOMMY",
-    "loja": "Mercado Livre",
-    "preco": 192,
-    "precoAntigo": 269,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/1Zktje1",
-    "produto": "https://www.mercadolivre.com.br/kit-camisetas-tommy-hilfiger-big-logo-est1985-pretabranca/up/mlbu6023596805",
-    "imagem": "img/704d314577437417.jpg",
-    "data": "2026-12-02T19:39:03.988Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/iphone-17e-512gb-branco/p/mlb66130040",
-    "titulo": "IPHONE 17E 512GB",
-    "loja": "Mercado Livre",
-    "preco": 4873,
-    "precoAntigo": 8499,
-    "cupom": "TECHMELI",
-    "link": "https://meli.la/2Unrq7D",
-    "produto": "https://www.mercadolivre.com.br/iphone-17e-512gb-branco/p/mlb66130040",
-    "imagem": "img/e006dd5f524b4132.jpg",
-    "data": "2026-12-02T19:36:49.171Z"
   }
 ]
