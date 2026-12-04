@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-de-corrida-duramo-rc2-adidas/up/mlbu3980242341",
+    "titulo": "PERFEITO PRA CORRIDAS LEVES",
+    "loja": "Mercado Livre",
+    "preco": 180,
+    "precoAntigo": 379,
+    "cupom": "",
+    "link": "https://meli.la/271W4jd",
+    "produto": "https://www.mercadolivre.com.br/tenis-de-corrida-duramo-rc2-adidas/up/mlbu3980242341",
+    "imagem": "img/3c0704db8dfd8123.jpg",
+    "data": "2026-12-04T21:23:14.706Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/top-calvin-klein-regata-fitness-cotton-conforto-original/up/mlbu3906358435",
     "titulo": "TOP DA CK PRAS MENINAS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3792649671-calca-alfaiataria-feminina-wide-leg-social-cintura-alta-_jm",
     "imagem": "img/f8f7ae25256764ee.jpg",
     "data": "2026-12-03T20:09:21.426Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0763w2sn6",
-    "titulo": "NA TERCEIRA DOSE JÁ VIRA FLUENTE",
-    "loja": "Amazon",
-    "preco": 79,
-    "precoAntigo": 120,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0763W2SN6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0763w2sn6",
-    "imagem": "img/b6f49454260c0812.jpg",
-    "data": "2026-12-03T20:08:35.986Z"
   }
 ]
