@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4072926811-jaqueta-de-couro-ecologica-masculina-courino-resistente-duravel-impermeavel-motoqueiro-inverno-masculino-_jm",
+    "titulo": "JAQUETA COURINO ATITUDE",
+    "loja": "Mercado Livre",
+    "preco": 76.85,
+    "precoAntigo": 229.99,
+    "cupom": "",
+    "link": "https://meli.la/2FUkzKe",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4072926811-jaqueta-de-couro-ecologica-masculina-courino-resistente-duravel-impermeavel-motoqueiro-inverno-masculino-_jm",
+    "imagem": "img/f1affcc82fc1166e.jpg",
+    "data": "2026-12-04T23:15:59.298Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mini-fogareiro-portatil-gas-dobravel-ign-automatica-camping/up/mlbu3783568906",
+    "titulo": "ATENÇÃO BICICLETEIROS",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 53,
+    "cupom": "",
+    "link": "https://meli.la/1vDGsKR",
+    "produto": "https://www.mercadolivre.com.br/mini-fogareiro-portatil-gas-dobravel-ign-automatica-camping/up/mlbu3783568906",
+    "imagem": "img/0a112ca8ea509c68.jpg",
+    "data": "2026-12-04T23:12:46.607Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cwb2h5jx",
+    "titulo": "O QUERIDINHO DA EUDORA",
+    "loja": "Amazon",
+    "preco": 54,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CWB2H5JX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cwb2h5jx",
+    "imagem": "img/049def70250979cd.jpg",
+    "data": "2026-12-04T23:08:16.800Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jogo-lencol-casal-3pc-400-fios-hipercal-conforto-macio-cor-bordo-desenho-do-tecido-liso/p/mlb43797034",
     "titulo": "O LENÇOL PARECENDO QUEIJO SUÍÇO E VC N TROCA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3925474800-shorts-jeans-feminino-cordo-cintura-alta-levanta-bumbum-_jm",
     "imagem": "img/5c27f9426cebeb03.jpg",
     "data": "2026-12-03T22:13:30.797Z"
-  },
-  {
-    "id": "ae:1005011822691924",
-    "titulo": "Carregador XIAOMI 45W 33W com carregamento turbo rápido, cabo USB-C e adaptador de viagem ",
-    "loja": "AliExpress",
-    "preco": 42.3,
-    "precoAntigo": 93.49,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4BbiYql",
-    "produto": "ae:1005011822691924",
-    "imagem": "img/adccce6989d39cbc.jpg",
-    "data": "2026-12-03T22:05:34.760Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bbxpr65r",
-    "titulo": "PARE DE OUVIR A PLAYLIST DA ACADEMIA",
-    "loja": "Amazon",
-    "preco": 87,
-    "precoAntigo": 179,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BBXPR65R?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bbxpr65r",
-    "imagem": "img/71c47b11d08b7cca.jpg",
-    "data": "2026-12-03T21:58:00.836Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4169689055-kit-12-pares-meia-soquete-cano-curto-algodo-anti-chule-_jm",
-    "titulo": "NÃO EXISTE MELHOR CxB QUE ESSAS AQUI",
-    "loja": "Mercado Livre",
-    "preco": 22,
-    "precoAntigo": 39,
-    "cupom": "",
-    "link": "https://meli.la/1PWh42S",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4169689055-kit-12-pares-meia-soquete-cano-curto-algodo-anti-chule-_jm",
-    "imagem": "img/f30de3e89fdaa0e5.jpg",
-    "data": "2026-12-03T21:52:45.089Z"
   }
 ]
