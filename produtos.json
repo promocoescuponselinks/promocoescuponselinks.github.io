@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0djhh51x9",
+    "titulo": "BAIXOU O NOTEBOOK PRO SEU HOME OFFICE",
+    "loja": "Amazon",
+    "preco": 3353,
+    "precoAntigo": null,
+    "cupom": "25IMPERDIVEL",
+    "link": "https://www.amazon.com.br/dp/B0DJHH51X9?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0djhh51x9",
+    "imagem": "img/d0cffadb3cc81c8b.jpg",
+    "data": "2026-12-04T21:00:00.793Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/viseira-nike-dri-fit-ace-visor-cor-pretobranco-tamanho-mg/p/mlb56153507",
     "titulo": "PREÇÃO NA VISEIRA DA NIKE",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/lavadora-de-alta-pressao-krcher-compacta-1500-psi-1400w-300lh-com-aplicador-de-detergente-e-lanca-regulavel/p/mlb25371983",
     "imagem": "img/c0cba3d3b4a78781.jpg",
     "data": "2026-12-03T20:02:37.495Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4582996670-4-camisetas-masculina-dry-fit-premium-camisa-academia-kit-_jm",
-    "titulo": "KIT 4 CAMISETAS DRY FIT: SUOR SECA RAPIDINHO",
-    "loja": "Mercado Livre",
-    "preco": 63.5,
-    "precoAntigo": 131.45,
-    "cupom": "",
-    "link": "https://meli.la/16uLiv4",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4582996670-4-camisetas-masculina-dry-fit-premium-camisa-academia-kit-_jm",
-    "imagem": "img/b273badcbf723daf.jpg",
-    "data": "2026-12-03T20:01:20.978Z"
   }
 ]
