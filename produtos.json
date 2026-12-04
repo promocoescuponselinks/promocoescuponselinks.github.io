@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/monitor-gamer-aoc-serie-b30-215-full-hd-gaming-120hz-1ms-22b30hm23-cor-preto/p/mlb50200257",
+    "titulo": "TOME SUA SEGUNDA TELA",
+    "loja": "Mercado Livre",
+    "preco": 329.31,
+    "precoAntigo": null,
+    "cupom": "6OMELI",
+    "link": "https://meli.la/2Zg2Q6h",
+    "produto": "https://www.mercadolivre.com.br/monitor-gamer-aoc-serie-b30-215-full-hd-gaming-120hz-1ms-22b30hm23-cor-preto/p/mlb50200257",
+    "imagem": "img/8b391b00e0df35c8.jpg",
+    "data": "2026-12-04T13:47:14.346Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-e-feminino-caven-20-mono-bdp-puma/up/mlbu3852228884",
+    "titulo": "VAI TOMANDO ESSE PISANTE DA PUMA",
+    "loja": "Mercado Livre",
+    "preco": 178,
+    "precoAntigo": 499.99,
+    "cupom": "",
+    "link": "https://meli.la/2oqDC2d",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-e-feminino-caven-20-mono-bdp-puma/up/mlbu3852228884",
+    "imagem": "img/409ade4dc6c65ca8.jpg",
+    "data": "2026-12-04T13:41:59.039Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/adega-de-vinho-electrolux-8-garrafas-uma-porta-acabamento-em-aluminio-acb08-bivolt-preto/p/mlb19728377",
     "titulo": "NÃO DEIXE SEUS VINHOS NO ARMÁRIO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005010423580724",
     "imagem": "img/5ac606f8e1b98450.jpg",
     "data": "2026-12-03T04:41:12.448Z"
-  },
-  {
-    "id": "ae:1005013266250432",
-    "titulo": "Capa Protetora para Apple Watch 45/41/44/40/42/38/46/49 mm Acessórios Protetor de PC para ",
-    "loja": "AliExpress",
-    "preco": 23.48,
-    "precoAntigo": 47.69,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3Wy0x8v",
-    "produto": "ae:1005013266250432",
-    "imagem": "img/22c804c1ca27864c.jpg",
-    "data": "2026-12-03T03:11:13.014Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bytlphbc",
-    "titulo": "FACILMENTE O MELHOR SABOR DE MONSTER",
-    "loja": "Amazon",
-    "preco": 51.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BYTLPHBC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bytlphbc",
-    "imagem": "img/79b90b7ec1baeec7.jpg",
-    "data": "2026-12-03T01:53:12.405Z"
   }
 ]
