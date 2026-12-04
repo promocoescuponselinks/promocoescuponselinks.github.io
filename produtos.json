@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/panettone-kopenhagen-trufado-chocolate-660g/dp/b0h7t4ndwy",
+    "titulo": "CHEGA DE PANETONE RUIM NA CEIA 🫵",
+    "loja": "Amazon",
+    "preco": 78.32,
+    "precoAntigo": null,
+    "cupom": "TAVALENDO20",
+    "link": "https://www.amazon.com.br/dp/B0H7T4NDWY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/panettone-kopenhagen-trufado-chocolate-660g/dp/b0h7t4ndwy",
+    "imagem": "img/45c4df385a52c974.jpg",
+    "data": "2026-12-04T10:12:43.301Z"
+  },
+  {
     "id": "ae:1005008932814378",
     "titulo": "Suportes para copos de carrinho de bebê, suporte para garrafa de carrinho de bebê, design ",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07yn9m2mh",
     "imagem": "img/91f236a9ccb2a8ac.jpg",
     "data": "2026-12-02T20:32:19.602Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/conjunto-calca-e-blusa-de-moletom-liso-masculino-unissex/up/mlbu3063802253",
-    "titulo": "TÁ DADO ESSE CONJUNTO",
-    "loja": "Mercado Livre",
-    "preco": 48,
-    "precoAntigo": 198,
-    "cupom": "ECONOMIZE",
-    "link": "https://meli.la/1xKgHVs",
-    "produto": "https://www.mercadolivre.com.br/conjunto-calca-e-blusa-de-moletom-liso-masculino-unissex/up/mlbu3063802253",
-    "imagem": "img/364b85f7e2c10a5f.jpg",
-    "data": "2026-12-02T20:24:04.116Z"
   }
 ]
