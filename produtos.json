@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-fran-choco-eyes-mascara-marrom-by-franciny-ehlke/p/mlb52860605",
+    "titulo": "MÁSCARA CHOCO EYES: OLHAR MARCANTE NA HORA 👁️👄👁️",
+    "loja": "Mercado Livre",
+    "preco": 19.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2T3836U",
+    "produto": "https://www.mercadolivre.com.br/kit-fran-choco-eyes-mascara-marrom-by-franciny-ehlke/p/mlb52860605",
+    "imagem": "img/4e5381b56e8e2286.jpg",
+    "data": "2026-12-04T00:51:58.331Z"
+  },
+  {
+    "id": "ae:1005013266242582",
+    "titulo": "Pulseira de aço inoxidável de 20 mm e 22 mm compatível com Samsung Galaxy Watch, pulseira ",
+    "loja": "AliExpress",
+    "preco": 11.89,
+    "precoAntigo": 24.9,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c37VjsyZ",
+    "produto": "ae:1005013266242582",
+    "imagem": "img/a6613832e67669dc.jpg",
+    "data": "2026-12-04T00:47:59.613Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0ckwdpn2h",
     "titulo": "AQUI EU BEBO DE GUTI GUTI",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0fp8t2rdc",
     "imagem": "img/6b6eee97d938d0af.jpg",
     "data": "2026-12-02T19:14:19.252Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/notebook-gamer-acer-nitro-v-15-com-placa-nvidia-geforce-rtx-4050-6gb-processador-amd-ryzen-7-7735hs-8gb-de-memoria-ram-ddr5-armazenamento-512gb-ssd-tela-156-full-hd-165hz-ips-linux-anv15-41-r6j0/p/mlb70538747",
-    "titulo": "NOVO CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/13kKwPk",
-    "produto": "https://www.mercadolivre.com.br/notebook-gamer-acer-nitro-v-15-com-placa-nvidia-geforce-rtx-4050-6gb-processador-amd-ryzen-7-7735hs-8gb-de-memoria-ram-ddr5-armazenamento-512gb-ssd-tela-156-full-hd-165hz-ips-linux-anv15-41-r6j0/p/mlb70538747",
-    "imagem": "img/09f6617535a0cf5b.jpg",
-    "data": "2026-12-02T19:13:16.363Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5414371776-kit-3-shorts-de-corrida-dry-alpha-_jm",
-    "titulo": "BERMA PROS CORREDORES",
-    "loja": "Mercado Livre",
-    "preco": 99,
-    "precoAntigo": 209,
-    "cupom": "MODODIVA",
-    "link": "https://meli.la/1WQseS8",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5414371776-kit-3-shorts-de-corrida-dry-alpha-_jm",
-    "imagem": "img/1fb1ea41aad96be3.jpg",
-    "data": "2026-12-02T19:12:05.977Z"
   }
 ]
