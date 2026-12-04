@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/aparelho-de-jantar-e-cha-20-pecas-donna-mandala/p/mlb33317497",
+    "titulo": "PRA VOCÊ IMPRESSIONAR NA CEIA DE NATAL",
+    "loja": "Mercado Livre",
+    "preco": 179,
+    "precoAntigo": 299,
+    "cupom": "",
+    "link": "https://meli.la/1PoLyna",
+    "produto": "https://www.mercadolivre.com.br/aparelho-de-jantar-e-cha-20-pecas-donna-mandala/p/mlb33317497",
+    "imagem": "img/3b1679bf98ec6558.jpg",
+    "data": "2026-12-04T11:04:04.635Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0h7td1ghq",
+    "titulo": "MENOS DE 100 CONTO NO PANETTONE KOPENHAGEN",
+    "loja": "Amazon",
+    "preco": 97,
+    "precoAntigo": 139,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H7TD1GHQ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h7td1ghq",
+    "imagem": "img/e406ad4b7a27cb9b.jpg",
+    "data": "2026-12-04T11:02:59.441Z"
+  },
+  {
     "id": "https://www.amazon.com.br/panettone-kopenhagen-trufado-chocolate-660g/dp/b0h7t4ndwy",
     "titulo": "CHEGA DE PANETONE RUIM NA CEIA 🫵",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/soldiers-nutrition-whey-protein-primal/dp/b0dfhcj1d4",
     "imagem": "img/a5ae0573358c64fd.jpg",
     "data": "2026-12-02T20:36:04.761Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1337417367/58214685287",
-    "titulo": "18 CONTO CADA PEITA ALPHA",
-    "loja": "Shopee",
-    "preco": 91,
-    "precoAntigo": 249,
-    "cupom": "ULT1M0D0D14",
-    "link": "https://shopee.com.br/opaanlp/1337417367/58214685287?__mobile__=1&credential_token=3fbCuxANXURcHY7jd3DycMw3un6ZMhrdtcx5vLhdgPQbq&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1337417367/58214685287",
-    "imagem": "img/255f41c2cddf760f.jpg",
-    "data": "2026-12-02T20:35:28.660Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07yn9m2mh",
-    "titulo": "TÁ LIBERADO COLOCAR TUDO NA PIZZA",
-    "loja": "Amazon",
-    "preco": 9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07YN9M2MH?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07yn9m2mh",
-    "imagem": "img/91f236a9ccb2a8ac.jpg",
-    "data": "2026-12-02T20:32:19.602Z"
   }
 ]
