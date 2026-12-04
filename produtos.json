@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/bermuda-jeans-baggy-grafite-modelagem-oversized-estilo/up/mlbu5782085417",
+    "titulo": "BERMA OVERSIZED",
+    "loja": "Mercado Livre",
+    "preco": 58,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/1gbf4ei",
+    "produto": "https://www.mercadolivre.com.br/bermuda-jeans-baggy-grafite-modelagem-oversized-estilo/up/mlbu5782085417",
+    "imagem": "img/8d5323fbfa35832e.jpg",
+    "data": "2026-12-04T15:16:29.152Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/bolsa-nike-brasilia-40l-unissex/up/mlbu5765394622",
+    "titulo": "MÍDIA DEMAIS PRO TREINO",
+    "loja": "Mercado Livre",
+    "preco": 143,
+    "precoAntigo": 350,
+    "cupom": "VFMELI",
+    "link": "https://meli.la/22C2k92",
+    "produto": "https://www.mercadolivre.com.br/bolsa-nike-brasilia-40l-unissex/up/mlbu5765394622",
+    "imagem": "img/210f44d7f5d1bf93.jpg",
+    "data": "2026-12-04T15:13:29.001Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/celular-smartphone-samsung-a07-4g-dual-chip-128gb-4gb-ram-verde/p/mlb55027908",
     "titulo": "CELULAR SAMSUNG COM 128GB PRA GUARDAR APPS E FOTOS SEM PRECISAR FICAR DESINSTALADO APP TODA HORA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/celular-samsung-galaxy-a08-128gb-4gb-ram-6000mah-azul-escuro/p/mlb79122909",
     "imagem": "img/abf98191b206a4fa.jpg",
     "data": "2026-12-03T12:14:58.334Z"
-  },
-  {
-    "id": "ae:1005010011213872",
-    "titulo": "50 pçs cor misturada lagosta fecho cabos cinta encantos cordão corda de pulso para telefon",
-    "loja": "AliExpress",
-    "preco": 11.18,
-    "precoAntigo": 28.97,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4WaKXYv",
-    "produto": "ae:1005010011213872",
-    "imagem": "img/ecfcd9cba8eaa44e.jpg",
-    "data": "2026-12-03T12:11:12.661Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-free/up/mlbu3121525960",
-    "titulo": "CHEGA DE BOTAR A CULPA NO MONITOR",
-    "loja": "Mercado Livre",
-    "preco": 902.99,
-    "precoAntigo": null,
-    "cupom": "CASAMELI",
-    "link": "https://meli.la/1Mps7RS",
-    "produto": "https://www.mercadolivre.com.br/monitor-gamer-samsung-odyssey-g5-32-qhd-165hz-1ms-free/up/mlbu3121525960",
-    "imagem": "img/f07e0c86567de581.jpg",
-    "data": "2026-12-03T12:08:58.142Z"
   }
 ]
