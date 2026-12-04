@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5242634806-kit-3-camisetas-masculina-dry-alpha-lobo-geometrico-_jm",
+    "titulo": "3 CAMISETAS PRA ACADEMIA",
+    "loja": "Mercado Livre",
+    "preco": 2,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2JC66pb",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5242634806-kit-3-camisetas-masculina-dry-alpha-lobo-geometrico-_jm",
+    "imagem": "img/b592c8ec1b2d9a74.jpg",
+    "data": "2026-12-04T22:17:15.121Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/smart-tv-tcl-65-polegadas-qled-4k-t6c-wifi-bluetooth-google-tv-tela-hva-e-hdr10-65t6c/p/mlb66104173",
+    "titulo": "TCL QLED 65\": CINEMA SEM SAIR DO SOFÁ",
+    "loja": "Mercado Livre",
+    "preco": 3734,
+    "precoAntigo": 6699,
+    "cupom": "",
+    "link": "https://meli.la/2uhcnN2",
+    "produto": "https://www.mercadolivre.com.br/smart-tv-tcl-65-polegadas-qled-4k-t6c-wifi-bluetooth-google-tv-tela-hva-e-hdr10-65t6c/p/mlb66104173",
+    "imagem": "img/1cf60e400e69ad95.jpg",
+    "data": "2026-12-04T22:13:59.064Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/patinete-infantil-dobravel-3-rodas-luz-led-trixy-maxi-toys/p/mlb65758939",
+    "titulo": "DIA DAS CRIANÇAS TÁ CHEGANDO",
+    "loja": "Mercado Livre",
+    "preco": 45,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/2UTc9E8",
+    "produto": "https://www.mercadolivre.com.br/patinete-infantil-dobravel-3-rodas-luz-led-trixy-maxi-toys/p/mlb65758939",
+    "imagem": "img/a0f6b29f9e27daba.jpg",
+    "data": "2026-12-04T22:13:30.043Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/lanterna-tatica-led-mais-forte-do-mundo-1000m-potente-zoom-telescopico-alto-brilho-resistente-agua-sitio-fazenda-apegashop/p/mlb80613939",
     "titulo": "MANDE MENSAGEM PRO ET BILU",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/pasta-de-amendoim-integral-torrado-1kg-growth-supplements-natural/p/mlb79160404",
     "imagem": "img/885dac4757263e37.jpg",
     "data": "2026-12-03T21:24:15.349Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4329880807-conjunto-fitness-academia-top-shorts-meia-coxa-cintura-alta-_jm",
-    "titulo": "TÁ DADO ESSE CONJUNTINHO MENINAS",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1TRgJof",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4329880807-conjunto-fitness-academia-top-shorts-meia-coxa-cintura-alta-_jm",
-    "imagem": "img/16cb20c3895e89c5.jpg",
-    "data": "2026-12-03T21:17:30.125Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/suplemento-em-po-max-titanium-dr-peanut-whey-protein-concentrado-wpc-pote-900g-sabor-bombom-italiano/p/mlb46446309",
-    "titulo": "FACILMENTE O WHEY MAIS GOSTOSO",
-    "loja": "Mercado Livre",
-    "preco": 134,
-    "precoAntigo": 229,
-    "cupom": "CUIDADOESSENCIAL",
-    "link": "https://meli.la/13riJCP",
-    "produto": "https://www.mercadolivre.com.br/suplemento-em-po-max-titanium-dr-peanut-whey-protein-concentrado-wpc-pote-900g-sabor-bombom-italiano/p/mlb46446309",
-    "imagem": "img/b8ad09a76a07e2b8.jpg",
-    "data": "2026-12-03T21:16:00.239Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b079vpddbf",
-    "titulo": "SÓ ÁGUA NÃO BASTA MINHA CARNICINHA",
-    "loja": "Amazon",
-    "preco": 13.16,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B079VPDDBF?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b079vpddbf",
-    "imagem": "img/d2357a584af22f25.jpg",
-    "data": "2026-12-03T20:43:00.443Z"
   }
 ]
