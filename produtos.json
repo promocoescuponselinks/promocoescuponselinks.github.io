@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/heemli-ducha-chuveiro-alta-autolimpante-articulavel-quadrada/up/mlbu3849003389",
+    "titulo": "NA LEROY É MAIS CARO",
+    "loja": "Mercado Livre",
+    "preco": 38,
+    "precoAntigo": 85,
+    "cupom": "COMBINACUPOM",
+    "link": "https://meli.la/2HaGBSy",
+    "produto": "https://www.mercadolivre.com.br/heemli-ducha-chuveiro-alta-autolimpante-articulavel-quadrada/up/mlbu3849003389",
+    "imagem": "img/a4682b3efbee8515.jpg",
+    "data": "2026-12-04T20:07:30.056Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/short-volei-masculino-polo-wear/up/mlbu3750011470",
+    "titulo": "O FAMOSO SHORTINHO DA POLO WEAR",
+    "loja": "Mercado Livre",
+    "preco": 53,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/2wsZuTk",
+    "produto": "https://www.mercadolivre.com.br/short-volei-masculino-polo-wear/up/mlbu3750011470",
+    "imagem": "img/4c37cdd1fab9d89b.jpg",
+    "data": "2026-12-04T20:02:14.641Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/o-boticario-glamour-midnight-feminino-colonia-desodorante-spray-75ml/p/mlb24310715",
+    "titulo": "GLAMOUR MIDNIGHT, PRA BRILHAR À NOITE",
+    "loja": "Mercado Livre",
+    "preco": 99.9,
+    "precoAntigo": 199.9,
+    "cupom": "",
+    "link": "https://meli.la/1wcFUUC",
+    "produto": "https://www.mercadolivre.com.br/o-boticario-glamour-midnight-feminino-colonia-desodorante-spray-75ml/p/mlb24310715",
+    "imagem": "img/ad975d7762e10479.jpg",
+    "data": "2026-12-04T19:57:59.150Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jogo-de-talheres-aco-inox-e-madeira-12-pecas-tramontina-22399-cor-marrom/p/mlb32486600",
     "titulo": "OLHA O PREÇO NA LOJA FÍSICA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005007937953912",
     "imagem": "img/dd7703197a4f557c.jpg",
     "data": "2026-12-03T18:57:21.709Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cpngrfvz",
-    "titulo": "CORREE, PREÇÃO NO MELHOR JOGO",
-    "loja": "Amazon",
-    "preco": 9,
-    "precoAntigo": 34,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CPNGRFVZ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cpngrfvz",
-    "imagem": "img/2b4de2d2f2963c93.jpg",
-    "data": "2026-12-03T18:54:20.777Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-de-panelas-antiaderentes-10-pecas-baunilha-nacional/p/mlb69042742",
-    "titulo": "PANELAS NACIONAL: NADA GRUDA NO FOGÃO",
-    "loja": "Mercado Livre",
-    "preco": 189.9,
-    "precoAntigo": 269.9,
-    "cupom": "",
-    "link": "https://meli.la/1exaV7w",
-    "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-antiaderentes-10-pecas-baunilha-nacional/p/mlb69042742",
-    "imagem": "img/8e4a590eb7640d90.jpg",
-    "data": "2026-12-03T18:53:22.764Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b081vvj9fw",
-    "titulo": "PREÇÃO NA CREATINA DA NUTRATA",
-    "loja": "Amazon",
-    "preco": 60,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B081VVJ9FW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b081vvj9fw",
-    "imagem": "img/d79cf175e7f8f458.jpg",
-    "data": "2026-12-03T18:47:35.931Z"
   }
 ]
