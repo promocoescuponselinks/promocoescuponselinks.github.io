@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/adega-de-vinho-electrolux-8-garrafas-uma-porta-acabamento-em-aluminio-acb08-bivolt-preto/p/mlb19728377",
+    "titulo": "NÃO DEIXE SEUS VINHOS NO ARMÁRIO",
+    "loja": "Mercado Livre",
+    "preco": 597.64,
+    "precoAntigo": null,
+    "cupom": "PROMOTECHCASA",
+    "link": "https://meli.la/1DTLWqw",
+    "produto": "https://www.mercadolivre.com.br/adega-de-vinho-electrolux-8-garrafas-uma-porta-acabamento-em-aluminio-acb08-bivolt-preto/p/mlb19728377",
+    "imagem": "img/091eeef616f48443.jpg",
+    "data": "2026-12-04T13:34:28.953Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/ar-condicionado-12k-lg-dual-inverter-voice-ia-frio-220v/up/mlbu5629495924",
+    "titulo": "AR CONDICIONADO 12.000 BTUS LG DUAL INVERTER",
+    "loja": "Mercado Livre",
+    "preco": 2136,
+    "precoAntigo": null,
+    "cupom": "PROMOTECHCASA",
+    "link": "https://meli.la/1JXE8ma",
+    "produto": "https://www.mercadolivre.com.br/ar-condicionado-12k-lg-dual-inverter-voice-ia-frio-220v/up/mlbu5629495924",
+    "imagem": "img/5c0f6475506766aa.jpg",
+    "data": "2026-12-04T13:34:01.559Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b/p/mlb79391475",
+    "titulo": "ULTRAGEAR 27\" NO PRECINHO QUE SEU SETUP PRECISA!",
+    "loja": "Mercado Livre",
+    "preco": 620,
+    "precoAntigo": 1039,
+    "cupom": "LGNOMELI",
+    "link": "https://meli.la/1CmY2X7",
+    "produto": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b/p/mlb79391475",
+    "imagem": "img/ac7d16bbc62ea302.jpg",
+    "data": "2026-12-04T13:33:59.747Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/monitor-gamer-27-acer-nitro-kg3-com-tela-full-hd-120hz-ips-resposta-de-1ms-vrb-tecnologia-adaptive-sync-game-mode-protecao-visual-acervisioncare-design-zeroframe-entradas-hdmi-e-vga-kg273-g0bi/p/mlb45790666",
     "titulo": "MONITOR ACER NITRO 27\" PRO SEU SETUP!",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0bytlphbc",
     "imagem": "img/79b90b7ec1baeec7.jpg",
     "data": "2026-12-03T01:53:12.405Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-toalhas-de-rosto-algodao-felpudas/up/mlbu3707520005",
-    "titulo": "DUAS TOALHAS POR MENOS DE 20 REAIS",
-    "loja": "Mercado Livre",
-    "preco": 19.82,
-    "precoAntigo": 35.99,
-    "cupom": "",
-    "link": "https://meli.la/2nNnd96",
-    "produto": "https://www.mercadolivre.com.br/kit-2-toalhas-de-rosto-algodao-felpudas/up/mlbu3707520005",
-    "imagem": "img/05b5e69d0fc2bccc.jpg",
-    "data": "2026-12-03T01:53:11.990Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pulverizador-de-espuma-eletrico-2l-74v-usb-c-para-lavagem-e-limpeza-automotiva/p/mlb82389361",
-    "titulo": "PRA LIMPAR SEU CARRINHO",
-    "loja": "Mercado Livre",
-    "preco": 58,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/2tv8nEp",
-    "produto": "https://www.mercadolivre.com.br/pulverizador-de-espuma-eletrico-2l-74v-usb-c-para-lavagem-e-limpeza-automotiva/p/mlb82389361",
-    "imagem": "img/796f45b34175ae37.jpg",
-    "data": "2026-12-03T01:51:12.456Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/chuteira-futsal-masculina-kick-umbro/up/mlbu3730729925",
-    "titulo": "FUI CAMPEÃO DO INTERCLASSE USANDO ESSA",
-    "loja": "Mercado Livre",
-    "preco": 70,
-    "precoAntigo": 179,
-    "cupom": "",
-    "link": "https://meli.la/2oiNpPJ",
-    "produto": "https://www.mercadolivre.com.br/chuteira-futsal-masculina-kick-umbro/up/mlbu3730729925",
-    "imagem": "img/1ad6dd5b47b7dafa.jpg",
-    "data": "2026-12-03T01:50:57.100Z"
   }
 ]
