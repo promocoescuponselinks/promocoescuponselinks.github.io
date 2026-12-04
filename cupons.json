@@ -1,5 +1,56 @@
 [
   {
+    "codigo": "PROMOTECHCASA",
+    "desconto": "10% OFF",
+    "info": [
+      "Eletrodomésticos",
+      "Compra mín.: R$199 | Desconto máx: R$150"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-04T13:01:59.820Z"
+  },
+  {
+    "codigo": "ECONOMIZEI22",
+    "desconto": "22% OFF",
+    "info": [
+      "Compra mín.: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1BscroF",
+    "loja": "Mercado Livre",
+    "data": "2026-12-04T13:01:59.820Z"
+  },
+  {
+    "codigo": "PEGUEISEU30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mín.: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2KpdYnu",
+    "loja": "Mercado Livre",
+    "data": "2026-12-04T13:01:59.820Z"
+  },
+  {
+    "codigo": "MELIVIP18",
+    "desconto": "18% OFF",
+    "info": [
+      "Compra mín.: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1c15BwN",
+    "loja": "Mercado Livre",
+    "data": "2026-12-04T13:01:59.820Z"
+  },
+  {
+    "codigo": "APROVEITA22",
+    "desconto": "22% OFF",
+    "info": [
+      "Compra mín.: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1r2qkHc",
+    "loja": "Mercado Livre",
+    "data": "2026-12-04T13:01:59.820Z"
+  },
+  {
     "codigo": "SUPERPROMO35",
     "desconto": "35% OFF",
     "info": [
