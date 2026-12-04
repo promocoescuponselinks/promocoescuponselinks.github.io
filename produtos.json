@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dpxsdd9r",
+    "titulo": "PEDIGREE PRO SEU DOGINHO",
+    "loja": "Amazon",
+    "preco": 39,
+    "precoAntigo": 52,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DPXSDD9R?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dpxsdd9r",
+    "imagem": "img/3699fdafcb63a93f.jpg",
+    "data": "2026-12-04T16:25:29.927Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-carolina-herrera-bad-boy-cobalt-eau-de-parfum-electrique-150ml-masculino/p/mlb24219609",
+    "titulo": "BAD BOY COBALT PRA CHEGAR CHEIROSO NAS FESTAS!",
+    "loja": "Mercado Livre",
+    "preco": 599,
+    "precoAntigo": 1104,
+    "cupom": "6OMELI",
+    "link": "https://meli.la/2DB84Y7",
+    "produto": "https://www.mercadolivre.com.br/perfume-carolina-herrera-bad-boy-cobalt-eau-de-parfum-electrique-150ml-masculino/p/mlb24219609",
+    "imagem": "img/e5c4567647c176bc.jpg",
+    "data": "2026-12-04T16:23:59.414Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/bolsa-portatil-puma-phase-portable-puma/up/mlbu5430944464",
+    "titulo": "BAG MINIMALISTA DA PUMA",
+    "loja": "Mercado Livre",
+    "preco": 51,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1cJsKLL",
+    "produto": "https://www.mercadolivre.com.br/bolsa-portatil-puma-phase-portable-puma/up/mlbu5430944464",
+    "imagem": "img/20e99d3073dc7f9d.jpg",
+    "data": "2026-12-04T16:22:30.879Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-2-hidratantes-corporais-arabes-200g-fixacao-prolongada/up/mlbu5202893106",
     "titulo": "25 CONTO CADA HIDRATANTE ÁRABE",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-7853466364-bermuda-sarja-masculina-polo-wear-_jm",
     "imagem": "img/fa79e55fe22ce71c.jpg",
     "data": "2026-12-03T13:40:29.296Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/escova-secadora-britania-nanoceramica-1300w-infrared-bes24p-bivolt/p/mlb19758350",
-    "titulo": "ESCOVA SECADORA PRA DEIXAR O CABELO LISO E SEDOSO EM POUCOS MINUTOS",
-    "loja": "Mercado Livre",
-    "preco": 85,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/1QZxgSz",
-    "produto": "https://www.mercadolivre.com.br/escova-secadora-britania-nanoceramica-1300w-infrared-bes24p-bivolt/p/mlb19758350",
-    "imagem": "img/3b774556e28ae8f3.jpg",
-    "data": "2026-12-03T13:33:13.062Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-pele-sensivel-cicaplast-baume-b5-40ml-la-roche-posay-gel-effaclar-300g-la-roche-posay/up/mlbu4264881138",
-    "titulo": "COMBÃO DA LA ROCHE POSAYY",
-    "loja": "Mercado Livre",
-    "preco": 124,
-    "precoAntigo": 163,
-    "cupom": "MELIMX",
-    "link": "https://meli.la/1yGtFDb",
-    "produto": "https://www.mercadolivre.com.br/kit-pele-sensivel-cicaplast-baume-b5-40ml-la-roche-posay-gel-effaclar-300g-la-roche-posay/up/mlbu4264881138",
-    "imagem": "img/b66aaeab0b082c46.jpg",
-    "data": "2026-12-03T13:25:28.441Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/notebook-vaio-fe16-amd-ryzen-5-5625u-16gb-ram-512gb-ssd-windows-11-home-wi-fi-6-tela-16-ips-full-hd-wuxga-permite-expansao-de-ram-e-ssd-cinza-grafite/p/mlb45513180",
-    "titulo": "NOTEBOOK VAIO COM RYZEN 5 E 16GB DE RAM!",
-    "loja": "Mercado Livre",
-    "preco": 4371.93,
-    "precoAntigo": 5699.9,
-    "cupom": "CASAMELI",
-    "link": "https://meli.la/1bLbCCf",
-    "produto": "https://www.mercadolivre.com.br/notebook-vaio-fe16-amd-ryzen-5-5625u-16gb-ram-512gb-ssd-windows-11-home-wi-fi-6-tela-16-ips-full-hd-wuxga-permite-expansao-de-ram-e-ssd-cinza-grafite/p/mlb45513180",
-    "imagem": "img/b350d51ef2d8efbf.jpg",
-    "data": "2026-12-03T13:25:12.878Z"
   }
 ]
