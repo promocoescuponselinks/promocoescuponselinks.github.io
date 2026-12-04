@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0g2mkf77y",
+    "titulo": "TEC TEC TEC TEC TEC TEC TEC",
+    "loja": "Amazon",
+    "preco": 152,
+    "precoAntigo": 299,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0G2MKF77Y?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0g2mkf77y",
+    "imagem": "img/2d5437d2b257339b.jpg",
+    "data": "2026-12-04T01:25:27.489Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/oil-reparador-absolut-repair-30ml-loreal-professionnel/up/mlbu4369643117",
+    "titulo": "ABSOLUT REPAIR OIL: FIOS RENOVADOS EM GOTAS",
+    "loja": "Mercado Livre",
+    "preco": 84.57,
+    "precoAntigo": 399.9,
+    "cupom": "",
+    "link": "https://meli.la/1d6iw2Q",
+    "produto": "https://www.mercadolivre.com.br/oil-reparador-absolut-repair-30ml-loreal-professionnel/up/mlbu4369643117",
+    "imagem": "img/f22445f4d6dc6813.jpg",
+    "data": "2026-12-04T01:23:57.986Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-4-bermuda-shorts-tactel-sandrini-elastano-academia-praia/up/mlbu3250896717",
+    "titulo": "14 CONTO CADA BERMUDA",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 124,
+    "cupom": "",
+    "link": "https://meli.la/1knLh14",
+    "produto": "https://www.mercadolivre.com.br/kit-4-bermuda-shorts-tactel-sandrini-elastano-academia-praia/up/mlbu3250896717",
+    "imagem": "img/ca3986cabe69c695.jpg",
+    "data": "2026-12-04T01:19:26.992Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b09b17mqlc",
+    "titulo": "VENTILADOR PRA ESPANTAR O CALORÃO 😱",
+    "loja": "Amazon",
+    "preco": 103.55,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09B17MQLC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09b17mqlc",
+    "imagem": "img/4f5011815d47dd55.jpg",
+    "data": "2026-12-04T01:17:59.001Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/bermuda-alive-jeans-classic-stone/up/mlbu4665418509",
     "titulo": "BERMUDA ALIVE JEANS: ESTILO SKATE NO DIA A DIA",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-3-bermuda-masculina-poliester-pra-academia-caminhada/up/mlbu3890134584",
     "imagem": "img/f4aa7899207bdd97.jpg",
     "data": "2026-12-02T19:27:17.882Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/notebook-acer-aspire-5-a515-45-r2a3-amd-ryzen-5-5500u-windows-11-home-8gb-512gb-ssd-156-full-hd/p/mlb22246671",
-    "titulo": "NOVO CUPOM NO MELI",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "TECHMELI",
-    "link": "https://meli.la/1r1jyy9",
-    "produto": "https://www.mercadolivre.com.br/notebook-acer-aspire-5-a515-45-r2a3-amd-ryzen-5-5500u-windows-11-home-8gb-512gb-ssd-156-full-hd/p/mlb22246671",
-    "imagem": "img/0f141514ef3906f6.jpg",
-    "data": "2026-12-02T19:25:33.964Z"
-  },
-  {
-    "id": "ae:1005012434153826",
-    "titulo": "Carregador Xiaomi 67W Tipo C Mi Hyper Turbo, Adaptador de Carregamento Rápido 67W para Xia",
-    "loja": "AliExpress",
-    "preco": 32.99,
-    "precoAntigo": 72.48,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3Giqz17",
-    "produto": "ae:1005012434153826",
-    "imagem": "img/22b369ee4dc9ce21.jpg",
-    "data": "2026-12-02T19:23:15.119Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-masculina-ess-logo-tee-puma/up/mlbu3319159780",
-    "titulo": "BASICA QUE FUNCIONA",
-    "loja": "Mercado Livre",
-    "preco": 65.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2mf77f1",
-    "produto": "https://www.mercadolivre.com.br/camiseta-masculina-ess-logo-tee-puma/up/mlbu3319159780",
-    "imagem": "img/1460b5d467b02007.jpg",
-    "data": "2026-12-02T19:22:35.605Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07v53cwfc",
-    "titulo": "TV LED 55\" LG 55SM8600 UHD 4K ThinQ AI, Smart TV, Tecnologia NanoCell, Nano Design, Processador Inteligente Alpha 7.",
-    "loja": "Amazon",
-    "preco": 757,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07V53CWFC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07v53cwfc",
-    "imagem": "img/3c268dc9b99165c8.jpg",
-    "data": "2026-12-02T19:22:33.847Z"
   }
 ]
