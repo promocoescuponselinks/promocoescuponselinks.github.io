@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fmywkpps",
+    "titulo": "UM HOMEM SEM UMA DESSA É APENAS UM MENINO",
+    "loja": "Amazon",
+    "preco": 125.4,
+    "precoAntigo": null,
+    "cupom": "IMPERDIVEL30",
+    "link": "https://www.amazon.com.br/dp/B0FMYWKPPS?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fmywkpps",
+    "imagem": "img/2347df40d3e4f494.jpg",
+    "data": "2026-12-05T13:44:39.675Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/carolina-herrera-212-nyc-seductive-body-spray-feminino-blz/up/mlbu1304013417",
+    "titulo": "PRA SAIR CHEIROSA DE CASA",
+    "loja": "Mercado Livre",
+    "preco": 143,
+    "precoAntigo": 196,
+    "cupom": "MELIXV",
+    "link": "https://meli.la/33zTErx",
+    "produto": "https://www.mercadolivre.com.br/carolina-herrera-212-nyc-seductive-body-spray-feminino-blz/up/mlbu1304013417",
+    "imagem": "img/519cc0aec2d04812.jpg",
+    "data": "2026-12-05T13:43:54.104Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/atentu-patinete-infantil-menina-menino-adulto-adolescente-preto-e-dobravel/p/mlb26008754",
+    "titulo": "PRA DESCER A RUA DE CASA DEPOIS DA ESCOLA",
+    "loja": "Mercado Livre",
+    "preco": 122,
+    "precoAntigo": 245,
+    "cupom": "MUNDOINFANTIL",
+    "link": "https://meli.la/1WLi2A1",
+    "produto": "https://www.mercadolivre.com.br/atentu-patinete-infantil-menina-menino-adulto-adolescente-preto-e-dobravel/p/mlb26008754",
+    "imagem": "img/af91a0b46be7156f.jpg",
+    "data": "2026-12-05T13:40:54.502Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/armaf-club-de-nuit-intense-men-105ml-masculino-eau-de-toilette-original/p/mlb19755781",
+    "titulo": "O MELHOR PERFUME ÁRABE ARMAF CLUB DE NUIT POR 180 CONTO!",
+    "loja": "Mercado Livre",
+    "preco": 180,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://meli.la/2egFGdN",
+    "produto": "https://www.mercadolivre.com.br/armaf-club-de-nuit-intense-men-105ml-masculino-eau-de-toilette-original/p/mlb19755781",
+    "imagem": "img/ce1388d76acf4175.jpg",
+    "data": "2026-12-05T13:39:39.760Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/pasta-de-amendoim-proteica-dr-peanut-avela-600g/p/mlb43812307",
     "titulo": "ESSE SABOR É BOM DEMAIS",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/pulseira-bracelete-prata-saint-germain-de-aco-inoxidavel/up/mlbu2932741662",
     "imagem": "img/fe15f01139a15f1c.jpg",
     "data": "2026-12-04T11:35:14.053Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/coqueteleira-shaker-pink-academia-600ml-3vs-nutrition/p/mlb50032058",
-    "titulo": "PARE DE LEVAR A GARRAFA DE DOLLY PRA ACADEMIA",
-    "loja": "Mercado Livre",
-    "preco": 14,
-    "precoAntigo": 27,
-    "cupom": "",
-    "link": "https://meli.la/2Tiy6jR",
-    "produto": "https://www.mercadolivre.com.br/coqueteleira-shaker-pink-academia-600ml-3vs-nutrition/p/mlb50032058",
-    "imagem": "img/fae4eb681ba7d7bb.jpg",
-    "data": "2026-12-04T11:31:28.547Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b075xc7h18",
-    "titulo": "FAÇA ATÉ 15 CAFEZINHOS",
-    "loja": "Amazon",
-    "preco": 104,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B075XC7H18?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b075xc7h18",
-    "imagem": "img/2cf8e74d14c31463.jpg",
-    "data": "2026-12-04T11:27:44.091Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-badee-al-oud-noble-blush-100ml-original/p/mlb75726270",
-    "titulo": "ÁRABE COM CHEIRO DA REALEZA",
-    "loja": "Mercado Livre",
-    "preco": 163,
-    "precoAntigo": 224,
-    "cupom": "",
-    "link": "https://meli.la/33q81GW",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-badee-al-oud-noble-blush-100ml-original/p/mlb75726270",
-    "imagem": "img/3eacdd79bed3547f.jpg",
-    "data": "2026-12-04T11:26:58.923Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/refil-hipercalorico-masstodon-gainer-3kg-black-skull-sabor-morango/p/mlb58843271",
-    "titulo": "AGORA VC FICA MAIOR QUE O BITELO",
-    "loja": "Mercado Livre",
-    "preco": 71,
-    "precoAntigo": 107,
-    "cupom": "",
-    "link": "https://meli.la/1WevRte",
-    "produto": "https://www.mercadolivre.com.br/refil-hipercalorico-masstodon-gainer-3kg-black-skull-sabor-morango/p/mlb58843271",
-    "imagem": "img/f94a328cd4da54fa.jpg",
-    "data": "2026-12-04T11:26:13.602Z"
   }
 ]
