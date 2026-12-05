@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/bluetooth-redmi-xiaomi-preto-xm812pre/dp/b0dxs78mff",
+    "titulo": "QUEM GOSTA DE FIO É ELETRICISTA",
+    "loja": "Amazon",
+    "preco": 88.35,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DXS78MFF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/bluetooth-redmi-xiaomi-preto-xm812pre/dp/b0dxs78mff",
+    "imagem": "img/20b9591cfbf86249.jpg",
+    "data": "2026-12-05T21:03:26.002Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/carregador-inteligente-de-bateria-automotiva-12v-6a-indobest-para-carro-e-moto-bivolt/p/mlb46001818",
+    "titulo": "UM PROBNLEMA A MENOS PRO SEU CARRO",
+    "loja": "Mercado Livre",
+    "preco": 36.97,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2i6Brdy",
+    "produto": "https://www.mercadolivre.com.br/carregador-inteligente-de-bateria-automotiva-12v-6a-indobest-para-carro-e-moto-bivolt/p/mlb46001818",
+    "imagem": "img/182fdc519ea8c3d5.jpg",
+    "data": "2026-12-05T21:02:40.847Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3852269727-camiseta-basica-tommy-hilfiger-preto-masculino-_jm",
+    "titulo": "efeito sonoro do rodrigo faro)",
+    "loja": "Mercado Livre",
+    "preco": 136.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2uMNZEh",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3852269727-camiseta-basica-tommy-hilfiger-preto-masculino-_jm",
+    "imagem": "img/c880e0a389a381d0.jpg",
+    "data": "2026-12-05T20:59:40.613Z"
+  },
+  {
     "id": "ae:1005012061834096",
     "titulo": "Kit de Ferramentas para Reparação de Carros com 46 Peças, Chave de Torque, Chave de Fenda,",
     "loja": "AliExpress",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0bq3mdqf1",
     "imagem": "img/f1174295aac19f5b.jpg",
     "data": "2026-12-04T15:43:29.215Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-de-toalhas-4-pcs-fio-cardado-100-algodao-bosco-karsten/p/mlb54076558",
-    "titulo": "APOSENTE SUAS TOALHAS QUE NÃO SECAM NADA",
-    "loja": "Mercado Livre",
-    "preco": 71.92,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1jRUAy3",
-    "produto": "https://www.mercadolivre.com.br/jogo-de-toalhas-4-pcs-fio-cardado-100-algodao-bosco-karsten/p/mlb54076558",
-    "imagem": "img/d974c1de3c59263c.jpg",
-    "data": "2026-12-04T15:41:59.181Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-nike-dri-fit-academy-pro-masculina/up/mlbu4204224876",
-    "titulo": "JAQUETA DRI-FIT DA NIKE",
-    "loja": "Mercado Livre",
-    "preco": 143,
-    "precoAntigo": 349,
-    "cupom": "VFMELI",
-    "link": "https://www.mercadolivre.com.br/camiseta-nike-dri-fit-academy-pro-masculina/up/MLBU4204224876?matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://www.mercadolivre.com.br/camiseta-nike-dri-fit-academy-pro-masculina/up/mlbu4204224876",
-    "imagem": "img/cf3ed790f1c7415c.jpg",
-    "data": "2026-12-04T15:30:43.761Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-de-toalhas-karsten-bosco-com-4-de-algodao-azul-serena-e-azul-naval/p/mlb53860436",
-    "titulo": "JOGO DE TOALHAS DE ALGODÃO PRA USAR TODO DIA COM MACIEZ",
-    "loja": "Mercado Livre",
-    "preco": 71.92,
-    "precoAntigo": 149.9,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/jogo-de-toalhas-karsten-bosco-com-4-de-algodao-azul-serena-e-azul-naval/p/MLB53860436?pdp_filters=item_id%3AMLB4171817039&matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://www.mercadolivre.com.br/jogo-de-toalhas-karsten-bosco-com-4-de-algodao-azul-serena-e-azul-naval/p/mlb53860436",
-    "imagem": "img/dc8c0d3a52d8d923.jpg",
-    "data": "2026-12-04T15:27:59.627Z"
   }
 ]
