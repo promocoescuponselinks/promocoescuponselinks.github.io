@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/pasta-de-amendoim-proteica-dr-peanut-avela-600g/p/mlb43812307",
+    "titulo": "ESSE SABOR É BOM DEMAIS",
+    "loja": "Mercado Livre",
+    "preco": 37,
+    "precoAntigo": 44,
+    "cupom": "",
+    "link": "https://meli.la/2GFDUue",
+    "produto": "https://www.mercadolivre.com.br/pasta-de-amendoim-proteica-dr-peanut-avela-600g/p/mlb43812307",
+    "imagem": "img/79f0560871b60597.jpg",
+    "data": "2026-12-05T13:30:24.617Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/monitor-gamer-lg-ultragear-24ips-full-hd-180hz-1ms-gtg-nvidia-g-sync-amd-freesync-hdr10-srgb-99-hdmi-displayport-preto-24gs60f/p/mlb38947984",
     "titulo": "TA NA HORA DE DESCANSAR SUA TELA VÉIA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/refil-hipercalorico-masstodon-gainer-3kg-black-skull-sabor-morango/p/mlb58843271",
     "imagem": "img/f94a328cd4da54fa.jpg",
     "data": "2026-12-04T11:26:13.602Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dove-sabonete-l%c3%adquido-banho-glicerina/dp/b0dc74428b",
-    "titulo": "PRO TAL DO BANHO PREMIUM",
-    "loja": "Amazon",
-    "preco": 25.29,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DC74428B?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dove-sabonete-l%c3%adquido-banho-glicerina/dp/b0dc74428b",
-    "imagem": "img/0aded74a51eb6377.jpg",
-    "data": "2026-12-04T11:25:28.911Z"
   }
 ]
