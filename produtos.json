@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/stages-nutrition-shampoo-condicionador-oleo-60ml-brae/p/mlb69251534",
+    "titulo": "PRA SALVAR O CABELO DEPOIS DA PRAIA",
+    "loja": "Mercado Livre",
+    "preco": 126,
+    "precoAntigo": 227,
+    "cupom": "",
+    "link": "https://meli.la/2L5Wbex",
+    "produto": "https://www.mercadolivre.com.br/stages-nutrition-shampoo-condicionador-oleo-60ml-brae/p/mlb69251534",
+    "imagem": "img/37bd213118b9848b.jpg",
+    "data": "2026-12-05T17:52:58.033Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/interruptor-inteligente-matter-compativel-com-iphone-siri-wi-fi-24-ghz-alexa-google-tuya-3-botoes-4x2-bivolt-preto-ekaza/p/mlb78247727",
+    "titulo": "PRA DESLIGAR A LUZ SEM PRECISAR SE LEVANTAR DA CAMA",
+    "loja": "Mercado Livre",
+    "preco": 45.18,
+    "precoAntigo": null,
+    "cupom": "GANHEDESCONTO",
+    "link": "https://meli.la/2GCx3oX",
+    "produto": "https://www.mercadolivre.com.br/interruptor-inteligente-matter-compativel-com-iphone-siri-wi-fi-24-ghz-alexa-google-tuya-3-botoes-4x2-bivolt-preto-ekaza/p/mlb78247727",
+    "imagem": "img/39c1c79b931fd0cc.jpg",
+    "data": "2026-12-05T17:52:55.992Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dvmzvmyq",
+    "titulo": "PARE DE OUVIR A PLAYLIST DA ACADEMIA",
+    "loja": "Amazon",
+    "preco": 99,
+    "precoAntigo": 134,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DVMZVMYQ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dvmzvmyq",
+    "imagem": "img/51ed37a61fd0bb1f.jpg",
+    "data": "2026-12-05T17:46:11.271Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3694788200-extenso-coibeu-wkc-541-10-tomadas-2m-4-usb-bivolt-_jm",
     "titulo": "NUNCA MAIS FICO SEM TOMADA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-masculino-e-feminino-caven-20-mono-bdp-puma/up/mlbu3852228884",
     "imagem": "img/409ade4dc6c65ca8.jpg",
     "data": "2026-12-04T13:41:59.039Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/adega-de-vinho-electrolux-8-garrafas-uma-porta-acabamento-em-aluminio-acb08-bivolt-preto/p/mlb19728377",
-    "titulo": "NÃO DEIXE SEUS VINHOS NO ARMÁRIO",
-    "loja": "Mercado Livre",
-    "preco": 597.64,
-    "precoAntigo": null,
-    "cupom": "PROMOTECHCASA",
-    "link": "https://meli.la/1DTLWqw",
-    "produto": "https://www.mercadolivre.com.br/adega-de-vinho-electrolux-8-garrafas-uma-porta-acabamento-em-aluminio-acb08-bivolt-preto/p/mlb19728377",
-    "imagem": "img/091eeef616f48443.jpg",
-    "data": "2026-12-04T13:34:28.953Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ar-condicionado-12k-lg-dual-inverter-voice-ia-frio-220v/up/mlbu5629495924",
-    "titulo": "AR CONDICIONADO 12.000 BTUS LG DUAL INVERTER",
-    "loja": "Mercado Livre",
-    "preco": 2136,
-    "precoAntigo": null,
-    "cupom": "PROMOTECHCASA",
-    "link": "https://meli.la/1JXE8ma",
-    "produto": "https://www.mercadolivre.com.br/ar-condicionado-12k-lg-dual-inverter-voice-ia-frio-220v/up/mlbu5629495924",
-    "imagem": "img/5c0f6475506766aa.jpg",
-    "data": "2026-12-04T13:34:01.559Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b/p/mlb79391475",
-    "titulo": "ULTRAGEAR 27\" NO PRECINHO QUE SEU SETUP PRECISA!",
-    "loja": "Mercado Livre",
-    "preco": 620,
-    "precoAntigo": 1039,
-    "cupom": "LGNOMELI",
-    "link": "https://meli.la/1CmY2X7",
-    "produto": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b/p/mlb79391475",
-    "imagem": "img/ac7d16bbc62ea302.jpg",
-    "data": "2026-12-04T13:33:59.747Z"
   }
 ]
