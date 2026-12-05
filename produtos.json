@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-2777210484-bota-adventure-masculina-coturno-botina-oferta-limitada-_jm",
+    "titulo": "PODE BOTA NO XET?",
+    "loja": "Mercado Livre",
+    "preco": 64,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/1yU1aSN",
+    "produto": "https://produto.mercadolivre.com.br/mlb-2777210484-bota-adventure-masculina-coturno-botina-oferta-limitada-_jm",
+    "imagem": "img/12b4afaf2fa8fe36.jpg",
+    "data": "2026-12-05T21:24:25.861Z"
+  },
+  {
     "id": "https://www.amazon.com.br/bluetooth-redmi-xiaomi-preto-xm812pre/dp/b0dxs78mff",
     "titulo": "QUEM GOSTA DE FIO É ELETRICISTA",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4182420507-calca-legging-leg-flare-zero-transparncia-grossa-academia-_jm",
     "imagem": "img/611eee9ed6046b0e.jpg",
     "data": "2026-12-04T15:43:58.776Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bq3mdqf1",
-    "titulo": "MIL VEZES MELHOR QUE SUA CADEIRA GAMER",
-    "loja": "Amazon",
-    "preco": 604.11,
-    "precoAntigo": null,
-    "cupom": "IMPERDIVEL30",
-    "link": "https://www.amazon.com.br/dp/B0BQ3MDQF1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bq3mdqf1",
-    "imagem": "img/f1174295aac19f5b.jpg",
-    "data": "2026-12-04T15:43:29.215Z"
   }
 ]
