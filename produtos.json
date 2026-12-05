@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4392538214-calca-jeans-masculina-tradicional-corte-reto-_jm",
+    "titulo": "TODO MUNDO PRECISA DE CALÇA JEANS",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/2jD1jNu",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4392538214-calca-jeans-masculina-tradicional-corte-reto-_jm",
+    "imagem": "img/63e279e64ff87028.jpg",
+    "data": "2026-12-05T18:43:55.393Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/whey-protein-dux-nutrition-freshwhey-em-po-sabor-chocolate-belga-e-avela-x-900g/p/mlb19550288",
+    "titulo": "PREÇÃO NO WHEY DA DUX",
+    "loja": "Mercado Livre",
+    "preco": 197,
+    "precoAntigo": 407,
+    "cupom": "GMMELI",
+    "link": "https://meli.la/1KJt2Fp",
+    "produto": "https://www.mercadolivre.com.br/whey-protein-dux-nutrition-freshwhey-em-po-sabor-chocolate-belga-e-avela-x-900g/p/mlb19550288",
+    "imagem": "img/5bba94a7d8686b70.jpg",
+    "data": "2026-12-05T18:37:55.453Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/monitor-duinb-hd-de-7-com-hdmi-e-tela-lcd-para-imagens-claras/p/mlb77134817",
+    "titulo": "CABE NA BANCADA E MOSTRA TUDO",
+    "loja": "Mercado Livre",
+    "preco": 161,
+    "precoAntigo": 278,
+    "cupom": "SUPERPROMO35",
+    "link": "https://meli.la/1p76Xee",
+    "produto": "https://www.mercadolivre.com.br/monitor-duinb-hd-de-7-com-hdmi-e-tela-lcd-para-imagens-claras/p/mlb77134817",
+    "imagem": "img/28f054bca4804257.jpg",
+    "data": "2026-12-05T18:36:25.427Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml/p/mlb6093095",
     "titulo": "CLÁSSICO PRO DIA A DIA NO TRABALHO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4016351935-camiseta-oversized-masculina-lisa-malho-100-algodo-_jm",
     "imagem": "img/5c0831ae97a779cc.jpg",
     "data": "2026-12-04T14:39:59.682Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mangueira-jardim-20m-metros-com-esguicho-trancada-reforcada-flexivel-716-anti-dobra-irrigacao-quintal-poco-lavagem-duravel-marqs-home/p/mlb38207832",
-    "titulo": "MANGUEIRA PRA REGAR O JARDIM E LAVAR O QUINTAL SEM ESFORÇO",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": 49,
-    "cupom": "",
-    "link": "https://meli.la/26BCjCV",
-    "produto": "https://www.mercadolivre.com.br/mangueira-jardim-20m-metros-com-esguicho-trancada-reforcada-flexivel-716-anti-dobra-irrigacao-quintal-poco-lavagem-duravel-marqs-home/p/mlb38207832",
-    "imagem": "img/d59afbf4a1350c33.jpg",
-    "data": "2026-12-04T14:31:58.577Z"
-  },
-  {
-    "id": "ae:1005010439268790",
-    "titulo": "Nova câmera de 800w ai óculos masculino mudança de cor óculos de tradução inteligente foto",
-    "loja": "AliExpress",
-    "preco": 292.64,
-    "precoAntigo": 609.67,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4muW8H3",
-    "produto": "ae:1005010439268790",
-    "imagem": "img/5800fc5e83e67c9c.jpg",
-    "data": "2026-12-04T14:17:58.775Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/shampoo-antigrasa-equilibrante-natura-lumina-300-ml/p/mlb65521346",
-    "titulo": "SHAMPOO PRA DEIXAR O CABELO LEVE E EQUILIBRADO SEM OLEOSIDADE",
-    "loja": "Mercado Livre",
-    "preco": 34.14,
-    "precoAntigo": 56.9,
-    "cupom": "",
-    "link": "https://meli.la/2TmAySm",
-    "produto": "https://www.mercadolivre.com.br/shampoo-antigrasa-equilibrante-natura-lumina-300-ml/p/mlb65521346",
-    "imagem": "img/90f923fea7432f3c.jpg",
-    "data": "2026-12-04T14:17:58.316Z"
   }
 ]
