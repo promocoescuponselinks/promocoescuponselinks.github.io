@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-churrasco-personalizado-kafer-churrasqueira/p/mlb2062308621",
+    "titulo": "KITZÃO PRO CHURRASQUINHO",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://meli.la/2y8nVae",
+    "produto": "https://www.mercadolivre.com.br/kit-churrasco-personalizado-kafer-churrasqueira/p/mlb2062308621",
+    "imagem": "img/2b6f7fea97dc942a.jpg",
+    "data": "2026-12-05T19:47:40.765Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b079vw31sf",
     "titulo": "DEIXA QUE O URUBU CUIDA DA TUA JUBA",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-02-baterias-the-black-tools-profissional-tb-21px2-kit-completo-com-maleta-acessorios/p/mlb69122565",
     "imagem": "img/072aa60059aba11d.jpg",
     "data": "2026-12-04T15:04:04.153Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mercusys-mc210-camera-seguranca-wifi-2k-3mp-360-por-tp-link/p/mlb65352564",
-    "titulo": "CUPOM NO MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 50,
-    "precoAntigo": null,
-    "cupom": "VFMELI",
-    "link": "https://meli.la/2TYoSUR",
-    "produto": "https://www.mercadolivre.com.br/mercusys-mc210-camera-seguranca-wifi-2k-3mp-360-por-tp-link/p/mlb65352564",
-    "imagem": "img/5ddabda5f6c0bbfe.jpg",
-    "data": "2026-12-04T15:00:44.016Z"
   }
 ]
