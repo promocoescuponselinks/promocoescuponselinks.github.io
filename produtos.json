@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/ventilador-brit%c3%a2nia-bvt491-tecnologia-force/dp/b0cl5cn24y",
+    "titulo": "O AR CONDICIONADO DO CLT",
+    "loja": "Amazon",
+    "preco": 149.51,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CL5CN24Y?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/ventilador-brit%c3%a2nia-bvt491-tecnologia-force/dp/b0cl5cn24y",
+    "imagem": "img/ac1b205ec53f8d1b.jpg",
+    "data": "2026-12-05T20:10:56.099Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/baba-eletronica-visao-noturna-vb603-video-voz-camera-s-fio-cor-branco-127220v/up/mlbu3836749334",
+    "titulo": "PRA SEGURANÇA DO SEU BEBÊ",
+    "loja": "Mercado Livre",
+    "preco": 167.08,
+    "precoAntigo": null,
+    "cupom": "MELI7A",
+    "link": "https://meli.la/2jHn8sf",
+    "produto": "https://www.mercadolivre.com.br/baba-eletronica-visao-noturna-vb603-video-voz-camera-s-fio-cor-branco-127220v/up/mlbu3836749334",
+    "imagem": "img/a96732010dd60df3.jpg",
+    "data": "2026-12-05T20:09:25.647Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/canguru-bebe-ate-25kg-baby-bear-ergonomico-seguro-confortavel-de-0-24-meses-cor-cinza/p/mlb73082466",
+    "titulo": "PERFEITO PRO SEU COSPLAY DE KANGASKHAN",
+    "loja": "Mercado Livre",
+    "preco": 118.31,
+    "precoAntigo": null,
+    "cupom": "MELI7A",
+    "link": "https://meli.la/1YtXMMF",
+    "produto": "https://www.mercadolivre.com.br/canguru-bebe-ate-25kg-baby-bear-ergonomico-seguro-confortavel-de-0-24-meses-cor-cinza/p/mlb73082466",
+    "imagem": "img/e384ca1d4ff83421.jpg",
+    "data": "2026-12-05T20:08:40.623Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/roku-streaming-stick-para-tv-hdfhd-controle-por-voz/p/mlb54014512",
+    "titulo": "TRANSFORMA ATÉ TORRADEIRA EM SMART",
+    "loja": "Mercado Livre",
+    "preco": 189.91,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2QtWq1i",
+    "produto": "https://www.mercadolivre.com.br/roku-streaming-stick-para-tv-hdfhd-controle-por-voz/p/mlb54014512",
+    "imagem": "img/6f4abccf09a9826f.jpg",
+    "data": "2026-12-05T20:05:40.931Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-churrasco-personalizado-kafer-churrasqueira/p/mlb2062308621",
     "titulo": "KITZÃO PRO CHURRASQUINHO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/apple-ipad-mini-a17-pro-wi-fi-512-gb-cinza-espacial-distribuidor-autorizado/p/mlb1077867578",
     "imagem": "img/b9ff6b28888a8e33.jpg",
     "data": "2026-12-04T15:19:29.018Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bermuda-jeans-baggy-grafite-modelagem-oversized-estilo/up/mlbu5782085417",
-    "titulo": "BERMA OVERSIZED",
-    "loja": "Mercado Livre",
-    "preco": 58,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/1gbf4ei",
-    "produto": "https://www.mercadolivre.com.br/bermuda-jeans-baggy-grafite-modelagem-oversized-estilo/up/mlbu5782085417",
-    "imagem": "img/8d5323fbfa35832e.jpg",
-    "data": "2026-12-04T15:16:29.152Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bolsa-nike-brasilia-40l-unissex/up/mlbu5765394622",
-    "titulo": "MÍDIA DEMAIS PRO TREINO",
-    "loja": "Mercado Livre",
-    "preco": 143,
-    "precoAntigo": 350,
-    "cupom": "VFMELI",
-    "link": "https://meli.la/22C2k92",
-    "produto": "https://www.mercadolivre.com.br/bolsa-nike-brasilia-40l-unissex/up/mlbu5765394622",
-    "imagem": "img/210f44d7f5d1bf93.jpg",
-    "data": "2026-12-04T15:13:29.001Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/celular-smartphone-samsung-a07-4g-dual-chip-128gb-4gb-ram-verde/p/mlb55027908",
-    "titulo": "CELULAR SAMSUNG COM 128GB PRA GUARDAR APPS E FOTOS SEM PRECISAR FICAR DESINSTALADO APP TODA HORA",
-    "loja": "Mercado Livre",
-    "preco": 647,
-    "precoAntigo": 799,
-    "cupom": "PROMOTECHCASA",
-    "link": "https://meli.la/27mbSCM",
-    "produto": "https://www.mercadolivre.com.br/celular-smartphone-samsung-a07-4g-dual-chip-128gb-4gb-ram-verde/p/mlb55027908",
-    "imagem": "img/44efbd75cacee787.jpg",
-    "data": "2026-12-04T15:04:06.730Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-02-baterias-the-black-tools-profissional-tb-21px2-kit-completo-com-maleta-acessorios/p/mlb69122565",
-    "titulo": "Dos profissionais aos mestres do DIY! 🛠️",
-    "loja": "Mercado Livre",
-    "preco": 169.9,
-    "precoAntigo": 309.9,
-    "cupom": "",
-    "link": "https://meli.la/152CZTP",
-    "produto": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-02-baterias-the-black-tools-profissional-tb-21px2-kit-completo-com-maleta-acessorios/p/mlb69122565",
-    "imagem": "img/072aa60059aba11d.jpg",
-    "data": "2026-12-04T15:04:04.153Z"
   }
 ]
