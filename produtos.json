@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-766801020-suporte-acrilico-ps3-_jm",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 199,
+    "precoAntigo": null,
+    "cupom": "LARCONECTADO",
+    "link": "https://meli.la/2AEfmpG",
+    "produto": "https://produto.mercadolivre.com.br/mlb-766801020-suporte-acrilico-ps3-_jm",
+    "imagem": "img/7337e185eefcbe98.jpg",
+    "data": "2026-12-05T12:02:21.269Z"
+  },
+  {
     "id": "ae:1005009806700014",
     "titulo": "Ventilador Turbo Jet 160000RPM, soprador elétrico potente sem escovas, aspirador de pó, li",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005008932814378",
     "imagem": "img/f5db2eee65b757a5.jpg",
     "data": "2026-12-04T09:47:57.962Z"
-  },
-  {
-    "id": "ae:1005007010635226",
-    "titulo": "Luzes de tira led com 44 teclas controle remoto 1m 5m 10m 20m rgb fita led parede sala par",
-    "loja": "AliExpress",
-    "preco": 14.61,
-    "precoAntigo": 30.44,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3oT9sQ5",
-    "produto": "ae:1005007010635226",
-    "imagem": "img/2575c405dcc67f18.jpg",
-    "data": "2026-12-04T08:17:58.197Z"
   }
 ]
