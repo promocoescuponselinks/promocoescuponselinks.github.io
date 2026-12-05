@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hg4qgx3y",
+    "titulo": "COMBO SAMSUNG TV + SOUNDBAR: CINEMA COMPLETO EM CASA 🍿",
+    "loja": "Amazon",
+    "preco": 2706.55,
+    "precoAntigo": 3038.44,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HG4QGX3Y?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hg4qgx3y",
+    "imagem": "img/a6282d0ce9fea5a8.jpg",
+    "data": "2026-12-05T00:05:59.087Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-1840521760-kit-10-calcinhas-tanga-sem-costura-corte-laser-sensitiv-_jm",
+    "titulo": "ESSA É MUITO CONFORTÁVEL PRA DORMIR",
+    "loja": "Mercado Livre",
+    "preco": 89,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1fQ8Kt4",
+    "produto": "https://produto.mercadolivre.com.br/mlb-1840521760-kit-10-calcinhas-tanga-sem-costura-corte-laser-sensitiv-_jm",
+    "imagem": "img/8dee0f1313c516d5.jpg",
+    "data": "2026-12-05T00:02:15.430Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/whey-blend-protein-concentrado-e-isolado-900g-sabor-cookies-soldiers-nutrition/p/mlb24000180",
+    "titulo": "WHEY SOLDIERS BLEND: PROTEÍNA QUE CABE NO BOLSO",
+    "loja": "Mercado Livre",
+    "preco": 69.9,
+    "precoAntigo": 153.9,
+    "cupom": "",
+    "link": "https://meli.la/1dvtdkp",
+    "produto": "https://www.mercadolivre.com.br/whey-blend-protein-concentrado-e-isolado-900g-sabor-cookies-soldiers-nutrition/p/mlb24000180",
+    "imagem": "img/0159c92201121885.jpg",
+    "data": "2026-12-05T00:01:58.948Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0c5pg37s3",
+    "titulo": "ME TIREM TUDO, MENOS MEU CAFEZINHO",
+    "loja": "Amazon",
+    "preco": 97.45,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C5PG37S3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0c5pg37s3",
+    "imagem": "img/2352499716e47dd8.jpg",
+    "data": "2026-12-05T00:01:30.825Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mini-rastreador-veicular-moto-carro-gps-compativel-com-ios/up/mlbu3883750650",
     "titulo": "AS VEZES VOCÊ JÁ TÁ USANDO E NEM TÁ SABENDO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-3-pares-meias-kappa-sapatilha-soquete-invisivel-original/up/mlbu4507832326",
     "imagem": "img/bfb673e528a66d6e.jpg",
     "data": "2026-12-03T23:53:12.000Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-lavagem-shampoo-cera-tok-final-intense-sintra-fast-vonixx/p/mlb37821126",
-    "titulo": "PRA DEIXAR A NAVE BRILHANDO",
-    "loja": "Mercado Livre",
-    "preco": 159.99,
-    "precoAntigo": 221,
-    "cupom": "",
-    "link": "https://meli.la/1JZ4cSe",
-    "produto": "https://www.mercadolivre.com.br/kit-lavagem-shampoo-cera-tok-final-intense-sintra-fast-vonixx/p/mlb37821126",
-    "imagem": "img/efc7d8a90130c37e.jpg",
-    "data": "2026-12-03T23:47:58.428Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dcqmkwky",
-    "titulo": "SOU VICIADO NISSO AQUI",
-    "loja": "Amazon",
-    "preco": 48,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DCQMKWKY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dcqmkwky",
-    "imagem": "img/0db2735b7eda9a32.jpg",
-    "data": "2026-12-03T23:47:57.366Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3829175771-kit-2-pares-meia-compresso-esportiva-cano-alto-34-corrida-_jm",
-    "titulo": "16 CONTO CADA MEIA DE COMPRESSÃO",
-    "loja": "Mercado Livre",
-    "preco": 33,
-    "precoAntigo": 78,
-    "cupom": "SUPERDESCONTO",
-    "link": "https://meli.la/1oV2Wvg",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3829175771-kit-2-pares-meia-compresso-esportiva-cano-alto-34-corrida-_jm",
-    "imagem": "img/c3abc1f80541b82a.jpg",
-    "data": "2026-12-03T23:35:11.823Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/desodorante-masculino-aerossol-antitranspirante-endurance/dp/b0cmj9y92k",
-    "titulo": "LEVANTA O BRAÇO AÍ RAPIDÃO",
-    "loja": "Amazon",
-    "preco": 12,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CMJ9Y92K?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/desodorante-masculino-aerossol-antitranspirante-endurance/dp/b0cmj9y92k",
-    "imagem": "img/3bffa1cb73be9d5e.jpg",
-    "data": "2026-12-03T23:34:26.969Z"
   }
 ]
