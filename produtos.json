@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005008248103251",
+    "titulo": "Mini humidificador de ar USB de 250 ml, com névoa fria, difusor de aromas e luz noturna LE",
+    "loja": "AliExpress",
+    "preco": 16.99,
+    "precoAntigo": 35.4,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3Xfs269",
+    "produto": "ae:1005008248103251",
+    "imagem": "img/873975d4d14c582d.jpg",
+    "data": "2026-12-05T03:47:58.952Z"
+  },
+  {
     "id": "ae:1005013255279958",
     "titulo": "Conjunto de Chaves de Precisão, Kit de Ferramentas para Laptop, Kit de Reparação de Chaves",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/whey-fort-3w-900g-protein-sabor-frutas-vermelhas-vitafor/p/mlb19772622",
     "imagem": "img/cc737097fc18a1d6.jpg",
     "data": "2026-12-04T02:11:58.242Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/sabao-em-barra-com-5-unidades-neutro-800g-ype/p/mlb19465781",
-    "titulo": "SABÃO YPÊ NEUTRO: ROUPA LIMPA E CHEIROSA",
-    "loja": "Mercado Livre",
-    "preco": 11.68,
-    "precoAntigo": 16.69,
-    "cupom": "",
-    "link": "https://meli.la/31MNvFv",
-    "produto": "https://www.mercadolivre.com.br/sabao-em-barra-com-5-unidades-neutro-800g-ype/p/mlb19465781",
-    "imagem": "img/62e1125dcdb15143.jpg",
-    "data": "2026-12-04T02:05:58.187Z"
   }
 ]
