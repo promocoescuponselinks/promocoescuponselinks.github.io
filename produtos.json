@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml/p/mlb6093095",
+    "titulo": "CLÁSSICO PRO DIA A DIA NO TRABALHO",
+    "loja": "Mercado Livre",
+    "preco": 482,
+    "precoAntigo": 829,
+    "cupom": "",
+    "link": "https://meli.la/2AMR97L",
+    "produto": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml/p/mlb6093095",
+    "imagem": "img/da99dc17af42b9cb.jpg",
+    "data": "2026-12-05T18:34:55.369Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3403422547-conjunto-feminino-academia-top-short-duplo-cintura-alta-_jm",
+    "titulo": "CONJUNTO PRAS MENINAS",
+    "loja": "Mercado Livre",
+    "preco": 73,
+    "precoAntigo": 130,
+    "cupom": "",
+    "link": "https://meli.la/2gq1rnr",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3403422547-conjunto-feminino-academia-top-short-duplo-cintura-alta-_jm",
+    "imagem": "img/bda453da90c52bb8.jpg",
+    "data": "2026-12-05T18:28:10.540Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/essencial-atrai-deo-parfum-masculino-100-ml/p/mlb47659866",
+    "titulo": "PRA ATRAIR O AMOR DA SUA VIDA",
+    "loja": "Mercado Livre",
+    "preco": 136,
+    "precoAntigo": null,
+    "cupom": "GMMELI",
+    "link": "https://meli.la/12DzbUZ",
+    "produto": "https://www.mercadolivre.com.br/essencial-atrai-deo-parfum-masculino-100-ml/p/mlb47659866",
+    "imagem": "img/dbc5b4de153f2c28.jpg",
+    "data": "2026-12-05T18:26:40.569Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-nike-flex-experience-run-12-masculino/up/mlbu4090415310",
     "titulo": "NIKE PRA CORRIDAS LEVES",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/shampoo-antigrasa-equilibrante-natura-lumina-300-ml/p/mlb65521346",
     "imagem": "img/90f923fea7432f3c.jpg",
     "data": "2026-12-04T14:17:58.316Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-feminino-eudora-kiss-me-now-colonia-floriental-50ml/up/mlbu3971396837",
-    "titulo": "PERFUMASSO EUDORA KISS ME BARATINHO D+",
-    "loja": "Mercado Livre",
-    "preco": 88,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/25xf3zf",
-    "produto": "https://www.mercadolivre.com.br/perfume-feminino-eudora-kiss-me-now-colonia-floriental-50ml/up/mlbu3971396837",
-    "imagem": "img/aa677d61992a6062.jpg",
-    "data": "2026-12-04T14:11:58.801Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/monitor-gamer-samsung-odyssey-g40-27-240-hz-1ms-ajuste-de-altura-gsync-freesynchdmi-dp-fhd-preto/p/mlb54143222",
-    "titulo": "MONITOR DE 240Hz DA SAMSUNG!",
-    "loja": "Mercado Livre",
-    "preco": 975.57,
-    "precoAntigo": 1819,
-    "cupom": "",
-    "link": "https://meli.la/1FZUqw9",
-    "produto": "https://www.mercadolivre.com.br/monitor-gamer-samsung-odyssey-g40-27-240-hz-1ms-ajuste-de-altura-gsync-freesynchdmi-dp-fhd-preto/p/mlb54143222",
-    "imagem": "img/482e95882d23c820.jpg",
-    "data": "2026-12-04T14:04:01.241Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lava-loucas-8-servicos-branco-touch-plus-midea/p/mlb57727451",
-    "titulo": "MANO!!! LAVA-LOUÇAS POR 1600 CONTO",
-    "loja": "Mercado Livre",
-    "preco": 1639,
-    "precoAntigo": 2249,
-    "cupom": "PROMOTECHCASA",
-    "link": "https://meli.la/2iVDEFb",
-    "produto": "https://www.mercadolivre.com.br/lava-loucas-8-servicos-branco-touch-plus-midea/p/mlb57727451",
-    "imagem": "img/b56b5c2063859e94.jpg",
-    "data": "2026-12-04T14:03:59.199Z"
   }
 ]
