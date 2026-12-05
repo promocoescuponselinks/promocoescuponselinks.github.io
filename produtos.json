@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0g491z8qr",
+    "titulo": "IMPRESSORA NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 364,
+    "precoAntigo": 499,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0G491Z8QR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0g491z8qr",
+    "imagem": "img/6218c898797e7983.jpg",
+    "data": "2026-12-05T01:57:01.940Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/copo-termico-inox-1200ml-com-canudo-e-alca-termico-de-cafe/up/mlbu5301070613",
+    "titulo": "COPO TÉRMICO 1200ML: HIDRATAÇÃO O DIA INTEIRO",
+    "loja": "Mercado Livre",
+    "preco": 43,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/2jSpVkY",
+    "produto": "https://www.mercadolivre.com.br/copo-termico-inox-1200ml-com-canudo-e-alca-termico-de-cafe/up/mlbu5301070613",
+    "imagem": "img/2e800025de342557.jpg",
+    "data": "2026-12-05T01:51:59.502Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3925252497-calca-sarja-social-masculina-esporte-fino-com-elastano-_jm",
+    "titulo": "CALÇA SARJA URBAN: DO ESCRITÓRIO AO HAPPY HOUR 👔",
+    "loja": "Mercado Livre",
+    "preco": 65.36,
+    "precoAntigo": 85.9,
+    "cupom": "COMPRAS",
+    "link": "https://meli.la/2tRyL2h",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3925252497-calca-sarja-social-masculina-esporte-fino-com-elastano-_jm",
+    "imagem": "img/3d1b234f2dda0539.jpg",
+    "data": "2026-12-05T01:48:00.158Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-qix-combat-3-rts-vulcan-original-todas-as-cores-nf/up/mlbu5035563621",
     "titulo": "QIX COMBAT: VISUAL SKATISTA RAIZ",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/6550970407",
     "imagem": "img/d170235b4c71b54c.jpg",
     "data": "2026-12-04T01:51:01.087Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/coqueteleira-shaker-amarelo-academia-600ml-3vs-nutrition/p/mlb50031199",
-    "titulo": "TO VENDO VOCÊ FAZENDO CAIPIRINHA NESSA",
-    "loja": "Mercado Livre",
-    "preco": 13,
-    "precoAntigo": 29,
-    "cupom": "MELIOFF35",
-    "link": "https://meli.la/1poCqVK",
-    "produto": "https://www.mercadolivre.com.br/coqueteleira-shaker-amarelo-academia-600ml-3vs-nutrition/p/mlb50031199",
-    "imagem": "img/3394bc355137ecbd.jpg",
-    "data": "2026-12-04T01:50:12.167Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-de-lencol-queen-3-pecas-micropercal-400-fios-com-elastico-fronhas-ponto-palito-toque-macio-acetinado-premium/p/mlb78388541",
-    "titulo": "CONTEI E TEM 400 FIOS MESMO",
-    "loja": "Mercado Livre",
-    "preco": 26,
-    "precoAntigo": 78,
-    "cupom": "OFFAQUI",
-    "link": "https://meli.la/13R4kaD",
-    "produto": "https://www.mercadolivre.com.br/jogo-de-lencol-queen-3-pecas-micropercal-400-fios-com-elastico-fronhas-ponto-palito-toque-macio-acetinado-premium/p/mlb78388541",
-    "imagem": "img/a13b86edca7799dc.jpg",
-    "data": "2026-12-04T01:40:27.374Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mixer-britania-bmx350p-350wlaminas-pro-maxx-220v/up/mlbu3277665283",
-    "titulo": "O PRO MAX QUE CABE NO BOLSO DO DURO",
-    "loja": "Mercado Livre",
-    "preco": 65.71,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1X61jiP",
-    "produto": "https://www.mercadolivre.com.br/mixer-britania-bmx350p-350wlaminas-pro-maxx-220v/up/mlbu3277665283",
-    "imagem": "img/7679ce9a41a31b21.jpg",
-    "data": "2026-12-04T01:33:59.639Z"
   }
 ]
