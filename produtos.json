@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0h769vkg8",
+    "titulo": "Jogo de Toalhas 5 Peças Aconchego (2 banho, 2 Rosto e 1 Piso Formosa) 100% Algodão",
+    "loja": "Amazon",
+    "preco": 36,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H769VKG8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h769vkg8",
+    "imagem": "img/7eb496ce2ba40f49.jpg",
+    "data": "2026-12-05T13:15:24.679Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3250794241-kit-5-short-de-dormir-cueca-samba-canco-malha-fria-pijama-_jm",
+    "titulo": "PIJAMA DE MACHO ALPHA",
+    "loja": "Mercado Livre",
+    "preco": 55,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/2AvYAvE",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3250794241-kit-5-short-de-dormir-cueca-samba-canco-malha-fria-pijama-_jm",
+    "imagem": "img/c81ef35592e55422.jpg",
+    "data": "2026-12-05T13:10:54.293Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/berco-moises-sleep-3-em-1-co-bed-com-cinta-e-moquiteiro-cinza-kababy/p/mlb42639818",
+    "titulo": "CAMA NOVA PRO SEU URUBUZINHO",
+    "loja": "Mercado Livre",
+    "preco": 369.99,
+    "precoAntigo": null,
+    "cupom": "MUNDOINFANTIL",
+    "link": "https://meli.la/2qV8kmh",
+    "produto": "https://www.mercadolivre.com.br/berco-moises-sleep-3-em-1-co-bed-com-cinta-e-moquiteiro-cinza-kababy/p/mlb42639818",
+    "imagem": "img/5fd5b8975db7f793.jpg",
+    "data": "2026-12-05T13:10:09.621Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/body-splash-natura-tododia-framboesa-e-pimenta-vermelha-200ml/p/mlb41600176",
     "titulo": "CHEIROSO SEM PESAR NO BOLSO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07vqwprrd",
     "imagem": "img/7fa120c199b997b8.jpg",
     "data": "2026-12-04T11:23:14.449Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0ck5y5dvl",
-    "titulo": "SANDUICHEIRA DIFERENCIADA, pensei que era um power bank",
-    "loja": "Amazon",
-    "preco": 85,
-    "precoAntigo": 104,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CK5Y5DVL?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0ck5y5dvl",
-    "imagem": "img/de76bc5644eab426.jpg",
-    "data": "2026-12-04T11:20:58.856Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cascata-400-led-10m-natal-cor-das-luzes-branco-frio-110v/up/mlbu785225839",
-    "titulo": "AINDA DA TEMPO DE DECORAR SUA CASA",
-    "loja": "Mercado Livre",
-    "preco": 53,
-    "precoAntigo": 249,
-    "cupom": "",
-    "link": "https://meli.la/2DCvr7U",
-    "produto": "https://www.mercadolivre.com.br/cascata-400-led-10m-natal-cor-das-luzes-branco-frio-110v/up/mlbu785225839",
-    "imagem": "img/b202f9b5231b7aa3.jpg",
-    "data": "2026-12-04T11:20:13.505Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lanterna-holofote-led-recarregavel-150000lm-bateria-solar/up/mlbu4059781229",
-    "titulo": "PRA CAÇAR O ET BILU NO MATO",
-    "loja": "Mercado Livre",
-    "preco": 62,
-    "precoAntigo": 86,
-    "cupom": "",
-    "link": "https://meli.la/2Hg5Mep",
-    "produto": "https://www.mercadolivre.com.br/lanterna-holofote-led-recarregavel-150000lm-bateria-solar/up/mlbu4059781229",
-    "imagem": "img/43356c66322357f6.jpg",
-    "data": "2026-12-04T11:17:59.270Z"
   }
 ]
