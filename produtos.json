@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/armani-beauty-perfume-feminino-acqua-di-gioia-intense-eau-de-parfum-100ml/p/mlb45357841",
+    "titulo": "CAIU O PREÇO DO ACQUA DI GIOIA",
+    "loja": "Mercado Livre",
+    "preco": 628,
+    "precoAntigo": 1129,
+    "cupom": "",
+    "link": "https://meli.la/1KBjoyJ",
+    "produto": "https://www.mercadolivre.com.br/armani-beauty-perfume-feminino-acqua-di-gioia-intense-eau-de-parfum-100ml/p/mlb45357841",
+    "imagem": "img/9a038cd445512a53.jpg",
+    "data": "2026-12-05T02:07:31.413Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-freeday-gravity-lite-unissex-branco-azul/up/mlbu6186584572",
+    "titulo": "FREEDAY GRAVITY LITE: LEVEZA PRA ANDAR O DIA TODO",
+    "loja": "Mercado Livre",
+    "preco": 97.9,
+    "precoAntigo": 349.99,
+    "cupom": "",
+    "link": "https://meli.la/24xg2L5",
+    "produto": "https://www.mercadolivre.com.br/tenis-freeday-gravity-lite-unissex-branco-azul/up/mlbu6186584572",
+    "imagem": "img/b6f85b2dee70d65b.jpg",
+    "data": "2026-12-05T02:05:59.011Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5507084252-kit-2-camisa-polo-piquet-masculina-casual-premium-_jm",
+    "titulo": "KIT 2 POLOS PIQUET: CLÁSSICO QUE NUNCA ERRA",
+    "loja": "Mercado Livre",
+    "preco": 69.9,
+    "precoAntigo": 88.9,
+    "cupom": "",
+    "link": "https://meli.la/1BEAonx",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5507084252-kit-2-camisa-polo-piquet-masculina-casual-premium-_jm",
+    "imagem": "img/2699209ca8c52133.jpg",
+    "data": "2026-12-05T01:59:59.079Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0g491z8qr",
     "titulo": "IMPRESSORA NO PRECINHO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/headphone-philips-bluetooth-e-energia-para-55h-tah2300bk00-preto/p/mlb55776599",
     "imagem": "img/40bb8f2562b1140c.jpg",
     "data": "2026-12-04T01:59:57.979Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1896345030/58266037680",
-    "titulo": "CAMISETA DEUS NO CONTROLE PRA ENFRENTAR A SEMANA COM CALMA E FÉ 🙏",
-    "loja": "Shopee",
-    "preco": 39.9,
-    "precoAntigo": 69.9,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1896345030/58266037680?__mobile__=1&exp_group=rollout&lang=pt-BR&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1896345030/58266037680",
-    "imagem": "img/5b85358446db113e.jpg",
-    "data": "2026-12-04T01:58:10.498Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-de-panelas-ceramico-triplo-inducao-tuut-ecoglid-8-pecas-cor-baunilha/p/mlb58369191",
-    "titulo": "JOGO DE PANELAS CERÂMICO",
-    "loja": "Mercado Livre",
-    "preco": 299.5,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1JGShL2",
-    "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-ceramico-triplo-inducao-tuut-ecoglid-8-pecas-cor-baunilha/p/mlb58369191",
-    "imagem": "img/df84e5efca1a57f5.jpg",
-    "data": "2026-12-04T01:51:58.297Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/6550970407",
-    "titulo": "CLÁSSICO POR 18 CONTO",
-    "loja": "Amazon",
-    "preco": 18,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/6550970407?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/6550970407",
-    "imagem": "img/d170235b4c71b54c.jpg",
-    "data": "2026-12-04T01:51:01.087Z"
   }
 ]
