@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-qix-combat-3-rts-vulcan-original-todas-as-cores-nf/up/mlbu5035563621",
+    "titulo": "QIX COMBAT: VISUAL SKATISTA RAIZ",
+    "loja": "Mercado Livre",
+    "preco": 158.99,
+    "precoAntigo": 239.99,
+    "cupom": "",
+    "link": "https://meli.la/1M1Sg5i",
+    "produto": "https://www.mercadolivre.com.br/tenis-qix-combat-3-rts-vulcan-original-todas-as-cores-nf/up/mlbu5035563621",
+    "imagem": "img/a93d4db013785f83.jpg",
+    "data": "2026-12-05T01:25:59.127Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/samsung-galaxy-buds-core-branco/p/mlb52039200",
+    "titulo": "BRABÍSSIMO PRA ACADEMIA",
+    "loja": "Mercado Livre",
+    "preco": 215,
+    "precoAntigo": 349,
+    "cupom": "",
+    "link": "https://meli.la/1vV1dgm",
+    "produto": "https://www.mercadolivre.com.br/samsung-galaxy-buds-core-branco/p/mlb52039200",
+    "imagem": "img/8fffb545814cc9cb.jpg",
+    "data": "2026-12-05T01:18:01.093Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-2-palmilhas-de-gel-anatomica-ortopedica-confortavel-cor-preto-tamanho-da-palmilha-4344/p/mlb78494693",
     "titulo": "PALMILHAS DE GEL: PÉS DESCANSADOS NO FIM DO DIA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mixer-britania-bmx350p-350wlaminas-pro-maxx-220v/up/mlbu3277665283",
     "imagem": "img/7679ce9a41a31b21.jpg",
     "data": "2026-12-04T01:33:59.639Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4353421263-camisa-termica-infantil-proteco-solar-uv-blusa-segunda-pele-_jm",
-    "titulo": "CAMISA UV INFANTIL: BRINCADEIRA PROTEGIDA DO SOL",
-    "loja": "Mercado Livre",
-    "preco": 32.9,
-    "precoAntigo": 69.9,
-    "cupom": "",
-    "link": "https://meli.la/2wW23Fn",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4353421263-camisa-termica-infantil-proteco-solar-uv-blusa-segunda-pele-_jm",
-    "imagem": "img/2061cb9f8cdb6f81.jpg",
-    "data": "2026-12-04T01:33:58.216Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0g2mkf77y",
-    "titulo": "TEC TEC TEC TEC TEC TEC TEC",
-    "loja": "Amazon",
-    "preco": 152,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0G2MKF77Y?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0g2mkf77y",
-    "imagem": "img/2d5437d2b257339b.jpg",
-    "data": "2026-12-04T01:25:27.489Z"
   }
 ]
