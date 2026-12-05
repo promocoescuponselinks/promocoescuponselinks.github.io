@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5575560680-camiseta-aleatory-masculina-navy-icon-azul-mescla-_jm",
+    "titulo": "A MINIMALISTA DA ALEATORY",
+    "loja": "Mercado Livre",
+    "preco": 75,
+    "precoAntigo": 169,
+    "cupom": "",
+    "link": "https://meli.la/2tbs5oi",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5575560680-camiseta-aleatory-masculina-navy-icon-azul-mescla-_jm",
+    "imagem": "img/6a6054f0fe73aa22.jpg",
+    "data": "2026-12-05T13:54:24.532Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creatina-micronizada-po-sem-sabor-300g-on-optimum-nutrition/p/mlb18958233",
+    "titulo": "NÃO VAI TOMAR SUA CREATINA HOJE NÃO ?",
+    "loja": "Mercado Livre",
+    "preco": 69.18,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2Bfnn2L",
+    "produto": "https://www.mercadolivre.com.br/creatina-micronizada-po-sem-sabor-300g-on-optimum-nutrition/p/mlb18958233",
+    "imagem": "img/8d188734f37ce97a.jpg",
+    "data": "2026-12-05T13:46:09.587Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0fmywkpps",
     "titulo": "UM HOMEM SEM UMA DESSA É APENAS UM MENINO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/ferro-a-vapor-power-pass-270ml-antiaderente-elgin-preto/p/mlb66785011",
     "imagem": "img/e705dde594d19d14.jpg",
     "data": "2026-12-04T11:41:15.312Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/whey-protein-probiotica-iso-blend-em-po-sabor-chocolate-x-900g/p/mlb19590268",
-    "titulo": "WHEY NOSSO DE CADA DIA",
-    "loja": "Mercado Livre",
-    "preco": 96,
-    "precoAntigo": 178,
-    "cupom": "",
-    "link": "https://meli.la/1uq74vU",
-    "produto": "https://www.mercadolivre.com.br/whey-protein-probiotica-iso-blend-em-po-sabor-chocolate-x-900g/p/mlb19590268",
-    "imagem": "img/0823e58a5fa34745.jpg",
-    "data": "2026-12-04T11:41:13.665Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pulseira-bracelete-prata-saint-germain-de-aco-inoxidavel/up/mlbu2932741662",
-    "titulo": "ENCONTREI O PRESENTE QUE ELA MERECE",
-    "loja": "Mercado Livre",
-    "preco": 73,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/32Jw3W9",
-    "produto": "https://www.mercadolivre.com.br/pulseira-bracelete-prata-saint-germain-de-aco-inoxidavel/up/mlbu2932741662",
-    "imagem": "img/fe15f01139a15f1c.jpg",
-    "data": "2026-12-04T11:35:14.053Z"
   }
 ]
