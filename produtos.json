@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/monitor-gamer-lg-ultragear-24ips-full-hd-180hz-1ms-gtg-nvidia-g-sync-amd-freesync-hdr10-srgb-99-hdmi-displayport-preto-24gs60f/p/mlb38947984",
+    "titulo": "TA NA HORA DE DESCANSAR SUA TELA VÉIA",
+    "loja": "Mercado Livre",
+    "preco": 718.1,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/25FeLui",
+    "produto": "https://www.mercadolivre.com.br/monitor-gamer-lg-ultragear-24ips-full-hd-180hz-1ms-gtg-nvidia-g-sync-amd-freesync-hdr10-srgb-99-hdmi-displayport-preto-24gs60f/p/mlb38947984",
+    "imagem": "img/4adb4ac6f3a537ea.jpg",
+    "data": "2026-12-05T13:17:39.220Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0h769vkg8",
     "titulo": "Jogo de Toalhas 5 Peças Aconchego (2 banho, 2 Rosto e 1 Piso Formosa) 100% Algodão",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dove-sabonete-l%c3%adquido-banho-glicerina/dp/b0dc74428b",
     "imagem": "img/0aded74a51eb6377.jpg",
     "data": "2026-12-04T11:25:28.911Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07vqwprrd",
-    "titulo": "O ÚNICO AGENDAMENTO SERÁ COM O ESPELHO",
-    "loja": "Amazon",
-    "preco": 94,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07VQWPRRD?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07vqwprrd",
-    "imagem": "img/7fa120c199b997b8.jpg",
-    "data": "2026-12-04T11:23:14.449Z"
   }
 ]
