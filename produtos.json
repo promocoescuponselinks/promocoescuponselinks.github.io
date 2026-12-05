@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-flyer-runner-mesh-feminino-puma/p/mlb65637634",
+    "titulo": "PRECINHO NESSE PUMA, MENINAS",
+    "loja": "Mercado Livre",
+    "preco": 169,
+    "precoAntigo": 249,
+    "cupom": "GMMELI",
+    "link": "https://meli.la/2FfnXhx",
+    "produto": "https://www.mercadolivre.com.br/tenis-flyer-runner-mesh-feminino-puma/p/mlb65637634",
+    "imagem": "img/2ba69d850815a1be.jpg",
+    "data": "2026-12-05T18:54:27.539Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b09w4csx53",
+    "titulo": "CHAMA ELA PRA NOITE DO CINEMA 🫵",
+    "loja": "Amazon",
+    "preco": 101.91,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09W4CSX53?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09w4csx53",
+    "imagem": "img/529ea95fc4736778.jpg",
+    "data": "2026-12-05T18:52:55.849Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4392538214-calca-jeans-masculina-tradicional-corte-reto-_jm",
     "titulo": "TODO MUNDO PRECISA DE CALÇA JEANS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-relogio-colar-e-brincos-ponto-de-luz-dourado-e-prateado-feminino-luxo-saint-germain-28mm/p/mlb54552549",
     "imagem": "img/ce2998b330ee69fa.jpg",
     "data": "2026-12-04T14:47:58.422Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-starlink-mini-x-internet-via-satelite-antena-router/up/mlbu5288199054",
-    "titulo": "PRECINHO NO KIT STARLINK",
-    "loja": "Mercado Livre",
-    "preco": 375.34,
-    "precoAntigo": null,
-    "cupom": "PROMOTECHCASA",
-    "link": "https://meli.la/2AUY81W",
-    "produto": "https://www.mercadolivre.com.br/kit-starlink-mini-x-internet-via-satelite-antena-router/up/mlbu5288199054",
-    "imagem": "img/6c5a3027f51a996b.jpg",
-    "data": "2026-12-04T14:45:58.402Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4016351935-camiseta-oversized-masculina-lisa-malho-100-algodo-_jm",
-    "titulo": "CAMISETA OVERSIZED 100% ALGODÃO",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 85,
-    "cupom": "PAGUEMENOS",
-    "link": "https://meli.la/1JjZSXi",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4016351935-camiseta-oversized-masculina-lisa-malho-100-algodo-_jm",
-    "imagem": "img/5c0831ae97a779cc.jpg",
-    "data": "2026-12-04T14:39:59.682Z"
   }
 ]
