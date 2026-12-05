@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cy2w48zk",
+    "titulo": "CUSTAVA FAZER O PACOTE COM 1KG",
+    "loja": "Amazon",
+    "preco": 42.71,
+    "precoAntigo": 53.29,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CY2W48ZK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cy2w48zk",
+    "imagem": "img/791dcb65776b1266.jpg",
+    "data": "2026-12-05T22:13:40.895Z"
+  },
+  {
+    "id": "ae:1005007938041673",
+    "titulo": "Luzes noturnas LED Starry Sky, lâmpada projetora USB Star Moon 5V para decoração de atmosf",
+    "loja": "AliExpress",
+    "preco": 14.39,
+    "precoAntigo": 29.96,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3nYj6lj",
+    "produto": "ae:1005007938041673",
+    "imagem": "img/f64a5cd8de7ae071.jpg",
+    "data": "2026-12-05T22:05:41.521Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/passadeira-corredor-200x060-tapete-super-peludo-beira-de-cama-sala-quarto-marrom-texfine-textil/p/mlb34506444",
     "titulo": "TAPETE PRO SEU QUARTO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-vodka-man-paris-elysees-masculino-intense-100ml/p/mlb19558686",
     "imagem": "img/60f8948e5a0b414a.jpg",
     "data": "2026-12-04T15:47:14.346Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-6-pares-meias-soquete-invisivel-lupo-algodao-masculina/up/mlbu4211411325",
-    "titulo": "PREÇÃO NAS 6 MEIAS INVISÍVEIS DA LUPO",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": 82,
-    "cupom": "",
-    "link": "https://meli.la/2xUaUyL",
-    "produto": "https://www.mercadolivre.com.br/kit-6-pares-meias-soquete-invisivel-lupo-algodao-masculina/up/mlbu4211411325",
-    "imagem": "img/0a2aac083fdb90cf.jpg",
-    "data": "2026-12-04T15:45:59.541Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/yp%c3%aa-03-3004-lava-lou%c3%a7as-clear-translucido/dp/b076bjmk4n",
-    "titulo": "DEIXA PRA PAGAR MAIS CARO NO MERCADO BOBO",
-    "loja": "Amazon",
-    "preco": 23,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B076BJMK4N?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/yp%c3%aa-03-3004-lava-lou%c3%a7as-clear-translucido/dp/b076bjmk4n",
-    "imagem": "img/9b5bc9918eec22a5.jpg",
-    "data": "2026-12-04T15:44:14.272Z"
   }
 ]
