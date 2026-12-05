@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b079vw31sf",
+    "titulo": "DEIXA QUE O URUBU CUIDA DA TUA JUBA",
+    "loja": "Amazon",
+    "preco": 8.09,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B079VW31SF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b079vw31sf",
+    "imagem": "img/ce4a326a0fcdb1ad.jpg",
+    "data": "2026-12-05T19:29:41.010Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-masculino-ralph-lauren-big-pony-100ml/p/mlb66589494",
+    "titulo": "PERFUMAÇO DA RALPH LAUREN",
+    "loja": "Mercado Livre",
+    "preco": 214,
+    "precoAntigo": 409,
+    "cupom": "",
+    "link": "https://meli.la/32J7QuX",
+    "produto": "https://www.mercadolivre.com.br/perfume-masculino-ralph-lauren-big-pony-100ml/p/mlb66589494",
+    "imagem": "img/b5562b20b7587b35.jpg",
+    "data": "2026-12-05T19:28:10.409Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/stages-nutrition-sh-cd-mascara-leave-in-brae/p/mlb69254659",
+    "titulo": "DEIXA QUE O URUBU CUIDA DA TUA JUBA",
+    "loja": "Mercado Livre",
+    "preco": 144.41,
+    "precoAntigo": null,
+    "cupom": "GMMELI",
+    "link": "https://meli.la/2igpFiX",
+    "produto": "https://www.mercadolivre.com.br/stages-nutrition-sh-cd-mascara-leave-in-brae/p/mlb69254659",
+    "imagem": "img/7ab33a38db22f7e3.jpg",
+    "data": "2026-12-05T19:27:25.607Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-1010954920-kit-6-cuecas-lupo-boxer-box-sem-costura-basic-microfibra-_jm",
     "titulo": "SEI QUE AS SUAS TÃO TODAS FURADAS...",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mercusys-mc210-camera-seguranca-wifi-2k-3mp-360-por-tp-link/p/mlb65352564",
     "imagem": "img/5ddabda5f6c0bbfe.jpg",
     "data": "2026-12-04T15:00:44.016Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cortador-de-cabelos-bcr20sg-cinza-britania/p/mlb19764941",
-    "titulo": "VOU ABRIR A BARBEARIA DO XET",
-    "loja": "Mercado Livre",
-    "preco": 79,
-    "precoAntigo": 94,
-    "cupom": "",
-    "link": "https://meli.la/1WHfCYL",
-    "produto": "https://www.mercadolivre.com.br/cortador-de-cabelos-bcr20sg-cinza-britania/p/mlb19764941",
-    "imagem": "img/488d8201423ca2e8.jpg",
-    "data": "2026-12-04T14:55:32.128Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-boost-run-w-adidas/up/mlbu4132093910",
-    "titulo": "ESTILO CLÁSSICO DA 3 LISTRAS",
-    "loja": "Mercado Livre",
-    "preco": 287,
-    "precoAntigo": 499,
-    "cupom": "",
-    "link": "https://meli.la/29VLf8S",
-    "produto": "https://www.mercadolivre.com.br/tenis-boost-run-w-adidas/up/mlbu4132093910",
-    "imagem": "img/5f4fa4182364daeb.jpg",
-    "data": "2026-12-04T14:55:29.920Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ventilador-de-teto-ventisol-fenix-e-27-branco-130w-com-3-pas-de-plastico-960-mm-de-diametro/p/mlb6080711",
-    "titulo": "QUANDO O CALOR VOLTAR VC ME AGRADECE",
-    "loja": "Mercado Livre",
-    "preco": 164,
-    "precoAntigo": 238,
-    "cupom": "PROMOTECHCASA",
-    "link": "https://meli.la/2JXVkRL",
-    "produto": "https://www.mercadolivre.com.br/ventilador-de-teto-ventisol-fenix-e-27-branco-130w-com-3-pas-de-plastico-960-mm-de-diametro/p/mlb6080711",
-    "imagem": "img/1088c0603b9d1e06.jpg",
-    "data": "2026-12-04T14:51:01.460Z"
   }
 ]
