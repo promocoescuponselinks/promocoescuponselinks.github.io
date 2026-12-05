@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/suplemento-ftw-diabo-verde-pre-workout-en-po-sabor-frutas-vermelhas-x-300g/p/mlb19550660",
+    "titulo": "PRÉ-TREINO PRO TREINO PESADO RENDER",
+    "loja": "Mercado Livre",
+    "preco": 63.55,
+    "precoAntigo": 78.98,
+    "cupom": "",
+    "link": "https://meli.la/1hHMS3D",
+    "produto": "https://www.mercadolivre.com.br/suplemento-ftw-diabo-verde-pre-workout-en-po-sabor-frutas-vermelhas-x-300g/p/mlb19550660",
+    "imagem": "img/0f412f3b5ed11598.jpg",
+    "data": "2026-12-05T00:55:59.717Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-6465513596-sandalia-crocs-bayaband-clog-ballerina-pinkcandy-pink-_jm",
+    "titulo": "TEM USUÁRIA DE CROCS AQUI?",
+    "loja": "Mercado Livre",
+    "preco": 266,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2PpqGAb",
+    "produto": "https://produto.mercadolivre.com.br/mlb-6465513596-sandalia-crocs-bayaband-clog-ballerina-pinkcandy-pink-_jm",
+    "imagem": "img/683556c26a805869.jpg",
+    "data": "2026-12-05T00:54:45.526Z"
+  },
+  {
+    "id": "ae:1005013380823955",
+    "titulo": "Esponja de limpeza para lavar louça, com dupla face, escova para lavar panelas e frigideir",
+    "loja": "AliExpress",
+    "preco": 17.44,
+    "precoAntigo": 34.88,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c36XGnjL",
+    "produto": "ae:1005013380823955",
+    "imagem": "img/1b6c9be721c2e64e.jpg",
+    "data": "2026-12-05T00:47:58.666Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-masculino-armani-code-eau-de-toilette-recarregavel-200-ml/p/mlb34024939",
     "titulo": "ARMANI CODE PRO ANO TODO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/bermuda-alive-jeans-classic-stone/up/mlbu4665418509",
     "imagem": "img/bc2bbc2b6b34fbe9.jpg",
     "data": "2026-12-04T00:59:58.450Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-fran-choco-eyes-mascara-marrom-by-franciny-ehlke/p/mlb52860605",
-    "titulo": "MÁSCARA CHOCO EYES: OLHAR MARCANTE NA HORA 👁️👄👁️",
-    "loja": "Mercado Livre",
-    "preco": 19.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2T3836U",
-    "produto": "https://www.mercadolivre.com.br/kit-fran-choco-eyes-mascara-marrom-by-franciny-ehlke/p/mlb52860605",
-    "imagem": "img/4e5381b56e8e2286.jpg",
-    "data": "2026-12-04T00:51:58.331Z"
-  },
-  {
-    "id": "ae:1005013266242582",
-    "titulo": "Pulseira de aço inoxidável de 20 mm e 22 mm compatível com Samsung Galaxy Watch, pulseira ",
-    "loja": "AliExpress",
-    "preco": 11.89,
-    "precoAntigo": 24.9,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c37VjsyZ",
-    "produto": "ae:1005013266242582",
-    "imagem": "img/a6613832e67669dc.jpg",
-    "data": "2026-12-04T00:47:59.613Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0ckwdpn2h",
-    "titulo": "AQUI EU BEBO DE GUTI GUTI",
-    "loja": "Amazon",
-    "preco": 17.94,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CKWDPN2H?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0ckwdpn2h",
-    "imagem": "img/a7d4c563bd6d5f46.jpg",
-    "data": "2026-12-04T00:45:42.249Z"
   }
 ]
