@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/deo-parfum-natura-essencial-desejos-masculino-100ml/p/mlb61059121",
+    "titulo": "PARA O ENCONTRO DA NOITE",
+    "loja": "Mercado Livre",
+    "preco": 149,
+    "precoAntigo": 278,
+    "cupom": "",
+    "link": "https://meli.la/2zKbPVk",
+    "produto": "https://www.mercadolivre.com.br/deo-parfum-natura-essencial-desejos-masculino-100ml/p/mlb61059121",
+    "imagem": "img/7f356e4d6ee6a276.jpg",
+    "data": "2026-12-06T23:38:44.665Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/maquina-de-lavar-17kg-electrolux-essential-care-com-cesto-inox-jetclean-e-ultra-filter-led17/p/mlb46017200",
+    "titulo": "GIGANTESCA NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 1747,
+    "precoAntigo": 2599,
+    "cupom": "MELIE9",
+    "link": "https://meli.la/11hzNUp",
+    "produto": "https://www.mercadolivre.com.br/maquina-de-lavar-17kg-electrolux-essential-care-com-cesto-inox-jetclean-e-ultra-filter-led17/p/mlb46017200",
+    "imagem": "img/49d729add8a0e3f9.jpg",
+    "data": "2026-12-06T23:31:14.498Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/relogio-mondaine-masculino-32549g0mvne1-aco-inox-prata-fundo-preto-analogico-prova-dagua-50m/p/mlb23347882",
     "titulo": "O ROLEX DO DURO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07yn9sqr9",
     "imagem": "img/765ceae705627dfb.jpg",
     "data": "2026-12-05T00:19:30.685Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/limpa-ar-condicionado-higienizacao-carro-novo-spray/up/mlbu787599661",
-    "titulo": "CHEGA DE PÓ NO AR DO CARRO",
-    "loja": "Mercado Livre",
-    "preco": 19,
-    "precoAntigo": 27,
-    "cupom": "",
-    "link": "https://meli.la/2BRyBD2",
-    "produto": "https://www.mercadolivre.com.br/limpa-ar-condicionado-higienizacao-carro-novo-spray/up/mlbu787599661",
-    "imagem": "img/b3f482cbbf2cda06.jpg",
-    "data": "2026-12-05T00:10:30.629Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hg4qgx3y",
-    "titulo": "COMBO SAMSUNG TV + SOUNDBAR: CINEMA COMPLETO EM CASA 🍿",
-    "loja": "Amazon",
-    "preco": 2706.55,
-    "precoAntigo": 3038.44,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HG4QGX3Y?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hg4qgx3y",
-    "imagem": "img/a6282d0ce9fea5a8.jpg",
-    "data": "2026-12-05T00:05:59.087Z"
   }
 ]
