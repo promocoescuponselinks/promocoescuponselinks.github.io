@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-camisetas-aramis-basic-lisa-pretagrafite/up/mlbu5314982839",
+    "titulo": "MINIMALISTA DA ARAMIS",
+    "loja": "Mercado Livre",
+    "preco": 179,
+    "precoAntigo": 499,
+    "cupom": "9LMELI",
+    "link": "https://meli.la/1CemohV",
+    "produto": "https://www.mercadolivre.com.br/kit-camisetas-aramis-basic-lisa-pretagrafite/up/mlbu5314982839",
+    "imagem": "img/4b715a320335b3e9.jpg",
+    "data": "2026-12-06T13:14:42.941Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-hidratacao-creme-cerave-sem-fragrancia-454g-cicaplast-baume-b5-40ml/up/mlbu5221501237",
+    "titulo": "SUA PELE TA PEDINDO",
+    "loja": "Mercado Livre",
+    "preco": 136.82,
+    "precoAntigo": null,
+    "cupom": "9LMELI",
+    "link": "https://meli.la/16jSSNv",
+    "produto": "https://www.mercadolivre.com.br/kit-hidratacao-creme-cerave-sem-fragrancia-454g-cicaplast-baume-b5-40ml/up/mlbu5221501237",
+    "imagem": "img/bdf7ee8e7098e0e1.jpg",
+    "data": "2026-12-06T13:10:57.868Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/vara-de-pesca-completa-2-vara-2-molinete-e-itens/up/mlbu1965923230",
     "titulo": "VOU PARAR DE POSTAR PROMO E VIVER DA PESCA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/embaralhador-automatico-cartas-baralho-jogos-de-mesa/p/mlb75985032",
     "imagem": "img/108c054bf83bbfe7.jpg",
     "data": "2026-12-04T17:21:44.443Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/depilador-feminino-4-em-1-aparador-intimo-recarregavel-usb/up/mlbu4052021846",
-    "titulo": "PRA VC FICAR LISA IGUAL SEU BOLSO",
-    "loja": "Mercado Livre",
-    "preco": 37,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/15S1apd",
-    "produto": "https://www.mercadolivre.com.br/depilador-feminino-4-em-1-aparador-intimo-recarregavel-usb/up/mlbu4052021846",
-    "imagem": "img/91b720b696d1a1d5.jpg",
-    "data": "2026-12-04T17:20:14.642Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6003039860-chinelo-kappa-beach-adulto-unissex-em-borracha-_jm",
-    "titulo": "MENOS DE 30 CONTO O CHINELO",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://meli.la/27TnrpB",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6003039860-chinelo-kappa-beach-adulto-unissex-em-borracha-_jm",
-    "imagem": "img/d87b3d6049ca2eca.jpg",
-    "data": "2026-12-04T17:18:44.579Z"
   }
 ]
