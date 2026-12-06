@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/moletinho-feminino-essentials-tres-listras-adidas/up/mlbu4001477970",
+    "titulo": "ESSE É MUITO MÍDIA",
+    "loja": "Mercado Livre",
+    "preco": 152,
+    "precoAntigo": 299,
+    "cupom": "",
+    "link": "https://meli.la/1xujxL3",
+    "produto": "https://www.mercadolivre.com.br/moletinho-feminino-essentials-tres-listras-adidas/up/mlbu4001477970",
+    "imagem": "img/4a8655f5c9d4fb61.jpg",
+    "data": "2026-12-06T18:24:31.110Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/whisky-johnnie-walker-green-label/dp/b07zjwsks9",
+    "titulo": "ESSE É DAQUELES DE DEIXAR À MOSTRA NA ADEGA",
+    "loja": "Amazon",
+    "preco": 319.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07ZJWSKS9?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/whisky-johnnie-walker-green-label/dp/b07zjwsks9",
+    "imagem": "img/0df098ed0bcc1bd5.jpg",
+    "data": "2026-12-06T18:24:29.069Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/geladeirainverse-347l-hq-inverter-black-inox-hq-347bmfffs/up/mlbu5806082525",
     "titulo": "GELADEIRA DE PORTA PRETA... MY BELOVED...",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-6512920592-kit-3-shorts-alfaiataria-feminino-moda-luxo-com-cinto-brinde-_jm",
     "imagem": "img/04d290246aecd01b.jpg",
     "data": "2026-12-04T20:17:59.853Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5666140350-camiseta-basica-lupo-dry-fit-confortavel-academia-_jm",
-    "titulo": "CAMISETA LUPO DRY FIT: SECA E LEVE NO TREINO",
-    "loja": "Mercado Livre",
-    "preco": 64.69,
-    "precoAntigo": 78.9,
-    "cupom": "",
-    "link": "https://meli.la/18AFVHi",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5666140350-camiseta-basica-lupo-dry-fit-confortavel-academia-_jm",
-    "imagem": "img/ea017876fd755af7.jpg",
-    "data": "2026-12-04T20:17:59.304Z"
-  },
-  {
-    "id": "ae:1005009508789802",
-    "titulo": "Pulseira de Silicone para Redmi Watch 4/5/6, Pulseira para Xiaomi Watch 9pro 8pro, Acessór",
-    "loja": "AliExpress",
-    "preco": 10.38,
-    "precoAntigo": 21.64,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3nfXiLn",
-    "produto": "ae:1005009508789802",
-    "imagem": "img/a79f3d0ace774cf2.jpg",
-    "data": "2026-12-04T20:17:59.036Z"
   }
 ]
