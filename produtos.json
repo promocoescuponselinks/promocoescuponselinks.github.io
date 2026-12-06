@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/garmin-forerunner-965-preto-amoled-47mm-touchscreen/p/mlb29723733",
+    "titulo": "ATENÇÃO CORREDORES",
+    "loja": "Mercado Livre",
+    "preco": 3285,
+    "precoAntigo": null,
+    "cupom": "0PMELI",
+    "link": "https://meli.la/1FssrFL",
+    "produto": "https://www.mercadolivre.com.br/garmin-forerunner-965-preto-amoled-47mm-touchscreen/p/mlb29723733",
+    "imagem": "img/b5e8f381c99f0b51.jpg",
+    "data": "2026-12-06T16:32:44.726Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/caixa-de-som-basike-bluetooth-portatil-200w-com-subwoofer-e-ipx6-azul-marinho/p/mlb73076144",
     "titulo": "A JBL DO DURO, compacta mas faz estrago",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/whey-isolate-protein-fuse-900g-dark-lab-sabor-baunilha/p/mlb19373961",
     "imagem": "img/f30d6dbca153a40d.jpg",
     "data": "2026-12-04T19:28:31.407Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/hipercalorico-max-titanium-mass-titanium-leite-condensado-14kg/p/mlb18724964",
-    "titulo": "CHAMANDO TODOS OS MAGRINHOS DO XET",
-    "loja": "Mercado Livre",
-    "preco": 57,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/1upCg57",
-    "produto": "https://www.mercadolivre.com.br/hipercalorico-max-titanium-mass-titanium-leite-condensado-14kg/p/mlb18724964",
-    "imagem": "img/3da18efab431965f.jpg",
-    "data": "2026-12-04T19:25:30.129Z"
   }
 ]
