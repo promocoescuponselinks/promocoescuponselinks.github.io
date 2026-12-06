@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07gtlkmf5",
+    "titulo": "ESSE TEM UM CHEIRINHO DE LARANJA MUITO BOM",
+    "loja": "Amazon",
+    "preco": 17.01,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07GTLKMF5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07gtlkmf5",
+    "imagem": "img/bd6af105f8304c86.jpg",
+    "data": "2026-12-06T15:05:44.406Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07f8jqyll",
+    "titulo": "ESSE É O QUE DEIXOU O URUBU VOANDO TORTO",
+    "loja": "Amazon",
+    "preco": 79.89,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07F8JQYLL?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07f8jqyll",
+    "imagem": "img/78da35836e554dc4.jpg",
+    "data": "2026-12-06T15:03:28.718Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-morango-dark-lab/p/mlb40182325",
+    "titulo": "FALA BAIXO, VAI DESCONCENTRAR O WHEY",
+    "loja": "Mercado Livre",
+    "preco": 98,
+    "precoAntigo": 349,
+    "cupom": "CUIDADOESSENCIAL",
+    "link": "https://meli.la/1Ba5XHQ",
+    "produto": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-morango-dark-lab/p/mlb40182325",
+    "imagem": "img/95adf9c145ad90f6.jpg",
+    "data": "2026-12-06T15:01:13.544Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-2758900183-kit-com-5-cuecas-boxer-masculina-microfibra-original-_jm",
     "titulo": "CUECA RASGADA NÃO É MODA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005012014040442",
     "imagem": "img/b5388f5463f6093c.jpg",
     "data": "2026-12-04T18:47:58.227Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-masculino-asad-bourbon-eau-de-parfum-100ml-original-com-nf/p/mlb81685019",
-    "titulo": "O ÁRABE FAMOSINHO",
-    "loja": "Mercado Livre",
-    "preco": 186,
-    "precoAntigo": 319,
-    "cupom": "MELIF6",
-    "link": "https://meli.la/1kiBSyn",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-masculino-asad-bourbon-eau-de-parfum-100ml-original-com-nf/p/mlb81685019",
-    "imagem": "img/e22fe96284c38461.jpg",
-    "data": "2026-12-04T18:47:15.005Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-masculino-fakhar-black-eau-de-parfum-100-ml/up/mlbu3145047223",
-    "titulo": "UM DOS MELHORES ÁRABES",
-    "loja": "Mercado Livre",
-    "preco": 176,
-    "precoAntigo": 299,
-    "cupom": "MELIF6",
-    "link": "https://meli.la/1utUCKj",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-masculino-fakhar-black-eau-de-parfum-100-ml/up/mlbu3145047223",
-    "imagem": "img/25217b4b59639ae0.jpg",
-    "data": "2026-12-04T18:45:45.588Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3946764259-camiseta-guess-masculina-bordado-peito-preta-_jm",
-    "titulo": "A BÁSICA BORDADA DA GUESS",
-    "loja": "Mercado Livre",
-    "preco": 103,
-    "precoAntigo": 239,
-    "cupom": "",
-    "link": "https://meli.la/1NMkF7k",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3946764259-camiseta-guess-masculina-bordado-peito-preta-_jm",
-    "imagem": "img/703c4d937973dd90.jpg",
-    "data": "2026-12-04T18:44:14.511Z"
   }
 ]
