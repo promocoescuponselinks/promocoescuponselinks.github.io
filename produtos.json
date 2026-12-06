@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0bzcgqsdz",
+    "titulo": "INIMIGA NUMERO UM DA FOLICULITE",
+    "loja": "Amazon",
+    "preco": 26.6,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BZCGQSDZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0bzcgqsdz",
+    "imagem": "img/110cba0f870098f7.jpg",
+    "data": "2026-12-06T15:28:13.845Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/cesta-de-natal-bauducco-2755kg-completa-com-20-itens/p/mlb62125609",
+    "titulo": "NOVO CUPOM MERCADO LIVRE 🚨",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1pz2ZP2",
+    "produto": "https://www.mercadolivre.com.br/cesta-de-natal-bauducco-2755kg-completa-com-20-itens/p/mlb62125609",
+    "imagem": "img/593fc07f347e8b4d.jpg",
+    "data": "2026-12-06T15:27:59.380Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b09kcyyzng",
     "titulo": "RELAXA QUE SEU CABELO TEM SALVAÇÃO...",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/natura-homem-aromaticos-deo-colonia-100-ml/p/mlb45871745",
     "imagem": "img/40ef50f4f0e7f34f.jpg",
     "data": "2026-12-04T18:51:45.042Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/malbec-icon-o-boticario-desodorante-colonia-perfume-masculino-100ml/up/mlbu2348763980",
-    "titulo": "ICON NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 145,
-    "precoAntigo": 209,
-    "cupom": "MELIF6",
-    "link": "https://meli.la/1VhchZt",
-    "produto": "https://www.mercadolivre.com.br/malbec-icon-o-boticario-desodorante-colonia-perfume-masculino-100ml/up/mlbu2348763980",
-    "imagem": "img/c26d248319c03e96.jpg",
-    "data": "2026-12-04T18:50:16.498Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4625244931-short-fitness-feminino-2-em-1-bermuda-compresso-duplo-praia-_jm",
-    "titulo": "SHORTS PARA AS RATINHAS",
-    "loja": "Mercado Livre",
-    "preco": 27.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/27nw8eh",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4625244931-short-fitness-feminino-2-em-1-bermuda-compresso-duplo-praia-_jm",
-    "imagem": "img/65de14d93977dd2a.jpg",
-    "data": "2026-12-04T18:50:14.609Z"
   }
 ]
