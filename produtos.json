@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4826297130-tnis-de-corrida-new-balance-fuelcell-rebel-v5-masculino-_jm",
+    "titulo": "NB PARA OS CORREDORES DO GRUPO",
+    "loja": "Mercado Livre",
+    "preco": 672,
+    "precoAntigo": 1099,
+    "cupom": "",
+    "link": "https://meli.la/1CbnYRL",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4826297130-tnis-de-corrida-new-balance-fuelcell-rebel-v5-masculino-_jm",
+    "imagem": "img/cff0d92e98633591.jpg",
+    "data": "2026-12-06T17:42:28.629Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/deo-colonia-kaiak-o2-natura-masculino-100-ml/p/mlb27801725",
     "titulo": "PARA USAR ANTES DA REUNIÃO DA MANHÃ",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/camisa-social-slim-fit-premium-manga-curta/up/mlbu5055780091",
     "imagem": "img/16eeee1c819ce1d2.jpg",
     "data": "2026-12-04T20:13:32.225Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/collagen-tratamento-condicionante-pept%c3%addeos-reconstr%c3%b3i/dp/b0g45kpx15",
-    "titulo": "UM MIMO PRO SEU CABELO",
-    "loja": "Amazon",
-    "preco": 24.6,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0G45KPX15?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/collagen-tratamento-condicionante-pept%c3%addeos-reconstr%c3%b3i/dp/b0g45kpx15",
-    "imagem": "img/de30be0aae7c7ec3.jpg",
-    "data": "2026-12-04T20:13:30.077Z"
   }
 ]
