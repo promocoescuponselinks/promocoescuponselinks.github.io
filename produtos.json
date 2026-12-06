@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/mochila-puma-phase-backpack-iii-unissex-cinza-com-design-de-tecido-liso/p/mlb47428756",
+    "titulo": "MOCHILA BÁSICA DA PUMA",
+    "loja": "Mercado Livre",
+    "preco": 113,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://meli.la/2FaWiK8",
+    "produto": "https://www.mercadolivre.com.br/mochila-puma-phase-backpack-iii-unissex-cinza-com-design-de-tecido-liso/p/mlb47428756",
+    "imagem": "img/bea93f4f04d3a5e8.jpg",
+    "data": "2026-12-06T23:48:29.537Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/locao-hidratante-acido-hialuronico-473ml-cerave/up/mlbu1097936524",
+    "titulo": "NA FARMÁCIA PASSA DE 120",
+    "loja": "Mercado Livre",
+    "preco": 95,
+    "precoAntigo": 143,
+    "cupom": "",
+    "link": "https://meli.la/2FkqyAJ",
+    "produto": "https://www.mercadolivre.com.br/locao-hidratante-acido-hialuronico-473ml-cerave/up/mlbu1097936524",
+    "imagem": "img/de7367d8a6fd4a48.jpg",
+    "data": "2026-12-06T23:44:44.643Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/deo-parfum-natura-essencial-desejos-masculino-100ml/p/mlb61059121",
     "titulo": "PARA O ENCONTRO DA NOITE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/vitamina-c-120-capsulas-growth-supplements-natural/p/mlb49560548",
     "imagem": "img/95fef9e7e94cb776.jpg",
     "data": "2026-12-05T00:21:59.081Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3867620131-shorts-saia-academia-cos-modelador-tecido-respiravel-p-ao-gg-_jm",
-    "titulo": "PERFEITO PARA CORRER MENINAS",
-    "loja": "Mercado Livre",
-    "preco": 21,
-    "precoAntigo": 60,
-    "cupom": "SUPERDESCONTO",
-    "link": "https://meli.la/1T1QPfV",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3867620131-shorts-saia-academia-cos-modelador-tecido-respiravel-p-ao-gg-_jm",
-    "imagem": "img/322c9a5edeea553e.jpg",
-    "data": "2026-12-05T00:19:33.803Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07yn9sqr9",
-    "titulo": "THE BEST DOS MOLHOS, MINHA OPINIÃO!",
-    "loja": "Amazon",
-    "preco": 11.61,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07YN9SQR9?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07yn9sqr9",
-    "imagem": "img/765ceae705627dfb.jpg",
-    "data": "2026-12-05T00:19:30.685Z"
   }
 ]
