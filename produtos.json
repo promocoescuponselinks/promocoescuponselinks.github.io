@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b09kcyyzng",
+    "titulo": "RELAXA QUE SEU CABELO TEM SALVAÇÃO...",
+    "loja": "Amazon",
+    "preco": 18.7,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09KCYYZNG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09kcyyzng",
+    "imagem": "img/7b5f6ac9c656d63f.jpg",
+    "data": "2026-12-06T15:19:13.602Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/compressor-de-ar-digital-portatil-bomba-para-encher-pneus-carro-moto-bike-bola-cor-preto/p/mlb63218574",
+    "titulo": "COMPRESSOR DE AR PORTÁTIL PRA NÃO PASSAR PERRENGUE",
+    "loja": "Mercado Livre",
+    "preco": 57,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/1ZosPyH",
+    "produto": "https://www.mercadolivre.com.br/compressor-de-ar-digital-portatil-bomba-para-encher-pneus-carro-moto-bike-bola-cor-preto/p/mlb63218574",
+    "imagem": "img/dcbe544288065f76.jpg",
+    "data": "2026-12-06T15:17:59.622Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07gtlkmf5",
     "titulo": "ESSE TEM UM CHEIRINHO DE LARANJA MUITO BOM",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4625244931-short-fitness-feminino-2-em-1-bermuda-compresso-duplo-praia-_jm",
     "imagem": "img/65de14d93977dd2a.jpg",
     "data": "2026-12-04T18:50:14.609Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-presente-lily-acetinados-3-itens-o-boticario/up/mlbu5407131852",
-    "titulo": "LEMBRANCINHA DE NATAL",
-    "loja": "Mercado Livre",
-    "preco": 254,
-    "precoAntigo": 383,
-    "cupom": "SUPERMERCADO",
-    "link": "https://meli.la/1jqGjVZ",
-    "produto": "https://www.mercadolivre.com.br/kit-presente-lily-acetinados-3-itens-o-boticario/up/mlbu5407131852",
-    "imagem": "img/1558e81dc6f4ed59.jpg",
-    "data": "2026-12-04T18:48:44.547Z"
-  },
-  {
-    "id": "ae:1005012014040442",
-    "titulo": "Pulseira de relógio em couro de bezerro genuíno com fecho borboleta, universal, para subst",
-    "loja": "AliExpress",
-    "preco": 22.59,
-    "precoAntigo": 45.12,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4o3GYlj",
-    "produto": "ae:1005012014040442",
-    "imagem": "img/b5388f5463f6093c.jpg",
-    "data": "2026-12-04T18:47:58.227Z"
   }
 ]
