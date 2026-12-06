@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/caixa-de-som-basike-bluetooth-portatil-200w-com-subwoofer-e-ipx6-azul-marinho/p/mlb73076144",
+    "titulo": "A JBL DO DURO, compacta mas faz estrago",
+    "loja": "Mercado Livre",
+    "preco": 559,
+    "precoAntigo": null,
+    "cupom": "PROMOTECH",
+    "link": "https://meli.la/1Eey7Zb",
+    "produto": "https://www.mercadolivre.com.br/caixa-de-som-basike-bluetooth-portatil-200w-com-subwoofer-e-ipx6-azul-marinho/p/mlb73076144",
+    "imagem": "img/28ddd562ce927b74.jpg",
+    "data": "2026-12-06T16:16:58.810Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b088rk7gb2",
+    "titulo": "O CAFÉ DA MANHÃ DE DEZEMBRO TÁ GARANTIDO",
+    "loja": "Amazon",
+    "preco": 39,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B088RK7GB2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b088rk7gb2",
+    "imagem": "img/a3aa8cab201d15f3.jpg",
+    "data": "2026-12-06T16:13:59.491Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb/p/mlb65503984",
+    "titulo": "Loja oficial no Mercado Livre",
+    "loja": "Mercado Livre",
+    "preco": 4349.1,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/25zP9Qf",
+    "produto": "https://www.mercadolivre.com.br/samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb/p/mlb65503984",
+    "imagem": "img/726f9864a9ad952e.jpg",
+    "data": "2026-12-06T16:11:44.945Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/smart-tv-hisense-fhd-43-polegadas-43a4nv-com-hdr10-dts-virtual-x-compatibilidade-alexa/p/mlb57724059",
     "titulo": "TVZINHA PERFEITA PRO SEU QUARTO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/hipercalorico-max-titanium-mass-titanium-leite-condensado-14kg/p/mlb18724964",
     "imagem": "img/3da18efab431965f.jpg",
     "data": "2026-12-04T19:25:30.129Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5097414138-corretivo-natura-una-cobertura-extrema-24h-_jm",
-    "titulo": "O MIMO QUE ELA MERECE",
-    "loja": "Mercado Livre",
-    "preco": 33,
-    "precoAntigo": 62,
-    "cupom": "",
-    "link": "https://meli.la/2gsa4xP",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5097414138-corretivo-natura-una-cobertura-extrema-24h-_jm",
-    "imagem": "img/281a2ee69333cf6d.jpg",
-    "data": "2026-12-04T19:23:59.247Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-c4-body-splash-arabe-masculino-linha-exclusiva-body-man/up/mlbu5064704257",
-    "titulo": "BODY SPLASH ÁRABE NOVO NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 17,
-    "precoAntigo": 66,
-    "cupom": "",
-    "link": "https://meli.la/2UqVthh",
-    "produto": "https://www.mercadolivre.com.br/kit-c4-body-splash-arabe-masculino-linha-exclusiva-body-man/up/mlbu5064704257",
-    "imagem": "img/14aef36f56c2e7a3.jpg",
-    "data": "2026-12-04T19:22:29.769Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/processador-amd-ryzen-7-5700x-oem-sem-cooler/p/mlb53410760",
-    "titulo": "MELATONINA DA FINI",
-    "loja": "Mercado Livre",
-    "preco": 36.8,
-    "precoAntigo": 99.82,
-    "cupom": "",
-    "link": "https://meli.la/1NErDQ3",
-    "produto": "https://www.mercadolivre.com.br/processador-amd-ryzen-7-5700x-oem-sem-cooler/p/mlb53410760",
-    "imagem": "img/124016195c9c0733.jpg",
-    "data": "2026-12-04T19:21:58.822Z"
   }
 ]
