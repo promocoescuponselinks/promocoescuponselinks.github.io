@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-jogo-de-ferramentas-aco-carbono-titanium-11-pecas/p/mlb78796303",
+    "titulo": "KIT BÁSICO PRA TODA CASA",
+    "loja": "Mercado Livre",
+    "preco": 21,
+    "precoAntigo": 59,
+    "cupom": "",
+    "link": "https://meli.la/1zujnKs",
+    "produto": "https://www.mercadolivre.com.br/kit-jogo-de-ferramentas-aco-carbono-titanium-11-pecas/p/mlb78796303",
+    "imagem": "img/dd45bd9b861eeb32.jpg",
+    "data": "2026-12-06T23:56:44.582Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mochila-puma-phase-backpack-iii-unissex-cinza-com-design-de-tecido-liso/p/mlb47428756",
     "titulo": "MOCHILA BÁSICA DA PUMA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-masculino-azzaro-wanted-edt-100ml/p/mlb6279691",
     "imagem": "img/de1961fc0aa039aa.jpg",
     "data": "2026-12-05T00:23:15.622Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/vitamina-c-120-capsulas-growth-supplements-natural/p/mlb49560548",
-    "titulo": "VITAMINA C GROWTH: IMUNIDADE EM DIA",
-    "loja": "Mercado Livre",
-    "preco": 24.05,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1A7zbp1",
-    "produto": "https://www.mercadolivre.com.br/vitamina-c-120-capsulas-growth-supplements-natural/p/mlb49560548",
-    "imagem": "img/95fef9e7e94cb776.jpg",
-    "data": "2026-12-05T00:21:59.081Z"
   }
 ]
