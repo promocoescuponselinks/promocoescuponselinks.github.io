@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-2794030545-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra-_jm",
+    "titulo": "JÁ OUVIU A PALAVRA DAS CUECAS LUPO?",
+    "loja": "Mercado Livre",
+    "preco": 289,
+    "precoAntigo": null,
+    "cupom": "MELIB5",
+    "link": "https://meli.la/1G26fP4",
+    "produto": "https://produto.mercadolivre.com.br/mlb-2794030545-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra-_jm",
+    "imagem": "img/b493db6bfe7b102e.jpg",
+    "data": "2026-12-06T22:57:29.312Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-flexfocuslite-modern-feminino-bpd-puma/up/mlbu3998274407",
+    "titulo": "PUMA NO PRECINHO PRA VCS MENINAS",
+    "loja": "Mercado Livre",
+    "preco": 184,
+    "precoAntigo": 379,
+    "cupom": "MELIB5",
+    "link": "https://meli.la/2xwbef2",
+    "produto": "https://www.mercadolivre.com.br/tenis-flexfocuslite-modern-feminino-bpd-puma/up/mlbu3998274407",
+    "imagem": "img/c52de5ac56f5b53a.jpg",
+    "data": "2026-12-06T22:50:44.414Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-flexfocuslite-modern-feminino-bpd-puma/up/mlbu3998265593",
     "titulo": "PUMA NO PRECINHO PRA VCS MENINAS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5307620900-calca-jeans-cargo-masculina-streetwear-preta-mescla-34-ao-44-_jm",
     "imagem": "img/c205d1d9f6bd4bb2.jpg",
     "data": "2026-12-04T23:45:58.918Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pista-carrinho-dinossauro-looping-radical-luz-som-217-pecas/p/mlb42414775",
-    "titulo": "PISTA DINOSSAURO LOOPING: DIVERSÃO JURÁSSICA",
-    "loja": "Mercado Livre",
-    "preco": 126.9,
-    "precoAntigo": 199.9,
-    "cupom": "",
-    "link": "https://meli.la/1x7EZX9",
-    "produto": "https://www.mercadolivre.com.br/pista-carrinho-dinossauro-looping-radical-luz-som-217-pecas/p/mlb42414775",
-    "imagem": "img/ad8b11803ea0b128.jpg",
-    "data": "2026-12-04T23:43:59.109Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/viseira-puma-running-branca-e-prata/up/mlbu3109233571",
-    "titulo": "PREÇÃO NA VISEIRA DO TIGRINHO",
-    "loja": "Mercado Livre",
-    "preco": 61,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/1YXWf2F",
-    "produto": "https://www.mercadolivre.com.br/viseira-puma-running-branca-e-prata/up/mlbu3109233571",
-    "imagem": "img/37db48b69fd4aa35.jpg",
-    "data": "2026-12-04T23:41:15.357Z"
   }
 ]
