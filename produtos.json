@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005007805758159",
+    "titulo": "Estojo de viagem para relógio, com compartimento único, em EVA, rígido, à prova de choque,",
+    "loja": "AliExpress",
+    "preco": 14.04,
+    "precoAntigo": 28.09,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3oYuUrr",
+    "produto": "ae:1005007805758159",
+    "imagem": "img/47f6b7870ccdcf3c.jpg",
+    "data": "2026-12-06T11:35:42.308Z"
+  },
+  {
     "id": "ae:1005012058613082",
     "titulo": "Fones de ouvido sem fio para jogos, com baixa latência, design intra-auricular e indicador",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/lustre-sala-de-jantar-lustre-pendente-moderno-cozinha-luxo/up/mlbu4844287912",
     "imagem": "img/f98f1bda5aaa8190.jpg",
     "data": "2026-12-04T16:58:29.054Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-sandrini-aero-rush-academia-confortavel/up/mlbu5521654555",
-    "titulo": "SANDRINI PRA CORRER",
-    "loja": "Mercado Livre",
-    "preco": 99,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/2qkkvLQ",
-    "produto": "https://www.mercadolivre.com.br/tenis-sandrini-aero-rush-academia-confortavel/up/mlbu5521654555",
-    "imagem": "img/9275e6bf5738528d.jpg",
-    "data": "2026-12-04T16:57:02.770Z"
   }
 ]
