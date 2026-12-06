@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/smart-tv-32-hd-aoc-tv-32s504578g-hdmi-1-usb-wifi-roku/p/mlb40359906",
+    "titulo": "32\" SMART PERFEITA PRO SEU QUARTO",
+    "loja": "Mercado Livre",
+    "preco": 812,
+    "precoAntigo": 1484,
+    "cupom": "0PMELI",
+    "link": "https://meli.la/25qD917",
+    "produto": "https://www.mercadolivre.com.br/smart-tv-32-hd-aoc-tv-32s504578g-hdmi-1-usb-wifi-roku/p/mlb40359906",
+    "imagem": "img/3fe14c1ce34c6a25.jpg",
+    "data": "2026-12-06T16:59:00.401Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/purificador-agua-e-due-equilibrium-grafite-ibbl-bivolt/p/mlb68765218",
+    "titulo": "TOMA VERGONHA E PARA DE BEBER AGUA DA TORNEIRA",
+    "loja": "Mercado Livre",
+    "preco": 397.8,
+    "precoAntigo": null,
+    "cupom": "MELI2A",
+    "link": "https://meli.la/1LAAjJH",
+    "produto": "https://www.mercadolivre.com.br/purificador-agua-e-due-equilibrium-grafite-ibbl-bivolt/p/mlb68765218",
+    "imagem": "img/4a90cd9b6032f7cf.jpg",
+    "data": "2026-12-06T16:58:58.778Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/supercoffee-30-em-po-creme-de-avela-caffeine-army/p/mlb80562184",
+    "titulo": "COMEÇANDO A SEMANA CAFEINADO",
+    "loja": "Mercado Livre",
+    "preco": 150,
+    "precoAntigo": 216,
+    "cupom": "CUIDADOESSENCIAL",
+    "link": "https://meli.la/25hfJCp",
+    "produto": "https://www.mercadolivre.com.br/supercoffee-30-em-po-creme-de-avela-caffeine-army/p/mlb80562184",
+    "imagem": "img/1ba3086ba8eddbec.jpg",
+    "data": "2026-12-06T16:56:44.611Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cadeira-de-escritorio-home-office-ergonomica-reclinavel/up/mlbu5498317876",
     "titulo": "CADEIRA DE ESCRITÓRIO RECLINÁVEL NO PRECINHO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-sedutor-arabe-sabah-100ml-original-feminino/up/mlbu3054985330",
     "imagem": "img/092bd5b98b323980.jpg",
     "data": "2026-12-04T19:45:58.682Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bolsa-de-viagem-de-mao-grande-preta-para-bordo-e-academia/p/mlb26721714",
-    "titulo": "TÁ QUASE DE GRAÇA ISSO",
-    "loja": "Mercado Livre",
-    "preco": 41,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1VpYztn",
-    "produto": "https://www.mercadolivre.com.br/bolsa-de-viagem-de-mao-grande-preta-para-bordo-e-academia/p/mlb26721714",
-    "imagem": "img/4e3f73ae3bf40e05.jpg",
-    "data": "2026-12-04T19:45:44.637Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gvgn7jvj",
-    "titulo": "E VC AÍ LEVANDO O RANGO NA SACOLA DO MERCADO",
-    "loja": "Amazon",
-    "preco": 21.88,
-    "precoAntigo": 29,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GVGN7JVJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gvgn7jvj",
-    "imagem": "img/8ec375f68b314770.jpg",
-    "data": "2026-12-04T19:41:58.803Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/hipercalorico-14kg-mass-titanium-max-titanium-sabor-morango-energia-e-ganho-muscular/p/mlb18724962",
-    "titulo": "CHAMANDO TODOS OS MAGRINHOS DO XET",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/2iJ9omN",
-    "produto": "https://www.mercadolivre.com.br/hipercalorico-14kg-mass-titanium-max-titanium-sabor-morango-energia-e-ganho-muscular/p/mlb18724962",
-    "imagem": "img/c39585f9cd1bd14d.jpg",
-    "data": "2026-12-04T19:40:30.078Z"
   }
 ]
