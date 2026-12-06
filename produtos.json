@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/polo-masculina-piquet-premium-confortavel/up/mlbu3785309157",
+    "titulo": "ESSA POLO É DE PATRÃO",
+    "loja": "Mercado Livre",
+    "preco": 27,
+    "precoAntigo": null,
+    "cupom": "MAISOFERTAS30",
+    "link": "https://meli.la/1HpwptK",
+    "produto": "https://www.mercadolivre.com.br/polo-masculina-piquet-premium-confortavel/up/mlbu3785309157",
+    "imagem": "img/507c6fade4a95e51.jpg",
+    "data": "2026-12-06T13:23:43.005Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-masculino-arabe-salvo-intense-100ml-original-c-nf/up/mlbu3392665458",
+    "titulo": "ESSE ÁRABE NÃO TEM ERRO",
+    "loja": "Mercado Livre",
+    "preco": 165,
+    "precoAntigo": null,
+    "cupom": "9LMELI",
+    "link": "https://meli.la/1mWZZ79",
+    "produto": "https://www.mercadolivre.com.br/perfume-masculino-arabe-salvo-intense-100ml-original-c-nf/up/mlbu3392665458",
+    "imagem": "img/e6b258c957bea539.jpg",
+    "data": "2026-12-06T13:20:43.230Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-camisetas-aramis-basic-lisa-pretagrafite/up/mlbu5314982839",
     "titulo": "MINIMALISTA DA ARAMIS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/trena-de-50-metros-fita-de-fibra-de-vidro-aberta-50m-x-14mm/up/mlbu3543138533",
     "imagem": "img/455c0784dace07fb.jpg",
     "data": "2026-12-04T17:46:29.888Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-kuf-rose-diamond-edition-feminino-100ml-importado/p/mlb54256212",
-    "titulo": "PARA AS MINHAS SEGUIDORAS CHEIROSAS",
-    "loja": "Mercado Livre",
-    "preco": 88,
-    "precoAntigo": 349,
-    "cupom": "BOAESCOLHAMELI",
-    "link": "https://meli.la/1vuJ4x1",
-    "produto": "https://www.mercadolivre.com.br/perfume-kuf-rose-diamond-edition-feminino-100ml-importado/p/mlb54256212",
-    "imagem": "img/4a586f8d612d3389.jpg",
-    "data": "2026-12-04T17:23:59.395Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/embaralhador-automatico-cartas-baralho-jogos-de-mesa/p/mlb75985032",
-    "titulo": "EMBARALHADOR AUTOMÁTICO PRA NÃO FAZER MAÇO",
-    "loja": "Mercado Livre",
-    "preco": 34,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2PXe59u",
-    "produto": "https://www.mercadolivre.com.br/embaralhador-automatico-cartas-baralho-jogos-de-mesa/p/mlb75985032",
-    "imagem": "img/108c054bf83bbfe7.jpg",
-    "data": "2026-12-04T17:21:44.443Z"
   }
 ]
