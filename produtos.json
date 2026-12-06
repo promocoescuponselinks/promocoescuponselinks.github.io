@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3872187252-short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina-_jm",
+    "titulo": "BOLSO COM ZÍPER PRA NÃO PERDER O CELULAR",
+    "loja": "Mercado Livre",
+    "preco": 22,
+    "precoAntigo": 59,
+    "cupom": "MELISUPERCLUB",
+    "link": "https://meli.la/2kvWu56",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3872187252-short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina-_jm",
+    "imagem": "img/f52693cb9e571f2c.jpg",
+    "data": "2026-12-06T12:35:17.721Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-wella-invigo-nutri-enrich-salon-duo-2-produtos-blz/up/mlbu726765185",
+    "titulo": "KIT LITRÃO SHAMPOO + CONDICIONADOR DA WELLA NO PREÇÃO",
+    "loja": "Mercado Livre",
+    "preco": 242,
+    "precoAntigo": 469,
+    "cupom": "9LMELI",
+    "link": "https://meli.la/1zbLqSs",
+    "produto": "https://www.mercadolivre.com.br/kit-wella-invigo-nutri-enrich-salon-duo-2-produtos-blz/up/mlbu726765185",
+    "imagem": "img/7a2acac90a94c52c.jpg",
+    "data": "2026-12-06T12:27:40.933Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cozedor-de-ovos-a-vapor-micgeek-com-desligamento-automatico-e-7-ovos/p/mlb79123586",
     "titulo": "O SONHO DA GRACYANNE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/chave-de-impacto-a-bateria-21v-12-pol-2400-rpm-bivolt-com-acessorios-e-maleta-the-black-tools/p/mlb28530314",
     "imagem": "img/43f3d0b849b84f8c.jpg",
     "data": "2026-12-04T17:09:58.436Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/papel-higi%c3%aanico-personal-folha-tripla/dp/b0c75gp7vp",
-    "titulo": "seu bumbum vai me agradecer 👌",
-    "loja": "Amazon",
-    "preco": 65,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C75GP7VP?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/papel-higi%c3%aanico-personal-folha-tripla/dp/b0c75gp7vp",
-    "imagem": "img/98e2d3b5f69cebbc.jpg",
-    "data": "2026-12-04T17:09:44.730Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b008s5icj0",
-    "titulo": "SONHO DE VALSA É BOM DEMAIS🤤",
-    "loja": "Amazon",
-    "preco": 49,
-    "precoAntigo": 94,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B008S5ICJ0?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b008s5icj0",
-    "imagem": "img/5c362cf7f2055d4c.jpg",
-    "data": "2026-12-04T17:06:44.981Z"
   }
 ]
