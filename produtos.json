@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/cafeteira-nescafe-dolce-gusto-arno-genio-s-plus-preta-110v/p/mlb17003267",
+    "titulo": "UM CAFEZINHO É SEMPRE BEM-VINDO",
+    "loja": "Mercado Livre",
+    "preco": 455.39,
+    "precoAntigo": null,
+    "cupom": "PROMOTECH",
+    "link": "https://meli.la/1bZCpUe",
+    "produto": "https://www.mercadolivre.com.br/cafeteira-nescafe-dolce-gusto-arno-genio-s-plus-preta-110v/p/mlb17003267",
+    "imagem": "img/bab9127c6dedb2db.jpg",
+    "data": "2026-12-06T14:38:43.078Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-aramis-daily-knit-confortavel-macio-azul-marinho/up/mlbu4021983133",
+    "titulo": "PRA USAR DO TRABALHO AO ROLÊ DA NOITE",
+    "loja": "Mercado Livre",
+    "preco": 193,
+    "precoAntigo": 379,
+    "cupom": "",
+    "link": "https://meli.la/2XNCtMg",
+    "produto": "https://www.mercadolivre.com.br/tenis-aramis-daily-knit-confortavel-macio-azul-marinho/up/mlbu4021983133",
+    "imagem": "img/51061a593f8e9142.jpg",
+    "data": "2026-12-06T14:35:43.887Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hb7fq67y",
+    "titulo": "TA NA HORA DE TER UM SEGUNDO MONITOR JA",
+    "loja": "Amazon",
+    "preco": 701.1,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HB7FQ67Y?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hb7fq67y",
+    "imagem": "img/74fd42a20b0795e1.jpg",
+    "data": "2026-12-06T14:34:13.635Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/pista-de-carrinhos-brinquedo-infantil-menino-estacionamento/up/mlbu4030292740",
     "titulo": "SEU MOLEQUE VAI ADORAR",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-212-vip-black-200-ml-carolina-herrera-edp-masculino/p/mlb35413857",
     "imagem": "img/a6da63aaf8142318.jpg",
     "data": "2026-12-04T18:29:59.156Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/truss-uso-obrigatorio-kit-sh-cond-masc-reconstrutor/p/mlb39608364",
-    "titulo": "QUEM COMPRA NA LOJA É TROUXA",
-    "loja": "Mercado Livre",
-    "preco": 287,
-    "precoAntigo": 672,
-    "cupom": "MELIF6",
-    "link": "https://meli.la/1ZxzVYQ",
-    "produto": "https://www.mercadolivre.com.br/truss-uso-obrigatorio-kit-sh-cond-masc-reconstrutor/p/mlb39608364",
-    "imagem": "img/4fb802db957ece37.jpg",
-    "data": "2026-12-04T18:28:29.519Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3981097103-esmerilhadeira-lixadeira-angular-820w-11000-rpm-fasterr-_jm",
-    "titulo": "COM UMA DESSA ATÉ EU VIRO PROFISSIONAL",
-    "loja": "Mercado Livre",
-    "preco": 109,
-    "precoAntigo": 229,
-    "cupom": "",
-    "link": "https://meli.la/2nqkZ7v",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3981097103-esmerilhadeira-lixadeira-angular-820w-11000-rpm-fasterr-_jm",
-    "imagem": "img/cf02ccc772da2825.jpg",
-    "data": "2026-12-04T18:25:29.733Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smartwatch-inteligente-2-pulseiras-gps-nfc-notificacoes-bluetooth-chamadas-masculino-e-feminino-monitor-saude-para-treinos-e-academia-s11-max-ultra-slim-display-46mm-relogio-digital-eletromind-prata/p/mlb82244143",
-    "titulo": "MUITO CxB NESSE SMARTWATCH",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 157,
-    "cupom": "",
-    "link": "https://meli.la/1hReQxX",
-    "produto": "https://www.mercadolivre.com.br/smartwatch-inteligente-2-pulseiras-gps-nfc-notificacoes-bluetooth-chamadas-masculino-e-feminino-monitor-saude-para-treinos-e-academia-s11-max-ultra-slim-display-46mm-relogio-digital-eletromind-prata/p/mlb82244143",
-    "imagem": "img/1afc7664aa16fdee.jpg",
-    "data": "2026-12-04T18:19:29.441Z"
   }
 ]
