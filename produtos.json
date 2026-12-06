@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3716643694-moletom-blusa-frio-unissex-gola-redonda-careca-liso-_jm",
+    "titulo": "DE CARECA JÁ BASTA VC, AGORA O MOLETOM TBM?",
+    "loja": "Mercado Livre",
+    "preco": 27,
+    "precoAntigo": 57,
+    "cupom": "",
+    "link": "https://meli.la/1CxioMM",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3716643694-moletom-blusa-frio-unissex-gola-redonda-careca-liso-_jm",
+    "imagem": "img/59ba7903b7a84807.jpg",
+    "data": "2026-12-06T18:54:28.784Z"
+  },
+  {
+    "id": "ae:1005009384540371",
+    "titulo": "Espátula Raspadora de Cozinha com Lâmina Macia e Escova para Limpeza de Panelas, Utensílio",
+    "loja": "AliExpress",
+    "preco": 12.18,
+    "precoAntigo": 25.38,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3mVh5jn",
+    "produto": "ae:1005009384540371",
+    "imagem": "img/ce71307b55df34c0.jpg",
+    "data": "2026-12-06T18:49:59.486Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/fone-de-ouvido-para-capacete-moto-bluetooth-motoboy-headset-rgb-sem-fio-comunicador-woosh/p/mlb65461162",
     "titulo": "CHEGA DE PILOTAR NO SILÊNCIO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5736892598-conjunto-feminino-alfaiataria-colete-regata-botoes-e-short-_jm",
     "imagem": "img/c5fed7b39c7fcf6b.jpg",
     "data": "2026-12-04T20:25:59.680Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/malbec-magnetic-spray-corporal-e-shower-gel-oboticario/up/mlbu5327273787",
-    "titulo": "MALBEC DIFERENCIADO",
-    "loja": "Mercado Livre",
-    "preco": 74,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1LSPip9",
-    "produto": "https://www.mercadolivre.com.br/malbec-magnetic-spray-corporal-e-shower-gel-oboticario/up/mlbu5327273787",
-    "imagem": "img/e20b8a644c5a7cc1.jpg",
-    "data": "2026-12-04T20:24:00.100Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07c8njv9p",
-    "titulo": "HOJE É DIA DE ESTOCAR PRO ANO NOVO",
-    "loja": "Amazon",
-    "preco": 79,
-    "precoAntigo": 124,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07C8NJV9P?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07c8njv9p",
-    "imagem": "img/a5f3f879c46e4644.jpg",
-    "data": "2026-12-04T20:22:30.788Z"
   }
 ]
