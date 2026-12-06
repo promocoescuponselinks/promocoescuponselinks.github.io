@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3852308629-camiseta-tommy-hilfiger-masculina-branca-algodo-manga-curta-_jm",
+    "titulo": "TOMMY É DE PATRÃO",
+    "loja": "Mercado Livre",
+    "preco": 129,
+    "precoAntigo": 220,
+    "cupom": "",
+    "link": "https://meli.la/1J37Qny",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3852308629-camiseta-tommy-hilfiger-masculina-branca-algodo-manga-curta-_jm",
+    "imagem": "img/a95fde72b4d0e2f0.jpg",
+    "data": "2026-12-06T19:18:29.097Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/micro-ondas-electrolux-efficient-20l-branco-funcao-descongelar-e-receitas-pre-programadas-me20b/p/mlb76780230",
+    "titulo": "BAIXOU O PREÇO DO MICRO-ONDAS DA ELECTROLUX",
+    "loja": "Mercado Livre",
+    "preco": 373,
+    "precoAntigo": 539,
+    "cupom": "PROMOTECH",
+    "link": "https://meli.la/34bBybG",
+    "produto": "https://www.mercadolivre.com.br/micro-ondas-electrolux-efficient-20l-branco-funcao-descongelar-e-receitas-pre-programadas-me20b/p/mlb76780230",
+    "imagem": "img/59ba7e8021662010.jpg",
+    "data": "2026-12-06T19:16:14.065Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5978201856-camiseta-basica-macio-conforto-reserva-_jm",
+    "titulo": "BÁSICA DA RESERVA PRO DIA A DIA",
+    "loja": "Mercado Livre",
+    "preco": 65,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/1mL2hT6",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5978201856-camiseta-basica-macio-conforto-reserva-_jm",
+    "imagem": "img/7732d535c02c4ae2.jpg",
+    "data": "2026-12-06T19:13:14.002Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3716643694-moletom-blusa-frio-unissex-gola-redonda-careca-liso-_jm",
     "titulo": "DE CARECA JÁ BASTA VC, AGORA O MOLETOM TBM?",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0fh7ly3r4",
     "imagem": "img/0935508aab719f5b.jpg",
     "data": "2026-12-04T20:39:45.144Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/furadeira-martelete-parafusadeira-eletrica-de-10mm-tramontina-42362-500w-accesorios-127220v-50hz60hz/p/mlb83065678",
-    "titulo": "BRINQUEDINHO DE ADULTO",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 130,
-    "cupom": "",
-    "link": "https://meli.la/2KTrEV9",
-    "produto": "https://www.mercadolivre.com.br/furadeira-martelete-parafusadeira-eletrica-de-10mm-tramontina-42362-500w-accesorios-127220v-50hz60hz/p/mlb83065678",
-    "imagem": "img/96aabef5d9532156.jpg",
-    "data": "2026-12-04T20:38:15.420Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3420551005-short-segunda-pele-sem-costura-lupo-seguranca-diminui-atrito-_jm",
-    "titulo": "SHORT DA LUPO PRAS MENINAS",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/2G1F8cu",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3420551005-short-segunda-pele-sem-costura-lupo-seguranca-diminui-atrito-_jm",
-    "imagem": "img/b59465e8a62ad2f5.jpg",
-    "data": "2026-12-04T20:29:15.587Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5736892598-conjunto-feminino-alfaiataria-colete-regata-botoes-e-short-_jm",
-    "titulo": "CONJUNTO ALFAIATARIA: PRODUÇÃO PRONTA EM 2 PEÇAS",
-    "loja": "Mercado Livre",
-    "preco": 64.99,
-    "precoAntigo": 169,
-    "cupom": "",
-    "link": "https://meli.la/1PWQ5RF",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5736892598-conjunto-feminino-alfaiataria-colete-regata-botoes-e-short-_jm",
-    "imagem": "img/c5fed7b39c7fcf6b.jpg",
-    "data": "2026-12-04T20:25:59.680Z"
   }
 ]
