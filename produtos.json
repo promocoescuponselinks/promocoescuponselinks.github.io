@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-brae-stages-blonding-shampoo-250ml-condicionador-250ml/p/mlb38455712",
+    "titulo": "BORA CUIDAR DESSE CABELINHO",
+    "loja": "Mercado Livre",
+    "preco": 74,
+    "precoAntigo": 127,
+    "cupom": "",
+    "link": "https://meli.la/1akXj8t",
+    "produto": "https://www.mercadolivre.com.br/kit-brae-stages-blonding-shampoo-250ml-condicionador-250ml/p/mlb38455712",
+    "imagem": "img/c9a0fd41cdbc0013.jpg",
+    "data": "2026-12-06T01:01:13.195Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tinta-emborrachada-vedbem-36kg-contra-infiltracoes/up/mlbu3257126753",
     "titulo": "SUA PAREDE TÁ PEDINDO UMA DESSA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-6627269476-cafe-em-gros-moido-especial-100-arabica-1kg-torra-media-_jm",
     "imagem": "img/9ac33173e4118897.jpg",
     "data": "2026-12-04T16:31:29.124Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dpxsdd9r",
-    "titulo": "PEDIGREE PRO SEU DOGINHO",
-    "loja": "Amazon",
-    "preco": 39,
-    "precoAntigo": 52,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DPXSDD9R?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dpxsdd9r",
-    "imagem": "img/3699fdafcb63a93f.jpg",
-    "data": "2026-12-04T16:25:29.927Z"
   }
 ]
