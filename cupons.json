@@ -1,5 +1,47 @@
 [
   {
+    "codigo": "ECONOMIACOMMELI",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2zFf8Le",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T15:02:02.803Z"
+  },
+  {
+    "codigo": "CUPOMRELAMPAGO",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1rDcSDp",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T15:02:02.803Z"
+  },
+  {
+    "codigo": "OFERTANACOMPRA",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 11.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/28NdLxw",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T15:02:02.803Z"
+  },
+  {
+    "codigo": "MAISOFERTAS20",
+    "desconto": "20% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 20.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/1MEg3gi",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T15:02:02.803Z"
+  },
+  {
     "codigo": "HORADABRINCADEIRA",
     "desconto": "12% OFF",
     "info": [
