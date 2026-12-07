@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/monitor-lg-24-fhd-24u411b-ips-144hz-1ms-hdr10-amd-freesync-hdmi-vga-preto/p/mlb84721396",
+    "titulo": "MONITOR 144HZ PARCELADINHO",
+    "loja": "Mercado Livre",
+    "preco": 476,
+    "precoAntigo": 799,
+    "cupom": "OFERTATECHCASA",
+    "link": "https://meli.la/2Uu4QoA",
+    "produto": "https://www.mercadolivre.com.br/monitor-lg-24-fhd-24u411b-ips-144hz-1ms-hdr10-amd-freesync-hdmi-vga-preto/p/mlb84721396",
+    "imagem": "img/0e477e153a47e3f6.jpg",
+    "data": "2026-12-07T12:55:17.537Z"
+  },
+  {
+    "id": "ae:1005013265968477",
+    "titulo": "Prateleira de Armazenamento para Casa, Suporte de Parede para Banheiro, Organizador de Chu",
+    "loja": "AliExpress",
+    "preco": 10.9,
+    "precoAntigo": 21.8,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3nT5Erx",
+    "produto": "ae:1005013265968477",
+    "imagem": "img/d16a1e00cd22af12.jpg",
+    "data": "2026-12-07T12:49:59.224Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b003jseg4q",
     "titulo": "AZZARO COM PROJEÇÃO ABSURDA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-soundcore-p20i-bluetooth-53-grave-potente-drivers-10mm-30h-bateria-carregamento-rapido-app-personalizacao-de-som-via-app-ipx5-2-mics-ia-para-chamadas-claras-case-compacto-cor-azul/p/mlb38302175",
     "imagem": "img/8552e871751b8db9.jpg",
     "data": "2026-12-05T14:59:39.558Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09zltrjwn",
-    "titulo": "SEGUIDOR COM BAFO EU NÃO QUERO",
-    "loja": "Amazon",
-    "preco": 15.67,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09ZLTRJWN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09zltrjwn",
-    "imagem": "img/1d9d8883d69fe950.jpg",
-    "data": "2026-12-05T14:55:54.757Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-bettdow-fb041-esportivo-alexa-gps-185-copa-do-mundo/up/mlbu4037270622",
-    "titulo": "ATÉ O RELÓGIO É INTELIGENTE",
-    "loja": "Mercado Livre",
-    "preco": 162.48,
-    "precoAntigo": null,
-    "cupom": "LARCONECTADO",
-    "link": "https://meli.la/2xV4YD8",
-    "produto": "https://www.mercadolivre.com.br/relogio-bettdow-fb041-esportivo-alexa-gps-185-copa-do-mundo/up/mlbu4037270622",
-    "imagem": "img/7dbcb72a876adfae.jpg",
-    "data": "2026-12-05T14:54:24.926Z"
   }
 ]
