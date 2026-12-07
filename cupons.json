@@ -1,5 +1,61 @@
 [
   {
+    "codigo": "HORADABRINCADEIRA",
+    "desconto": "12% OFF",
+    "info": [
+      "Brinquedos e bebês",
+      "Compra mínima: R$129 | Desconto máx: R$50",
+      "Válido até 11.12, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/1PDkbfD",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T13:31:59.158Z"
+  },
+  {
+    "codigo": "CANTONOVO",
+    "desconto": "8% OFF",
+    "info": [
+      "Casa & decor",
+      "Compra mínima: R$129 | Desconto máx: R$30"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T13:31:59.158Z"
+  },
+  {
+    "codigo": "GARAGEMPRO",
+    "desconto": "8% OFF",
+    "info": [
+      "Acessórios para veículos",
+      "Compra mínima: R$129 | Desconto máx: R$30"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T13:31:59.158Z"
+  },
+  {
+    "codigo": "VIDASAUDAVEL",
+    "desconto": "10% OFF",
+    "info": [
+      "Saúde",
+      "Compra mínima: R$129 | Desconto máx: R$50"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T13:31:59.158Z"
+  },
+  {
+    "codigo": "PELEILUMINADA",
+    "desconto": "10% OFF",
+    "info": [
+      "Beleza",
+      "Compra mínima: R$129 | Desconto máx: R$20"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T13:31:59.158Z"
+  },
+  {
     "codigo": "OFERTATECHCASA",
     "desconto": "10% OFF",
     "info": [
