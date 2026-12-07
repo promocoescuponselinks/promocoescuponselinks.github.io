@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/sab%c3%a3o-l%c3%adquido-omo-puro-cuidado/dp/b08xmb1xfj",
+    "titulo": "OMÃO DE 5L VOLTOU EM ESTOQUE",
+    "loja": "Amazon",
+    "preco": 54,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08XMB1XFJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/sab%c3%a3o-l%c3%adquido-omo-puro-cuidado/dp/b08xmb1xfj",
+    "imagem": "img/56805f363283d9e6.jpg",
+    "data": "2026-12-07T13:47:47.965Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/robo-aspirador-de-po-v50-10000pa-varre-aspira-e-passa-pano-mapeamento-avancado-velds/p/mlb74423603",
+    "titulo": "ROBÔ ASPIRADOR PRA LIMPAR O CHÃO ENQUANTO VOCÊ DESCANSA",
+    "loja": "Mercado Livre",
+    "preco": 1139.05,
+    "precoAntigo": 2499,
+    "cupom": "OFERTATECHCASA",
+    "link": "https://meli.la/2iYCRKF",
+    "produto": "https://www.mercadolivre.com.br/robo-aspirador-de-po-v50-10000pa-varre-aspira-e-passa-pano-mapeamento-avancado-velds/p/mlb74423603",
+    "imagem": "img/ccc4cc40b11c9028.jpg",
+    "data": "2026-12-07T13:46:01.979Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jogo-com-8-panelas-antiaderentes-de-ceramica-terrara-bege-oikos/p/mlb44332013",
+    "titulo": "KIT 8 PANELAS DE CERÂMICA PRA RENOVAR A COZINHA",
+    "loja": "Mercado Livre",
+    "preco": 283,
+    "precoAntigo": 599.9,
+    "cupom": "CANTONOVO",
+    "link": "https://meli.la/23EjXUt",
+    "produto": "https://www.mercadolivre.com.br/jogo-com-8-panelas-antiaderentes-de-ceramica-terrara-bege-oikos/p/mlb44332013",
+    "imagem": "img/c442a036254b51e1.jpg",
+    "data": "2026-12-07T13:46:00.307Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/samsung-smart-tv-50-mini-led-4k-m75h-262027/p/mlb75994421",
+    "titulo": "SMART TV MINI LED DA SAMSUNG MELHOR CUSTO BENEFÍCIO DO MOMENTO",
+    "loja": "Mercado Livre",
+    "preco": 2249.1,
+    "precoAntigo": 2649,
+    "cupom": "OFERTATECHCASA",
+    "link": "https://meli.la/112mMS6",
+    "produto": "https://www.mercadolivre.com.br/samsung-smart-tv-50-mini-led-4k-m75h-262027/p/mlb75994421",
+    "imagem": "img/ac5d39d24d391f24.jpg",
+    "data": "2026-12-07T13:41:59.994Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jogo-banho-karsten-quebec-100-algodao-floral-grossa-4-verde/p/mlb66598542",
     "titulo": "TOALHAS KARSTEN GROSSAS 100% ALGODÃO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-chocolate-dark-lab/p/mlb40182826",
     "imagem": "img/cadc00f77019a8c0.jpg",
     "data": "2026-12-05T17:23:40.185Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-966130534-kit-6-pares-meias-soquete-invisivel-lupo-algodo-unissex-_jm",
-    "titulo": "AS MEIAS DA LUPO SÃO BOAS D+",
-    "loja": "Mercado Livre",
-    "preco": 44,
-    "precoAntigo": 82,
-    "cupom": "",
-    "link": "https://meli.la/2gUXX4A",
-    "produto": "https://produto.mercadolivre.com.br/mlb-966130534-kit-6-pares-meias-soquete-invisivel-lupo-algodo-unissex-_jm",
-    "imagem": "img/852013a9f5abf563.jpg",
-    "data": "2026-12-05T17:21:25.220Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-fila-masculino-speedrocker-skyfoam-corrida/up/mlbu5230052486",
-    "titulo": "PARA OS CORREDORES",
-    "loja": "Mercado Livre",
-    "preco": 601,
-    "precoAntigo": 899,
-    "cupom": "",
-    "link": "https://meli.la/22pSHxq",
-    "produto": "https://www.mercadolivre.com.br/tenis-fila-masculino-speedrocker-skyfoam-corrida/up/mlbu5230052486",
-    "imagem": "img/bcce86facb1e5263.jpg",
-    "data": "2026-12-05T17:19:55.549Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mochila-cargueira-impermeavel-trilha-camping-viagem-reforcada-655l-cor-laranja-desenho-do-tecido-nylon-joyfox/p/mlb61821833",
-    "titulo": "CABE TUDO DENTRO SEM ESFORÇO",
-    "loja": "Mercado Livre",
-    "preco": 178,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/2FvyqRw",
-    "produto": "https://www.mercadolivre.com.br/mochila-cargueira-impermeavel-trilha-camping-viagem-reforcada-655l-cor-laranja-desenho-do-tecido-nylon-joyfox/p/mlb61821833",
-    "imagem": "img/58de5bb3b53a35af.jpg",
-    "data": "2026-12-05T17:11:40.116Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/chocochilli-gloss-fran-by-franciny-ehlke-acabamento-brilhant/up/mlbu3058178552",
-    "titulo": "HMMM GOSTINHO DE CHOCOLATE",
-    "loja": "Mercado Livre",
-    "preco": 21,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/2virA1W",
-    "produto": "https://www.mercadolivre.com.br/chocochilli-gloss-fran-by-franciny-ehlke-acabamento-brilhant/up/mlbu3058178552",
-    "imagem": "img/c5c237d9b88483cc.jpg",
-    "data": "2026-12-05T16:49:10.211Z"
   }
 ]
