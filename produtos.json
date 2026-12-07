@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0g3rvswlh",
+    "titulo": "O PRESENTE PERFEITO DE AMIGO SECRETO",
+    "loja": "Amazon",
+    "preco": 65,
+    "precoAntigo": null,
+    "cupom": "TERMICOS15",
+    "link": "https://www.amazon.com.br/dp/B0G3RVSWLH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0g3rvswlh",
+    "imagem": "img/0e1c153a3876aa09.jpg",
+    "data": "2026-12-07T11:18:32.693Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/proteina-espartanos-sports-protein-fusion-whey-isolate-sabor-chocolate-x-18kg/p/mlb18906209",
+    "titulo": "O SHAKE DEPOIS DO TREINO",
+    "loja": "Mercado Livre",
+    "preco": 94,
+    "precoAntigo": 125,
+    "cupom": "",
+    "link": "https://meli.la/2ZH5CA4",
+    "produto": "https://www.mercadolivre.com.br/proteina-espartanos-sports-protein-fusion-whey-isolate-sabor-chocolate-x-18kg/p/mlb18906209",
+    "imagem": "img/d1782c6f4cd780ca.jpg",
+    "data": "2026-12-07T11:16:18.437Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3274998198-kit-c12-utensilios-de-cozinha-silicone-cabo-madeira-_jm",
     "titulo": "KIT DE UTENSÍLIOS DE SILICONE PRA SUA COZINHA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005008248103251",
     "imagem": "img/873975d4d14c582d.jpg",
     "data": "2026-12-05T03:47:58.952Z"
-  },
-  {
-    "id": "ae:1005013255279958",
-    "titulo": "Conjunto de Chaves de Precisão, Kit de Ferramentas para Laptop, Kit de Reparação de Chaves",
-    "loja": "AliExpress",
-    "preco": 19.12,
-    "precoAntigo": 38.22,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4dEiXCV",
-    "produto": "ae:1005013255279958",
-    "imagem": "img/2b640c02d52a5c3b.jpg",
-    "data": "2026-12-05T02:17:58.186Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/regata-dri-fit-nike-flex-masculina/up/mlbu4292464443",
-    "titulo": "PRA MOSTRAR OS 40CM DE BRAÇO",
-    "loja": "Mercado Livre",
-    "preco": 109,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1zuX6H8",
-    "produto": "https://www.mercadolivre.com.br/regata-dri-fit-nike-flex-masculina/up/mlbu4292464443",
-    "imagem": "img/15a4aff4650de00a.jpg",
-    "data": "2026-12-05T02:09:01.134Z"
   }
 ]
