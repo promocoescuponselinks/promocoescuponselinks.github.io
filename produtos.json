@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005009120981480",
+    "titulo": "Moda praça minimalista relógio de quartzo masculino casual pulseira de couro relógio de pu",
+    "loja": "AliExpress",
+    "preco": 15.35,
+    "precoAntigo": 32.32,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4M09w77",
+    "produto": "ae:1005009120981480",
+    "imagem": "img/48ab64dcc89c5361.jpg",
+    "data": "2026-12-07T08:20:00.005Z"
+  },
+  {
     "id": "ae:1005008324762902",
     "titulo": "Liga de combinação código número bloqueio cadeado bagagem bloqueio para saco com zíper moc",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5507084252-kit-2-camisa-polo-piquet-masculina-casual-premium-_jm",
     "imagem": "img/2699209ca8c52133.jpg",
     "data": "2026-12-05T01:59:59.079Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0g491z8qr",
-    "titulo": "IMPRESSORA NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 364,
-    "precoAntigo": 499,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0G491Z8QR?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0g491z8qr",
-    "imagem": "img/6218c898797e7983.jpg",
-    "data": "2026-12-05T01:57:01.940Z"
   }
 ]
