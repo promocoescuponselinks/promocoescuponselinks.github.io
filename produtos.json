@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/licor-cointreau-sabor-fino-laranja/dp/b002vpupma",
+    "titulo": "LICOR FINO DE RESPEITO",
+    "loja": "Amazon",
+    "preco": 100.92,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B002VPUPMA?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/licor-cointreau-sabor-fino-laranja/dp/b002vpupma",
+    "imagem": "img/56aa54cbf3c0204e.jpg",
+    "data": "2026-12-07T16:44:03.834Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-fila-kr7-pro-speed-tech-feminino-branco-e-preto/up/mlbu3797916577",
     "titulo": "TÊNIS FILA DIFERENCIADO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/carregador-inteligente-de-bateria-automotiva-12v-6a-indobest-para-carro-e-moto-bivolt/p/mlb46001818",
     "imagem": "img/182fdc519ea8c3d5.jpg",
     "data": "2026-12-05T21:02:40.847Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3852269727-camiseta-basica-tommy-hilfiger-preto-masculino-_jm",
-    "titulo": "efeito sonoro do rodrigo faro)",
-    "loja": "Mercado Livre",
-    "preco": 136.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2uMNZEh",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3852269727-camiseta-basica-tommy-hilfiger-preto-masculino-_jm",
-    "imagem": "img/c880e0a389a381d0.jpg",
-    "data": "2026-12-05T20:59:40.613Z"
   }
 ]
