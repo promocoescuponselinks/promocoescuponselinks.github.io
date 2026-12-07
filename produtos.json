@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gtrkk1r2",
+    "titulo": "MEU CAFÉ DA MANHÃ FOI ESSE",
+    "loja": "Amazon",
+    "preco": 7.63,
+    "precoAntigo": 32,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GTRKK1R2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gtrkk1r2",
+    "imagem": "img/f7e42688c82ab4b9.jpg",
+    "data": "2026-12-07T17:36:33.657Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-presente-especial-zaad-3-itens-o-boticario/up/mlbu4016335553",
     "titulo": "SEU HOMEM MERECE UM KIT PRA FICAR CHEIROSO 🫵",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/organizador-de-maquiagem-2-andares-cosmeticos-multiuso/up/mlbu3464580417",
     "imagem": "img/9afb8b4510dcfe4d.jpg",
     "data": "2026-12-05T23:59:41.390Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-dumont-berlim-analogico-masculino-de-aco-prata-e-preto/p/mlb19976235",
-    "titulo": "CLÁSSICO, SOFISTICADO E ELEGANTE",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": 279,
-    "cupom": "",
-    "link": "https://meli.la/2mBs9dB",
-    "produto": "https://www.mercadolivre.com.br/relogio-dumont-berlim-analogico-masculino-de-aco-prata-e-preto/p/mlb19976235",
-    "imagem": "img/16de038b3dd70bb7.jpg",
-    "data": "2026-12-05T23:56:41.169Z"
   }
 ]
