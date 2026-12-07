@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/clear-shampoo-anticaspa-turbo-power/dp/b0hfkxkprj",
+    "titulo": "TUTUDUDU MAX VERSTAPPEN",
+    "loja": "Amazon",
+    "preco": 29,
+    "precoAntigo": 38,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HFKXKPRJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/clear-shampoo-anticaspa-turbo-power/dp/b0hfkxkprj",
+    "imagem": "img/1bfc5a5a9cc6ad11.jpg",
+    "data": "2026-12-07T16:54:33.521Z"
+  },
+  {
     "id": "https://www.amazon.com.br/licor-cointreau-sabor-fino-laranja/dp/b002vpupma",
     "titulo": "LICOR FINO DE RESPEITO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/bluetooth-redmi-xiaomi-preto-xm812pre/dp/b0dxs78mff",
     "imagem": "img/20b9591cfbf86249.jpg",
     "data": "2026-12-05T21:03:26.002Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/carregador-inteligente-de-bateria-automotiva-12v-6a-indobest-para-carro-e-moto-bivolt/p/mlb46001818",
-    "titulo": "UM PROBNLEMA A MENOS PRO SEU CARRO",
-    "loja": "Mercado Livre",
-    "preco": 36.97,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2i6Brdy",
-    "produto": "https://www.mercadolivre.com.br/carregador-inteligente-de-bateria-automotiva-12v-6a-indobest-para-carro-e-moto-bivolt/p/mlb46001818",
-    "imagem": "img/182fdc519ea8c3d5.jpg",
-    "data": "2026-12-05T21:02:40.847Z"
   }
 ]
