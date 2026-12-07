@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-6161406292-regata-macho-masculina-oversized-algodo-premium-plus-size-_jm",
+    "titulo": "REGATA OVERSIZED, CONFORTO SEM APERTO",
+    "loja": "Mercado Livre",
+    "preco": 48.29,
+    "precoAntigo": 78.2,
+    "cupom": "",
+    "link": "https://meli.la/15NNm4j",
+    "produto": "https://produto.mercadolivre.com.br/mlb-6161406292-regata-macho-masculina-oversized-algodo-premium-plus-size-_jm",
+    "imagem": "img/85f70dc72e7c8d64.jpg",
+    "data": "2026-12-07T23:18:00.387Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-25-ips-200hz-1ms-gtg-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-premium-srgb-99-preto-25g523b/p/mlb80077702",
+    "titulo": "LG ULTRAGEAR 25\" 200HZ: REFLEXO NA VELOCIDADE DA LUZ",
+    "loja": "Mercado Livre",
+    "preco": 822.48,
+    "precoAntigo": 1299,
+    "cupom": "PROMOMELI",
+    "link": "https://meli.la/28aQ1Pt",
+    "produto": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-25-ips-200hz-1ms-gtg-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-premium-srgb-99-preto-25g523b/p/mlb80077702",
+    "imagem": "img/5614940c740d9891.jpg",
+    "data": "2026-12-07T23:14:00.670Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b079vtjlmz",
     "titulo": "NA FARMÁCIA CUSTA MAIS DE 50 CONTO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005006860779932",
     "imagem": "img/ac2faeee968005c2.jpg",
     "data": "2026-12-06T15:49:58.858Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-10-pote-de-vidro-marmita-hermetico-640ml-freezer-fitness-borossilicato-4-travas-micro-ondas-azul-escuro/p/mlb55829716",
-    "titulo": "10 POTES HERMÉTICOS DE VIDRO 640ML",
-    "loja": "Mercado Livre",
-    "preco": 94,
-    "precoAntigo": 174,
-    "cupom": "",
-    "link": "https://meli.la/1ZnFcGf",
-    "produto": "https://www.mercadolivre.com.br/kit-10-pote-de-vidro-marmita-hermetico-640ml-freezer-fitness-borossilicato-4-travas-micro-ondas-azul-escuro/p/mlb55829716",
-    "imagem": "img/cde2292d1868df48.jpg",
-    "data": "2026-12-06T15:45:59.693Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/arvore-de-natal-180-metros-627-galhos-grande-cheia-pinheiro-verde-escuro-luxo-realista-tradicional-180cm-bargas/p/mlb79372972",
-    "titulo": "NATAL JÁ TÁ CHEGANDO",
-    "loja": "Mercado Livre",
-    "preco": 101,
-    "precoAntigo": null,
-    "cupom": "MELIVY",
-    "link": "https://meli.la/1HPUZHA",
-    "produto": "https://www.mercadolivre.com.br/arvore-de-natal-180-metros-627-galhos-grande-cheia-pinheiro-verde-escuro-luxo-realista-tradicional-180cm-bargas/p/mlb79372972",
-    "imagem": "img/697db183ca2d1eda.jpg",
-    "data": "2026-12-06T15:31:13.407Z"
   }
 ]
