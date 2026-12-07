@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0719s9tpb",
+    "titulo": "CORRE, 200 CONTO NESSE ARMANI",
+    "loja": "Amazon",
+    "preco": 203,
+    "precoAntigo": 549,
+    "cupom": "CURTENATAL",
+    "link": "https://www.amazon.com.br/dp/B0719S9TPB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0719s9tpb",
+    "imagem": "img/2d3f945d5f003de1.jpg",
+    "data": "2026-12-07T11:41:47.735Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b00t5avd0c",
+    "titulo": "ain xet, quero só a cabecinha\" TOMA",
+    "loja": "Amazon",
+    "preco": 80,
+    "precoAntigo": 179,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00T5AVD0C?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b00t5avd0c",
+    "imagem": "img/4896938c6365ed18.jpg",
+    "data": "2026-12-07T11:40:17.913Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-5l-nutripro-preta-midea-cor-preto/p/mlb53602800",
+    "titulo": "PANELA DE PRESSÃO ELÉTRICA PRA COZINHAR EM MENOS TEMPO NO DIA A DIA",
+    "loja": "Mercado Livre",
+    "preco": 359.91,
+    "precoAntigo": 599,
+    "cupom": "",
+    "link": "https://meli.la/2RFh5hb",
+    "produto": "https://www.mercadolivre.com.br/panela-de-pressao-eletrica-5l-nutripro-preta-midea-cor-preto/p/mlb53602800",
+    "imagem": "img/5a8a7ff2314d8647.jpg",
+    "data": "2026-12-07T11:39:59.925Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/copo-termico-inox-garrafa-cafe-com-display-digital-temperatura-para-quente-e-frio/p/mlb67534408",
     "titulo": "PERFEITO PRA TOMAR CAFÉ",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/camera-inteligente-intelbras-im5sc-con-wi-fi-full-hd-branca/p/mlb27705742",
     "imagem": "img/09d19bc15aae9c7c.jpg",
     "data": "2026-12-05T12:22:00.321Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-766801020-suporte-acrilico-ps3-_jm",
-    "titulo": "CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 199,
-    "precoAntigo": null,
-    "cupom": "LARCONECTADO",
-    "link": "https://meli.la/2AEfmpG",
-    "produto": "https://produto.mercadolivre.com.br/mlb-766801020-suporte-acrilico-ps3-_jm",
-    "imagem": "img/7337e185eefcbe98.jpg",
-    "data": "2026-12-05T12:02:21.269Z"
-  },
-  {
-    "id": "ae:1005009806700014",
-    "titulo": "Ventilador Turbo Jet 160000RPM, soprador elétrico potente sem escovas, aspirador de pó, li",
-    "loja": "AliExpress",
-    "preco": 84.09,
-    "precoAntigo": 175.19,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c348Iiw5",
-    "produto": "ae:1005009806700014",
-    "imagem": "img/bca3f82a597ec3e1.jpg",
-    "data": "2026-12-05T11:18:00.670Z"
-  },
-  {
-    "id": "ae:1005006079966569",
-    "titulo": "4k 8mp hd wifi câmera ptz ao ar livre 4mp lente dupla tela ai rastreamento automático câme",
-    "loja": "AliExpress",
-    "preco": 193.16,
-    "precoAntigo": 428.12,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3vgAXWZ",
-    "produto": "ae:1005006079966569",
-    "imagem": "img/717fb514c10a3bd1.jpg",
-    "data": "2026-12-05T09:47:58.429Z"
   }
 ]
