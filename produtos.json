@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4671173212-meia-de-compresso-corrida-ciclismo-esportiva-cano-alto-34-_jm",
+    "titulo": "MEIA DE COMPRESSÃO PRA TREINAR E CORRER COM MAIS APOIO NAS PERNAS",
+    "loja": "Mercado Livre",
+    "preco": 27.99,
+    "precoAntigo": 43,
+    "cupom": "",
+    "link": "https://meli.la/119JrmW",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4671173212-meia-de-compresso-corrida-ciclismo-esportiva-cano-alto-34-_jm",
+    "imagem": "img/b428610b86ff4073.jpg",
+    "data": "2026-12-07T11:28:00.550Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-2-camisetas-respeita-o-corre-sprint-e-bandeira-reserva/up/mlbu6076617206",
+    "titulo": "A DUPLA DA RESERVA",
+    "loja": "Mercado Livre",
+    "preco": 129,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2zJkhZY",
+    "produto": "https://www.mercadolivre.com.br/kit-2-camisetas-respeita-o-corre-sprint-e-bandeira-reserva/up/mlbu6076617206",
+    "imagem": "img/1acf8566e66be1a8.jpg",
+    "data": "2026-12-07T11:21:32.698Z"
+  },
+  {
+    "id": "ae:1005009055057195",
+    "titulo": "Carregador de parede rápido turbo 90w 6a, para xiaomi 11 12 lite 13t 14 ultra redmi note 1",
+    "loja": "AliExpress",
+    "preco": 24.19,
+    "precoAntigo": 50.92,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c35LeMmZ",
+    "produto": "ae:1005009055057195",
+    "imagem": "img/26ba2aa7459eb434.jpg",
+    "data": "2026-12-07T11:20:00.819Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0g3rvswlh",
     "titulo": "O PRESENTE PERFEITO DE AMIGO SECRETO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005009916209766",
     "imagem": "img/bae4225c8e1d9ff8.jpg",
     "data": "2026-12-05T08:17:58.803Z"
-  },
-  {
-    "id": "ae:1005007306670697",
-    "titulo": "Toalha de mesa em couro para uso doméstico, fácil de limpar, protetor de mesa, base para c",
-    "loja": "AliExpress",
-    "preco": 24.19,
-    "precoAntigo": 50.4,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3r2pBGz",
-    "produto": "ae:1005007306670697",
-    "imagem": "img/d9e52e3c1a036ad5.jpg",
-    "data": "2026-12-05T06:47:58.262Z"
-  },
-  {
-    "id": "ae:1005012474801773",
-    "titulo": "Suporte Criativo de Silicone para Celular - Suporte Flexível, Dobrável e Transformável par",
-    "loja": "AliExpress",
-    "preco": 15.79,
-    "precoAntigo": 32.9,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3AZB8XJ",
-    "produto": "ae:1005012474801773",
-    "imagem": "img/03b9895a5b1988bd.jpg",
-    "data": "2026-12-05T05:17:58.830Z"
-  },
-  {
-    "id": "ae:1005008248103251",
-    "titulo": "Mini humidificador de ar USB de 250 ml, com névoa fria, difusor de aromas e luz noturna LE",
-    "loja": "AliExpress",
-    "preco": 16.99,
-    "precoAntigo": 35.4,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3Xfs269",
-    "produto": "ae:1005008248103251",
-    "imagem": "img/873975d4d14c582d.jpg",
-    "data": "2026-12-05T03:47:58.952Z"
   }
 ]
