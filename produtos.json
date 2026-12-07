@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-5-camisetas-basicas-masculina-dry-fit-lisa-tradicional/up/mlbu3804200673",
+    "titulo": "CAMISETA TÉRMICA NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 9,
+    "precoAntigo": 49,
+    "cupom": "",
+    "link": "https://meli.la/2BATNTm",
+    "produto": "https://www.mercadolivre.com.br/kit-5-camisetas-basicas-masculina-dry-fit-lisa-tradicional/up/mlbu3804200673",
+    "imagem": "img/041d69db4a696bb5.jpg",
+    "data": "2026-12-07T23:29:06.205Z"
+  },
+  {
+    "id": "ae:1005009456675950",
+    "titulo": "Baseus Security S1 Lite Câmera de segurança solar Câmera externa sem fio Energia contínua ",
+    "loja": "AliExpress",
+    "preco": 360.12,
+    "precoAntigo": 738.63,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c2vLdCkd",
+    "produto": "ae:1005009456675950",
+    "imagem": "img/db7836cb1f41c018.jpg",
+    "data": "2026-12-07T23:19:59.269Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-6161406292-regata-macho-masculina-oversized-algodo-premium-plus-size-_jm",
     "titulo": "REGATA OVERSIZED, CONFORTO SEM APERTO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-10-potes-de-vidro-hermetico-com-tampa-tigela-redondo-freezer-micro-ondas-marmita-ideal-para-alimentos-e-refeicoes-vyrox/p/mlb67144613",
     "imagem": "img/1b2fa8701799b9d2.jpg",
     "data": "2026-12-06T15:53:59.175Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-dux-monohidratada-100-em-po-300g-sem-sabor/p/mlb19698479",
-    "titulo": "JÁ TOMOU A SUA CREATINA HOJE?",
-    "loja": "Mercado Livre",
-    "preco": 31,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1fsJBvS",
-    "produto": "https://www.mercadolivre.com.br/creatina-dux-monohidratada-100-em-po-300g-sem-sabor/p/mlb19698479",
-    "imagem": "img/4b28814a00d6664a.jpg",
-    "data": "2026-12-06T15:52:58.792Z"
-  },
-  {
-    "id": "ae:1005006860779932",
-    "titulo": "Cabo Carregador USB Tipo C Original Xiaomi 6A 120W Turbo Tipo Carregamento Rápido Para Mi ",
-    "loja": "AliExpress",
-    "preco": 14.89,
-    "precoAntigo": 31.02,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4cMplaz",
-    "produto": "ae:1005006860779932",
-    "imagem": "img/ac2faeee968005c2.jpg",
-    "data": "2026-12-06T15:49:58.858Z"
   }
 ]
