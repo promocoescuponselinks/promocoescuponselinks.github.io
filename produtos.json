@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/celular-smartphone-realme-note-80s-128gb-4gb-ram-dual-sim-bateria-6000mah-ultrafino-794-mm-resistencia-poeira-e-agua-ip54/p/mlb67629858",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 1599,
+    "precoAntigo": null,
+    "cupom": "KFMELI",
+    "link": "https://meli.la/26NZSst",
+    "produto": "https://www.mercadolivre.com.br/celular-smartphone-realme-note-80s-128gb-4gb-ram-dual-sim-bateria-6000mah-ultrafino-794-mm-resistencia-poeira-e-agua-ip54/p/mlb67629858",
+    "imagem": "img/10f400a291daae40.jpg",
+    "data": "2026-12-07T18:00:35.853Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/whey-concentrado-max-titanium-100-whey-dr-peanut-pote-900g-sabor-avela/p/mlb44224164",
     "titulo": "O SABOR DISSO É MUITO BOM",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/natura-deo-parfum-essencial-oud-vanilla-masculino-100ml/p/mlb49787544",
     "imagem": "img/c4344ffe18d23cd6.jpg",
     "data": "2026-12-06T00:10:11.879Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bm4q7f13",
-    "titulo": "VOU SALVAR SEU CABELO",
-    "loja": "Amazon",
-    "preco": 87,
-    "precoAntigo": 147,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BM4Q7F13?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bm4q7f13",
-    "imagem": "img/62bb94802d880465.jpg",
-    "data": "2026-12-06T00:05:42.997Z"
   }
 ]
