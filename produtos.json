@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b09smbb1kn",
+    "titulo": "ISDIN TEM MUITA QUALIDADE",
+    "loja": "Amazon",
+    "preco": 54,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09SMBB1KN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09smbb1kn",
+    "imagem": "img/b5ee1266011cc5c8.jpg",
+    "data": "2026-12-07T22:11:53.230Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4240314159-calca-legging-fitness-zero-transparncia-cintura-alta-koenig-_jm",
+    "titulo": "20 REAIS NA CALÇA LEGGING",
+    "loja": "Mercado Livre",
+    "preco": 22,
+    "precoAntigo": 59,
+    "cupom": "HORADOCUPOM",
+    "link": "https://meli.la/1QTLZUN",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4240314159-calca-legging-fitness-zero-transparncia-cintura-alta-koenig-_jm",
+    "imagem": "img/05ff97f0c604ea3b.jpg",
+    "data": "2026-12-07T22:10:20.909Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-7069019464-tnis-vans-ultrarange-vr3-neo-preto-azul-branco-34-ao-43-_jm",
     "titulo": "VANS ULTRARANGE VR3 🏴‍☠️ PRA EXPLORAR A CIDADE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-morango-dark-lab/p/mlb40182325",
     "imagem": "img/95adf9c145ad90f6.jpg",
     "data": "2026-12-06T15:01:13.544Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2758900183-kit-com-5-cuecas-boxer-masculina-microfibra-original-_jm",
-    "titulo": "CUECA RASGADA NÃO É MODA",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": 69,
-    "cupom": "MELISUPERCLUB",
-    "link": "https://meli.la/1S8oQhs",
-    "produto": "https://produto.mercadolivre.com.br/mlb-2758900183-kit-com-5-cuecas-boxer-masculina-microfibra-original-_jm",
-    "imagem": "img/6b10d902fbbb7be7.jpg",
-    "data": "2026-12-06T14:47:43.471Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-aramis-daily-knit-confortavel-macio-azul-marinho/up/mlbu4021984949",
-    "titulo": "PRA USAR DO TRABALHO AO ROLÊ DA NOITE",
-    "loja": "Mercado Livre",
-    "preco": 193,
-    "precoAntigo": 379,
-    "cupom": "",
-    "link": "https://meli.la/2DBbUpK",
-    "produto": "https://www.mercadolivre.com.br/tenis-aramis-daily-knit-confortavel-macio-azul-marinho/up/mlbu4021984949",
-    "imagem": "img/f22f645648a13d57.jpg",
-    "data": "2026-12-06T14:46:13.351Z"
   }
 ]
