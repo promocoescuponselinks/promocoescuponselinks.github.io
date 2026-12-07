@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b079vtjlmz",
+    "titulo": "NA FARMÁCIA CUSTA MAIS DE 50 CONTO",
+    "loja": "Amazon",
+    "preco": 15,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B079VTJLMZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b079vtjlmz",
+    "imagem": "img/77f5ad2533030760.jpg",
+    "data": "2026-12-07T23:08:51.680Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/vitamina-c-puravida-bio-vit-c-60-capsulas/p/mlb19590263",
+    "titulo": "VITAMINA C PURAVIDA: DEFESA REFORÇADA NO DIA A DIA 🍊",
+    "loja": "Mercado Livre",
+    "preco": 45.27,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1U23WhG",
+    "produto": "https://www.mercadolivre.com.br/vitamina-c-puravida-bio-vit-c-60-capsulas/p/mlb19590263",
+    "imagem": "img/5ba81155cbc3e5ce.jpg",
+    "data": "2026-12-07T23:06:01.484Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3824515417-sunga-boxer-mash-lisa-cordo-de-regulagem-original-forrada-_jm",
     "titulo": "PRA USAR EM UBATUBA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/arvore-de-natal-180-metros-627-galhos-grande-cheia-pinheiro-verde-escuro-luxo-realista-tradicional-180cm-bargas/p/mlb79372972",
     "imagem": "img/697db183ca2d1eda.jpg",
     "data": "2026-12-06T15:31:13.407Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bzcgqsdz",
-    "titulo": "INIMIGA NUMERO UM DA FOLICULITE",
-    "loja": "Amazon",
-    "preco": 26.6,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BZCGQSDZ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bzcgqsdz",
-    "imagem": "img/110cba0f870098f7.jpg",
-    "data": "2026-12-06T15:28:13.845Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cesta-de-natal-bauducco-2755kg-completa-com-20-itens/p/mlb62125609",
-    "titulo": "NOVO CUPOM MERCADO LIVRE 🚨",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1pz2ZP2",
-    "produto": "https://www.mercadolivre.com.br/cesta-de-natal-bauducco-2755kg-completa-com-20-itens/p/mlb62125609",
-    "imagem": "img/593fc07f347e8b4d.jpg",
-    "data": "2026-12-06T15:27:59.380Z"
   }
 ]
