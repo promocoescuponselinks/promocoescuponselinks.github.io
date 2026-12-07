@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3993832834-tnis-aramis-journey-knit-preto-_jm",
+    "titulo": "DESPENCOU ESSE ARAMIS",
+    "loja": "Mercado Livre",
+    "preco": 161,
+    "precoAntigo": 219,
+    "cupom": "LOOKDODIA",
+    "link": "https://meli.la/1cKaPA7",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3993832834-tnis-aramis-journey-knit-preto-_jm",
+    "imagem": "img/c0bb8b62191d03c7.jpg",
+    "data": "2026-12-07T15:15:33.332Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4081418783-kit-4-bermuda-short-linho-algodo-masculino-bolso-_jm",
     "titulo": "20 CONTO EM CADA LINHO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-churrasco-personalizado-kafer-churrasqueira/p/mlb2062308621",
     "imagem": "img/2b6f7fea97dc942a.jpg",
     "data": "2026-12-05T19:47:40.765Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b079vw31sf",
-    "titulo": "DEIXA QUE O URUBU CUIDA DA TUA JUBA",
-    "loja": "Amazon",
-    "preco": 8.09,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B079VW31SF?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b079vw31sf",
-    "imagem": "img/ce4a326a0fcdb1ad.jpg",
-    "data": "2026-12-05T19:29:41.010Z"
   }
 ]
