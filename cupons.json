@@ -1,5 +1,49 @@
 [
   {
+    "codigo": "OFERTATECHCASA",
+    "desconto": "10% OFF",
+    "info": [
+      "Eletrodoméstico",
+      "Compra mínima: R$199 | Desconto máx: R$150"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T13:15:58.801Z"
+  },
+  {
+    "codigo": "PROMOMELI",
+    "desconto": "8% OFF",
+    "info": [
+      "Tech",
+      "Compra mínima: R$199 | Desconto máx: R$100"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T13:15:58.801Z"
+  },
+  {
+    "codigo": "LOOKDODIA",
+    "desconto": "10% OFF",
+    "info": [
+      "Moda",
+      "Compra mínima: R$79 | Desconto máx: R$30"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T13:15:58.801Z"
+  },
+  {
+    "codigo": "BASEFORTE",
+    "desconto": "12% OFF",
+    "info": [
+      "Indústria e comércio",
+      "Compra mínima: R$129 | Desconto máx: R$40"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T13:15:58.801Z"
+  },
+  {
     "codigo": "MELIVIP18",
     "desconto": "18% OFF",
     "info": [
