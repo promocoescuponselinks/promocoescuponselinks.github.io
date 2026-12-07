@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/camiseta-masculina-academia-dry-lupo-blusa-sport-fit/up/mlbu5539429429",
+    "titulo": "PEITA DA LUPO PRO SEU TREINO",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 118,
+    "cupom": "",
+    "link": "https://meli.la/2Qu1Y6u",
+    "produto": "https://www.mercadolivre.com.br/camiseta-masculina-academia-dry-lupo-blusa-sport-fit/up/mlbu5539429429",
+    "imagem": "img/1cf0feeb21096afc.jpg",
+    "data": "2026-12-07T21:17:05.949Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-fila-sprint-feminino-esportivo-caminhada-confortavel/up/mlbu4379469907",
+    "titulo": "MENOS DE 170 CONTO NESSE FILA",
+    "loja": "Mercado Livre",
+    "preco": 169,
+    "precoAntigo": 489,
+    "cupom": "LOOKDODIA",
+    "link": "https://meli.la/1hiobU6",
+    "produto": "https://www.mercadolivre.com.br/tenis-fila-sprint-feminino-esportivo-caminhada-confortavel/up/mlbu4379469907",
+    "imagem": "img/2c1deae81c957a09.jpg",
+    "data": "2026-12-07T21:11:06.327Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4230552077-tnis-new-balance-fresh-foam-520-v9-masculino-verde-claro-_jm",
+    "titulo": "CONFORTO PROS TREINOS DIÁRIOS",
+    "loja": "Mercado Livre",
+    "preco": 269,
+    "precoAntigo": 549,
+    "cupom": "LOOKDODIA",
+    "link": "https://meli.la/2tsdsG3",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4230552077-tnis-new-balance-fresh-foam-520-v9-masculino-verde-claro-_jm",
+    "imagem": "img/8652360b17816d01.jpg",
+    "data": "2026-12-07T21:10:20.857Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cesto-de-roupa-suja-de-bambu-com-tampa-e-alcas-50-litros-kontuz/p/mlb25294667",
     "titulo": "NADA DE ROUPA SUJA JOGADA PELOS CANTOS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-de-corrida-duramo-rc2-adidas/up/mlbu3934464716",
     "imagem": "img/f2e85a7d999ee362.jpg",
     "data": "2026-12-06T13:49:13.133Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/egeo-dolce-kit-presente-o-boticario-2-itens/up/mlbu5365179817",
-    "titulo": "PRA SAIR CHEIROSA DE CASA",
-    "loja": "Mercado Livre",
-    "preco": 164,
-    "precoAntigo": 209,
-    "cupom": "",
-    "link": "https://meli.la/19gV5yx",
-    "produto": "https://www.mercadolivre.com.br/egeo-dolce-kit-presente-o-boticario-2-itens/up/mlbu5365179817",
-    "imagem": "img/85177bfa946eb2a0.jpg",
-    "data": "2026-12-06T13:46:58.211Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3865129407-tnis-fila-vector-masculino-lancamento-treino-academia-_jm",
-    "titulo": "FILA VECTOR NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 161,
-    "precoAntigo": 399,
-    "cupom": "9LMELI",
-    "link": "https://meli.la/2oeDhAo",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3865129407-tnis-fila-vector-masculino-lancamento-treino-academia-_jm",
-    "imagem": "img/33cb74dade58bf91.jpg",
-    "data": "2026-12-06T13:45:30.422Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07g5kh3tp",
-    "titulo": "ESCONDE ESSES REBOCO DA TUA PAREDE AI",
-    "loja": "Amazon",
-    "preco": 26.73,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07G5KH3TP?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07g5kh3tp",
-    "imagem": "img/83025ed78199a3a6.jpg",
-    "data": "2026-12-06T13:45:28.500Z"
   }
 ]
