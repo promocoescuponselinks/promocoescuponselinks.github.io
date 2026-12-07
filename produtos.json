@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-7069019464-tnis-vans-ultrarange-vr3-neo-preto-azul-branco-34-ao-43-_jm",
+    "titulo": "VANS ULTRARANGE VR3 🏴‍☠️ PRA EXPLORAR A CIDADE",
+    "loja": "Mercado Livre",
+    "preco": 87.94,
+    "precoAntigo": 349,
+    "cupom": "LOOKDODIA",
+    "link": "https://meli.la/2FycL8m",
+    "produto": "https://produto.mercadolivre.com.br/mlb-7069019464-tnis-vans-ultrarange-vr3-neo-preto-azul-branco-34-ao-43-_jm",
+    "imagem": "img/66d52eb53a8a0967.jpg",
+    "data": "2026-12-07T22:01:59.802Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b08khr5b5y",
+    "titulo": "MAIONESE DA HEMMER É BOA DEMAIS",
+    "loja": "Amazon",
+    "preco": 15,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08KHR5B5Y?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08khr5b5y",
+    "imagem": "img/af9a319796053113.jpg",
+    "data": "2026-12-07T22:01:21.119Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/cafeina-cimed-em-capsula-sem-sabor-x-230l-de-100-un/p/mlb24730488",
+    "titulo": "TUTORIAL:",
+    "loja": "Mercado Livre",
+    "preco": 199,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2mAUXrJ",
+    "produto": "https://www.mercadolivre.com.br/cafeina-cimed-em-capsula-sem-sabor-x-230l-de-100-un/p/mlb24730488",
+    "imagem": "img/fd4e0d6a928bd84d.jpg",
+    "data": "2026-12-07T22:00:35.880Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-arabe-attar-al-wesal-wataniah-masculino-eau-de-perfum/p/mlb62129517",
     "titulo": "ATTAR AL WESAL: FIXAÇÃO QUE DURA O DIA TODO ✨",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-aramis-daily-knit-confortavel-macio-azul-marinho/up/mlbu4021984949",
     "imagem": "img/f22f645648a13d57.jpg",
     "data": "2026-12-06T14:46:13.351Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-fila-sprint-masculino-academia-caminhada-treino-leve/up/mlbu5331305268",
-    "titulo": "FILA SPRINT NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 182,
-    "precoAntigo": 289,
-    "cupom": "",
-    "link": "https://meli.la/21SFSRZ",
-    "produto": "https://www.mercadolivre.com.br/tenis-fila-sprint-masculino-academia-caminhada-treino-leve/up/mlbu5331305268",
-    "imagem": "img/3e180d3d106754a5.jpg",
-    "data": "2026-12-06T14:44:43.326Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-bg-200w-bluetooth-30h-ip66-usb-cinza/p/mlb38650498",
-    "titulo": "MEU VIZINHO VAI CONHECER MEU GOSTO MUSICAL",
-    "loja": "Mercado Livre",
-    "preco": 1126,
-    "precoAntigo": 2999,
-    "cupom": "PROMOTECH",
-    "link": "https://meli.la/2qV7bpi",
-    "produto": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-bg-200w-bluetooth-30h-ip66-usb-cinza/p/mlb38650498",
-    "imagem": "img/25106e0f1aede3f3.jpg",
-    "data": "2026-12-06T14:41:46.948Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0czpsd2sc",
-    "titulo": "ÁGUA GELADA PRA SEMPRE",
-    "loja": "Amazon",
-    "preco": 149,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CZPSD2SC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0czpsd2sc",
-    "imagem": "img/9f3ba11a3f634ca7.jpg",
-    "data": "2026-12-06T14:41:45.374Z"
   }
 ]
