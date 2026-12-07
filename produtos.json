@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-jada-feminino-puma/p/mlb65642448",
+    "titulo": "PUMA JADA: CLÁSSICO QUE COMBINA COM TUDO 👟",
+    "loja": "Mercado Livre",
+    "preco": 198.49,
+    "precoAntigo": 279.99,
+    "cupom": "LOOKDODIA",
+    "link": "https://meli.la/1aasj4X",
+    "produto": "https://www.mercadolivre.com.br/tenis-jada-feminino-puma/p/mlb65642448",
+    "imagem": "img/7e5323abd3c3d16b.jpg",
+    "data": "2026-12-07T23:52:00.654Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0fg8gw28j",
     "titulo": "MUNIÇÃO PRA SUA GILLETTE",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-12-utensilios-cozinha-silicone-cabo-madeira-escumadeiras/up/mlbu3861260654",
     "imagem": "img/77a2b14475c4ca60.jpg",
     "data": "2026-12-06T16:01:59.109Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b06xk9h4pm",
-    "titulo": "ESSE É O FAVORITO DO URUBU",
-    "loja": "Amazon",
-    "preco": 15.95,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B06XK9H4PM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b06xk9h4pm",
-    "imagem": "img/71ae8c3994130c2c.jpg",
-    "data": "2026-12-06T16:01:13.895Z"
   }
 ]
