@@ -1,5 +1,25 @@
 [
   {
+    "codigo": "SUPERPROMO35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1XUoUcS",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T17:01:59.572Z"
+  },
+  {
+    "codigo": "OFERTAS35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2jU4y96",
+    "loja": "Mercado Livre",
+    "data": "2026-12-07T17:01:59.572Z"
+  },
+  {
     "codigo": "ECONOMIACOMMELI",
     "desconto": "25% OFF",
     "info": [
@@ -191,16 +211,6 @@
     "link": "https://meli.la/2KpdYnu",
     "loja": "Mercado Livre",
     "data": "2026-12-04T13:01:59.820Z"
-  },
-  {
-    "codigo": "SUPERPROMO35",
-    "desconto": "35% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/1pJVZv4",
-    "loja": "Mercado Livre",
-    "data": "2026-12-03T17:05:20.858Z"
   },
   {
     "codigo": "OFERTAJA35",

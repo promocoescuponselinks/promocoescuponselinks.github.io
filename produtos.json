@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/phebo-caixa-sabonetes-vinho-unidades/dp/b0f8kd3ygq",
+    "titulo": "O GOAT DOS SABONETES",
+    "loja": "Amazon",
+    "preco": 31,
+    "precoAntigo": 45,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F8KD3YGQ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/phebo-caixa-sabonetes-vinho-unidades/dp/b0f8kd3ygq",
+    "imagem": "img/7881fb57f6565910.jpg",
+    "data": "2026-12-07T17:09:33.557Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/lava-roupas-l%c3%adquido-r%c3%a1pido-antiodor-frasco/dp/b0fj7t9r8g",
+    "titulo": "ESCOLHA O SABOR DO SEU OMO",
+    "loja": "Amazon",
+    "preco": 11,
+    "precoAntigo": 12,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FJ7T9R8G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/lava-roupas-l%c3%adquido-r%c3%a1pido-antiodor-frasco/dp/b0fj7t9r8g",
+    "imagem": "img/53b258ccfb63a444.jpg",
+    "data": "2026-12-07T17:05:07.609Z"
+  },
+  {
     "id": "https://www.amazon.com.br/clear-shampoo-anticaspa-turbo-power/dp/b0hfkxkprj",
     "titulo": "TUTUDUDU MAX VERSTAPPEN",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/passadeira-corredor-200x060-tapete-super-peludo-beira-de-cama-sala-quarto-marrom-texfine-textil/p/mlb34506444",
     "imagem": "img/dc907d98034bb2b4.jpg",
     "data": "2026-12-05T21:25:56.174Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2777210484-bota-adventure-masculina-coturno-botina-oferta-limitada-_jm",
-    "titulo": "PODE BOTA NO XET?",
-    "loja": "Mercado Livre",
-    "preco": 64,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/1yU1aSN",
-    "produto": "https://produto.mercadolivre.com.br/mlb-2777210484-bota-adventure-masculina-coturno-botina-oferta-limitada-_jm",
-    "imagem": "img/12b4afaf2fa8fe36.jpg",
-    "data": "2026-12-05T21:24:25.861Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/bluetooth-redmi-xiaomi-preto-xm812pre/dp/b0dxs78mff",
-    "titulo": "QUEM GOSTA DE FIO É ELETRICISTA",
-    "loja": "Amazon",
-    "preco": 88.35,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DXS78MFF?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/bluetooth-redmi-xiaomi-preto-xm812pre/dp/b0dxs78mff",
-    "imagem": "img/20b9591cfbf86249.jpg",
-    "data": "2026-12-05T21:03:26.002Z"
   }
 ]
