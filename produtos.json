@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/carbono-higiene-pessoal-cuidado-aparelhos/dp/b0dr39grhw",
+    "titulo": "ESSE NA FARMÁCIA CUSTA QUASE 50 CONTO",
+    "loja": "Amazon",
+    "preco": 21,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DR39GRHW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/carbono-higiene-pessoal-cuidado-aparelhos/dp/b0dr39grhw",
+    "imagem": "img/a7fe38ada993952c.jpg",
+    "data": "2026-12-07T19:17:05.904Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/air-fryer-elgin-facilita-fry-35l-1400w/p/mlb66308260",
     "titulo": "SUA CHANCE DE TER UMA AIR FRYER",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005005784770916",
     "imagem": "img/4c02ea3aac2093a2.jpg",
     "data": "2026-12-06T04:05:41.111Z"
-  },
-  {
-    "id": "ae:1005012480773314",
-    "titulo": "Chaveiro de Teclado Mecânico Iluminado 4Keys, Botão de Dedo Antiestresse, Keycap para Escr",
-    "loja": "AliExpress",
-    "preco": 13.91,
-    "precoAntigo": 27.82,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c43mBDfj",
-    "produto": "ae:1005012480773314",
-    "imagem": "img/36c7043a734d69f8.jpg",
-    "data": "2026-12-06T02:35:40.928Z"
   }
 ]
