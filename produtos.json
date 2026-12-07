@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5877188254-kit-3-shorts-2-em-1-masculino-de-compresso-corrida-academia-_jm",
+    "titulo": "CHEGA DE TREINAR DE CALÇA",
+    "loja": "Mercado Livre",
+    "preco": 57.52,
+    "precoAntigo": null,
+    "cupom": "MELISUPERCLUB",
+    "link": "https://meli.la/2Y7WjFH",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5877188254-kit-3-shorts-2-em-1-masculino-de-compresso-corrida-academia-_jm",
+    "imagem": "img/878cadff1e4b7b1f.jpg",
+    "data": "2026-12-07T19:30:35.397Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-grand-court-base-30-adidas/up/mlbu5291996964",
+    "titulo": "TÊNIS ADIDAS PRETO PRA USAR COM ESTILO E CONFORTO",
+    "loja": "Mercado Livre",
+    "preco": 179.99,
+    "precoAntigo": 349.99,
+    "cupom": "LOOKDODIA",
+    "link": "https://meli.la/2ZCp7jC",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-grand-court-base-30-adidas/up/mlbu5291996964",
+    "imagem": "img/ce197016f117f43c.jpg",
+    "data": "2026-12-07T19:30:00.268Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-presente-floratta-red-2-itens-o-boticario/up/mlbu5345755782",
     "titulo": "KIT FLORATTA RED 2 ITENS: MIMO CERTEIRO PRO AMIGO SECRETO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cozedor-de-ovos-a-vapor-micgeek-com-desligamento-automatico-e-7-ovos/p/mlb79123586",
     "imagem": "img/fd95faefda080fd6.jpg",
     "data": "2026-12-06T12:19:59.392Z"
-  },
-  {
-    "id": "ae:1005007805758159",
-    "titulo": "Estojo de viagem para relógio, com compartimento único, em EVA, rígido, à prova de choque,",
-    "loja": "AliExpress",
-    "preco": 14.04,
-    "precoAntigo": 28.09,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3oYuUrr",
-    "produto": "ae:1005007805758159",
-    "imagem": "img/47f6b7870ccdcf3c.jpg",
-    "data": "2026-12-06T11:35:42.308Z"
-  },
-  {
-    "id": "ae:1005012058613082",
-    "titulo": "Fones de ouvido sem fio para jogos, com baixa latência, design intra-auricular e indicador",
-    "loja": "AliExpress",
-    "preco": 20.99,
-    "precoAntigo": 41.9,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3B1WU3n",
-    "produto": "ae:1005012058613082",
-    "imagem": "img/5be56337af692e39.jpg",
-    "data": "2026-12-06T10:05:41.156Z"
   }
 ]
