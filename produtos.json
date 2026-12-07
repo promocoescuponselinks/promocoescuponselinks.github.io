@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3274998198-kit-c12-utensilios-de-cozinha-silicone-cabo-madeira-_jm",
+    "titulo": "KIT DE UTENSÍLIOS DE SILICONE PRA SUA COZINHA",
+    "loja": "Mercado Livre",
+    "preco": 39,
+    "precoAntigo": 60,
+    "cupom": "",
+    "link": "https://meli.la/2a3HEsR",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3274998198-kit-c12-utensilios-de-cozinha-silicone-cabo-madeira-_jm",
+    "imagem": "img/f20721ee656b3a8b.jpg",
+    "data": "2026-12-07T10:59:59.644Z"
+  },
+  {
     "id": "https://www.amazon.com.br/brigadeiro-colher-flormel-200-gramas/dp/b0b6lg6c73",
     "titulo": "SUA DIETA AGRADECE 👍",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/regata-dri-fit-nike-flex-masculina/up/mlbu4292464443",
     "imagem": "img/15a4aff4650de00a.jpg",
     "data": "2026-12-05T02:09:01.134Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/armani-beauty-perfume-feminino-acqua-di-gioia-intense-eau-de-parfum-100ml/p/mlb45357841",
-    "titulo": "CAIU O PREÇO DO ACQUA DI GIOIA",
-    "loja": "Mercado Livre",
-    "preco": 628,
-    "precoAntigo": 1129,
-    "cupom": "",
-    "link": "https://meli.la/1KBjoyJ",
-    "produto": "https://www.mercadolivre.com.br/armani-beauty-perfume-feminino-acqua-di-gioia-intense-eau-de-parfum-100ml/p/mlb45357841",
-    "imagem": "img/9a038cd445512a53.jpg",
-    "data": "2026-12-05T02:07:31.413Z"
   }
 ]
