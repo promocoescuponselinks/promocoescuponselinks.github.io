@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0bthpgvwz",
+    "titulo": "EU SÓ BEBO SE FOR NO CANUDINHO",
+    "loja": "Amazon",
+    "preco": 116,
+    "precoAntigo": null,
+    "cupom": "SEUNATAL",
+    "link": "https://www.amazon.com.br/dp/B0BTHPGVWZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0bthpgvwz",
+    "imagem": "img/571b425ad8c9dd9b.jpg",
+    "data": "2026-12-07T13:08:48.024Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-de-academia-treino-tribase-reps-3-under-armour/up/mlbu5112423687",
+    "titulo": "TÊNIS UNDER ARMOUR PRA TREINAR COM FIRMEZA NA ACADEMIA",
+    "loja": "Mercado Livre",
+    "preco": 349,
+    "precoAntigo": 624.9,
+    "cupom": "",
+    "link": "https://meli.la/1gh2RyU",
+    "produto": "https://www.mercadolivre.com.br/tenis-de-academia-treino-tribase-reps-3-under-armour/up/mlbu5112423687",
+    "imagem": "img/6eb5636661c2326e.jpg",
+    "data": "2026-12-07T13:04:02.183Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/ventilador-de-coluna-ventisol-turbo-6-pas-40cm-preto-3851/p/mlb10513381",
+    "titulo": "VENTILADOR DE COLUNA COM REGULAGEM DE ALTURA",
+    "loja": "Mercado Livre",
+    "preco": 168.63,
+    "precoAntigo": 222.9,
+    "cupom": "",
+    "link": "https://meli.la/2yawAb4",
+    "produto": "https://www.mercadolivre.com.br/ventilador-de-coluna-ventisol-turbo-6-pas-40cm-preto-3851/p/mlb10513381",
+    "imagem": "img/2a203031f541ff22.jpg",
+    "data": "2026-12-07T13:02:00.131Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cq31zmwq",
+    "titulo": "PREÇO ABSURDO NESSE LALA, é o frasco de 175ml",
+    "loja": "Amazon",
+    "preco": 294,
+    "precoAntigo": 499,
+    "cupom": "CURTENATAL",
+    "link": "https://www.amazon.com.br/dp/B0CQ31ZMWQ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cq31zmwq",
+    "imagem": "img/4b52b52a4c5d8fbd.jpg",
+    "data": "2026-12-07T13:00:32.807Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/monitor-lg-24-fhd-24u411b-ips-144hz-1ms-hdr10-amd-freesync-hdmi-vga-preto/p/mlb84721396",
     "titulo": "MONITOR 144HZ PARCELADINHO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07cyrxdzr",
     "imagem": "img/765e7eabe96be729.jpg",
     "data": "2026-12-05T15:23:40.632Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/arvore-de-natal-pinheiro-canadense-luxo-210-cm-1000-galhos-tradicional-verde-imperial-cheia-realista-premium-greycom-210m-1000-galhos-grande-reais/p/mlb81243188",
-    "titulo": "NOVO CUPOM MERCADO LIVRE 🚨",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2oFR7cW",
-    "produto": "https://www.mercadolivre.com.br/arvore-de-natal-pinheiro-canadense-luxo-210-cm-1000-galhos-tradicional-verde-imperial-cheia-realista-premium-greycom-210m-1000-galhos-grande-reais/p/mlb81243188",
-    "imagem": "img/36b43d8c34c83fdd.jpg",
-    "data": "2026-12-05T15:07:39.772Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/furadeira-de-impacto-38-profissional-2-baterias-21v-bivolt/up/mlbu1764404139",
-    "titulo": "TODO MUNDO PRECISA DE UMA DESSA EM CASA",
-    "loja": "Mercado Livre",
-    "preco": 109,
-    "precoAntigo": 335,
-    "cupom": "",
-    "link": "https://meli.la/1Z9NyCX",
-    "produto": "https://www.mercadolivre.com.br/furadeira-de-impacto-38-profissional-2-baterias-21v-bivolt/up/mlbu1764404139",
-    "imagem": "img/1b2da5ff19b603a3.jpg",
-    "data": "2026-12-05T15:01:54.864Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cesta-de-natal-grande-40-itens-bauducco-chocottone-champagne/p/mlb2108926808",
-    "titulo": "CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": null,
-    "cupom": "MELIH3",
-    "link": "https://meli.la/1iV8jtY",
-    "produto": "https://www.mercadolivre.com.br/cesta-de-natal-grande-40-itens-bauducco-chocottone-champagne/p/mlb2108926808",
-    "imagem": "img/378fd7658998dc9e.jpg",
-    "data": "2026-12-05T15:00:24.777Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-soundcore-p20i-bluetooth-53-grave-potente-drivers-10mm-30h-bateria-carregamento-rapido-app-personalizacao-de-som-via-app-ipx5-2-mics-ia-para-chamadas-claras-case-compacto-cor-azul/p/mlb38302175",
-    "titulo": "DESCONTO NESSE FONE TOP DA ANKER",
-    "loja": "Mercado Livre",
-    "preco": 120,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1msvXik",
-    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-soundcore-p20i-bluetooth-53-grave-potente-drivers-10mm-30h-bateria-carregamento-rapido-app-personalizacao-de-som-via-app-ipx5-2-mics-ia-para-chamadas-claras-case-compacto-cor-azul/p/mlb38302175",
-    "imagem": "img/8552e871751b8db9.jpg",
-    "data": "2026-12-05T14:59:39.558Z"
   }
 ]
