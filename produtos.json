@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/fonte-de-alimentacao-600w-gs600-80-plus-white-gamemax-cor-preto/p/mlb22211506",
+    "titulo": "FONTE GAMEMAX 600W: ENERGIA ESTÁVEL PRO SEU PC",
+    "loja": "Mercado Livre",
+    "preco": 240.74,
+    "precoAntigo": 329,
+    "cupom": "PROMOMELI",
+    "link": "https://meli.la/1BqAXhM",
+    "produto": "https://www.mercadolivre.com.br/fonte-de-alimentacao-600w-gs600-80-plus-white-gamemax-cor-preto/p/mlb22211506",
+    "imagem": "img/20f2aaaa14521555.jpg",
+    "data": "2026-12-07T20:04:00.200Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-5-tapetes-banheiro-algodao-toalhas-brk-felpudo-mali-45x70cm/p/mlb46124530",
+    "titulo": "PRA NÃO MOLHAR O BANHEIRO TODO",
+    "loja": "Mercado Livre",
+    "preco": 45.92,
+    "precoAntigo": 53,
+    "cupom": "CANTONOVO",
+    "link": "https://meli.la/129UbLh",
+    "produto": "https://www.mercadolivre.com.br/kit-5-tapetes-banheiro-algodao-toalhas-brk-felpudo-mali-45x70cm/p/mlb46124530",
+    "imagem": "img/5cd39ce4b89de7d0.jpg",
+    "data": "2026-12-07T20:02:00.446Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/micro-ondas-philco-28l-pintura-limpa-facil-pmo30e/p/mlb54229792",
+    "titulo": "CHEGA DE COMER MARMITA GELADA",
+    "loja": "Mercado Livre",
+    "preco": 749,
+    "precoAntigo": 999,
+    "cupom": "",
+    "link": "https://meli.la/176aL5z",
+    "produto": "https://www.mercadolivre.com.br/micro-ondas-philco-28l-pintura-limpa-facil-pmo30e/p/mlb54229792",
+    "imagem": "img/59c327a65484b40b.jpg",
+    "data": "2026-12-07T20:00:00.305Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5613212634-camiseta-vans-masculina-full-patch-back-preta-_jm",
     "titulo": "PEITA DIFERENCIADA DA VANS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b09b16mnqq",
     "imagem": "img/b6081ac2b5aae704.jpg",
     "data": "2026-12-06T13:04:58.293Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3248437720-oculos-escuro-retangular-unissex-uv400-frete-gratis-_jm",
-    "titulo": "AGORA VOCÊ FICA ESTILOSO",
-    "loja": "Mercado Livre",
-    "preco": 53,
-    "precoAntigo": 121,
-    "cupom": "",
-    "link": "https://meli.la/2XvJiuR",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3248437720-oculos-escuro-retangular-unissex-uv400-frete-gratis-_jm",
-    "imagem": "img/eef6bda4f7ec04f8.jpg",
-    "data": "2026-12-06T13:01:14.493Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/arginina-em-po-500g-100-pura-soldiers-nutrition/p/mlb25905607",
-    "titulo": "PRA AGUENTAR A ÚLTIMA SÉRIE DO TREINO",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 90,
-    "cupom": "",
-    "link": "https://meli.la/1kroxon",
-    "produto": "https://www.mercadolivre.com.br/arginina-em-po-500g-100-pura-soldiers-nutrition/p/mlb25905607",
-    "imagem": "img/d05e38afbee84478.jpg",
-    "data": "2026-12-06T12:52:57.940Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4054011533-tnis-kappa-sparta-unissex-original-confortavel-caminhada-_jm",
-    "titulo": "ATENÇÃO SPARTANOS",
-    "loja": "Mercado Livre",
-    "preco": 98,
-    "precoAntigo": 219,
-    "cupom": "",
-    "link": "https://meli.la/1Qe7Xnd",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4054011533-tnis-kappa-sparta-unissex-original-confortavel-caminhada-_jm",
-    "imagem": "img/a96bede4084b30d2.jpg",
-    "data": "2026-12-06T12:46:32.551Z"
   }
 ]
