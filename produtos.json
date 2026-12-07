@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-presente-floratta-red-2-itens-o-boticario/up/mlbu5345755782",
+    "titulo": "KIT FLORATTA RED 2 ITENS: MIMO CERTEIRO PRO AMIGO SECRETO",
+    "loja": "Mercado Livre",
+    "preco": 70.71,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2hmEKyu",
+    "produto": "https://www.mercadolivre.com.br/kit-presente-floratta-red-2-itens-o-boticario/up/mlbu5345755782",
+    "imagem": "img/608eee0a7991f7a0.jpg",
+    "data": "2026-12-07T19:28:01.679Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/webcam-4k-microfone-foco-automatico-120-usb-camera-para-pc/up/mlbu3875221993",
+    "titulo": "MUITO CxB NESSA WEBCAM",
+    "loja": "Mercado Livre",
+    "preco": 133,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://meli.la/2SSAxve",
+    "produto": "https://www.mercadolivre.com.br/webcam-4k-microfone-foco-automatico-120-usb-camera-para-pc/up/mlbu3875221993",
+    "imagem": "img/800c4e6bfa012082.jpg",
+    "data": "2026-12-07T19:23:05.748Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dr39grhw",
+    "titulo": "MACH3 CARBONO: BARBA FEITA SEM IRRITAR",
+    "loja": "Amazon",
+    "preco": 21.82,
+    "precoAntigo": 32.5,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DR39GRHW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dr39grhw",
+    "imagem": "img/91da5a15c56dbf78.jpg",
+    "data": "2026-12-07T19:22:03.860Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-versace-eros-energy-edp-masculino-200ml-citrico-frutado/p/mlb43774625",
+    "titulo": "PERFUME VERSACE PRA UM CHEIRO CÍTRICO E FRUTADO O DIA TODO",
+    "loja": "Mercado Livre",
+    "preco": 516,
+    "precoAntigo": 1154,
+    "cupom": "MELI4J",
+    "link": "https://meli.la/2zAE83n",
+    "produto": "https://www.mercadolivre.com.br/perfume-versace-eros-energy-edp-masculino-200ml-citrico-frutado/p/mlb43774625",
+    "imagem": "img/789f4dcde7cc141e.jpg",
+    "data": "2026-12-07T19:22:00.733Z"
+  },
+  {
     "id": "https://www.amazon.com.br/carbono-higiene-pessoal-cuidado-aparelhos/dp/b0dr39grhw",
     "titulo": "ESSE NA FARMÁCIA CUSTA QUASE 50 CONTO",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "ae:1005012058613082",
     "imagem": "img/5be56337af692e39.jpg",
     "data": "2026-12-06T10:05:41.156Z"
-  },
-  {
-    "id": "ae:1005012910575041",
-    "titulo": "Relógio masculino com mostrador em formato de tonneau, pulseira de silicone casual, relógi",
-    "loja": "AliExpress",
-    "preco": 21.38,
-    "precoAntigo": 42.76,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4n7WndB",
-    "produto": "ae:1005012910575041",
-    "imagem": "img/1582485400bb5de8.jpg",
-    "data": "2026-12-06T08:35:41.301Z"
-  },
-  {
-    "id": "ae:1005012636332742",
-    "titulo": "Conjunto de 7 Cartões Essenciais de Nós para Atividades ao Ar Livre: Guia de 27 Nós Clássi",
-    "loja": "AliExpress",
-    "preco": 13.12,
-    "precoAntigo": 27.34,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4rL7L4N",
-    "produto": "ae:1005012636332742",
-    "imagem": "img/ecab6f05f2092b74.jpg",
-    "data": "2026-12-06T07:05:41.374Z"
-  },
-  {
-    "id": "ae:1005007170234886",
-    "titulo": "Aspirador de Pó Portátil Sem Fio Recarregável para Carro, Sucção Forte, Uso Duplo Úmido e ",
-    "loja": "AliExpress",
-    "preco": 77.99,
-    "precoAntigo": 162.48,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c37vgfDJ",
-    "produto": "ae:1005007170234886",
-    "imagem": "img/3dda947943e71151.jpg",
-    "data": "2026-12-06T05:35:40.988Z"
-  },
-  {
-    "id": "ae:1005005784770916",
-    "titulo": "70mai A810S Câmera de painel 4K 4K+1080P HDR IMX678 Supercapacitor Controle por Voz Wi-Fi ",
-    "loja": "AliExpress",
-    "preco": 892.62,
-    "precoAntigo": 1538.98,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3rMYTyN",
-    "produto": "ae:1005005784770916",
-    "imagem": "img/4c02ea3aac2093a2.jpg",
-    "data": "2026-12-06T04:05:41.111Z"
   }
 ]
