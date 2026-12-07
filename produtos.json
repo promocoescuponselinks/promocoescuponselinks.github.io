@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0bwg8jlyp",
+    "titulo": "DESPENCOU O JIMMY CHOO",
+    "loja": "Amazon",
+    "preco": 219,
+    "precoAntigo": 449,
+    "cupom": "CURTENATAL",
+    "link": "https://www.amazon.com.br/dp/B0BWG8JLYP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0bwg8jlyp",
+    "imagem": "img/558959eb8dbed45c.jpg",
+    "data": "2026-12-07T11:54:32.751Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/conjunto-assadeiras-6-pecas-com-tampa-cor-rosa-marinex/p/mlb27361540",
+    "titulo": "6 ASSADEIRAS PRA CEIA DE NATAL",
+    "loja": "Mercado Livre",
+    "preco": 132.05,
+    "precoAntigo": 149.9,
+    "cupom": "",
+    "link": "https://meli.la/2Fz9yY3",
+    "produto": "https://www.mercadolivre.com.br/conjunto-assadeiras-6-pecas-com-tampa-cor-rosa-marinex/p/mlb27361540",
+    "imagem": "img/4e2696f13a30a791.jpg",
+    "data": "2026-12-07T11:53:59.822Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mindset-dweck-carol-s-objetiva-capa-mole/p/mlb19400652",
+    "titulo": "PRA LER NO ÔNIBUS INDO PRO TRABALHO",
+    "loja": "Mercado Livre",
+    "preco": 26,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://meli.la/2ZVd1J7",
+    "produto": "https://www.mercadolivre.com.br/mindset-dweck-carol-s-objetiva-capa-mole/p/mlb19400652",
+    "imagem": "img/07ba1ef071af3461.jpg",
+    "data": "2026-12-07T11:51:32.801Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/liquidificador-britania-26l-4-velocidades-diamante-1100/up/mlbu3941233483",
+    "titulo": "LIQUIDIFICADOR BRITÂNIA PRA FAZER AQUELE SUQUIN GELADO!",
+    "loja": "Mercado Livre",
+    "preco": 82.14,
+    "precoAntigo": 125,
+    "cupom": "",
+    "link": "https://meli.la/1cypXU8",
+    "produto": "https://www.mercadolivre.com.br/liquidificador-britania-26l-4-velocidades-diamante-1100/up/mlbu3941233483",
+    "imagem": "img/a7b6bc8c3dc55230.jpg",
+    "data": "2026-12-07T11:49:59.667Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0719s9tpb",
     "titulo": "CORRE, 200 CONTO NESSE ARMANI",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/jogo-de-frigideiras-francesas-3-pecas-14-18-24cm-preto-nacional/p/mlb27410652",
     "imagem": "img/20e948682fa2a5a7.jpg",
     "data": "2026-12-05T12:45:04.781Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ar-condicionado-hw-g-classic-gree-inverter-12k-frio-220v-r32/up/mlbu5291599664",
-    "titulo": "MENOS DE 2K NO AR CONDICIONADO GREE INVERTER 12.000 BTUS",
-    "loja": "Mercado Livre",
-    "preco": 1899,
-    "precoAntigo": null,
-    "cupom": "LARCONECTADO",
-    "link": "https://meli.la/33sM9gq",
-    "produto": "https://www.mercadolivre.com.br/ar-condicionado-hw-g-classic-gree-inverter-12k-frio-220v-r32/up/mlbu5291599664",
-    "imagem": "img/b65f1e358d5e42d1.jpg",
-    "data": "2026-12-05T12:33:59.957Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/maquina-de-lavar-15kg-electrolux-premium-care-com-cesto-inox-jetclean-e-time-control-lec15/p/mlb36579268",
-    "titulo": "TÁ VALENDO DEMAIS ESSA MÁQUINA DE LAVAR 15KG ELECTROLUX",
-    "loja": "Mercado Livre",
-    "preco": 1753,
-    "precoAntigo": null,
-    "cupom": "MELI2E",
-    "link": "https://meli.la/2J7GCDG",
-    "produto": "https://www.mercadolivre.com.br/maquina-de-lavar-15kg-electrolux-premium-care-com-cesto-inox-jetclean-e-time-control-lec15/p/mlb36579268",
-    "imagem": "img/528ab8d4b0d3b02a.jpg",
-    "data": "2026-12-05T12:31:59.861Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/micro-ondas-electrolux-23l-branco-efficient-com-descongelamento-assistido-me23b/p/mlb19617678",
-    "titulo": "360 CONTO NO MICROONDAS ELECTROLUX BRANCO 23L",
-    "loja": "Mercado Livre",
-    "preco": 366,
-    "precoAntigo": null,
-    "cupom": "MELI2E",
-    "link": "https://meli.la/1dB4p56",
-    "produto": "https://www.mercadolivre.com.br/micro-ondas-electrolux-23l-branco-efficient-com-descongelamento-assistido-me23b/p/mlb19617678",
-    "imagem": "img/119634fb099f0f52.jpg",
-    "data": "2026-12-05T12:28:00.267Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camera-inteligente-intelbras-im5sc-con-wi-fi-full-hd-branca/p/mlb27705742",
-    "titulo": "NOVO CUPOM MERCADO LIVRE 🚨",
-    "loja": "Mercado Livre",
-    "preco": 199,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/27eQVJ3",
-    "produto": "https://www.mercadolivre.com.br/camera-inteligente-intelbras-im5sc-con-wi-fi-full-hd-branca/p/mlb27705742",
-    "imagem": "img/09d19bc15aae9c7c.jpg",
-    "data": "2026-12-05T12:22:00.321Z"
   }
 ]
