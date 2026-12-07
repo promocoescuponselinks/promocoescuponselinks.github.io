@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5751157066-tnis-adidas-vl-court-30-preto-couro-camurca-masculino-_jm",
+    "titulo": "O ADIDAS SAMBA DO CLT",
+    "loja": "Mercado Livre",
+    "preco": 176,
+    "precoAntigo": 399,
+    "cupom": "LOOKDODIA",
+    "link": "https://meli.la/2sL51Fu",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5751157066-tnis-adidas-vl-court-30-preto-couro-camurca-masculino-_jm",
+    "imagem": "img/b92a370da85dc2c9.jpg",
+    "data": "2026-12-07T17:11:48.584Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b08vbxjy7p",
+    "titulo": "APROVEITA QUE VAI ACABAR RÁPIDO, tá no precinho",
+    "loja": "Amazon",
+    "preco": 44,
+    "precoAntigo": 115,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08VBXJY7P?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08vbxjy7p",
+    "imagem": "img/5ebaf08baaf5ea92.jpg",
+    "data": "2026-12-07T17:11:03.706Z"
+  },
+  {
     "id": "https://www.amazon.com.br/phebo-caixa-sabonetes-vinho-unidades/dp/b0f8kd3ygq",
     "titulo": "O GOAT DOS SABONETES",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0cy2w48zk",
     "imagem": "img/791dcb65776b1266.jpg",
     "data": "2026-12-05T22:13:40.895Z"
-  },
-  {
-    "id": "ae:1005007938041673",
-    "titulo": "Luzes noturnas LED Starry Sky, lâmpada projetora USB Star Moon 5V para decoração de atmosf",
-    "loja": "AliExpress",
-    "preco": 14.39,
-    "precoAntigo": 29.96,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3nYj6lj",
-    "produto": "ae:1005007938041673",
-    "imagem": "img/f64a5cd8de7ae071.jpg",
-    "data": "2026-12-05T22:05:41.521Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/passadeira-corredor-200x060-tapete-super-peludo-beira-de-cama-sala-quarto-marrom-texfine-textil/p/mlb34506444",
-    "titulo": "TAPETE PRO SEU QUARTO",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 58,
-    "cupom": "",
-    "link": "https://meli.la/1KPx6xz",
-    "produto": "https://www.mercadolivre.com.br/passadeira-corredor-200x060-tapete-super-peludo-beira-de-cama-sala-quarto-marrom-texfine-textil/p/mlb34506444",
-    "imagem": "img/dc907d98034bb2b4.jpg",
-    "data": "2026-12-05T21:25:56.174Z"
   }
 ]
