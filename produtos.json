@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3824515417-sunga-boxer-mash-lisa-cordo-de-regulagem-original-forrada-_jm",
+    "titulo": "PRA USAR EM UBATUBA",
+    "loja": "Mercado Livre",
+    "preco": 46,
+    "precoAntigo": 89,
+    "cupom": "",
+    "link": "https://meli.la/2pxuQX1",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3824515417-sunga-boxer-mash-lisa-cordo-de-regulagem-original-forrada-_jm",
+    "imagem": "img/bd92ffb4b1eae4c4.jpg",
+    "data": "2026-12-07T22:56:51.101Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/bis-xtra-chocolate-tripack-unidades/dp/b0cdcmt8fy",
+    "titulo": "EU NÃO CONSIGO COMER UM SÓ",
+    "loja": "Amazon",
+    "preco": 14,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CDCMT8FY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/bis-xtra-chocolate-tripack-unidades/dp/b0cdcmt8fy",
+    "imagem": "img/1662a5ea83a2612f.jpg",
+    "data": "2026-12-07T22:56:06.407Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0gm1lshqf",
     "titulo": "FONE DA JBL PRA ACADEMIA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cesta-de-natal-bauducco-2755kg-completa-com-20-itens/p/mlb62125609",
     "imagem": "img/593fc07f347e8b4d.jpg",
     "data": "2026-12-06T15:27:59.380Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09kcyyzng",
-    "titulo": "RELAXA QUE SEU CABELO TEM SALVAÇÃO...",
-    "loja": "Amazon",
-    "preco": 18.7,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09KCYYZNG?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09kcyyzng",
-    "imagem": "img/7b5f6ac9c656d63f.jpg",
-    "data": "2026-12-06T15:19:13.602Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/compressor-de-ar-digital-portatil-bomba-para-encher-pneus-carro-moto-bike-bola-cor-preto/p/mlb63218574",
-    "titulo": "COMPRESSOR DE AR PORTÁTIL PRA NÃO PASSAR PERRENGUE",
-    "loja": "Mercado Livre",
-    "preco": 57,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/1ZosPyH",
-    "produto": "https://www.mercadolivre.com.br/compressor-de-ar-digital-portatil-bomba-para-encher-pneus-carro-moto-bike-bola-cor-preto/p/mlb63218574",
-    "imagem": "img/dcbe544288065f76.jpg",
-    "data": "2026-12-06T15:17:59.622Z"
   }
 ]
