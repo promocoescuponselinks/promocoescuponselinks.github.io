@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/camiseta-calvin-klein-masculino-cm6pc01tc334/up/mlbu5692743265",
+    "titulo": "SÓ VOU USAR CALVIN KLEIN AGORA",
+    "loja": "Mercado Livre",
+    "preco": 97,
+    "precoAntigo": 159,
+    "cupom": "LOOKDODIA",
+    "link": "https://meli.la/2ksRqbK",
+    "produto": "https://www.mercadolivre.com.br/camiseta-calvin-klein-masculino-cm6pc01tc334/up/mlbu5692743265",
+    "imagem": "img/4a944a1edaa9090c.jpg",
+    "data": "2026-12-07T15:56:03.210Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/masculino-fragr%c3%a2ncia-arom%c3%a1tica-refrescante-energizante/dp/b0f67hs3n7",
+    "titulo": "ESPORTIVO NO PRECINHO 🤏",
+    "loja": "Amazon",
+    "preco": 219,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F67HS3N7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/masculino-fragr%c3%a2ncia-arom%c3%a1tica-refrescante-energizante/dp/b0f67hs3n7",
+    "imagem": "img/e8e1c900d2303be6.jpg",
+    "data": "2026-12-07T15:53:48.308Z"
+  },
+  {
+    "id": "ae:1005013255449327",
+    "titulo": "Conjunto de 6/10 peças de tesouras de unhas portáteis para uso doméstico, kit de manicure ",
+    "loja": "AliExpress",
+    "preco": 18.81,
+    "precoAntigo": 37.62,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3DsCH2N",
+    "produto": "ae:1005013255449327",
+    "imagem": "img/50629a1b49e488b5.jpg",
+    "data": "2026-12-07T15:49:59.184Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cascata-natal-luz-fixa-400-leds-10-metros-branco-quente-extensivel-macho-femea-a-prova-dagua-area-interna-e-externa-laruno/p/mlb78857841",
     "titulo": "VOU TE AJUDAR NA DECORAÇÃO DE NATAL",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/gabinete-banheiro-com-cuba-armario-suspenso-pequeno/up/mlbu4059575532",
     "imagem": "img/aa1639faa2de0eaf.jpg",
     "data": "2026-12-05T20:32:40.677Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mala-de-mao-yins-arrow-rigida-azul-marinho-com-4-rodas-e-fechadura-tsa/p/mlb27576307",
-    "titulo": "EU QUE NÃO VOU TE EMPRESTAR A MINHA",
-    "loja": "Mercado Livre",
-    "preco": 136,
-    "precoAntigo": 349,
-    "cupom": "",
-    "link": "https://meli.la/1mMSpbd",
-    "produto": "https://www.mercadolivre.com.br/mala-de-mao-yins-arrow-rigida-azul-marinho-com-4-rodas-e-fechadura-tsa/p/mlb27576307",
-    "imagem": "img/056cbb450ae44541.jpg",
-    "data": "2026-12-05T20:27:26.140Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-potente-50w-rgb-tws-usb-fm-portatil/up/mlbu3025958424",
-    "titulo": "O CxB QUE SALVA SEU ROLE DE FIM DE SEMANA",
-    "loja": "Mercado Livre",
-    "preco": 108.8,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2nfkxvf",
-    "produto": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-potente-50w-rgb-tws-usb-fm-portatil/up/mlbu3025958424",
-    "imagem": "img/dfd004af03f023e4.jpg",
-    "data": "2026-12-05T20:25:10.792Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cl5cn24y",
-    "titulo": "O AR CONDICIONADO DO CLT",
-    "loja": "Amazon",
-    "preco": 149.51,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CL5CN24Y?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cl5cn24y",
-    "imagem": "img/d6c4f3f1d7b7578f.jpg",
-    "data": "2026-12-05T20:23:40.778Z"
   }
 ]
