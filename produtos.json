@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/cesto-de-roupa-suja-de-bambu-com-tampa-e-alcas-50-litros-kontuz/p/mlb25294667",
+    "titulo": "NADA DE ROUPA SUJA JOGADA PELOS CANTOS",
+    "loja": "Mercado Livre",
+    "preco": 44.9,
+    "precoAntigo": 53,
+    "cupom": "",
+    "link": "https://meli.la/1j2s1A8",
+    "produto": "https://www.mercadolivre.com.br/cesto-de-roupa-suja-de-bambu-com-tampa-e-alcas-50-litros-kontuz/p/mlb25294667",
+    "imagem": "img/7a299fc2097e36ef.jpg",
+    "data": "2026-12-07T20:58:00.273Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-mizuno-esportivo-jet-8-lancamento-academia-treino/up/mlbu5147964124",
     "titulo": "AGORA VOCÊ ANDA DE JETINHO NO PÉ",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07g5kh3tp",
     "imagem": "img/83025ed78199a3a6.jpg",
     "data": "2026-12-06T13:45:28.500Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0d2rjsr92",
-    "titulo": "PEITA MINIMALISTA DO TIGRINHO",
-    "loja": "Amazon",
-    "preco": 66,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0D2RJSR92?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0d2rjsr92",
-    "imagem": "img/8cfb343228df0ab1.jpg",
-    "data": "2026-12-06T13:43:59.138Z"
   }
 ]
