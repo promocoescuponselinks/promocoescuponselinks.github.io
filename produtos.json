@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/m/shopee-nubank",
+    "titulo": "CUPOM SHOPEE - EXCLUSIVO NUBANK",
+    "loja": "Shopee",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/shopee-nubank?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/shopee-nubank",
+    "imagem": "img/9e37614e23751512.jpg",
+    "data": "2026-12-07T03:02:49.031Z"
+  },
+  {
     "id": "ae:1005011653807638",
     "titulo": "Teclado Mecânico de 9 Teclas Sem Luz, Brinquedo Anti-stress, Botão DIY, Keycap, Chaveiro F",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/samsung-galaxy-buds-core-branco/p/mlb52039200",
     "imagem": "img/8fffb545814cc9cb.jpg",
     "data": "2026-12-05T01:18:01.093Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-palmilhas-de-gel-anatomica-ortopedica-confortavel-cor-preto-tamanho-da-palmilha-4344/p/mlb78494693",
-    "titulo": "PALMILHAS DE GEL: PÉS DESCANSADOS NO FIM DO DIA",
-    "loja": "Mercado Livre",
-    "preco": 49.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2wRsh73",
-    "produto": "https://www.mercadolivre.com.br/kit-2-palmilhas-de-gel-anatomica-ortopedica-confortavel-cor-preto-tamanho-da-palmilha-4344/p/mlb78494693",
-    "imagem": "img/2cfc530b23fc00ab.jpg",
-    "data": "2026-12-05T01:15:59.640Z"
   }
 ]
