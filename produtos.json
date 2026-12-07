@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gm1lshqf",
+    "titulo": "FONE DA JBL PRA ACADEMIA",
+    "loja": "Amazon",
+    "preco": 160,
+    "precoAntigo": 299,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gm1lshqf",
+    "imagem": "img/cdc5c7501a8db8be.jpg",
+    "data": "2026-12-07T22:38:06.987Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0gl3p9p61",
+    "titulo": "VAI DAR OUTRA VISÃO PRA SUA COZINHA",
+    "loja": "Amazon",
+    "preco": 3497,
+    "precoAntigo": 4049,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GL3P9P61?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gl3p9p61",
+    "imagem": "img/c34a7243087335a5.jpg",
+    "data": "2026-12-07T22:34:21.266Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5799805038-oculos-de-sol-hexagonal-uv400-masculino-premium-original-_jm",
+    "titulo": "BARATO 🤝 ESTILOSO",
+    "loja": "Mercado Livre",
+    "preco": 67,
+    "precoAntigo": 139,
+    "cupom": "FORTUNADEZEMBRO",
+    "link": "https://meli.la/2sRjt5W",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5799805038-oculos-de-sol-hexagonal-uv400-masculino-premium-original-_jm",
+    "imagem": "img/5378ca359577f6d8.jpg",
+    "data": "2026-12-07T22:31:21.038Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b09smbb1kn",
     "titulo": "ISDIN TEM MUITA QUALIDADE",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/compressor-de-ar-digital-portatil-bomba-para-encher-pneus-carro-moto-bike-bola-cor-preto/p/mlb63218574",
     "imagem": "img/dcbe544288065f76.jpg",
     "data": "2026-12-06T15:17:59.622Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07gtlkmf5",
-    "titulo": "ESSE TEM UM CHEIRINHO DE LARANJA MUITO BOM",
-    "loja": "Amazon",
-    "preco": 17.01,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07GTLKMF5?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07gtlkmf5",
-    "imagem": "img/bd6af105f8304c86.jpg",
-    "data": "2026-12-06T15:05:44.406Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07f8jqyll",
-    "titulo": "ESSE É O QUE DEIXOU O URUBU VOANDO TORTO",
-    "loja": "Amazon",
-    "preco": 79.89,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07F8JQYLL?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07f8jqyll",
-    "imagem": "img/78da35836e554dc4.jpg",
-    "data": "2026-12-06T15:03:28.718Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-morango-dark-lab/p/mlb40182325",
-    "titulo": "FALA BAIXO, VAI DESCONCENTRAR O WHEY",
-    "loja": "Mercado Livre",
-    "preco": 98,
-    "precoAntigo": 349,
-    "cupom": "CUIDADOESSENCIAL",
-    "link": "https://meli.la/1Ba5XHQ",
-    "produto": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-morango-dark-lab/p/mlb40182325",
-    "imagem": "img/95adf9c145ad90f6.jpg",
-    "data": "2026-12-06T15:01:13.544Z"
   }
 ]
