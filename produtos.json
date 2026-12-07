@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b003jseg4q",
+    "titulo": "AZZARO COM PROJEÇÃO ABSURDA",
+    "loja": "Amazon",
+    "preco": 283,
+    "precoAntigo": 599,
+    "cupom": "CURTENATAL",
+    "link": "https://www.amazon.com.br/dp/B003JSEG4Q?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b003jseg4q",
+    "imagem": "img/8e9750ab749b7799.jpg",
+    "data": "2026-12-07T12:49:17.770Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0h9nzd4qz",
+    "titulo": "Gillette Venus Pele Sensível Carga para Aparelho de Depilar, 16 Unidades",
+    "loja": "Amazon",
+    "preco": 149,
+    "precoAntigo": null,
+    "cupom": "CURTENATAL",
+    "link": "https://www.amazon.com.br/dp/B0H9NZD4QZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h9nzd4qz",
+    "imagem": "img/196bbfe1d82462b0.jpg",
+    "data": "2026-12-07T12:46:18.049Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0f6d7mqqb",
+    "titulo": "BEEM PARCELADINHO EU COMPRO ATÉ A LUA...",
+    "loja": "Amazon",
+    "preco": 3799,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F6D7MQQB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f6d7mqqb",
+    "imagem": "img/092f2d2d7cdc8ecc.jpg",
+    "data": "2026-12-07T12:43:17.709Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4286233631-camisa-casual-masculina-texturizada-cbotoes-old-money-01-_jm",
+    "titulo": "JÁ GARANTE A CAMISA DO ANO NOVO!",
+    "loja": "Mercado Livre",
+    "preco": 111,
+    "precoAntigo": 185,
+    "cupom": "LOOKDODIA",
+    "link": "https://meli.la/2jgEb3G",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4286233631-camisa-casual-masculina-texturizada-cbotoes-old-money-01-_jm",
+    "imagem": "img/061ff66aaa7d58fc.jpg",
+    "data": "2026-12-07T12:42:00.235Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/smart-tv-aoc-32-led-hd-32s515578g-roku-wifi-hdmi-dolby/up/mlbu3902332151",
     "titulo": "BOTA NO QUARTO PRA VER SUA SÉRIE EM PAZ!",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/relogio-bettdow-fb041-esportivo-alexa-gps-185-copa-do-mundo/up/mlbu4037270622",
     "imagem": "img/7dbcb72a876adfae.jpg",
     "data": "2026-12-05T14:54:24.926Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/whey-protein-adaptogen-science-tasty-gourmet-3w-em-po-sabor-original-x-900g/p/mlb61630221",
-    "titulo": "AGORA EU BATO A META DE PROTEÍNA 👍",
-    "loja": "Mercado Livre",
-    "preco": 201.48,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1Ps6MuP",
-    "produto": "https://www.mercadolivre.com.br/whey-protein-adaptogen-science-tasty-gourmet-3w-em-po-sabor-original-x-900g/p/mlb61630221",
-    "imagem": "img/d8c9a0c304894f14.jpg",
-    "data": "2026-12-05T14:51:25.042Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/hf-metalurgica-concertina-rolo-30cm-ref-para-10-metros-10-dias/p/mlb44554929",
-    "titulo": "PRA QUEM NÃO PASSA DO MURO",
-    "loja": "Mercado Livre",
-    "preco": 34,
-    "precoAntigo": 62,
-    "cupom": "",
-    "link": "https://meli.la/1DHvGo3",
-    "produto": "https://www.mercadolivre.com.br/hf-metalurgica-concertina-rolo-30cm-ref-para-10-metros-10-dias/p/mlb44554929",
-    "imagem": "img/08aedfa76f969147.jpg",
-    "data": "2026-12-05T14:48:24.557Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/panela-de-pressao-vitrex-moncler-42-l-ceramica-e-inducao-com-4-valvulas-de-seguranca/p/mlb75898746",
-    "titulo": "150 CONTO NA PANELA DE PRESSÃO VITREX CERÂMICA 4,2L",
-    "loja": "Mercado Livre",
-    "preco": 150,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1evduon",
-    "produto": "https://www.mercadolivre.com.br/panela-de-pressao-vitrex-moncler-42-l-ceramica-e-inducao-com-4-valvulas-de-seguranca/p/mlb75898746",
-    "imagem": "img/76df6b0e47ae29ab.jpg",
-    "data": "2026-12-05T14:45:40.259Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5559182464-fone-de-ouvido-bluetooth-53-par-sem-fio-duplo-todos-celular-_jm",
-    "titulo": "FONEZINHO COM ÓTIMO CxB",
-    "loja": "Mercado Livre",
-    "preco": 58,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1WETnJE",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5559182464-fone-de-ouvido-bluetooth-53-par-sem-fio-duplo-todos-celular-_jm",
-    "imagem": "img/ec6c49c10ab37c2c.jpg",
-    "data": "2026-12-05T14:38:39.477Z"
   }
 ]
