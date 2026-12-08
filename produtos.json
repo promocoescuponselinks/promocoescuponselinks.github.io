@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b000ieqqce",
+    "titulo": "VERSACE PARCELADINHO",
+    "loja": "Amazon",
+    "preco": 375,
+    "precoAntigo": 498,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B000IEQQCE?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b000ieqqce",
+    "imagem": "img/8ca38d440860e34c.jpg",
+    "data": "2026-12-08T12:56:11.439Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/gp/product/b0c3sm52xx",
+    "titulo": "REFIL DO SHAMPOO ANTI-CALVO",
+    "loja": "Amazon",
+    "preco": 52,
+    "precoAntigo": 84,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C3SM52XX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b0c3sm52xx",
+    "imagem": "img/db83cd164059426d.jpg",
+    "data": "2026-12-08T12:50:11.571Z"
+  },
+  {
+    "id": "ae:1005007987814586",
+    "titulo": "Mouse Gamer Tri-Mode ATTACK SHARK X11, Sensor PAW3311, 800-22000DPI, 400IPS, Aceleração de",
+    "loja": "AliExpress",
+    "preco": 129.59,
+    "precoAntigo": 289.59,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3ecg8lP",
+    "produto": "ae:1005007987814586",
+    "imagem": "img/4cdb0c1ef712ddf4.jpg",
+    "data": "2026-12-08T12:50:00.275Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/smart-tv-50-philco-qled-uhd-roku-p50cra/p/mlb67201665",
     "titulo": "SMART TV DE 50 POLEGADAS PARCELADA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-2794030545-kit-6-cuecas-boxer-lupo-poliamida-sem-costura-box-microfibra-_jm",
     "imagem": "img/b493db6bfe7b102e.jpg",
     "data": "2026-12-06T22:57:29.312Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-flexfocuslite-modern-feminino-bpd-puma/up/mlbu3998274407",
-    "titulo": "PUMA NO PRECINHO PRA VCS MENINAS",
-    "loja": "Mercado Livre",
-    "preco": 184,
-    "precoAntigo": 379,
-    "cupom": "MELIB5",
-    "link": "https://meli.la/2xwbef2",
-    "produto": "https://www.mercadolivre.com.br/tenis-flexfocuslite-modern-feminino-bpd-puma/up/mlbu3998274407",
-    "imagem": "img/c52de5ac56f5b53a.jpg",
-    "data": "2026-12-06T22:50:44.414Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-flexfocuslite-modern-feminino-bpd-puma/up/mlbu3998265593",
-    "titulo": "PUMA NO PRECINHO PRA VCS MENINAS",
-    "loja": "Mercado Livre",
-    "preco": 179,
-    "precoAntigo": 349,
-    "cupom": "MELIB5",
-    "link": "https://meli.la/1fJBtkb",
-    "produto": "https://www.mercadolivre.com.br/tenis-flexfocuslite-modern-feminino-bpd-puma/up/mlbu3998265593",
-    "imagem": "img/6830ec67fab7c9df.jpg",
-    "data": "2026-12-06T22:41:44.468Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/forno-de-embutir-eletrico-dako-supreme-52-l-com-grill-e-potencia-de-1750w-analogico-preto/p/mlb54591586",
-    "titulo": "ASSA O FRANGO INTEIRO NO DOMINGO",
-    "loja": "Mercado Livre",
-    "preco": 753,
-    "precoAntigo": 1599,
-    "cupom": "PROMOTECH",
-    "link": "https://meli.la/27yUv6m",
-    "produto": "https://www.mercadolivre.com.br/forno-de-embutir-eletrico-dako-supreme-52-l-com-grill-e-potencia-de-1750w-analogico-preto/p/mlb54591586",
-    "imagem": "img/7d109bd48d6a1c37.jpg",
-    "data": "2026-12-06T22:35:44.384Z"
   }
 ]
