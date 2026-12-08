@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gv5v4kw7",
+    "titulo": "JÁ VEM ATE O CANECO PRA VC IR TOMANDO",
+    "loja": "Amazon",
+    "preco": 17.36,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GV5V4KW7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gv5v4kw7",
+    "imagem": "img/6adbda773b64f2b2.jpg",
+    "data": "2026-12-08T01:05:07.603Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mochila-masculina-faculdade-impermeavel-resistente-grande-trabalho-escola-cor-preto-desenho-do-tecido-liso/p/mlb60709649",
+    "titulo": "MOCHILA DAZZORE: TUDO PROTEGIDO ATÉ NA CHUVA",
+    "loja": "Mercado Livre",
+    "preco": 49.29,
+    "precoAntigo": 78.99,
+    "cupom": "",
+    "link": "https://meli.la/15QVgm8",
+    "produto": "https://www.mercadolivre.com.br/mochila-masculina-faculdade-impermeavel-resistente-grande-trabalho-escola-cor-preto-desenho-do-tecido-liso/p/mlb60709649",
+    "imagem": "img/17caa58fc4b24a6c.jpg",
+    "data": "2026-12-08T01:04:00.586Z"
+  },
+  {
     "id": "https://www.amazon.com.br/perfume-voyage-intense-toilette-100ml/dp/b0fl81fhcs",
     "titulo": "VOYAGE INTENSE NO PRECINHO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/bicicleta-eletrica-500w-48v-bateria-de-litio-dobravel-com-banco-bau-traseiro-farol-freio-hidraulico-aro-14-velocidade-32kmh-autonomia-ate-25km-preta-mobilidade-urbana/p/mlb80325090",
     "imagem": "img/0f8c342be104670a.jpg",
     "data": "2026-12-06T17:16:58.642Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-brae-stages-nutricao-shampoo-e-condicionador-para-cabelos-ressecados-e-sem-vida/p/mlb38662854",
-    "titulo": "SEU CABELO MERECE",
-    "loja": "Mercado Livre",
-    "preco": 68.13,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2c62MvP",
-    "produto": "https://www.mercadolivre.com.br/kit-brae-stages-nutricao-shampoo-e-condicionador-para-cabelos-ressecados-e-sem-vida/p/mlb38662854",
-    "imagem": "img/6efb0e8f8d647f9b.jpg",
-    "data": "2026-12-06T17:11:43.798Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-philco-58-p58vik-4k-uhd-led-roku-dolby-audio-wi-fi-hdr10-110220v/p/mlb67275824",
-    "titulo": "VC MERECE UMA TVZINHA NOVA",
-    "loja": "Mercado Livre",
-    "preco": 2267,
-    "precoAntigo": 3699,
-    "cupom": "PROMOTECH",
-    "link": "https://meli.la/1FRkDrf",
-    "produto": "https://www.mercadolivre.com.br/smart-tv-philco-58-p58vik-4k-uhd-led-roku-dolby-audio-wi-fi-hdr10-110220v/p/mlb67275824",
-    "imagem": "img/124d17b198c3611e.jpg",
-    "data": "2026-12-06T17:10:58.846Z"
   }
 ]
