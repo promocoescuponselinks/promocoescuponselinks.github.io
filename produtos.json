@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/sanduicheira-grill-sandwich-mondial-s-12/dp/b076fdksv6",
+    "titulo": "MISTO QUENTE É ALMOÇO",
+    "loja": "Amazon",
+    "preco": 71,
+    "precoAntigo": 144,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B076FDKSV6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/sanduicheira-grill-sandwich-mondial-s-12/dp/b076fdksv6",
+    "imagem": "img/54860ddc29a53653.jpg",
+    "data": "2026-12-08T14:23:56.999Z"
+  },
+  {
+    "id": "ae:1005007805630498",
+    "titulo": "Switch Outemu Silent Peach V3 Lubrificado, Switches Silent Lemon V3 para Teclado Mecânico,",
+    "loja": "AliExpress",
+    "preco": 15.25,
+    "precoAntigo": 33.9,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3HOBeC5",
+    "produto": "ae:1005007805630498",
+    "imagem": "img/a330d78d4cc8d54d.jpg",
+    "data": "2026-12-08T14:19:59.293Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/camiseta-john-john-masculina-regular-fit-on-and-off-branca/up/mlbu3962294651",
     "titulo": "PEITA DO JOÃO JOÃO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-wella-professionals-blondorplex-shampoo-1l/p/mlb75932854",
     "imagem": "img/def10f72951344b1.jpg",
     "data": "2026-12-07T00:55:59.991Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-4-toalhas-de-banho-premium-100-algodao-grandes-felpudas/up/mlbu3891914013",
-    "titulo": "HORA DE RENOVAR AS TOALHAS",
-    "loja": "Mercado Livre",
-    "preco": 65,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1nKPYMd",
-    "produto": "https://www.mercadolivre.com.br/kit-4-toalhas-de-banho-premium-100-algodao-grandes-felpudas/up/mlbu3891914013",
-    "imagem": "img/f09c222fab374693.jpg",
-    "data": "2026-12-07T00:54:29.908Z"
-  },
-  {
-    "id": "ae:1005007558411662",
-    "titulo": "Mouse Bettdow Sem Fio Sem Fio 2400DPI 2,4GHz Bluetooth Mouse",
-    "loja": "AliExpress",
-    "preco": 30,
-    "precoAntigo": 60,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4p79OkH",
-    "produto": "ae:1005007558411662",
-    "imagem": "img/0c09682db28ef93a.jpg",
-    "data": "2026-12-07T00:49:59.680Z"
   }
 ]
