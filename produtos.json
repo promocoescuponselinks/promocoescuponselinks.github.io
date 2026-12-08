@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/chuteira-umbro-society-fast-ii-duravel-estavel-performance/up/mlbu4577799984",
+    "titulo": "HORA DE APOSENTAR SUA CHUTEIRA VELHA",
+    "loja": "Mercado Livre",
+    "preco": 72,
+    "precoAntigo": 169,
+    "cupom": "",
+    "link": "https://meli.la/17EyoeY",
+    "produto": "https://www.mercadolivre.com.br/chuteira-umbro-society-fast-ii-duravel-estavel-performance/up/mlbu4577799984",
+    "imagem": "img/ae92e3f7e53a7303.jpg",
+    "data": "2026-12-08T22:05:58.207Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b08lknlf7k",
+    "titulo": "SSD Patriot Burst Elite 960GB 2,5\" SATA 3 - PBE960GS25SSDR",
+    "loja": "Amazon",
+    "preco": 368,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08LKNLF7K?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08lknlf7k",
+    "imagem": "img/5e149da984692b1e.jpg",
+    "data": "2026-12-08T22:00:43.063Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-casual-feminino-advantage-base-20-adidas-liso/p/mlb47557140",
     "titulo": "ADIDAS ADVANTAGE BASE 2.0: CASUAL QUE VAI COM TUDO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4439232819-tnis-court-lally-bdp-puma-_jm",
     "imagem": "img/95aceca8a39f807d.jpg",
     "data": "2026-12-07T17:24:33.339Z"
-  },
-  {
-    "id": "ae:1005007539885644",
-    "titulo": "16 cores rgb lâmpada led multicolorida e27 220v iluminação doméstica regulável 24 teclas c",
-    "loja": "AliExpress",
-    "preco": 13.43,
-    "precoAntigo": 26.86,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3n8yICV",
-    "produto": "ae:1005007539885644",
-    "imagem": "img/9164f56f0e33de1b.jpg",
-    "data": "2026-12-07T17:20:00.392Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5751157066-tnis-adidas-vl-court-30-preto-couro-camurca-masculino-_jm",
-    "titulo": "O ADIDAS SAMBA DO CLT",
-    "loja": "Mercado Livre",
-    "preco": 176,
-    "precoAntigo": 399,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/2sL51Fu",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5751157066-tnis-adidas-vl-court-30-preto-couro-camurca-masculino-_jm",
-    "imagem": "img/b92a370da85dc2c9.jpg",
-    "data": "2026-12-07T17:11:48.584Z"
   }
 ]
