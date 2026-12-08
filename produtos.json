@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/m%c3%a1quina-platinum-brastemp-sensor-reduzir/dp/b0g4wlctdw",
+    "titulo": "14KG BRASTEMP PRA LAVAR ATÉ AS COBERTA",
+    "loja": "Amazon",
+    "preco": 1691,
+    "precoAntigo": 2059,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0G4WLCTDW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/m%c3%a1quina-platinum-brastemp-sensor-reduzir/dp/b0g4wlctdw",
+    "imagem": "img/d4f68e3448774163.jpg",
+    "data": "2026-12-08T12:08:56.641Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/refil-mascar-a%c3%a7%c3%bacar-mentos-fresh/dp/b09tb8wwqp",
+    "titulo": "CHICLETINHO SEM AÇUCAR DA MENTOS",
+    "loja": "Amazon",
+    "preco": 7,
+    "precoAntigo": 12,
+    "cupom": "15OFF12DO12",
+    "link": "https://www.amazon.com.br/dp/B09TB8WWQP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/refil-mascar-a%c3%a7%c3%bacar-mentos-fresh/dp/b09tb8wwqp",
+    "imagem": "img/fee0a5a6ce6cb3a9.jpg",
+    "data": "2026-12-08T12:05:58.585Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-ferrari-black-masculino-edt-125ml/up/mlbu1094865217",
+    "titulo": "PERFUME FERRARI PRA UM CHEIRO MARCANTE E ESPORTIVO O DIA TODO",
+    "loja": "Mercado Livre",
+    "preco": 186,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2EAZ2zu",
+    "produto": "https://www.mercadolivre.com.br/perfume-ferrari-black-masculino-edt-125ml/up/mlbu1094865217",
+    "imagem": "img/467bfac2798b7615.jpg",
+    "data": "2026-12-08T12:02:02.377Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3926889621-coberta-manta-soft-casal-poa-grosso-microfibra-anti-alergica-_jm",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 199,
+    "precoAntigo": null,
+    "cupom": "OFERTAS",
+    "link": "https://meli.la/12DFoAR",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3926889621-coberta-manta-soft-casal-poa-grosso-microfibra-anti-alergica-_jm",
+    "imagem": "img/128970eccce1b754.jpg",
+    "data": "2026-12-08T12:00:43.087Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/azzaro-masculino-especiado-fragr%c3%a2ncia-sustent%c3%a1vel/dp/b09vn2fcdf",
+    "titulo": "MOST WANTED VERSÃO PARFUM",
+    "loja": "Amazon",
+    "preco": 386,
+    "precoAntigo": 729,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09VN2FCDF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/azzaro-masculino-especiado-fragr%c3%a2ncia-sustent%c3%a1vel/dp/b09vn2fcdf",
+    "imagem": "img/594956ecf5c11d73.jpg",
+    "data": "2026-12-08T12:00:41.202Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4212353409-mochila-grande-alca-reforcada-resistente-faculdade-trabalho-_jm",
     "titulo": "CUPOM MERCADO LIVRE",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-12-pares-meias-lupo-soquete-invisivel-algodao-masculina/up/mlbu4225562119",
     "imagem": "img/a871eb781f9c9e69.jpg",
     "data": "2026-12-06T21:38:44.668Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/brinox-jogo-de-panelas-antiaderente-ceramic-life-6-pecas-easy-carbono/p/mlb32636500",
-    "titulo": "OVO FRITO QUE DESLIZA SOZINHO NA FRIGIDEIRA ANTIADERENTE",
-    "loja": "Mercado Livre",
-    "preco": 242,
-    "precoAntigo": 457,
-    "cupom": "ZTMELI",
-    "link": "https://meli.la/2gEyhRc",
-    "produto": "https://www.mercadolivre.com.br/brinox-jogo-de-panelas-antiaderente-ceramic-life-6-pecas-easy-carbono/p/mlb32636500",
-    "imagem": "img/574b65917e68c319.jpg",
-    "data": "2026-12-06T21:37:14.394Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ventilador-de-coluna-40cm-super-power-vsp40c-6-pas-3-velocidades-mondial/p/mlb27341794",
-    "titulo": "O VENTILADOR TEM A COLUNA MELHOR QUE A SUA",
-    "loja": "Mercado Livre",
-    "preco": 163,
-    "precoAntigo": 317,
-    "cupom": "PROMOTECH",
-    "link": "https://meli.la/2fKXhXQ",
-    "produto": "https://www.mercadolivre.com.br/ventilador-de-coluna-40cm-super-power-vsp40c-6-pas-3-velocidades-mondial/p/mlb27341794",
-    "imagem": "img/7a4e58ab8023fef2.jpg",
-    "data": "2026-12-06T21:34:14.189Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creme-hidratante-facial-corporal-pele-seca-3-ceramidas-cerave-85g/p/mlb70386790",
-    "titulo": "O GOAT DOS HIDRATANTES",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/28PbbCJ",
-    "produto": "https://www.mercadolivre.com.br/creme-hidratante-facial-corporal-pele-seca-3-ceramidas-cerave-85g/p/mlb70386790",
-    "imagem": "img/f4b1a6df30c42ddd.jpg",
-    "data": "2026-12-06T21:21:29.269Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tododia-flores-body-splash-colonia-feminino-200-ml/p/mlb65684772",
-    "titulo": "BORRIFAR E SAIR PERFUMADA DE CASA",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 96,
-    "cupom": "",
-    "link": "https://meli.la/1EQMGig",
-    "produto": "https://www.mercadolivre.com.br/tododia-flores-body-splash-colonia-feminino-200-ml/p/mlb65684772",
-    "imagem": "img/f5d4e679f4544f85.jpg",
-    "data": "2026-12-06T21:19:59.543Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/torre-maleta-de-ferramentas-com-rodas-dewalt-dwst60404-3-modulos-capacidade-50kg-preta/p/mlb22713582",
-    "titulo": "PEREITO PRA FAZER AS COMPRAS DO MES",
-    "loja": "Mercado Livre",
-    "preco": 910.03,
-    "precoAntigo": null,
-    "cupom": "ZTMELI",
-    "link": "https://meli.la/2L2jaLD",
-    "produto": "https://www.mercadolivre.com.br/torre-maleta-de-ferramentas-com-rodas-dewalt-dwst60404-3-modulos-capacidade-50kg-preta/p/mlb22713582",
-    "imagem": "img/ad85a25be1898e7c.jpg",
-    "data": "2026-12-06T20:54:29.217Z"
   }
 ]
