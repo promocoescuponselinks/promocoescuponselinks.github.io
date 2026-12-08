@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/neutrogena-hidratante-corporal-hydro-unidades/dp/b0hfyp1x31",
+    "titulo": "HIDRATAÇÃO BOA É OUTRO NÍVEL",
+    "loja": "Amazon",
+    "preco": 61,
+    "precoAntigo": 136,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HFYP1X31?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/neutrogena-hidratante-corporal-hydro-unidades/dp/b0hfyp1x31",
+    "imagem": "img/ddae0b0e6b6ab729.jpg",
+    "data": "2026-12-08T19:09:00.077Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b09k2rxmr8",
+    "titulo": "OLHA O PREÇO NA FARMÁCIA",
+    "loja": "Amazon",
+    "preco": 17,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09K2RXMR8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09k2rxmr8",
+    "imagem": "img/719bbab7cf52816b.jpg",
+    "data": "2026-12-08T19:08:57.871Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-arabe-feminino-fakhar-rose-eau-de-parfum-100-ml/p/mlb28060225",
+    "titulo": "FAKHAR ROSE: PERFUME ÁRABE COM TOQUE DELICADO",
+    "loja": "Mercado Livre",
+    "preco": 184,
+    "precoAntigo": 214,
+    "cupom": "MELIUM",
+    "link": "https://meli.la/1SMU1NF",
+    "produto": "https://www.mercadolivre.com.br/perfume-arabe-feminino-fakhar-rose-eau-de-parfum-100-ml/p/mlb28060225",
+    "imagem": "img/5790150fbd38ba8a.jpg",
+    "data": "2026-12-08T19:04:01.685Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/deo-parfum-natura-una-blush-feminino-75ml/p/mlb28111255",
+    "titulo": "NATURA UNA BLUSH: DELICADEZA QUE PERMANECE",
+    "loja": "Mercado Livre",
+    "preco": 150,
+    "precoAntigo": 177,
+    "cupom": "MELIUM",
+    "link": "https://meli.la/2db4Ndy",
+    "produto": "https://www.mercadolivre.com.br/deo-parfum-natura-una-blush-feminino-75ml/p/mlb28111255",
+    "imagem": "img/12c6b33113acbb27.jpg",
+    "data": "2026-12-08T19:02:02.770Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/bone-tommy-hilfiger-flag-tape-masculino-preto-com-fechamento-ajustavel/p/mlb68429445",
+    "titulo": "BONÉ DE PLAYBOY PARCELADO",
+    "loja": "Mercado Livre",
+    "preco": 136,
+    "precoAntigo": 270,
+    "cupom": "",
+    "link": "https://meli.la/2Ebyr2H",
+    "produto": "https://www.mercadolivre.com.br/bone-tommy-hilfiger-flag-tape-masculino-preto-com-fechamento-ajustavel/p/mlb68429445",
+    "imagem": "img/b00754669ff7f5e8.jpg",
+    "data": "2026-12-08T18:59:57.503Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-nike-air-max-nuaxis-masculino/up/mlbu3808658633",
     "titulo": "NIKE AIR MAX NUAXIS: AMORTECIMENTO QUE SE SENTE 👟",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/polo-masculina-reserva-regular-new-basic/up/mlbu3926957879",
     "imagem": "img/23334ad61d65430d.jpg",
     "data": "2026-12-07T13:54:32.633Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5215649175-tnis-casual-camurca-conforto-polo-wear-_jm",
-    "titulo": "PREÇÃO NO SAPATÊNIS DA POLO",
-    "loja": "Mercado Livre",
-    "preco": 168,
-    "precoAntigo": 309,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/2TcTiqy",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5215649175-tnis-casual-camurca-conforto-polo-wear-_jm",
-    "imagem": "img/4814301341a3b6e1.jpg",
-    "data": "2026-12-07T13:53:02.671Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-camisetas-aramis-basic-lisa/up/mlbu5896782207",
-    "titulo": "MENOS DE 90 CONTO EM CADA ARAMIS",
-    "loja": "Mercado Livre",
-    "preco": 170,
-    "precoAntigo": 499,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/2JrNHA1",
-    "produto": "https://www.mercadolivre.com.br/kit-2-camisetas-aramis-basic-lisa/up/mlbu5896782207",
-    "imagem": "img/3cd8a84b650569a6.jpg",
-    "data": "2026-12-07T13:52:17.900Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lixeira-aco-inox-3-litros-banheiro-cozinha-prata/p/mlb45017509",
-    "titulo": "LIXEIRA INOX COM PEDAL PRA COZINHA E BANHEIRO",
-    "loja": "Mercado Livre",
-    "preco": 45.5,
-    "precoAntigo": 73.9,
-    "cupom": "",
-    "link": "https://meli.la/2izqaeH",
-    "produto": "https://www.mercadolivre.com.br/lixeira-aco-inox-3-litros-banheiro-cozinha-prata/p/mlb45017509",
-    "imagem": "img/c0fbeb93838a0f81.jpg",
-    "data": "2026-12-07T13:50:00.028Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/sab%c3%a3o-l%c3%adquido-omo-puro-cuidado/dp/b08xmb1xfj",
-    "titulo": "OMÃO DE 5L VOLTOU EM ESTOQUE",
-    "loja": "Amazon",
-    "preco": 54,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08XMB1XFJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/sab%c3%a3o-l%c3%adquido-omo-puro-cuidado/dp/b08xmb1xfj",
-    "imagem": "img/56805f363283d9e6.jpg",
-    "data": "2026-12-07T13:47:47.965Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/robo-aspirador-de-po-v50-10000pa-varre-aspira-e-passa-pano-mapeamento-avancado-velds/p/mlb74423603",
-    "titulo": "ROBÔ ASPIRADOR PRA LIMPAR O CHÃO ENQUANTO VOCÊ DESCANSA",
-    "loja": "Mercado Livre",
-    "preco": 1139.05,
-    "precoAntigo": 2499,
-    "cupom": "OFERTATECHCASA",
-    "link": "https://meli.la/2iYCRKF",
-    "produto": "https://www.mercadolivre.com.br/robo-aspirador-de-po-v50-10000pa-varre-aspira-e-passa-pano-mapeamento-avancado-velds/p/mlb74423603",
-    "imagem": "img/ccc4cc40b11c9028.jpg",
-    "data": "2026-12-07T13:46:01.979Z"
   }
 ]
