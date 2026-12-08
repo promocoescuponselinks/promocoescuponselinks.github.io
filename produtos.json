@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/amaciante-roupas-yp%c3%aa-tradicional-aconchego/dp/b07hzl4d72",
+    "titulo": "NADA MELHOR QUE ROUPA CHEIROSINHA",
+    "loja": "Amazon",
+    "preco": 19.94,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07HZL4D72?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/amaciante-roupas-yp%c3%aa-tradicional-aconchego/dp/b07hzl4d72",
+    "imagem": "img/899c0a85456d1d6f.jpg",
+    "data": "2026-12-08T23:35:58.484Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/creme-dental-oral-b-white-brilliant/dp/b07gmdzx9m",
+    "titulo": "XÔ BAFUDOS",
+    "loja": "Amazon",
+    "preco": 13.1,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07GMDZX9M?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/creme-dental-oral-b-white-brilliant/dp/b07gmdzx9m",
+    "imagem": "img/a7e7149b9f25fbde.jpg",
+    "data": "2026-12-08T23:29:58.523Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b09msb4x2g",
     "titulo": "O MELHOR JOGO PRO FINAL DE ANO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-arabe-maison-alhambra-reyna-pour-femme-edp-100ml/up/mlbu3964816923",
     "imagem": "img/0777384794e5041b.jpg",
     "data": "2026-12-07T18:32:01.707Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0c4cfdjvj",
-    "titulo": "Personal Papel Higiênico Vip Folha Tripla Com 12 Rolos De 20M",
-    "loja": "Amazon",
-    "preco": 12,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C4CFDJVJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0c4cfdjvj",
-    "imagem": "img/563f5ccd2abb6238.jpg",
-    "data": "2026-12-07T18:30:35.757Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/condicionador-antioleosidade-e-equilibrio-leve-natura/p/mlb51334140",
-    "titulo": "CONDICIONADOR NATURA: FIOS LEVES E EQUILIBRADOS 🌿",
-    "loja": "Mercado Livre",
-    "preco": 37.73,
-    "precoAntigo": 59.9,
-    "cupom": "",
-    "link": "https://meli.la/2DSSUdZ",
-    "produto": "https://www.mercadolivre.com.br/condicionador-antioleosidade-e-equilibrio-leve-natura/p/mlb51334140",
-    "imagem": "img/7d94ba56bab114c4.jpg",
-    "data": "2026-12-07T18:30:00.366Z"
   }
 ]
