@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/zaad-intense-de-o-boticario-eau-de-parfume-95ml/p/mlb53810597",
+    "titulo": "UM DOS MELHORES NACIONAIS, corre que o cupom tá esgotando",
+    "loja": "Mercado Livre",
+    "preco": 268,
+    "precoAntigo": 354,
+    "cupom": "",
+    "link": "https://meli.la/1PtwP7n",
+    "produto": "https://www.mercadolivre.com.br/zaad-intense-de-o-boticario-eau-de-parfume-95ml/p/mlb53810597",
+    "imagem": "img/10264acd47126248.jpg",
+    "data": "2026-12-08T01:19:22.810Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/pre-treino-venom-300g-limao-dark-lab-60-doses/p/mlb24141780",
+    "titulo": "PRÉ-TREINO DARK LAB: 60 DOSES DE DISPOSIÇÃO ⚡",
+    "loja": "Mercado Livre",
+    "preco": 89.99,
+    "precoAntigo": 399.9,
+    "cupom": "",
+    "link": "https://meli.la/2dzoB7E",
+    "produto": "https://www.mercadolivre.com.br/pre-treino-venom-300g-limao-dark-lab-60-doses/p/mlb24141780",
+    "imagem": "img/99fd3205d49a68de.jpg",
+    "data": "2026-12-08T01:12:00.407Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/armani-beauty-intensely-fragr%c3%a2ncia-amadeirada/dp/b07jzfbj9p",
+    "titulo": "PREÇÃO NESSE ABSURDO DA ARMANI",
+    "loja": "Amazon",
+    "preco": 488,
+    "precoAntigo": 799,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07JZFBJ9P?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/armani-beauty-intensely-fragr%c3%a2ncia-amadeirada/dp/b07jzfbj9p",
+    "imagem": "img/b7d2ea649f72a76c.jpg",
+    "data": "2026-12-08T01:11:06.637Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0gv5v4kw7",
     "titulo": "JÁ VEM ATE O CANECO PRA VC IR TOMANDO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4826297130-tnis-de-corrida-new-balance-fuelcell-rebel-v5-masculino-_jm",
     "imagem": "img/cff0d92e98633591.jpg",
     "data": "2026-12-06T17:42:28.629Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/deo-colonia-kaiak-o2-natura-masculino-100-ml/p/mlb27801725",
-    "titulo": "PARA USAR ANTES DA REUNIÃO DA MANHÃ",
-    "loja": "Mercado Livre",
-    "preco": 106,
-    "precoAntigo": 189,
-    "cupom": "",
-    "link": "https://meli.la/2GnyjfL",
-    "produto": "https://www.mercadolivre.com.br/deo-colonia-kaiak-o2-natura-masculino-100-ml/p/mlb27801725",
-    "imagem": "img/c5a20b4294fa1fcb.jpg",
-    "data": "2026-12-06T17:37:58.604Z"
-  },
-  {
-    "id": "ae:1005013266094825",
-    "titulo": "Sacos a Vácuo Sem Necessidade de Bomba, Grandes Sacos Plásticos para Armazenamento de Roup",
-    "loja": "AliExpress",
-    "preco": 16.35,
-    "precoAntigo": 32.7,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c37qgifL",
-    "produto": "ae:1005013266094825",
-    "imagem": "img/8dd0e2a8a8e930b0.jpg",
-    "data": "2026-12-06T17:19:59.400Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bicicleta-eletrica-500w-48v-bateria-de-litio-dobravel-com-banco-bau-traseiro-farol-freio-hidraulico-aro-14-velocidade-32kmh-autonomia-ate-25km-preta-mobilidade-urbana/p/mlb80325090",
-    "titulo": "NUNCA MAIS VOU A PÉ NO MERCADO",
-    "loja": "Mercado Livre",
-    "preco": 2499,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1ckYEFu",
-    "produto": "https://www.mercadolivre.com.br/bicicleta-eletrica-500w-48v-bateria-de-litio-dobravel-com-banco-bau-traseiro-farol-freio-hidraulico-aro-14-velocidade-32kmh-autonomia-ate-25km-preta-mobilidade-urbana/p/mlb80325090",
-    "imagem": "img/0f8c342be104670a.jpg",
-    "data": "2026-12-06T17:16:58.642Z"
   }
 ]
