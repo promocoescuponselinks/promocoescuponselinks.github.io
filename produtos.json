@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/cetaphil-hidratante-limpeza-sens%c3%advel-normal/dp/b0hjdfclgy",
+    "titulo": "DÁ TEMPO DE FICAR MAIS BONITO ATÉ O NATAL",
+    "loja": "Amazon",
+    "preco": 45,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HJDFCLGY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/cetaphil-hidratante-limpeza-sens%c3%advel-normal/dp/b0hjdfclgy",
+    "imagem": "img/ed6cf0ccccd35f6b.jpg",
+    "data": "2026-12-08T10:51:38.301Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b09n55zgm5",
     "titulo": "PRA JÁ ACORDAR COM O CAFÉZINHO PRONTO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5762840356-tnis-moleca-feminino-moda-casual-basico-passeio-confortavel-_jm",
     "imagem": "img/b9fd24b603dcebad.jpg",
     "data": "2026-12-06T19:22:59.130Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-com-3-camisetas-masc-basicas-slim-gola-redonda-hering/up/mlbu3269442976",
-    "titulo": "A CLÁSSICA HERING PRA TODO DIA",
-    "loja": "Mercado Livre",
-    "preco": 20,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/2Fom7E3",
-    "produto": "https://www.mercadolivre.com.br/kit-com-3-camisetas-masc-basicas-slim-gola-redonda-hering/up/mlbu3269442976",
-    "imagem": "img/ddf303005eeb1d7f.jpg",
-    "data": "2026-12-06T19:21:29.144Z"
   }
 ]
