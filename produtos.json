@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-casual-feminino-advantage-base-20-adidas-liso/p/mlb47557140",
+    "titulo": "ADIDAS ADVANTAGE BASE 2.0: CASUAL QUE VAI COM TUDO",
+    "loja": "Mercado Livre",
+    "preco": 163.18,
+    "precoAntigo": 299.99,
+    "cupom": "",
+    "link": "https://meli.la/2EzVDUz",
+    "produto": "https://www.mercadolivre.com.br/tenis-casual-feminino-advantage-base-20-adidas-liso/p/mlb47557140",
+    "imagem": "img/a66ed34d451987b6.jpg",
+    "data": "2026-12-08T21:54:01.219Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mochila-cargueira-tatica-grande-impermeavel-reforcada-70l/up/mlbu5121664376",
+    "titulo": "70 LITROS CABE MUITA COISA",
+    "loja": "Mercado Livre",
+    "preco": 95,
+    "precoAntigo": 239,
+    "cupom": "EXCLUSIVONOMELI",
+    "link": "https://meli.la/12U4zPb",
+    "produto": "https://www.mercadolivre.com.br/mochila-cargueira-tatica-grande-impermeavel-reforcada-70l/up/mlbu5121664376",
+    "imagem": "img/097a65096ad0f5df.jpg",
+    "data": "2026-12-08T21:51:43.766Z"
+  },
+  {
+    "id": "ae:1005010806420441",
+    "titulo": "Relógio Masculino de Quartzo, Luxuoso, À Prova D'Água, Luminoso, com Data e Dia da Semana,",
+    "loja": "AliExpress",
+    "preco": 39.49,
+    "precoAntigo": 87.76,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c435phEH",
+    "produto": "ae:1005010806420441",
+    "imagem": "img/11bf2ca389cf81c3.jpg",
+    "data": "2026-12-08T21:50:00.644Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4057042938-chinelo-havaianas-dual-masculina-_jm",
     "titulo": "HAVAIANAS CONFORTÁVEIS D+",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5751157066-tnis-adidas-vl-court-30-preto-couro-camurca-masculino-_jm",
     "imagem": "img/b92a370da85dc2c9.jpg",
     "data": "2026-12-07T17:11:48.584Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08vbxjy7p",
-    "titulo": "APROVEITA QUE VAI ACABAR RÁPIDO, tá no precinho",
-    "loja": "Amazon",
-    "preco": 44,
-    "precoAntigo": 115,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08VBXJY7P?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08vbxjy7p",
-    "imagem": "img/5ebaf08baaf5ea92.jpg",
-    "data": "2026-12-07T17:11:03.706Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/phebo-caixa-sabonetes-vinho-unidades/dp/b0f8kd3ygq",
-    "titulo": "O GOAT DOS SABONETES",
-    "loja": "Amazon",
-    "preco": 31,
-    "precoAntigo": 45,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F8KD3YGQ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/phebo-caixa-sabonetes-vinho-unidades/dp/b0f8kd3ygq",
-    "imagem": "img/7881fb57f6565910.jpg",
-    "data": "2026-12-07T17:09:33.557Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/lava-roupas-l%c3%adquido-r%c3%a1pido-antiodor-frasco/dp/b0fj7t9r8g",
-    "titulo": "ESCOLHA O SABOR DO SEU OMO",
-    "loja": "Amazon",
-    "preco": 11,
-    "precoAntigo": 12,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FJ7T9R8G?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/lava-roupas-l%c3%adquido-r%c3%a1pido-antiodor-frasco/dp/b0fj7t9r8g",
-    "imagem": "img/53b258ccfb63a444.jpg",
-    "data": "2026-12-07T17:05:07.609Z"
   }
 ]
