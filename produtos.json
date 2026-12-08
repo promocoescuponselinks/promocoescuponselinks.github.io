@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/camiseta-john-john-masculina-regular-fit-on-and-off-branca/up/mlbu3962294651",
+    "titulo": "PEITA DO JOÃO JOÃO",
+    "loja": "Mercado Livre",
+    "preco": 94,
+    "precoAntigo": null,
+    "cupom": "LOOKDODIA",
+    "link": "https://meli.la/2QQwU5U",
+    "produto": "https://www.mercadolivre.com.br/camiseta-john-john-masculina-regular-fit-on-and-off-branca/up/mlbu3962294651",
+    "imagem": "img/f105a8fe8e1ad411.jpg",
+    "data": "2026-12-08T14:18:41.428Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-6-potes-640ml-vidro-hermetico-4-travas-marmita-refratario-star-house-com-4-travas-de-super-vedacao/p/mlb54487120",
+    "titulo": "6 POTES DE VIDRO COM SUPER VEDAÇÃO PRAS MARMITAS DA SEMANA",
+    "loja": "Mercado Livre",
+    "preco": 55.48,
+    "precoAntigo": 78.9,
+    "cupom": "",
+    "link": "https://meli.la/1bax4Q5",
+    "produto": "https://www.mercadolivre.com.br/kit-6-potes-640ml-vidro-hermetico-4-travas-marmita-refratario-star-house-com-4-travas-de-super-vedacao/p/mlb54487120",
+    "imagem": "img/65610bc7efcb6366.jpg",
+    "data": "2026-12-08T14:14:01.041Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/jbl-ouvido-bluetooth-over-ear-bateria/dp/b0gr1dzzzx",
+    "titulo": "CORRE MENOR VALOR NESSE FONE DA JBL",
+    "loja": "Amazon",
+    "preco": 202,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GR1DZZZX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/jbl-ouvido-bluetooth-over-ear-bateria/dp/b0gr1dzzzx",
+    "imagem": "img/01deb10ec3e28a41.jpg",
+    "data": "2026-12-08T14:12:41.951Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/bolsa-termica-marmita-lancheira-135l-2-compartimentos-frasqueira-dupla-camada-alca-de-ombro-fitness-trabalho-preta-preto/p/mlb84073232",
     "titulo": "BOLSA TÉRMICA PRA LEVAR SUA MARMITA GELADA OU QUENTINHA AO TRABALHO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005007558411662",
     "imagem": "img/0c09682db28ef93a.jpg",
     "data": "2026-12-07T00:49:59.680Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/essencial-palo-santo-natura-deo-parfum-masculino-100ml-original/p/mlb18916133",
-    "titulo": "PARA O ENCONTRO DA NOITE",
-    "loja": "Mercado Livre",
-    "preco": 144,
-    "precoAntigo": 189,
-    "cupom": "",
-    "link": "https://meli.la/1Pf3URW",
-    "produto": "https://www.mercadolivre.com.br/essencial-palo-santo-natura-deo-parfum-masculino-100ml-original/p/mlb18916133",
-    "imagem": "img/75b54732788ff272.jpg",
-    "data": "2026-12-07T00:47:44.878Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5504051450-pista-carrinho-infantil-estaco-com-veiculos-26pcs-maxi-toys-_jm",
-    "titulo": "A DIVERSÃO É GARANTIDA COM ESSE",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://meli.la/2RQBEfZ",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5504051450-pista-carrinho-infantil-estaco-com-veiculos-26pcs-maxi-toys-_jm",
-    "imagem": "img/d51a45c422caea8d.jpg",
-    "data": "2026-12-07T00:28:59.642Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-eudora-roxo-lovers-3-produtos/up/mlbu3836796373",
-    "titulo": "JÁ COMPRA PRA DAR DE PRESENTE DE NATAL",
-    "loja": "Mercado Livre",
-    "preco": 107,
-    "precoAntigo": 179,
-    "cupom": "",
-    "link": "https://meli.la/2pAhmj5",
-    "produto": "https://www.mercadolivre.com.br/kit-eudora-roxo-lovers-3-produtos/up/mlbu3836796373",
-    "imagem": "img/a1879b55cc630a70.jpg",
-    "data": "2026-12-07T00:25:14.905Z"
   }
 ]
