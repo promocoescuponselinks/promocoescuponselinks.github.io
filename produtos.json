@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07xtft7g1",
+    "titulo": "PROMETA QUE VAI FAZER DURAR O MES TODO",
+    "loja": "Amazon",
+    "preco": 22.76,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07XTFT7G1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07xtft7g1",
+    "imagem": "img/3ee1e91f7224fac4.jpg",
+    "data": "2026-12-08T00:38:06.657Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5522563658-kit-4-camiseta-oversized-streetwear-basica-gola-alta-algodo-_jm",
+    "titulo": "KIT 4 OVERSIZED STREETWEAR: ATITUDE DE RUA NO GUARDA-ROUPA",
+    "loja": "Mercado Livre",
+    "preco": 95.2,
+    "precoAntigo": 189.9,
+    "cupom": "GARIMPEI",
+    "link": "https://meli.la/2E2FL6g",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5522563658-kit-4-camiseta-oversized-streetwear-basica-gola-alta-algodo-_jm",
+    "imagem": "img/df454d45e9d098b7.jpg",
+    "data": "2026-12-08T00:38:00.698Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5308367064-kit-3-calcas-feminina-legging-grossa-para-academia-cos-alto-_jm",
+    "titulo": "PRA AGACHAR NA MANHA",
+    "loja": "Mercado Livre",
+    "preco": 45.98,
+    "precoAntigo": null,
+    "cupom": "SUPERPROMO",
+    "link": "https://meli.la/1dQAhca",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5308367064-kit-3-calcas-feminina-legging-grossa-para-academia-cos-alto-_jm",
+    "imagem": "img/6ee3a0c27596770f.jpg",
+    "data": "2026-12-08T00:33:36.210Z"
+  },
+  {
     "id": "https://www.amazon.com.br/nescafe-dolce-gusto-nescau-c%25c3%25a1psulas/dp/b08951f8jt",
     "titulo": "ATÉ O CAFÉ VAI SER RADICAL",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/supercoffee-30-em-po-creme-de-avela-caffeine-army/p/mlb80562184",
     "imagem": "img/1ba3086ba8eddbec.jpg",
     "data": "2026-12-06T16:56:44.611Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cadeira-de-escritorio-home-office-ergonomica-reclinavel/up/mlbu5498317876",
-    "titulo": "CADEIRA DE ESCRITÓRIO RECLINÁVEL NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 292,
-    "precoAntigo": 459,
-    "cupom": "",
-    "link": "https://meli.la/2HembHS",
-    "produto": "https://www.mercadolivre.com.br/cadeira-de-escritorio-home-office-ergonomica-reclinavel/up/mlbu5498317876",
-    "imagem": "img/2c9a105d1b91d2bd.jpg",
-    "data": "2026-12-06T16:43:59.767Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bicicleta-eletrica-para-adultos-xroymexroy-eb5-750w-35-kmh/up/mlbu3750837883",
-    "titulo": "MOTINHA PRA IR NA PADARIA",
-    "loja": "Mercado Livre",
-    "preco": 4409,
-    "precoAntigo": null,
-    "cupom": "0PMELI",
-    "link": "https://meli.la/2Aawm2S",
-    "produto": "https://www.mercadolivre.com.br/bicicleta-eletrica-para-adultos-xroymexroy-eb5-750w-35-kmh/up/mlbu3750837883",
-    "imagem": "img/f0c51b1dbb5acd2e.jpg",
-    "data": "2026-12-06T16:43:13.395Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/garmin-forerunner-965-preto-amoled-47mm-touchscreen/p/mlb29723733",
-    "titulo": "ATENÇÃO CORREDORES",
-    "loja": "Mercado Livre",
-    "preco": 3285,
-    "precoAntigo": null,
-    "cupom": "0PMELI",
-    "link": "https://meli.la/1FssrFL",
-    "produto": "https://www.mercadolivre.com.br/garmin-forerunner-965-preto-amoled-47mm-touchscreen/p/mlb29723733",
-    "imagem": "img/b5e8f381c99f0b51.jpg",
-    "data": "2026-12-06T16:32:44.726Z"
   }
 ]
