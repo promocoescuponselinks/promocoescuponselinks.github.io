@@ -1,5 +1,46 @@
 [
   {
+    "codigo": "PRECOESPECIAL",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1ajnmHW",
+    "loja": "Mercado Livre",
+    "data": "2026-12-08T13:30:01.719Z"
+  },
+  {
+    "codigo": "OFERTAEXCLUSIVAML",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1hLxFWN",
+    "loja": "Mercado Livre",
+    "data": "2026-12-08T13:30:01.719Z"
+  },
+  {
+    "codigo": "CUPOMPARAVOCE",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2g4VGRL",
+    "loja": "Mercado Livre",
+    "data": "2026-12-08T13:30:01.719Z"
+  },
+  {
+    "codigo": "MELIPROMOJA",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 01.02, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/2LX3oVq",
+    "loja": "Mercado Livre",
+    "data": "2026-12-08T13:30:01.719Z"
+  },
+  {
     "codigo": "OFFPRATECHCASA",
     "desconto": "10% OFF",
     "info": [
