@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/principia-kit-hidratacao-e-protecao-ch-01-ps-01-fps-40-todo-tipo-de-pele-dianoite/p/mlb54847208",
+    "titulo": "KIT PRINCIPIA: HIDRATA E PROTEGE DO SOL",
+    "loja": "Mercado Livre",
+    "preco": 68.89,
+    "precoAntigo": 83,
+    "cupom": "",
+    "link": "https://meli.la/2K7mAWE",
+    "produto": "https://www.mercadolivre.com.br/principia-kit-hidratacao-e-protecao-ch-01-ps-01-fps-40-todo-tipo-de-pele-dianoite/p/mlb54847208",
+    "imagem": "img/0795cda12469e62a.jpg",
+    "data": "2026-12-08T00:48:00.485Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07xtft7g1",
     "titulo": "PROMETA QUE VAI FAZER DURAR O MES TODO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/purificador-agua-e-due-equilibrium-grafite-ibbl-bivolt/p/mlb68765218",
     "imagem": "img/4a90cd9b6032f7cf.jpg",
     "data": "2026-12-06T16:58:58.778Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/supercoffee-30-em-po-creme-de-avela-caffeine-army/p/mlb80562184",
-    "titulo": "COMEÇANDO A SEMANA CAFEINADO",
-    "loja": "Mercado Livre",
-    "preco": 150,
-    "precoAntigo": 216,
-    "cupom": "CUIDADOESSENCIAL",
-    "link": "https://meli.la/25hfJCp",
-    "produto": "https://www.mercadolivre.com.br/supercoffee-30-em-po-creme-de-avela-caffeine-army/p/mlb80562184",
-    "imagem": "img/1ba3086ba8eddbec.jpg",
-    "data": "2026-12-06T16:56:44.611Z"
   }
 ]
