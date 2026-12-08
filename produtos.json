@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3734948407-camiseta-termica-feminina-uv50-puma-manga-curta-original-_jm",
+    "titulo": "TÉRMICA DO TIGRINHO PRA ELAS",
+    "loja": "Mercado Livre",
+    "preco": 69,
+    "precoAntigo": 170,
+    "cupom": "",
+    "link": "https://meli.la/1FU9eXx",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3734948407-camiseta-termica-feminina-uv50-puma-manga-curta-original-_jm",
+    "imagem": "img/096c58aa0012ce00.jpg",
+    "data": "2026-12-08T16:51:42.024Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/bone-corrida-aba-curta-ultra-leve-airtech-pro-performance/up/mlbu4595989668",
     "titulo": "BONÉ DE CORRIDA PRA PROTEGER O ROSTO DO SOL SEM PESAR NA CABEÇA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0gls8qf4b",
     "imagem": "img/fe20817244e85b39.jpg",
     "data": "2026-12-07T12:25:17.650Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0d9mqgn5n",
-    "titulo": "Resgate cupom do anúncio no App",
-    "loja": "Amazon",
-    "preco": 52,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0D9MQGN5N?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0d9mqgn5n",
-    "imagem": "img/be376780ab7c77a4.jpg",
-    "data": "2026-12-07T12:24:32.855Z"
   }
 ]
