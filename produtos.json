@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/nescafe-dolce-gusto-nescau-c%25c3%25a1psulas/dp/b08951f8jt",
+    "titulo": "ATÉ O CAFÉ VAI SER RADICAL",
+    "loja": "Amazon",
+    "preco": 16.04,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08951F8JT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/nescafe-dolce-gusto-nescau-c%25c3%25a1psulas/dp/b08951f8jt",
+    "imagem": "img/6e3269a2b00edc99.jpg",
+    "data": "2026-12-08T00:27:36.482Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5343717398-bone-ny-new-york-yankees-unissex-blogueira-fito-regulavel-_jm",
+    "titulo": "BONÉ NY: O TOQUE FINAL DO LOOK 🧢",
+    "loja": "Mercado Livre",
+    "preco": 29.99,
+    "precoAntigo": 49.99,
+    "cupom": "",
+    "link": "https://meli.la/343WkGa",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5343717398-bone-ny-new-york-yankees-unissex-blogueira-fito-regulavel-_jm",
+    "imagem": "img/29bc8a2850c794d5.jpg",
+    "data": "2026-12-08T00:24:00.625Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/6559801365",
     "titulo": "PEQUENO PRÍNCIPE EDIÇÃO ESPECIAL POR 10 CONTO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/garmin-forerunner-965-preto-amoled-47mm-touchscreen/p/mlb29723733",
     "imagem": "img/b5e8f381c99f0b51.jpg",
     "data": "2026-12-06T16:32:44.726Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/caixa-de-som-basike-bluetooth-portatil-200w-com-subwoofer-e-ipx6-azul-marinho/p/mlb73076144",
-    "titulo": "A JBL DO DURO, compacta mas faz estrago",
-    "loja": "Mercado Livre",
-    "preco": 559,
-    "precoAntigo": null,
-    "cupom": "PROMOTECH",
-    "link": "https://meli.la/1Eey7Zb",
-    "produto": "https://www.mercadolivre.com.br/caixa-de-som-basike-bluetooth-portatil-200w-com-subwoofer-e-ipx6-azul-marinho/p/mlb73076144",
-    "imagem": "img/28ddd562ce927b74.jpg",
-    "data": "2026-12-06T16:16:58.810Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b088rk7gb2",
-    "titulo": "O CAFÉ DA MANHÃ DE DEZEMBRO TÁ GARANTIDO",
-    "loja": "Amazon",
-    "preco": 39,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B088RK7GB2?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b088rk7gb2",
-    "imagem": "img/a3aa8cab201d15f3.jpg",
-    "data": "2026-12-06T16:13:59.491Z"
   }
 ]
