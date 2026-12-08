@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/product/b0hmdcwwrn",
+    "titulo": "AGORA TU ACHA AQUELA CARTA QUE VALE UM GOL BOLINHA",
+    "loja": "Amazon",
+    "preco": 305.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HMDCWWRN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b0hmdcwwrn",
+    "imagem": "img/9068a860961c2d47.jpg",
+    "data": "2026-12-08T22:44:13.435Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml/p/mlb1024693613",
+    "titulo": "BANDERAS É ELEGÂNCIA",
+    "loja": "Mercado Livre",
+    "preco": 187,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://meli.la/2SP4eLe",
+    "produto": "https://www.mercadolivre.com.br/perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml/p/mlb1024693613",
+    "imagem": "img/16cabb80dc00bf07.jpg",
+    "data": "2026-12-08T22:43:28.938Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-masculino-casual-slip-on-sapatenis-couro-confortavel/up/mlbu5376353606",
     "titulo": "SLIP ON DE COURO: CALÇA E SAI SEM ESFORÇO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-10-organizadores-multiuso-para-geladeira-cozinha-e-despensa-em-acrilico-transparente/p/mlb58713114",
     "imagem": "img/540c3a9e69ce6bb8.jpg",
     "data": "2026-12-07T17:42:02.021Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5286176802-tnis-masculino-fresh-foam-arishi-v4-esportivo-new-balance-_jm",
-    "titulo": "O BRABO DO NOVO BALANÇO",
-    "loja": "Mercado Livre",
-    "preco": 279,
-    "precoAntigo": 514,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/2fJGGYV",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5286176802-tnis-masculino-fresh-foam-arishi-v4-esportivo-new-balance-_jm",
-    "imagem": "img/ff44cf94ee6a8960.jpg",
-    "data": "2026-12-07T17:40:19.147Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gtrkk1r2",
-    "titulo": "MEU CAFÉ DA MANHÃ FOI ESSE",
-    "loja": "Amazon",
-    "preco": 7.63,
-    "precoAntigo": 32,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GTRKK1R2?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gtrkk1r2",
-    "imagem": "img/f7e42688c82ab4b9.jpg",
-    "data": "2026-12-07T17:36:33.657Z"
   }
 ]
