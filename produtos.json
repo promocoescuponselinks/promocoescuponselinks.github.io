@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4212353409-mochila-grande-alca-reforcada-resistente-faculdade-trabalho-_jm",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "MELIPROMOJA",
+    "link": "https://meli.la/1Cyvica",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4212353409-mochila-grande-alca-reforcada-resistente-faculdade-trabalho-_jm",
+    "imagem": "img/867b16071cdb819c.jpg",
+    "data": "2026-12-08T11:49:25.877Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/calca-tactel-jogger-premium-fitness-academia-2-bolsos-016/up/mlbu772236285",
+    "titulo": "PRA IR PRA ACADEMIA E VOLTAR DIRETO PRO ROLÊ",
+    "loja": "Mercado Livre",
+    "preco": 22,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://meli.la/1ffL4sS",
+    "produto": "https://www.mercadolivre.com.br/calca-tactel-jogger-premium-fitness-academia-2-bolsos-016/up/mlbu772236285",
+    "imagem": "img/6fc06592cede1971.jpg",
+    "data": "2026-12-08T11:44:11.719Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-de-corrida-masculino-questar-4-adidas/up/mlbu3950232902",
     "titulo": "CORRIDA DE TODO DIA PEDE UM QUESTAR 4 NOS PES",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/torre-maleta-de-ferramentas-com-rodas-dewalt-dwst60404-3-modulos-capacidade-50kg-preta/p/mlb22713582",
     "imagem": "img/ad85a25be1898e7c.jpg",
     "data": "2026-12-06T20:54:29.217Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/monitor-gamer-samsung-27-fhd-120hz-5ms-hdmi-ls27f320galm/up/mlbu5304426929",
-    "titulo": "SÓ FALTA O PROBLEMA ENTRE O TECLADO E A CADEIRA",
-    "loja": "Mercado Livre",
-    "preco": 662.31,
-    "precoAntigo": null,
-    "cupom": "PROMOTECH",
-    "link": "https://meli.la/2jvxqxE",
-    "produto": "https://www.mercadolivre.com.br/monitor-gamer-samsung-27-fhd-120hz-5ms-hdmi-ls27f320galm/up/mlbu5304426929",
-    "imagem": "img/68d56d1ab80d87f0.jpg",
-    "data": "2026-12-06T20:40:59.074Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/natura-homem-coragio-elixir-parfum-perfume-masculino-100ml/up/mlbu5796524442",
-    "titulo": "TEM HOMEM CHEIROSO AQUI?",
-    "loja": "Mercado Livre",
-    "preco": 197,
-    "precoAntigo": 339,
-    "cupom": "",
-    "link": "https://meli.la/2SrEiry",
-    "produto": "https://www.mercadolivre.com.br/natura-homem-coragio-elixir-parfum-perfume-masculino-100ml/up/mlbu5796524442",
-    "imagem": "img/ac7c437ad8d31425.jpg",
-    "data": "2026-12-06T20:37:59.097Z"
   }
 ]
