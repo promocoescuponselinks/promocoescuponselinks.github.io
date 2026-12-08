@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b09msb4x2g",
+    "titulo": "O MELHOR JOGO PRO FINAL DE ANO",
+    "loja": "Amazon",
+    "preco": 15,
+    "precoAntigo": 31,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09MSB4X2G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09msb4x2g",
+    "imagem": "img/5ce24b15ea5cf120.jpg",
+    "data": "2026-12-08T23:26:58.479Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/argan-oleo-reparador-50ml-lola-from-rio/p/mlb19514465",
+    "titulo": "ÓLEO ARGAN LOLA: PONTAS NUTRIDAS E SEM FRIZZ 💆‍♀️",
+    "loja": "Mercado Livre",
+    "preco": 19.59,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2LMNRzQ",
+    "produto": "https://www.mercadolivre.com.br/argan-oleo-reparador-50ml-lola-from-rio/p/mlb19514465",
+    "imagem": "img/29883f1b26d7068f.jpg",
+    "data": "2026-12-08T23:22:02.100Z"
+  },
+  {
+    "id": "ae:1005013205496649",
+    "titulo": "Organizador de Cabos USB com 11/22 Compartimentos, Caixa de Gerenciamento de Fios, Acessór",
+    "loja": "AliExpress",
+    "preco": 29.71,
+    "precoAntigo": 66.4,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c32Equbj",
+    "produto": "ae:1005013205496649",
+    "imagem": "img/c4419f5610f5b5b6.jpg",
+    "data": "2026-12-08T23:20:00.372Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0fjmhmcbz",
     "titulo": "PRA VC FUGIR DA PLAYLIST DA ACADEMIA",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/condicionador-antioleosidade-e-equilibrio-leve-natura/p/mlb51334140",
     "imagem": "img/7d94ba56bab114c4.jpg",
     "data": "2026-12-07T18:30:00.366Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-de-corrida-duramo-rc2-adidas/up/mlbu3939306799",
-    "titulo": "DURAMO ALL BLACK NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 172,
-    "precoAntigo": 379,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/1Cjx1oi",
-    "produto": "https://www.mercadolivre.com.br/tenis-de-corrida-duramo-rc2-adidas/up/mlbu3939306799",
-    "imagem": "img/3e7918ac7f2dbf99.jpg",
-    "data": "2026-12-07T18:28:22.005Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-10-cuecas-algodao-polo-wear-sortido/up/mlbu3563593893",
-    "titulo": "NÃO QUERO NINGUÉM SEM CUECA",
-    "loja": "Mercado Livre",
-    "preco": 112,
-    "precoAntigo": 279,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/2GH9z9G",
-    "produto": "https://www.mercadolivre.com.br/kit-10-cuecas-algodao-polo-wear-sortido/up/mlbu3563593893",
-    "imagem": "img/8f185c636e0b618f.jpg",
-    "data": "2026-12-07T18:28:20.445Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09gsqmvjs",
-    "titulo": "PREÇÃO NESSE LOREAL MENINAS",
-    "loja": "Amazon",
-    "preco": 56,
-    "precoAntigo": 116,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09GSQMVJS?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09gsqmvjs",
-    "imagem": "img/2c84348f8a18ab22.jpg",
-    "data": "2026-12-07T18:20:05.729Z"
   }
 ]
