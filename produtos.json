@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fjmhmcbz",
+    "titulo": "PRA VC FUGIR DA PLAYLIST DA ACADEMIA",
+    "loja": "Amazon",
+    "preco": 109,
+    "precoAntigo": 189,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FJMHMCBZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fjmhmcbz",
+    "imagem": "img/f3f8f4fdd7ebaf6a.jpg",
+    "data": "2026-12-08T23:19:28.500Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-freeday-brooklyn-unissex-preto-gum/up/mlbu6186121522",
+    "titulo": "FREEDAY BROOKLYN: ESTILO SKATE PRO DIA A DIA",
+    "loja": "Mercado Livre",
+    "preco": 47.92,
+    "precoAntigo": 189.99,
+    "cupom": "",
+    "link": "https://meli.la/1hiWPcx",
+    "produto": "https://www.mercadolivre.com.br/tenis-freeday-brooklyn-unissex-preto-gum/up/mlbu6186121522",
+    "imagem": "img/a4b2cdcd44929169.jpg",
+    "data": "2026-12-08T23:12:02.674Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-sandrini-aero-rush-academia-confortavel/up/mlbu5489082995",
     "titulo": "SANDRINI AERO RUSH: CONFORTO DO TREINO AO ROLÊ",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b09gsqmvjs",
     "imagem": "img/2c84348f8a18ab22.jpg",
     "data": "2026-12-07T18:20:05.729Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-treino-dropset-base-adidas/up/mlbu3860585404",
-    "titulo": "ADIDAS DROPSET: BASE FIRME PRO TREINO PESADO",
-    "loja": "Mercado Livre",
-    "preco": 295,
-    "precoAntigo": 499.99,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/1iLqvvk",
-    "produto": "https://www.mercadolivre.com.br/tenis-treino-dropset-base-adidas/up/mlbu3860585404",
-    "imagem": "img/048c673a3348d400.jpg",
-    "data": "2026-12-07T18:16:02.020Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/celular-smartphone-realme-note-80s-128gb-4gb-ram-dual-sim-bateria-6000mah-ultrafino-794-mm-resistencia-poeira-e-agua-ip54/p/mlb67629858",
-    "titulo": "CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 1599,
-    "precoAntigo": null,
-    "cupom": "KFMELI",
-    "link": "https://meli.la/26NZSst",
-    "produto": "https://www.mercadolivre.com.br/celular-smartphone-realme-note-80s-128gb-4gb-ram-dual-sim-bateria-6000mah-ultrafino-794-mm-resistencia-poeira-e-agua-ip54/p/mlb67629858",
-    "imagem": "img/10f400a291daae40.jpg",
-    "data": "2026-12-07T18:00:35.853Z"
   }
 ]
