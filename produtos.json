@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0f8kq2qxv",
+    "titulo": "55 POLEGADAS DA LG",
+    "loja": "Amazon",
+    "preco": 2231,
+    "precoAntigo": 4999,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F8KQ2QXV?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f8kq2qxv",
+    "imagem": "img/ad15c59102fafcfa.jpg",
+    "data": "2026-12-08T20:48:42.922Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/geladeira-lg-frostfree-gn-b452pff-duplex-smart-inverter-461l/up/mlbu5070731803",
+    "titulo": "DUPLEX COM 461L PARCELADINHA",
+    "loja": "Mercado Livre",
+    "preco": 3519,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/29sAi1b",
+    "produto": "https://www.mercadolivre.com.br/geladeira-lg-frostfree-gn-b452pff-duplex-smart-inverter-461l/up/mlbu5070731803",
+    "imagem": "img/494ffa735f3c001f.jpg",
+    "data": "2026-12-08T20:46:29.569Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jogo-de-panelas-ceramico-triplo-inducao-vitrex-ecoglid-5-pecas-cor-preto-granito/p/mlb66891534",
+    "titulo": "PRECINHO NESSE JOGO DE PANELAS",
+    "loja": "Mercado Livre",
+    "preco": 217,
+    "precoAntigo": 699,
+    "cupom": "CANTONOVO",
+    "link": "https://meli.la/1R7kh1b",
+    "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-ceramico-triplo-inducao-vitrex-ecoglid-5-pecas-cor-preto-granito/p/mlb66891534",
+    "imagem": "img/9d0a260deb609d3f.jpg",
+    "data": "2026-12-08T20:41:12.823Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-4-chillicake-franciny-ehlke-gloss-plump/p/mlb61842381",
+    "titulo": "KIT 4 GLOSS CHILLICAKE: UM PRA CADA MOOD",
+    "loja": "Mercado Livre",
+    "preco": 27.64,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/16iEsvt",
+    "produto": "https://www.mercadolivre.com.br/kit-4-chillicake-franciny-ehlke-gloss-plump/p/mlb61842381",
+    "imagem": "img/847485b739f4c2fd.jpg",
+    "data": "2026-12-08T20:40:02.224Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5721390972-calca-balo-jeans-masculina-marmorizada-streetwear-larga-bag-_jm",
     "titulo": "CALÇA BALÃO MARMORIZADA: ADEUS, SKINNY DE SEMPRE 👖",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fone-sem-fio-lenovo-gm2-pro-53-bluetooth-touch-gamer-preto-luz-azul/p/mlb19938121",
     "imagem": "img/57df7d2710c7b45d.jpg",
     "data": "2026-12-07T14:48:00.208Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0h5f85bzc",
-    "titulo": "PREÇÃO NESSA LG DE 32\" COM GEMINI",
-    "loja": "Amazon",
-    "preco": 987,
-    "precoAntigo": 1279,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H5F85BZC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0h5f85bzc",
-    "imagem": "img/2d9f99feab1c0e36.jpg",
-    "data": "2026-12-07T14:44:03.253Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mochila-linear-adidas/p/mlb69344562",
-    "titulo": "MOCHILA DA ADIDAS SEM AS LISTRAS",
-    "loja": "Mercado Livre",
-    "preco": 119,
-    "precoAntigo": 219,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/2AfkhXv",
-    "produto": "https://www.mercadolivre.com.br/mochila-linear-adidas/p/mlb69344562",
-    "imagem": "img/61ac63c9d2afb3ff.jpg",
-    "data": "2026-12-07T14:43:18.068Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-feminino-giorgio-armani-emporio-power-of-you-eau-de-parfum-90-ml/up/mlbu4130491441",
-    "titulo": "AINDA VALENDO, armani parceladinho",
-    "loja": "Mercado Livre",
-    "preco": 579,
-    "precoAntigo": 989,
-    "cupom": "",
-    "link": "https://meli.la/1kthAta",
-    "produto": "https://www.mercadolivre.com.br/perfume-feminino-giorgio-armani-emporio-power-of-you-eau-de-parfum-90-ml/up/mlbu4130491441",
-    "imagem": "img/e7492e7102c9d4f6.jpg",
-    "data": "2026-12-07T14:42:32.948Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-adidas-boost-run-corrida-aderente-macio-leve/up/mlbu5562082455",
-    "titulo": "PREÇÃO NO ADIDAS PRA CORRIDA",
-    "loja": "Mercado Livre",
-    "preco": 251,
-    "precoAntigo": 599,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/1pSaLkc",
-    "produto": "https://www.mercadolivre.com.br/tenis-adidas-boost-run-corrida-aderente-macio-leve/up/mlbu5562082455",
-    "imagem": "img/12b3e9d687b08adf.jpg",
-    "data": "2026-12-07T14:30:32.914Z"
   }
 ]
