@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-6-cuecas-nautica-boxer-microfibra-masculino/up/mlbu3935648249",
+    "titulo": "CUECA RASGADA NÃO É MODA",
+    "loja": "Mercado Livre",
+    "preco": 53,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/2XZ7S3N",
+    "produto": "https://www.mercadolivre.com.br/kit-6-cuecas-nautica-boxer-microfibra-masculino/up/mlbu3935648249",
+    "imagem": "img/6defd6181d4e774e.jpg",
+    "data": "2026-12-08T17:58:27.262Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4983153156-kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto-_jm",
+    "titulo": "KITZÃO MEIA NA CANELA",
+    "loja": "Mercado Livre",
+    "preco": 46,
+    "precoAntigo": 74,
+    "cupom": "",
+    "link": "https://meli.la/1rcqMei",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4983153156-kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto-_jm",
+    "imagem": "img/3fcec3e365271e12.jpg",
+    "data": "2026-12-08T17:50:12.229Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4187726311-kit-2-bermuda-masculina-moletom-moletinho-treino-academia-_jm",
     "titulo": "23 CONTO CADA BERMA GRINGA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0d5rj636z",
     "imagem": "img/c58c283209826faa.jpg",
     "data": "2026-12-07T13:11:03.005Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bthpgvwz",
-    "titulo": "EU SÓ BEBO SE FOR NO CANUDINHO",
-    "loja": "Amazon",
-    "preco": 116,
-    "precoAntigo": null,
-    "cupom": "SEUNATAL",
-    "link": "https://www.amazon.com.br/dp/B0BTHPGVWZ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bthpgvwz",
-    "imagem": "img/571b425ad8c9dd9b.jpg",
-    "data": "2026-12-07T13:08:48.024Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-de-academia-treino-tribase-reps-3-under-armour/up/mlbu5112423687",
-    "titulo": "TÊNIS UNDER ARMOUR PRA TREINAR COM FIRMEZA NA ACADEMIA",
-    "loja": "Mercado Livre",
-    "preco": 349,
-    "precoAntigo": 624.9,
-    "cupom": "",
-    "link": "https://meli.la/1gh2RyU",
-    "produto": "https://www.mercadolivre.com.br/tenis-de-academia-treino-tribase-reps-3-under-armour/up/mlbu5112423687",
-    "imagem": "img/6eb5636661c2326e.jpg",
-    "data": "2026-12-07T13:04:02.183Z"
   }
 ]
