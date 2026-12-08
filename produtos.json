@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4057042938-chinelo-havaianas-dual-masculina-_jm",
+    "titulo": "HAVAIANAS CONFORTÁVEIS D+",
+    "loja": "Mercado Livre",
+    "preco": 45,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/25SSDxS",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4057042938-chinelo-havaianas-dual-masculina-_jm",
+    "imagem": "img/feb28b6ad82be5ef.jpg",
+    "data": "2026-12-08T21:48:42.927Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-10-potes-hermeticos-vidro-640ml-starhouse-marmita-forno-micro-ondas-airfryer-com-4-travas-de-super-vedacao/p/mlb53222689",
+    "titulo": "CORRE 7 CONTO CADA POTE DE VIDRO",
+    "loja": "Mercado Livre",
+    "preco": 75,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://meli.la/2bSQpLh",
+    "produto": "https://www.mercadolivre.com.br/kit-10-potes-hermeticos-vidro-640ml-starhouse-marmita-forno-micro-ondas-airfryer-com-4-travas-de-super-vedacao/p/mlb53222689",
+    "imagem": "img/f2757810762630a8.jpg",
+    "data": "2026-12-08T21:40:28.073Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/controle-sem-fio-compativel-com-nintendo-switch-e-pc/up/mlbu4080011563",
     "titulo": "JOGATINA SEM FIO SOLTO, a adm adorou o dela!",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/lava-roupas-l%c3%adquido-r%c3%a1pido-antiodor-frasco/dp/b0fj7t9r8g",
     "imagem": "img/53b258ccfb63a444.jpg",
     "data": "2026-12-07T17:05:07.609Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/clear-shampoo-anticaspa-turbo-power/dp/b0hfkxkprj",
-    "titulo": "TUTUDUDU MAX VERSTAPPEN",
-    "loja": "Amazon",
-    "preco": 29,
-    "precoAntigo": 38,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HFKXKPRJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/clear-shampoo-anticaspa-turbo-power/dp/b0hfkxkprj",
-    "imagem": "img/1bfc5a5a9cc6ad11.jpg",
-    "data": "2026-12-07T16:54:33.521Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/licor-cointreau-sabor-fino-laranja/dp/b002vpupma",
-    "titulo": "LICOR FINO DE RESPEITO",
-    "loja": "Amazon",
-    "preco": 100.92,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B002VPUPMA?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/licor-cointreau-sabor-fino-laranja/dp/b002vpupma",
-    "imagem": "img/56aa54cbf3c0204e.jpg",
-    "data": "2026-12-07T16:44:03.834Z"
   }
 ]
