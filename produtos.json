@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/ducha-chuveiro-quadrado-20x20-inox-acabamento-preto-fosco/up/mlbu3332550297",
+    "titulo": "QUEM NÃO AMA UM BANHO QUENTIN",
+    "loja": "Mercado Livre",
+    "preco": 46,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/2C9ozyJ",
+    "produto": "https://www.mercadolivre.com.br/ducha-chuveiro-quadrado-20x20-inox-acabamento-preto-fosco/up/mlbu3332550297",
+    "imagem": "img/93a6102946bc3d80.jpg",
+    "data": "2026-12-08T18:03:42.115Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-6-cuecas-nautica-boxer-microfibra-masculino/up/mlbu3935648249",
     "titulo": "CUECA RASGADA NÃO É MODA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fritadeira-e-forno-eletrico-style-oven-fry-elgin-10l-preto/p/mlb51436469",
     "imagem": "img/60b93fc462ca6b4c.jpg",
     "data": "2026-12-07T13:11:59.966Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0d5rj636z",
-    "titulo": "PREÇÃO NESSE ADIDAS",
-    "loja": "Amazon",
-    "preco": 56,
-    "precoAntigo": 189,
-    "cupom": "CURTENATAL",
-    "link": "https://www.amazon.com.br/dp/B0D5RJ636Z?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0d5rj636z",
-    "imagem": "img/c58c283209826faa.jpg",
-    "data": "2026-12-07T13:11:03.005Z"
   }
 ]
