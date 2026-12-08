@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/6559801365",
+    "titulo": "PEQUENO PRÍNCIPE EDIÇÃO ESPECIAL POR 10 CONTO",
+    "loja": "Amazon",
+    "preco": 10,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/6559801365?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/6559801365",
+    "imagem": "img/b24e2d573226be27.jpg",
+    "data": "2026-12-08T00:17:51.907Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3781902941-top-lupo-loba-fitness-confortavel-otima-sustentaco-academia-_jm",
+    "titulo": "TOP LUPO LOBA: TREINO TRANQUILO DO INÍCIO AO FIM",
+    "loja": "Mercado Livre",
+    "preco": 43.99,
+    "precoAntigo": 149.98,
+    "cupom": "",
+    "link": "https://meli.la/299Vtv9",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3781902941-top-lupo-loba-fitness-confortavel-otima-sustentaco-academia-_jm",
+    "imagem": "img/50e6b439aab6b600.jpg",
+    "data": "2026-12-08T00:14:00.722Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/papel-parede-linho-adesivo-lavavel-quarto-sala-autocolante/up/mlbu4700610434",
+    "titulo": "RENOVA SUA CASA EM MINUTOS",
+    "loja": "Mercado Livre",
+    "preco": 22,
+    "precoAntigo": 53,
+    "cupom": "",
+    "link": "https://meli.la/1huSg5g",
+    "produto": "https://www.mercadolivre.com.br/papel-parede-linho-adesivo-lavavel-quarto-sala-autocolante/up/mlbu4700610434",
+    "imagem": "img/4438373816d29dcf.jpg",
+    "data": "2026-12-08T00:11:07.639Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cadeira-de-praia-alta-mor-aco-preta-dobravel-camping-pesca-preto/p/mlb83525306",
     "titulo": "CHEGA DE ALUGAR NA PRAIA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b088rk7gb2",
     "imagem": "img/a3aa8cab201d15f3.jpg",
     "data": "2026-12-06T16:13:59.491Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb/p/mlb65503984",
-    "titulo": "Loja oficial no Mercado Livre",
-    "loja": "Mercado Livre",
-    "preco": 4349.1,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/25zP9Qf",
-    "produto": "https://www.mercadolivre.com.br/samsung-galaxy-s26-ultra-5g-dual-sim-preto-256gb/p/mlb65503984",
-    "imagem": "img/726f9864a9ad952e.jpg",
-    "data": "2026-12-06T16:11:44.945Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-hisense-fhd-43-polegadas-43a4nv-com-hdr10-dts-virtual-x-compatibilidade-alexa/p/mlb57724059",
-    "titulo": "TVZINHA PERFEITA PRO SEU QUARTO",
-    "loja": "Mercado Livre",
-    "preco": 1204,
-    "precoAntigo": 1799,
-    "cupom": "PROMOTECH",
-    "link": "https://meli.la/1cUoWu2",
-    "produto": "https://www.mercadolivre.com.br/smart-tv-hisense-fhd-43-polegadas-43a4nv-com-hdr10-dts-virtual-x-compatibilidade-alexa/p/mlb57724059",
-    "imagem": "img/0c500700ef03e0e3.jpg",
-    "data": "2026-12-06T16:09:28.721Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-masculino-banderas-the-secret-edt-200-ml/p/mlb1019175924",
-    "titulo": "PRECINHO NESSE BANDERAS",
-    "loja": "Mercado Livre",
-    "preco": 188,
-    "precoAntigo": 329,
-    "cupom": "",
-    "link": "https://meli.la/22h8ZvA",
-    "produto": "https://www.mercadolivre.com.br/perfume-masculino-banderas-the-secret-edt-200-ml/p/mlb1019175924",
-    "imagem": "img/383f2e865c6cc3fb.jpg",
-    "data": "2026-12-06T16:03:28.430Z"
   }
 ]
