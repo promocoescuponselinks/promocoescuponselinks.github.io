@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4358096987-tnis-puma-up-unissex-original-_jm",
+    "titulo": "PUMA UP: O BRANQUINHO QUE COMBINA COM TUDO 👟",
+    "loja": "Mercado Livre",
+    "preco": 205,
+    "precoAntigo": 299.99,
+    "cupom": "LOOKDODIA",
+    "link": "https://meli.la/29XjiJX",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4358096987-tnis-puma-up-unissex-original-_jm",
+    "imagem": "img/bfe092bbaf10032e.jpg",
+    "data": "2026-12-08T21:22:01.457Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b08hzhh47d",
+    "titulo": "DEPOIS DA AIR FRYER ESSE AQUI QUE É O GOAT",
+    "loja": "Amazon",
+    "preco": 80.75,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08HZHH47D?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08hzhh47d",
+    "imagem": "img/fcbc0d3daefc35f9.jpg",
+    "data": "2026-12-08T21:20:13.541Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/lava-roupas-liquido-brilhante-limpeza-total-3l/p/mlb17000921",
     "titulo": "LAVA-ROUPAS BRILHANTE 3L: ROUPA LIMPA POR MAIS TEMPO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-fila-kr7-pro-speed-tech-feminino-branco-e-preto/up/mlbu3797916577",
     "imagem": "img/993daa109bf068e2.jpg",
     "data": "2026-12-07T16:18:00.363Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/o-boticario-celebre-agora-feminino-kit-presente-2-itens/up/mlbu3511056387",
-    "titulo": "KIT PRESENTASSO DA BOTICÁRIO",
-    "loja": "Mercado Livre",
-    "preco": 95,
-    "precoAntigo": 149,
-    "cupom": "MELI0R",
-    "link": "https://meli.la/1vpjQum",
-    "produto": "https://www.mercadolivre.com.br/o-boticario-celebre-agora-feminino-kit-presente-2-itens/up/mlbu3511056387",
-    "imagem": "img/2c65edebe91f88b2.jpg",
-    "data": "2026-12-07T16:16:00.464Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-calvin-klein-masculino-cm6pc01tc334/up/mlbu5692743265",
-    "titulo": "SÓ VOU USAR CALVIN KLEIN AGORA",
-    "loja": "Mercado Livre",
-    "preco": 97,
-    "precoAntigo": 159,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/2ksRqbK",
-    "produto": "https://www.mercadolivre.com.br/camiseta-calvin-klein-masculino-cm6pc01tc334/up/mlbu5692743265",
-    "imagem": "img/4a944a1edaa9090c.jpg",
-    "data": "2026-12-07T15:56:03.210Z"
   }
 ]
