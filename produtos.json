@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/brinquedo-infantil-posto-gasolina-3-andares-pais-filhos-pista-carro/p/mlb26305916",
+    "titulo": "PRESENTE POR MENOS DE 50 CONTO",
+    "loja": "Mercado Livre",
+    "preco": 44,
+    "precoAntigo": 109,
+    "cupom": "",
+    "link": "https://meli.la/2MBiPoW",
+    "produto": "https://www.mercadolivre.com.br/brinquedo-infantil-posto-gasolina-3-andares-pais-filhos-pista-carro/p/mlb26305916",
+    "imagem": "img/3bc4d9fe8a89e52b.jpg",
+    "data": "2026-12-08T13:57:41.411Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-masculino-gel-pulse-17-se-asics/up/mlbu4172404519",
     "titulo": "TÊNIS ASICS PRA CORRER COM AMORTECIMENTO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5908228586-top-lupo-loba-fitness-confortavel-otima-sustentaco-academia-_jm",
     "imagem": "img/4a328a49af6622fa.jpg",
     "data": "2026-12-07T00:21:29.821Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gkw5sw3c",
-    "titulo": "KIT COMPLETO PRA LAVAR O POSANTE",
-    "loja": "Amazon",
-    "preco": 102,
-    "precoAntigo": 165,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GKW5SW3C?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gkw5sw3c",
-    "imagem": "img/b9f342ba39b1d13b.jpg",
-    "data": "2026-12-07T00:19:15.969Z"
   }
 ]
