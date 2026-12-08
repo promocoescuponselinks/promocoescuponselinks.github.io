@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0b94slnxk",
+    "titulo": "ANDAR COM ROUPA FEDENDO NÃO DÁ",
+    "loja": "Amazon",
+    "preco": 21.84,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0B94SLNXK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0b94slnxk",
+    "imagem": "img/d3d76ea926865be9.jpg",
+    "data": "2026-12-08T20:18:02.672Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/3-camera-automotiva-veicular-carro-hd-noturna-1080p/up/mlbu3732057577",
     "titulo": "A PROVA QUE TODO MOTORISTA PRECISA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0fb41mgjh",
     "imagem": "img/2498da560f291c22.jpg",
     "data": "2026-12-07T14:24:33.382Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6216962982-kit-3-calca-jeans-masculina-skinny-costura-reforcada-_jm",
-    "titulo": "MENOS DE 40 CONTO CADA CALÇA",
-    "loja": "Mercado Livre",
-    "preco": 110,
-    "precoAntigo": 179,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/2SbAgGS",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6216962982-kit-3-calca-jeans-masculina-skinny-costura-reforcada-_jm",
-    "imagem": "img/55a47fcdc2ef400d.jpg",
-    "data": "2026-12-07T14:23:02.672Z"
   }
 ]
