@@ -1,5 +1,27 @@
 [
   {
+    "codigo": "OFFPRATECHCASA",
+    "desconto": "10% OFF",
+    "info": [
+      "Eletrodoméstico",
+      "Compra mínima: R$199 | Desconto máx: R$150"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-08T13:01:59.766Z"
+  },
+  {
+    "codigo": "OFERTAS",
+    "desconto": "8% OFF",
+    "info": [
+      "Tech",
+      "Compra mínima: R$199 | Desconto máx: R$100"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-08T13:01:59.766Z"
+  },
+  {
     "codigo": "SUPERPROMO35",
     "desconto": "35% OFF",
     "info": [
