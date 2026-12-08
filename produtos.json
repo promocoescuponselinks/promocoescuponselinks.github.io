@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/presente-natura-essencial-masculino-miniaturas-3un/p/mlb61969960",
+    "titulo": "PRESENTAÇO DA NATURA, oferta exclusiva meli+",
+    "loja": "Mercado Livre",
+    "preco": 154,
+    "precoAntigo": 342,
+    "cupom": "",
+    "link": "https://meli.la/2bMH6L3",
+    "produto": "https://www.mercadolivre.com.br/presente-natura-essencial-masculino-miniaturas-3un/p/mlb61969960",
+    "imagem": "img/6785a1cf5ea73cc5.jpg",
+    "data": "2026-12-08T01:32:06.466Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/extensao-eletrica-two-lef-de-30-metros-com-3-tomadas-e-20a-bivolt/p/mlb54934723",
     "titulo": "EXTENSÃO LEF 30 METROS: ENERGIA ONDE VOCÊ PRECISAR",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/moletinho-feminino-essentials-tres-listras-adidas/up/mlbu4001477970",
     "imagem": "img/4a8655f5c9d4fb61.jpg",
     "data": "2026-12-06T18:24:31.110Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/whisky-johnnie-walker-green-label/dp/b07zjwsks9",
-    "titulo": "ESSE É DAQUELES DE DEIXAR À MOSTRA NA ADEGA",
-    "loja": "Amazon",
-    "preco": 319.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07ZJWSKS9?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/whisky-johnnie-walker-green-label/dp/b07zjwsks9",
-    "imagem": "img/0df098ed0bcc1bd5.jpg",
-    "data": "2026-12-06T18:24:29.069Z"
   }
 ]
