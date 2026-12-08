@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hqpg8fw3",
+    "titulo": "12K BTUS ESPELHADO QUENTE E FRIO",
+    "loja": "Amazon",
+    "preco": 1747,
+    "precoAntigo": 2345,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HQPG8FW3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hqpg8fw3",
+    "imagem": "img/9c870f15be6c8cee.jpg",
+    "data": "2026-12-08T23:46:02.063Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-2785323303-camisas-termica-feminina-voker-proteco-uv-dry-fit-academia-_jm",
+    "titulo": "CAMISA TÈRMICA PRAS MENINAS",
+    "loja": "Mercado Livre",
+    "preco": 36,
+    "precoAntigo": 49,
+    "cupom": "",
+    "link": "https://meli.la/34ixDTP",
+    "produto": "https://produto.mercadolivre.com.br/mlb-2785323303-camisas-termica-feminina-voker-proteco-uv-dry-fit-academia-_jm",
+    "imagem": "img/5c7e705180a1ad8a.jpg",
+    "data": "2026-12-08T23:45:43.550Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creatina-ultra-pote-sem-sabor-300g-ftw/p/mlb19794389",
+    "titulo": "CREATINA E OUTRAS PARADAS",
+    "loja": "Mercado Livre",
+    "preco": 24,
+    "precoAntigo": 49,
+    "cupom": "",
+    "link": "https://meli.la/1RMYVFX",
+    "produto": "https://www.mercadolivre.com.br/creatina-ultra-pote-sem-sabor-300g-ftw/p/mlb19794389",
+    "imagem": "img/5ff19db2c2d6ae1d.jpg",
+    "data": "2026-12-08T23:44:13.271Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4007383271-bermuda-short-masculino-speedo-academia-futebol-corrida-_jm",
+    "titulo": "HOJE NINGUÉM FICA SEM BERMA",
+    "loja": "Mercado Livre",
+    "preco": 37,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://meli.la/1JMktsw",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4007383271-bermuda-short-masculino-speedo-academia-futebol-corrida-_jm",
+    "imagem": "img/19a0a62a6fcdd693.jpg",
+    "data": "2026-12-08T23:41:58.801Z"
+  },
+  {
     "id": "https://www.amazon.com.br/amaciante-roupas-yp%c3%aa-tradicional-aconchego/dp/b07hzl4d72",
     "titulo": "NADA MELHOR QUE ROUPA CHEIROSINHA",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/chinelo-lightshift-adidas/up/mlbu3980242175",
     "imagem": "img/926a1421d25afe67.jpg",
     "data": "2026-12-07T18:51:35.237Z"
-  },
-  {
-    "id": "ae:1005006967540182",
-    "titulo": "Pochete esportiva para corrida, bolsa de cintura para celular, bolsas de ginástica, mochil",
-    "loja": "AliExpress",
-    "preco": 12.19,
-    "precoAntigo": 26.36,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4Kr0Lz7",
-    "produto": "ae:1005006967540182",
-    "imagem": "img/a15f2dfa87d1d35a.jpg",
-    "data": "2026-12-07T18:49:59.503Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tablet-lenovo-idea-tab-8gb-ram-128gb-11-25k-90hz-android-15-wi-fi-com-caneta-e-capa-zafr0856br/p/mlb56554577",
-    "titulo": "MENOR VALOR NESSE TABLET LENOVO",
-    "loja": "Mercado Livre",
-    "preco": 1468,
-    "precoAntigo": 2099,
-    "cupom": "KFMELI",
-    "link": "https://meli.la/1V1kSuv",
-    "produto": "https://www.mercadolivre.com.br/tablet-lenovo-idea-tab-8gb-ram-128gb-11-25k-90hz-android-15-wi-fi-com-caneta-e-capa-zafr0856br/p/mlb56554577",
-    "imagem": "img/e4dba929ae8ff405.jpg",
-    "data": "2026-12-07T18:38:05.525Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/floratta-red-kit-presente-natal-o-boticario-3-itens/p/mlb2111062049",
-    "titulo": "KIT FLORATTA RED: PRESENTE DE NATAL RESOLVIDO",
-    "loja": "Mercado Livre",
-    "preco": 161,
-    "precoAntigo": 284.7,
-    "cupom": "MELI4J",
-    "link": "https://meli.la/2qcCdWR",
-    "produto": "https://www.mercadolivre.com.br/floratta-red-kit-presente-natal-o-boticario-3-itens/p/mlb2111062049",
-    "imagem": "img/b52d2cd411771671.jpg",
-    "data": "2026-12-07T18:38:00.289Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-maison-alhambra-reyna-pour-femme-edp-100ml/up/mlbu3964816923",
-    "titulo": "REYNA POUR FEMME: PERFUME ÁRABE DE RAINHA",
-    "loja": "Mercado Livre",
-    "preco": 131,
-    "precoAntigo": 249.9,
-    "cupom": "MELI4J",
-    "link": "https://meli.la/1jJsYiK",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-maison-alhambra-reyna-pour-femme-edp-100ml/up/mlbu3964816923",
-    "imagem": "img/0777384794e5041b.jpg",
-    "data": "2026-12-07T18:32:01.707Z"
   }
 ]
