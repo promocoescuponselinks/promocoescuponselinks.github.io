@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/m/super-ofertas-v220",
+    "titulo": "NOVOS CUPONS SHOPEE",
+    "loja": "Shopee",
+    "preco": 299,
+    "precoAntigo": 899,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/super-ofertas-v220?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/super-ofertas-v220",
+    "imagem": "img/d1eaf9dcaaf8b1b4.jpg",
+    "data": "2026-12-08T03:01:24.056Z"
+  },
+  {
     "id": "ae:1005008112477409",
     "titulo": "25l/50l resistente náilon impermeável tático esportes trekking pesca caça acampamento cami",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-para-capacete-moto-bluetooth-motoboy-headset-rgb-sem-fio-comunicador-woosh/p/mlb65461162",
     "imagem": "img/1b3727033c6bcd51.jpg",
     "data": "2026-12-06T18:49:13.995Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6831074014-moletinho-feminino-essentials-trs-listras-adidas-p-rosa-liso-_jm",
-    "titulo": "ESSE É MUITO MÍDIA",
-    "loja": "Mercado Livre",
-    "preco": 152,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/2NWQpSm",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6831074014-moletinho-feminino-essentials-trs-listras-adidas-p-rosa-liso-_jm",
-    "imagem": "img/394901ac5cbd7bdf.jpg",
-    "data": "2026-12-06T18:46:00.321Z"
   }
 ]
