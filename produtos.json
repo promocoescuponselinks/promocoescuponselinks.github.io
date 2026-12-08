@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/perfume-voyage-intense-toilette-100ml/dp/b0fl81fhcs",
+    "titulo": "VOYAGE INTENSE NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 106,
+    "precoAntigo": 219,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FL81FHCS?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/perfume-voyage-intense-toilette-100ml/dp/b0fl81fhcs",
+    "imagem": "img/f7daf61337a0314b.jpg",
+    "data": "2026-12-08T00:58:22.078Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0d2jgt8hq",
+    "titulo": "CEIA DE NATAL DO SEU PET",
+    "loja": "Amazon",
+    "preco": 52.24,
+    "precoAntigo": 125.64,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D2JGT8HQ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d2jgt8hq",
+    "imagem": "img/89dab7aa6b0b1a10.jpg",
+    "data": "2026-12-08T00:56:02.300Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5300413598-tnis-reserva-logan-masculino-basico-lancamento-macio-_jm",
+    "titulo": "RESERVA VERSÁTIL PRO DIA A DIA",
+    "loja": "Mercado Livre",
+    "preco": 174,
+    "precoAntigo": 429,
+    "cupom": "LOOKDODIA",
+    "link": "https://meli.la/1B58qs3",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5300413598-tnis-reserva-logan-masculino-basico-lancamento-macio-_jm",
+    "imagem": "img/878a87e29f151751.jpg",
+    "data": "2026-12-08T00:53:07.328Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-aramis-journey-stone-confortavel-estavel-casual-preto/up/mlbu3993215183",
+    "titulo": "ARAMIS SEMPRE SURPREENDENDO",
+    "loja": "Mercado Livre",
+    "preco": 135,
+    "precoAntigo": 399,
+    "cupom": "LOOKDODIA",
+    "link": "https://meli.la/1Q2GTEX",
+    "produto": "https://www.mercadolivre.com.br/tenis-aramis-journey-stone-confortavel-estavel-casual-preto/up/mlbu3993215183",
+    "imagem": "img/f46283e98c8e83d4.jpg",
+    "data": "2026-12-08T00:52:21.313Z"
+  },
+  {
+    "id": "ae:1005011939901900",
+    "titulo": "Cenrr 98000pa aspirador de pó portátil sem fio, poderosa sucção forte, máquina de limpeza ",
+    "loja": "AliExpress",
+    "preco": 118.99,
+    "precoAntigo": 250.5,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3M7vVq5",
+    "produto": "ae:1005011939901900",
+    "imagem": "img/865002bf36640d91.jpg",
+    "data": "2026-12-08T00:49:59.745Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/principia-kit-hidratacao-e-protecao-ch-01-ps-01-fps-40-todo-tipo-de-pele-dianoite/p/mlb54847208",
     "titulo": "KIT PRINCIPIA: HIDRATA E PROTEGE DO SOL",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/smart-tv-philco-58-p58vik-4k-uhd-led-roku-dolby-audio-wi-fi-hdr10-110220v/p/mlb67275824",
     "imagem": "img/124d17b198c3611e.jpg",
     "data": "2026-12-06T17:10:58.846Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/caixa-termica-mor-12-litros-de-12l-azul/p/mlb37684232",
-    "titulo": "TEM QUE TER UMA DESSA PRA LITORAR",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 129,
-    "cupom": "0PMELI",
-    "link": "https://meli.la/1PVJ4Kn",
-    "produto": "https://www.mercadolivre.com.br/caixa-termica-mor-12-litros-de-12l-azul/p/mlb37684232",
-    "imagem": "img/9af81edfb3609411.jpg",
-    "data": "2026-12-06T17:03:28.795Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/garrafa-termica-stanley-flip-straw-youth-iris-500ml/p/mlb38014671",
-    "titulo": "CORRE, DESPENCOU O PREÇO DESSA STANLEY",
-    "loja": "Mercado Livre",
-    "preco": 111,
-    "precoAntigo": 245,
-    "cupom": "MELI2A",
-    "link": "https://meli.la/2m1foBh",
-    "produto": "https://www.mercadolivre.com.br/garrafa-termica-stanley-flip-straw-youth-iris-500ml/p/mlb38014671",
-    "imagem": "img/c09e1aecf9619de6.jpg",
-    "data": "2026-12-06T17:01:58.626Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/caixa-de-som-portatil-jbl-partybox-encore-essential-2-jbl-pro-sound-ai-sound-boost-ate-15h-de-bateria-preta/p/mlb54470406",
-    "titulo": "FAÇA SEUS VIZINHOS TE ODIAREM",
-    "loja": "Mercado Livre",
-    "preco": 885,
-    "precoAntigo": 1069,
-    "cupom": "0PMELI",
-    "link": "https://meli.la/1iMXbGv",
-    "produto": "https://www.mercadolivre.com.br/caixa-de-som-portatil-jbl-partybox-encore-essential-2-jbl-pro-sound-ai-sound-boost-ate-15h-de-bateria-preta/p/mlb54470406",
-    "imagem": "img/b61aa75863d19666.jpg",
-    "data": "2026-12-06T17:00:28.699Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-32-hd-aoc-tv-32s504578g-hdmi-1-usb-wifi-roku/p/mlb40359906",
-    "titulo": "32\" SMART PERFEITA PRO SEU QUARTO",
-    "loja": "Mercado Livre",
-    "preco": 812,
-    "precoAntigo": 1484,
-    "cupom": "0PMELI",
-    "link": "https://meli.la/25qD917",
-    "produto": "https://www.mercadolivre.com.br/smart-tv-32-hd-aoc-tv-32s504578g-hdmi-1-usb-wifi-roku/p/mlb40359906",
-    "imagem": "img/3fe14c1ce34c6a25.jpg",
-    "data": "2026-12-06T16:59:00.401Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/purificador-agua-e-due-equilibrium-grafite-ibbl-bivolt/p/mlb68765218",
-    "titulo": "TOMA VERGONHA E PARA DE BEBER AGUA DA TORNEIRA",
-    "loja": "Mercado Livre",
-    "preco": 397.8,
-    "precoAntigo": null,
-    "cupom": "MELI2A",
-    "link": "https://meli.la/1LAAjJH",
-    "produto": "https://www.mercadolivre.com.br/purificador-agua-e-due-equilibrium-grafite-ibbl-bivolt/p/mlb68765218",
-    "imagem": "img/4a90cd9b6032f7cf.jpg",
-    "data": "2026-12-06T16:58:58.778Z"
   }
 ]
