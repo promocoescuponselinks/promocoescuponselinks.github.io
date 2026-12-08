@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/smart-tv-lg-nano-uhd-ai-4k-nu850-50-polegadas-2026/up/mlbu5766490369",
+    "titulo": "50\" NANO PARCELADINHA",
+    "loja": "Mercado Livre",
+    "preco": 2129,
+    "precoAntigo": 2549,
+    "cupom": "OFFPRATECHCASA",
+    "link": "https://meli.la/15fQT55",
+    "produto": "https://www.mercadolivre.com.br/smart-tv-lg-nano-uhd-ai-4k-nu850-50-polegadas-2026/up/mlbu5766490369",
+    "imagem": "img/46ac664da7abe14b.jpg",
+    "data": "2026-12-08T12:19:25.920Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/teclado-mecanico-sem-fio-attack-shark-x85pro-75-tela-tft/up/mlbu3925817766",
+    "titulo": "TEC TEC TEC É TÃO GOSTOSO",
+    "loja": "Mercado Livre",
+    "preco": 265,
+    "precoAntigo": 388,
+    "cupom": "OFFPRATECHCASA",
+    "link": "https://meli.la/2D6ZryC",
+    "produto": "https://www.mercadolivre.com.br/teclado-mecanico-sem-fio-attack-shark-x85pro-75-tela-tft/up/mlbu3925817766",
+    "imagem": "img/4199ab8b89ca8699.jpg",
+    "data": "2026-12-08T12:17:55.929Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0h8sktjrx",
+    "titulo": "MENOR PREÇO NESSE SMARTWATCH",
+    "loja": "Amazon",
+    "preco": 103,
+    "precoAntigo": 199,
+    "cupom": "15OFFELETRO",
+    "link": "https://www.amazon.com.br/dp/B0H8SKTJRX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h8sktjrx",
+    "imagem": "img/e2d6aafbaf06987d.jpg",
+    "data": "2026-12-08T12:15:42.519Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/wd-40-spray-produto-multiusos-300/dp/b07cv2jxnh",
+    "titulo": "ESSE RESOLVE TUDO, se não resolveu é só tacar mais",
+    "loja": "Amazon",
+    "preco": 35,
+    "precoAntigo": 57,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07CV2JXNH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/wd-40-spray-produto-multiusos-300/dp/b07cv2jxnh",
+    "imagem": "img/cfa83b152e5d9d32.jpg",
+    "data": "2026-12-08T12:14:11.444Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/electrolux-ar-condicionado-maxcomfort-ni12f-ne12f/dp/b0h51w1l8w",
+    "titulo": "ELECTROLUX FULL INVERTER NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 1898,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H51W1L8W?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/electrolux-ar-condicionado-maxcomfort-ni12f-ne12f/dp/b0h51w1l8w",
+    "imagem": "img/4e19ec4edc3146dd.jpg",
+    "data": "2026-12-08T12:11:11.421Z"
+  },
+  {
     "id": "https://www.amazon.com.br/m%c3%a1quina-platinum-brastemp-sensor-reduzir/dp/b0g4wlctdw",
     "titulo": "14KG BRASTEMP PRA LAVAR ATÉ AS COBERTA",
     "loja": "Amazon",
@@ -3538,65 +3598,5 @@
     "produto": "ae:1005012910377871",
     "imagem": "img/7ffc5cd584b864cf.jpg",
     "data": "2026-12-06T21:49:59.237Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-democrata-denin-block-couro-legitimo-sofisticado/up/mlbu4746280828",
-    "titulo": "DEMOCRATA COMBINA COM TUDO",
-    "loja": "Mercado Livre",
-    "preco": 176,
-    "precoAntigo": 339,
-    "cupom": "",
-    "link": "https://meli.la/1hg5ar3",
-    "produto": "https://www.mercadolivre.com.br/tenis-democrata-denin-block-couro-legitimo-sofisticado/up/mlbu4746280828",
-    "imagem": "img/a14154215910d85f.jpg",
-    "data": "2026-12-06T21:49:14.184Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-presente-magnific-rouge-camelia-eudora-original/up/mlbu5580691683",
-    "titulo": "MAIS UMA OPÇÃO DE PRESENTE NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 65,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://meli.la/2hACLKE",
-    "produto": "https://www.mercadolivre.com.br/kit-presente-magnific-rouge-camelia-eudora-original/up/mlbu5580691683",
-    "imagem": "img/73eb07ed300b8f24.jpg",
-    "data": "2026-12-06T21:47:44.452Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/macaco-hidraulico-tipo-jacare-ate-2-toneladas-elevacao-125-300mm-510085-com-caixa-plastica-sparta/p/mlb26987256",
-    "titulo": "FACILIDADE DEMAIS PRA TROCAR O PNEU",
-    "loja": "Mercado Livre",
-    "preco": 152,
-    "precoAntigo": 229,
-    "cupom": "",
-    "link": "https://meli.la/1V1ViSD",
-    "produto": "https://www.mercadolivre.com.br/macaco-hidraulico-tipo-jacare-ate-2-toneladas-elevacao-125-300mm-510085-com-caixa-plastica-sparta/p/mlb26987256",
-    "imagem": "img/4cdf7857035a2f6a.jpg",
-    "data": "2026-12-06T21:46:14.380Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenda-gazebo-sanfonado-articulada-dobravel-2x2m-praia-jardim/up/mlbu805599731",
-    "titulo": "PARTIU VENDER BATATA SUPERFATURADA NA PRAIA",
-    "loja": "Mercado Livre",
-    "preco": 312,
-    "precoAntigo": 599,
-    "cupom": "MELI2A",
-    "link": "https://meli.la/2YQmMX5",
-    "produto": "https://www.mercadolivre.com.br/tenda-gazebo-sanfonado-articulada-dobravel-2x2m-praia-jardim/up/mlbu805599731",
-    "imagem": "img/7163c3ec04384adc.jpg",
-    "data": "2026-12-06T21:43:59.770Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-12-pares-meias-lupo-soquete-invisivel-algodao-masculina/up/mlbu4225562119",
-    "titulo": "A FAMOSA SOQUETE DA LUPO",
-    "loja": "Mercado Livre",
-    "preco": 44,
-    "precoAntigo": 199,
-    "cupom": "OFERTAS35",
-    "link": "https://meli.la/132eYpC",
-    "produto": "https://www.mercadolivre.com.br/kit-12-pares-meias-lupo-soquete-invisivel-algodao-masculina/up/mlbu4225562119",
-    "imagem": "img/a871eb781f9c9e69.jpg",
-    "data": "2026-12-06T21:38:44.668Z"
   }
 ]
