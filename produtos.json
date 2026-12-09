@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0h2fk4r5d",
+    "titulo": "ÁGUA FERVENDO EM MINUTOS PRO CAFÉ DA MANHÃ",
+    "loja": "Amazon",
+    "preco": 30,
+    "precoAntigo": 89,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H2FK4R5D?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h2fk4r5d",
+    "imagem": "img/0292b3b0c284a121.jpg",
+    "data": "2026-12-09T08:52:09.048Z"
+  },
+  {
+    "id": "ae:1005012177486541",
+    "titulo": "Suporte Criativo de Silicone para Celular - Suporte Flexível, Dobrável e Transformável par",
+    "loja": "AliExpress",
+    "preco": 19.05,
+    "precoAntigo": 40.09,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c33LUIMH",
+    "produto": "ae:1005012177486541",
+    "imagem": "img/aec1fc2c4a8dfd7e.jpg",
+    "data": "2026-12-09T08:49:54.332Z"
+  },
+  {
     "id": "ae:1005006996451872",
     "titulo": "Dc 5v usb tiras de led 2835 5050 branco quente rgb tira luz de tira led tv fundo iluminaçã",
     "loja": "AliExpress",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-mizuno-esportivo-jet-8-lancamento-academia-treino/up/mlbu5147964124",
     "imagem": "img/45ab0e4585e2c737.jpg",
     "data": "2026-12-07T20:45:35.660Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tinta-de-acrilico-suvinil-standard-rende-cobre-muito-com-acabamento-fosco-de-18l-areia/p/mlb46097856",
-    "titulo": "QUERO TODO MUNDO COM A PAREDE PINTADA",
-    "loja": "Mercado Livre",
-    "preco": 254,
-    "precoAntigo": 375,
-    "cupom": "BASEFORTE",
-    "link": "https://meli.la/1ev3J3E",
-    "produto": "https://www.mercadolivre.com.br/tinta-de-acrilico-suvinil-standard-rende-cobre-muito-com-acabamento-fosco-de-18l-areia/p/mlb46097856",
-    "imagem": "img/9db6ab7e165677d1.jpg",
-    "data": "2026-12-07T20:44:50.876Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smartphone-motorola-moto-g17-4g-128gb-4gb-ram-8gb-ram-boost-camera-50mp-sony-lytia-600-tela-fhd-60hz-bateria-5200-mah-roxo/p/mlb65041644",
-    "titulo": "MOTOROLA PRA ENVIAR FAKE NEWS",
-    "loja": "Mercado Livre",
-    "preco": 799,
-    "precoAntigo": 1899,
-    "cupom": "",
-    "link": "https://meli.la/2G218sK",
-    "produto": "https://www.mercadolivre.com.br/smartphone-motorola-moto-g17-4g-128gb-4gb-ram-8gb-ram-boost-camera-50mp-sony-lytia-600-tela-fhd-60hz-bateria-5200-mah-roxo/p/mlb65041644",
-    "imagem": "img/cef96be4af98e352.jpg",
-    "data": "2026-12-07T20:36:35.725Z"
   }
 ]
