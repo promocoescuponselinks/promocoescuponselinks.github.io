@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0g2t4dmz5",
+    "titulo": "FERRARI GIGANTE EM LEGO 😱",
+    "loja": "Amazon",
+    "preco": 311,
+    "precoAntigo": 549,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0G2T4DMZ5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0g2t4dmz5",
+    "imagem": "img/4c6bebe24f32280c.jpg",
+    "data": "2026-12-09T21:14:58.121Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/6-pares-meia-corrida-em-poliamida-trifil-cano-medio-academia/up/mlbu3692762825",
+    "titulo": "POLIAMIDA É A MELHOR PRA CORRIDA",
+    "loja": "Mercado Livre",
+    "preco": 69,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/2WbDuX3",
+    "produto": "https://www.mercadolivre.com.br/6-pares-meia-corrida-em-poliamida-trifil-cano-medio-academia/up/mlbu3692762825",
+    "imagem": "img/973125f5888dee37.jpg",
+    "data": "2026-12-09T21:13:28.101Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/gel-de-limpeza-facial-purificante-avene-cleanance-pele-oleosa-e-sensivel-400g/p/mlb26241166",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "AVENE15",
+    "link": "https://meli.la/2GGbQga",
+    "produto": "https://www.mercadolivre.com.br/gel-de-limpeza-facial-purificante-avene-cleanance-pele-oleosa-e-sensivel-400g/p/mlb26241166",
+    "imagem": "img/2979650ea8f4375a.jpg",
+    "data": "2026-12-09T21:12:44.001Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3746504707-chinelo-havaianas-masculino-top-max-comfort-anatmica-macia-_jm",
+    "titulo": "HAVAIANAS CONFORTÁVEIS NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 50,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/24sTTUD",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3746504707-chinelo-havaianas-masculino-top-max-comfort-anatmica-macia-_jm",
+    "imagem": "img/1b104c952a522f7a.jpg",
+    "data": "2026-12-09T21:07:28.625Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/motorola-vm34-cor-branco-baba-eletronica-tela-lcd-43/p/mlb29855201",
     "titulo": "PRA NÃO PERDER NENHUMA GOLFADA",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3734948407-camiseta-termica-feminina-uv50-puma-manga-curta-original-_jm",
     "imagem": "img/096c58aa0012ce00.jpg",
     "data": "2026-12-08T16:51:42.024Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bone-corrida-aba-curta-ultra-leve-airtech-pro-performance/up/mlbu4595989668",
-    "titulo": "BONÉ DE CORRIDA PRA PROTEGER O ROSTO DO SOL SEM PESAR NA CABEÇA",
-    "loja": "Mercado Livre",
-    "preco": 58,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2yjCffJ",
-    "produto": "https://www.mercadolivre.com.br/bone-corrida-aba-curta-ultra-leve-airtech-pro-performance/up/mlbu4595989668",
-    "imagem": "img/ae583f3d90b10846.jpg",
-    "data": "2026-12-08T16:46:01.588Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/club-6-cassino-desodorante-colonia-95ml/up/mlbu5953414564",
-    "titulo": "VALE A PENA TER NA COLEÇÃO",
-    "loja": "Mercado Livre",
-    "preco": 76,
-    "precoAntigo": 154,
-    "cupom": "",
-    "link": "https://meli.la/13DEFdb",
-    "produto": "https://www.mercadolivre.com.br/club-6-cassino-desodorante-colonia-95ml/up/mlbu5953414564",
-    "imagem": "img/4aa7ade7e6bca956.jpg",
-    "data": "2026-12-08T16:30:41.869Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fechadura-digital-yale-ybl-410b-sobrepor-biometria-aplicativo-bluetooth-preta-e-prata/up/mlbu3258280875",
-    "titulo": "MAIS SEGURANÇA PRA SUA CASA",
-    "loja": "Mercado Livre",
-    "preco": 247,
-    "precoAntigo": 499,
-    "cupom": "CANTONOVO",
-    "link": "https://meli.la/2aU2F1X",
-    "produto": "https://www.mercadolivre.com.br/fechadura-digital-yale-ybl-410b-sobrepor-biometria-aplicativo-bluetooth-preta-e-prata/up/mlbu3258280875",
-    "imagem": "img/7ba3f0b588b1bc1f.jpg",
-    "data": "2026-12-08T16:25:26.863Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/wap-girat%c3%b3ria-indicador-desligamento-autom%c3%a1tico/dp/b0ch5ptdy1",
-    "titulo": "TUDO ME FAZ LEMBRAR ELA, esse aqui é braba",
-    "loja": "Amazon",
-    "preco": 81,
-    "precoAntigo": 219,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CH5PTDY1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/wap-girat%c3%b3ria-indicador-desligamento-autom%c3%a1tico/dp/b0ch5ptdy1",
-    "imagem": "img/0949b64285fd2856.jpg",
-    "data": "2026-12-08T16:17:14.195Z"
   }
 ]
