@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/montblanc-starwalker-homme-edt-75ml/dp/b000rppk76",
+    "titulo": "ESSE É RARIDADE DEMAIS",
+    "loja": "Amazon",
+    "preco": 300,
+    "precoAntigo": 457,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B000RPPK76?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/montblanc-starwalker-homme-edt-75ml/dp/b000rppk76",
+    "imagem": "img/47a4d5ff1b90f95a.jpg",
+    "data": "2026-12-09T20:01:33.847Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fixador-de-maquiagem-power-finish-120ml-by-franciny-ehlke/p/mlb23765218",
+    "titulo": "ASSIM SUA MAKE DURA",
+    "loja": "Mercado Livre",
+    "preco": 36,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/1VUixJm",
+    "produto": "https://www.mercadolivre.com.br/fixador-de-maquiagem-power-finish-120ml-by-franciny-ehlke/p/mlb23765218",
+    "imagem": "img/a880712a35e05a1f.jpg",
+    "data": "2026-12-09T19:59:12.723Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/calvin-klein-euphoria-women-lotion/dp/b0fd56jmqy",
+    "titulo": "PRESENTAÇO PRA ELAS",
+    "loja": "Amazon",
+    "preco": 332,
+    "precoAntigo": 619,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FD56JMQY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/calvin-klein-euphoria-women-lotion/dp/b0fd56jmqy",
+    "imagem": "img/96e41a84aa5e063c.jpg",
+    "data": "2026-12-09T19:58:32.857Z"
+  },
+  {
     "id": "https://www.amazon.com.br/paco-rabanne-million-homme-200ml/dp/b00384ybe6",
     "titulo": "ONE MILLION PARCELADINHO 🤏",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/relogio-inteligente-samsung-galaxy-watch8-bluetooth-44-mm-preto-grafite-preto-milanes-preto-preto/p/mlb62892112",
     "imagem": "img/9635496d20be037e.jpg",
     "data": "2026-12-08T15:57:43.115Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ar-condicionado-hw-electrolux-maxcomfort-inverter-9k-f-branco/p/mlb78474156",
-    "titulo": "AR CONDICIONADO POR 1.5K",
-    "loja": "Mercado Livre",
-    "preco": 1558,
-    "precoAntigo": 1878,
-    "cupom": "5YMELI",
-    "link": "https://meli.la/26AkR5A",
-    "produto": "https://www.mercadolivre.com.br/ar-condicionado-hw-electrolux-maxcomfort-inverter-9k-f-branco/p/mlb78474156",
-    "imagem": "img/3519e68461f3cdfb.jpg",
-    "data": "2026-12-08T15:55:28.640Z"
-  },
-  {
-    "id": "ae:1005010044160651",
-    "titulo": "Câmera Mini X5 1080P HD Wifi Sem Fio com Visão Noturna, Detecção de Movimento, Câmera de S",
-    "loja": "AliExpress",
-    "preco": 18.69,
-    "precoAntigo": 41.76,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c41ntvE9",
-    "produto": "ae:1005010044160651",
-    "imagem": "img/e97b83d747a04de0.jpg",
-    "data": "2026-12-08T15:49:59.093Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-jogo-de-ferramentas-oficina-222-itens-cr-v-master-maleta/up/mlbu3882784121",
-    "titulo": "JOGO DE FERRAMENTAS PRA OFICINA E CONSERTOS COM MALETA COMPLETA",
-    "loja": "Mercado Livre",
-    "preco": 503,
-    "precoAntigo": 846,
-    "cupom": "BASEFORTE",
-    "link": "https://meli.la/2TUnwRy",
-    "produto": "https://www.mercadolivre.com.br/kit-jogo-de-ferramentas-oficina-222-itens-cr-v-master-maleta/up/mlbu3882784121",
-    "imagem": "img/75ca47ed984c8301.jpg",
-    "data": "2026-12-08T15:46:02.351Z"
   }
 ]
