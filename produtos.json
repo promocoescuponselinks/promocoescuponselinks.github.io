@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005011587356095",
+    "titulo": "Relógio Masculino, Relógio de Quartzo com Calendário para Homens de Negócios",
+    "loja": "AliExpress",
+    "preco": 48.2,
+    "precoAntigo": 107.73,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3JaBTMh",
+    "produto": "ae:1005011587356095",
+    "imagem": "img/18be1f9f025e3a46.jpg",
+    "data": "2026-12-09T02:49:53.889Z"
+  },
+  {
     "id": "https://www.amazon.com.br/heinz-ketchup-zero-a%c3%a7%c3%bacar-530g/dp/b0gr1w4gcp",
     "titulo": "BOTO ATÉ NO MIOJO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/jogo-14-potes-hermeticos-organizador-mantimentos-cozinha-transparente-empilhavel-com-trava-de-vedacao-total-armazenamento-pratico-para-armario-e-despensa/p/mlb64365348",
     "imagem": "img/6c51d2baabd95c56.jpg",
     "data": "2026-12-07T20:16:01.132Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fonte-de-alimentacao-600w-gs600-80-plus-white-gamemax-cor-preto/p/mlb22211506",
-    "titulo": "FONTE GAMEMAX 600W: ENERGIA ESTÁVEL PRO SEU PC",
-    "loja": "Mercado Livre",
-    "preco": 240.74,
-    "precoAntigo": 329,
-    "cupom": "PROMOMELI",
-    "link": "https://meli.la/1BqAXhM",
-    "produto": "https://www.mercadolivre.com.br/fonte-de-alimentacao-600w-gs600-80-plus-white-gamemax-cor-preto/p/mlb22211506",
-    "imagem": "img/20f2aaaa14521555.jpg",
-    "data": "2026-12-07T20:04:00.200Z"
   }
 ]
