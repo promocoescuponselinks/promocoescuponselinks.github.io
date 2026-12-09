@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/bold-wafer-sabor-chocolate-ao-leite-10g-de-proteina-40g-12-un/p/mlb80343568",
+    "titulo": "MEU CAFÉ DA MANHÃ FOI ESSE",
+    "loja": "Mercado Livre",
+    "preco": 72,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1W7hEiL",
+    "produto": "https://www.mercadolivre.com.br/bold-wafer-sabor-chocolate-ao-leite-10g-de-proteina-40g-12-un/p/mlb80343568",
+    "imagem": "img/5f9dfd231b12def6.jpg",
+    "data": "2026-12-09T12:02:56.915Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5865985238-oculos-de-sol-steampunk-alok-quadrado-original-uv400-premium-_jm",
+    "titulo": "DIFERENCIADO PRA FICAR NO ESTILO",
+    "loja": "Mercado Livre",
+    "preco": 67,
+    "precoAntigo": 199,
+    "cupom": "FORTUNADEZEMBRO",
+    "link": "https://meli.la/2ZN8xTL",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5865985238-oculos-de-sol-steampunk-alok-quadrado-original-uv400-premium-_jm",
+    "imagem": "img/a4e283f948bca17e.jpg",
+    "data": "2026-12-09T12:01:26.637Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b09h2vwytt",
+    "titulo": "INLAND Unidade de estado sólido SSD interna NVMe Performance Plus de 1 TB otimizada para PS5 - PCIe Gen4, M.2 2280, cache DRAM, TLC 3D NAND",
+    "loja": "Amazon",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09H2VWYTT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09h2vwytt",
+    "imagem": "img/389e2705f772a2d1.jpg",
+    "data": "2026-12-09T11:57:41.648Z"
+  },
+  {
     "id": "https://www.amazon.com.br/stanley-flowstate-inoxid%c3%a1vel-isolamento-smoothies/dp/b0dy2nsyx6",
     "titulo": "STANLEY PARCELADINHO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-7069019464-tnis-vans-ultrarange-vr3-neo-preto-azul-branco-34-ao-43-_jm",
     "imagem": "img/66d52eb53a8a0967.jpg",
     "data": "2026-12-07T22:01:59.802Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08khr5b5y",
-    "titulo": "MAIONESE DA HEMMER É BOA DEMAIS",
-    "loja": "Amazon",
-    "preco": 15,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08KHR5B5Y?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08khr5b5y",
-    "imagem": "img/af9a319796053113.jpg",
-    "data": "2026-12-07T22:01:21.119Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cafeina-cimed-em-capsula-sem-sabor-x-230l-de-100-un/p/mlb24730488",
-    "titulo": "TUTORIAL:",
-    "loja": "Mercado Livre",
-    "preco": 199,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2mAUXrJ",
-    "produto": "https://www.mercadolivre.com.br/cafeina-cimed-em-capsula-sem-sabor-x-230l-de-100-un/p/mlb24730488",
-    "imagem": "img/fd4e0d6a928bd84d.jpg",
-    "data": "2026-12-07T22:00:35.880Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-attar-al-wesal-wataniah-masculino-eau-de-perfum/p/mlb62129517",
-    "titulo": "ATTAR AL WESAL: FIXAÇÃO QUE DURA O DIA TODO ✨",
-    "loja": "Mercado Livre",
-    "preco": 141.72,
-    "precoAntigo": 290.73,
-    "cupom": "",
-    "link": "https://meli.la/287J2MA",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-attar-al-wesal-wataniah-masculino-eau-de-perfum/p/mlb62129517",
-    "imagem": "img/befdfc932893de72.jpg",
-    "data": "2026-12-07T21:56:00.382Z"
   }
 ]
