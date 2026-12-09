@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/pequeno-pr%c3%adncipe-almofadada-aquarelas-originais/dp/6559801365",
+    "titulo": "O HOMEM QUE NÃO LEU, AINDA É UM MENINO",
+    "loja": "Amazon",
+    "preco": 10.95,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/6559801365?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/pequeno-pr%c3%adncipe-almofadada-aquarelas-originais/dp/6559801365",
+    "imagem": "img/d4a0f55297b22357.jpg",
+    "data": "2026-12-09T21:32:13.606Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jaqueta-feminina-corta-vento-leve-verao-de-treino-fitness/up/mlbu792697093",
+    "titulo": "PERFEITA PRA CAMINHADA E CORRIDA",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/2X3YRWo",
+    "produto": "https://www.mercadolivre.com.br/jaqueta-feminina-corta-vento-leve-verao-de-treino-fitness/up/mlbu792697093",
+    "imagem": "img/78d9a116d140071c.jpg",
+    "data": "2026-12-09T21:28:28.181Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jogo-de-panelas-brinox-smart-plus-7-pecas-aluminio-ceramico/up/mlbu5365023741",
     "titulo": "SÓ QUERIA ESSAS PANELAS NA MINHA COZINHA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/proteina-atlhetica-nutrition-best-whey-em-po-sabor-toddy-x-900g/p/mlb40941628",
     "imagem": "img/13a9847435303a4c.jpg",
     "data": "2026-12-08T17:09:42.446Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/pampers-refil-sabonete-l%c3%8dquido-glicerina/dp/b0cnq9c8tc",
-    "titulo": "SABONETE LÍQUIDO PRO NENÉM",
-    "loja": "Amazon",
-    "preco": 14,
-    "precoAntigo": 29,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CNQ9C8TC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/pampers-refil-sabonete-l%c3%8dquido-glicerina/dp/b0cnq9c8tc",
-    "imagem": "img/26566f50d0caca76.jpg",
-    "data": "2026-12-08T17:08:57.365Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-puma-flyer-lite-3-bdp-masculino/up/mlbu5144574008",
-    "titulo": "TÊNIS PUMA PRA CORRER LEVE E COM ESTILO DO TREINO AO ROLÊ",
-    "loja": "Mercado Livre",
-    "preco": 179,
-    "precoAntigo": 349,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/2of4VFZ",
-    "produto": "https://www.mercadolivre.com.br/tenis-puma-flyer-lite-3-bdp-masculino/up/mlbu5144574008",
-    "imagem": "img/033f501c2d547426.jpg",
-    "data": "2026-12-08T17:08:01.472Z"
   }
 ]
