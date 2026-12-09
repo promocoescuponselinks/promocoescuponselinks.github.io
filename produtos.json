@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/banho-pe%c3%a7as-venus-select-camesa/dp/b0gnnqshwr",
+    "titulo": "AMBIENTE DE HOTEL COM ESSAS TOALHAS",
+    "loja": "Amazon",
+    "preco": 69,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GNNQSHWR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/banho-pe%c3%a7as-venus-select-camesa/dp/b0gnnqshwr",
+    "imagem": "img/2562e8db018e1b62.jpg",
+    "data": "2026-12-09T17:11:57.970Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/100-whey-protein-900g-sabores-dark-lab-sabor-baunilha/p/mlb72905790",
+    "titulo": "WHEY PRA GANHAR MASSA E RECUPERAR MELHOR APÓS OS TREINOS",
+    "loja": "Mercado Livre",
+    "preco": 124.76,
+    "precoAntigo": 299.9,
+    "cupom": "VIDASAUDAVEL",
+    "link": "https://meli.la/1FgWYXJ",
+    "produto": "https://www.mercadolivre.com.br/100-whey-protein-900g-sabores-dark-lab-sabor-baunilha/p/mlb72905790",
+    "imagem": "img/e498fa0dce42cca2.jpg",
+    "data": "2026-12-09T17:10:44.268Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dck1m2g2",
+    "titulo": "O APPLE WATCH DO TRABALHADOR",
+    "loja": "Amazon",
+    "preco": 91,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DCK1M2G2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dck1m2g2",
+    "imagem": "img/ebf54d3a31dd9900.jpg",
+    "data": "2026-12-09T17:06:43.740Z"
+  },
+  {
+    "id": "ae:1005006967381610",
+    "titulo": "Fitas de luzes LED RGB com 24 teclas, controlo infravermelho, mudança de cor, intensidade ",
+    "loja": "AliExpress",
+    "preco": 15.89,
+    "precoAntigo": 34.67,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3Edyzm5",
+    "produto": "ae:1005006967381610",
+    "imagem": "img/5844d3585b310850.jpg",
+    "data": "2026-12-09T17:06:43.220Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/pulverizador-eletrico-2-litros-com-3-bicos-para-lavagem-de-carros-jardim-e-limpeza/p/mlb82390023",
     "titulo": "60 CONTO NO PULVERIZADOR ELÉTRICO 2L PRA LAVAR SEU VEÍCULO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0fvmkvfbw",
     "imagem": "img/d412f1d6671e4287.jpg",
     "data": "2026-12-08T12:33:41.409Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/mlb84721396",
-    "titulo": "MONITOR 144HZ POR MENOS DE 480",
-    "loja": "Mercado Livre",
-    "preco": 476,
-    "precoAntigo": 799,
-    "cupom": "OFERTATECHCASA",
-    "link": "https://meli.la/2Uu4QoA",
-    "produto": "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/mlb84721396",
-    "imagem": "img/4ce5a795bead336d.jpg",
-    "data": "2026-12-08T12:30:40.994Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-699006964-churrasqueira-giratoria-6-espetos-inox-brinde-_jm",
-    "titulo": "NOVOS CUPONS MERCADO LIVRE!",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1nKzPoL",
-    "produto": "https://produto.mercadolivre.com.br/mlb-699006964-churrasqueira-giratoria-6-espetos-inox-brinde-_jm",
-    "imagem": "img/bfd9ca5cc690a911.jpg",
-    "data": "2026-12-08T12:26:03.605Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/liquidificador-britania-26l-diamante-1100-preto/p/mlb62577381",
-    "titulo": "LIQUIDIFICADOR BRITÂNIA PRA BATER AQUELE SUCO GELADO!",
-    "loja": "Mercado Livre",
-    "preco": 85,
-    "precoAntigo": 153,
-    "cupom": "",
-    "link": "https://meli.la/1oHqFHW",
-    "produto": "https://www.mercadolivre.com.br/liquidificador-britania-26l-diamante-1100-preto/p/mlb62577381",
-    "imagem": "img/010544e90f47b5fe.jpg",
-    "data": "2026-12-08T12:20:02.563Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-lg-nano-uhd-ai-4k-nu850-50-polegadas-2026/up/mlbu5766490369",
-    "titulo": "50\" NANO PARCELADINHA",
-    "loja": "Mercado Livre",
-    "preco": 2129,
-    "precoAntigo": 2549,
-    "cupom": "OFFPRATECHCASA",
-    "link": "https://meli.la/15fQT55",
-    "produto": "https://www.mercadolivre.com.br/smart-tv-lg-nano-uhd-ai-4k-nu850-50-polegadas-2026/up/mlbu5766490369",
-    "imagem": "img/46ac664da7abe14b.jpg",
-    "data": "2026-12-08T12:19:25.920Z"
   }
 ]
