@@ -1,5 +1,25 @@
 [
   {
+    "codigo": "CUPOMDEHOJE30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1xhAvfF",
+    "loja": "Mercado Livre",
+    "data": "2026-12-09T17:04:42.916Z"
+  },
+  {
+    "codigo": "CUPOMDOML30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2NeUu3i",
+    "loja": "Mercado Livre",
+    "data": "2026-12-09T17:04:42.916Z"
+  },
+  {
     "codigo": "ECONOMIANOML",
     "desconto": "30% OFF",
     "info": [
@@ -815,27 +835,5 @@
     "link": "https://www.mercadolivre.com.br/black-friday?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
     "data": "2026-11-27T17:04:27.065Z"
-  },
-  {
-    "codigo": "TECHONOMELI",
-    "desconto": "18% OFF",
-    "info": [
-      "Eletrônicos e Tecnologia",
-      "Compra mín.: R$599 | Desconto máx: R$250",
-      "Válido somente hoje, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://www.mercadolivre.com.br/black-friday?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-27T16:04:27.086Z"
-  },
-  {
-    "codigo": "SOHOJE",
-    "desconto": "20% OFF",
-    "info": [
-      "Compra mín.: R$79 | Desconto máx: R$100"
-    ],
-    "link": "https://mercadolivre.com/sec/1jMhBJV",
-    "loja": "Mercado Livre",
-    "data": "2026-11-26T23:33:12.683Z"
   }
 ]
