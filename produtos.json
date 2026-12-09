@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0f3zmz45p",
+    "titulo": "CHEGA DE PICAR TUDO NA FACA",
+    "loja": "Amazon",
+    "preco": 113.32,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F3ZMZ45P?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f3zmz45p",
+    "imagem": "img/51fb143d81f65f36.jpg",
+    "data": "2026-12-09T00:26:13.790Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5331250450-kit-9-pares-meias-wilson-cano-medio-masculino-adulto-_jm",
     "titulo": "WILSOOOOOOONN 🏐✋",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-casual-masculino-venture-tracer-lite-fila/up/mlbu3687644860",
     "imagem": "img/75ba54f828c98cc3.jpg",
     "data": "2026-12-07T19:06:00.219Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4136559051-kit-3-daily-t-shirt-feminino-_jm",
-    "titulo": "58 CONTO CADA INSIDER PRA ELAS",
-    "loja": "Mercado Livre",
-    "preco": 176,
-    "precoAntigo": 435,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/2u2Ts53",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4136559051-kit-3-daily-t-shirt-feminino-_jm",
-    "imagem": "img/41970fc2d471b3db.jpg",
-    "data": "2026-12-07T19:05:50.540Z"
   }
 ]
