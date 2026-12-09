@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/ar-condicionado-electrolux-maxcomfort-9000-btus-frio-220v/up/mlbu5617245253",
+    "titulo": "AR CONDICIONADO POR MENOS DE 1.5K",
+    "loja": "Mercado Livre",
+    "preco": 1471,
+    "precoAntigo": 2089,
+    "cupom": "AQUITEMPROMO",
+    "link": "https://meli.la/1w39V7c",
+    "produto": "https://www.mercadolivre.com.br/ar-condicionado-electrolux-maxcomfort-9000-btus-frio-220v/up/mlbu5617245253",
+    "imagem": "img/1f1b676089ef7d4e.jpg",
+    "data": "2026-12-09T12:44:56.602Z"
+  },
+  {
+    "id": "ae:1005007392056451",
+    "titulo": "Pulseira de Silicone, iWatch Series 9, 8, 7, 6, 5, 4, 3, 3, SE Ultra 2 Strap, 44mm, 40mm, ",
+    "loja": "AliExpress",
+    "preco": 17.11,
+    "precoAntigo": 35.85,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3E2cWHn",
+    "produto": "ae:1005007392056451",
+    "imagem": "img/fcb5a028102f08d4.jpg",
+    "data": "2026-12-09T12:36:42.926Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cuba-de-cozinha-holtter-home-design-50x40-cm-com-torneira-gourmet-escorredor-e-dispenser/p/mlb26351438",
     "titulo": "KIT PRA RENOVAR SUA COZINHA!! CUBA + TORNEIRA + ACESSÓRIOS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/vitamina-c-puravida-bio-vit-c-60-capsulas/p/mlb19590263",
     "imagem": "img/5ba81155cbc3e5ce.jpg",
     "data": "2026-12-07T23:06:01.484Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3824515417-sunga-boxer-mash-lisa-cordo-de-regulagem-original-forrada-_jm",
-    "titulo": "PRA USAR EM UBATUBA",
-    "loja": "Mercado Livre",
-    "preco": 46,
-    "precoAntigo": 89,
-    "cupom": "",
-    "link": "https://meli.la/2pxuQX1",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3824515417-sunga-boxer-mash-lisa-cordo-de-regulagem-original-forrada-_jm",
-    "imagem": "img/bd92ffb4b1eae4c4.jpg",
-    "data": "2026-12-07T22:56:51.101Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/bis-xtra-chocolate-tripack-unidades/dp/b0cdcmt8fy",
-    "titulo": "EU NÃO CONSIGO COMER UM SÓ",
-    "loja": "Amazon",
-    "preco": 14,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CDCMT8FY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/bis-xtra-chocolate-tripack-unidades/dp/b0cdcmt8fy",
-    "imagem": "img/1662a5ea83a2612f.jpg",
-    "data": "2026-12-07T22:56:06.407Z"
   }
 ]
