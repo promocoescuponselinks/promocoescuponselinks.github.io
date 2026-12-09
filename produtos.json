@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/maquina-kemei-km-1845-sem-fio-recarregavel/p/mlb56328375",
+    "titulo": "CUIDADO COM AS ESFERAS DO DRAGÃO",
+    "loja": "Mercado Livre",
+    "preco": 71,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/2nwJkrY",
+    "produto": "https://www.mercadolivre.com.br/maquina-kemei-km-1845-sem-fio-recarregavel/p/mlb56328375",
+    "imagem": "img/d68958bdf3876b20.jpg",
+    "data": "2026-12-09T23:31:30.069Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0gc93xgr6",
+    "titulo": "ELE VOLTOU, O STANLEY DIFERENCIADO",
+    "loja": "Amazon",
+    "preco": 104,
+    "precoAntigo": 219,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GC93XGR6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gc93xgr6",
+    "imagem": "img/ec4efa23998177f5.jpg",
+    "data": "2026-12-09T23:30:44.123Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/chuveiro-eletrico-parede-maxi-ducha-5500w-x-lorenzetti/p/mlb29198670",
+    "titulo": "PREÇÃO NESSE LORENZETTI DE 5500W",
+    "loja": "Mercado Livre",
+    "preco": 64,
+    "precoAntigo": 136,
+    "cupom": "",
+    "link": "https://meli.la/22tLtSm",
+    "produto": "https://www.mercadolivre.com.br/chuveiro-eletrico-parede-maxi-ducha-5500w-x-lorenzetti/p/mlb29198670",
+    "imagem": "img/8464f1b735fc86da.jpg",
+    "data": "2026-12-09T23:30:43.595Z"
+  },
+  {
     "id": "https://www.amazon.com.br/stanley-texturizado-tampa-black-gloss/dp/b0gc93xgr6",
     "titulo": "ELE VOLTOU, o stanley diferenciado",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/vittak-sapateira-9-prateleiras-organizador-de-sapatos-tnt-cor-preto/p/mlb63112839",
     "imagem": "img/38ef127ce4083079.jpg",
     "data": "2026-12-08T18:47:57.450Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/garrafa-termica-quick-flip-stanley-preto-710ml/p/mlb47793257",
-    "titulo": "GARRAFA STANLEY DIFERENCIADA",
-    "loja": "Mercado Livre",
-    "preco": 138,
-    "precoAntigo": 289,
-    "cupom": "MELIUM",
-    "link": "https://meli.la/2wVP1YH",
-    "produto": "https://www.mercadolivre.com.br/garrafa-termica-quick-flip-stanley-preto-710ml/p/mlb47793257",
-    "imagem": "img/69225e295a4cd77a.jpg",
-    "data": "2026-12-08T18:41:57.188Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-3-refletor-led-300w-holofote-bivolt-ip67-externas-6500k/up/mlbu3326912140",
-    "titulo": "PREÇÃO NESSES REFLETORES DE 300W",
-    "loja": "Mercado Livre",
-    "preco": 67,
-    "precoAntigo": 103,
-    "cupom": "OFERTAS35",
-    "link": "https://meli.la/1pXihM2",
-    "produto": "https://www.mercadolivre.com.br/kit-3-refletor-led-300w-holofote-bivolt-ip67-externas-6500k/up/mlbu3326912140",
-    "imagem": "img/cd55534a79c8651f.jpg",
-    "data": "2026-12-08T18:39:42.607Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/monitor-portatil-156-tela-externa-hdr-ips-1080p-ultrafino/up/mlbu2939238991",
-    "titulo": "MONITOR PORTÁTIL É MUITO ÚTIL",
-    "loja": "Mercado Livre",
-    "preco": 295,
-    "precoAntigo": 650,
-    "cupom": "MELIUM",
-    "link": "https://meli.la/2xeqVNa",
-    "produto": "https://www.mercadolivre.com.br/monitor-portatil-156-tela-externa-hdr-ips-1080p-ultrafino/up/mlbu2939238991",
-    "imagem": "img/312ecb388a4678fe.jpg",
-    "data": "2026-12-08T18:37:27.494Z"
   }
 ]
