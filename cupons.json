@@ -1,5 +1,45 @@
 [
   {
+    "codigo": "ECONOMIANOML",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/18uuUhK",
+    "loja": "Mercado Livre",
+    "data": "2026-12-09T13:54:43.640Z"
+  },
+  {
+    "codigo": "DESCONTODEHOJE",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2EvLwhe",
+    "loja": "Mercado Livre",
+    "data": "2026-12-09T13:54:43.640Z"
+  },
+  {
+    "codigo": "CUPOMDEOURO",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2WaVDCt",
+    "loja": "Mercado Livre",
+    "data": "2026-12-09T13:54:43.640Z"
+  },
+  {
+    "codigo": "CUPOMCOMDESCONTO",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/13Qyk5M",
+    "loja": "Mercado Livre",
+    "data": "2026-12-09T13:54:43.640Z"
+  },
+  {
     "codigo": "AQUITEMPROMO",
     "desconto": "10% OFF",
     "info": [

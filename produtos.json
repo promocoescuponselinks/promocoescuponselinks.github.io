@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/mixer-oster-processador-versatil-black-3-em-1/up/mlbu2799703975",
+    "titulo": "UMA MÃO NA RODA PRA TUA COZINHA",
+    "loja": "Mercado Livre",
+    "preco": 197.99,
+    "precoAntigo": null,
+    "cupom": "AQUITEMPROMO",
+    "link": "https://meli.la/1yKSMEq",
+    "produto": "https://www.mercadolivre.com.br/mixer-oster-processador-versatil-black-3-em-1/up/mlbu2799703975",
+    "imagem": "img/32a3c6d849eaaa95.jpg",
+    "data": "2026-12-09T13:54:41.930Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4723504371-relogio-masculino-original-olevs-2872-couro-luminoso-vintage-_jm",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "DESCONTODEHOJE",
+    "link": "https://meli.la/2giGhZM",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4723504371-relogio-masculino-original-olevs-2872-couro-luminoso-vintage-_jm",
+    "imagem": "img/0d328eae2f470398.jpg",
+    "data": "2026-12-09T13:53:57.360Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/smart-tvhisense-fhd-40-polegadas-40a4nv-com-hdr10-dts-virtual-x-compatibilidade-alexa/p/mlb50911983",
+    "titulo": "TV DE 40\" PRA PÔR NO SEU QUARTO!",
+    "loja": "Mercado Livre",
+    "preco": 1093,
+    "precoAntigo": 2599,
+    "cupom": "AQUITEMPROMO",
+    "link": "https://meli.la/2xpf1Cn",
+    "produto": "https://www.mercadolivre.com.br/smart-tvhisense-fhd-40-polegadas-40a4nv-com-hdr10-dts-virtual-x-compatibilidade-alexa/p/mlb50911983",
+    "imagem": "img/35f06a4bfc050ae7.jpg",
+    "data": "2026-12-09T13:52:43.564Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/creatina-growth-supplements-monohidratada-em-po-sem-sabor-x-250g/p/mlb19603205",
     "titulo": "37 CONTO NA CREATINA QUERIDINHA DA GROWTH",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-aramis-journey-stone-confortavel-estavel-casual-preto/up/mlbu3993215183",
     "imagem": "img/f46283e98c8e83d4.jpg",
     "data": "2026-12-08T00:52:21.313Z"
-  },
-  {
-    "id": "ae:1005011939901900",
-    "titulo": "Cenrr 98000pa aspirador de pó portátil sem fio, poderosa sucção forte, máquina de limpeza ",
-    "loja": "AliExpress",
-    "preco": 118.99,
-    "precoAntigo": 250.5,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3M7vVq5",
-    "produto": "ae:1005011939901900",
-    "imagem": "img/865002bf36640d91.jpg",
-    "data": "2026-12-08T00:49:59.745Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/principia-kit-hidratacao-e-protecao-ch-01-ps-01-fps-40-todo-tipo-de-pele-dianoite/p/mlb54847208",
-    "titulo": "KIT PRINCIPIA: HIDRATA E PROTEGE DO SOL",
-    "loja": "Mercado Livre",
-    "preco": 68.89,
-    "precoAntigo": 83,
-    "cupom": "",
-    "link": "https://meli.la/2K7mAWE",
-    "produto": "https://www.mercadolivre.com.br/principia-kit-hidratacao-e-protecao-ch-01-ps-01-fps-40-todo-tipo-de-pele-dianoite/p/mlb54847208",
-    "imagem": "img/0795cda12469e62a.jpg",
-    "data": "2026-12-08T00:48:00.485Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07xtft7g1",
-    "titulo": "PROMETA QUE VAI FAZER DURAR O MES TODO",
-    "loja": "Amazon",
-    "preco": 22.76,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07XTFT7G1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07xtft7g1",
-    "imagem": "img/3ee1e91f7224fac4.jpg",
-    "data": "2026-12-08T00:38:06.657Z"
   }
 ]
