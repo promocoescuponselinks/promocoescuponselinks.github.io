@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/stanley-texturizado-tampa-black-gloss/dp/b0gc93xgr6",
+    "titulo": "ELE VOLTOU, o stanley diferenciado",
+    "loja": "Amazon",
+    "preco": 104,
+    "precoAntigo": 219,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GC93XGR6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/stanley-texturizado-tampa-black-gloss/dp/b0gc93xgr6",
+    "imagem": "img/78109539b7f62b4f.jpg",
+    "data": "2026-12-09T23:26:15.650Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/gp/product/b00861cc7y",
+    "titulo": "JÁ TÁ PODENDO COMEÇAR OS TRABALHOS ?",
+    "loja": "Amazon",
+    "preco": 89.91,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00861CC7Y?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b00861cc7y",
+    "imagem": "img/abf08fcd839253c0.jpg",
+    "data": "2026-12-09T23:26:13.600Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/samsung-galaxy-watch8-smartwatch-40mm-bt-galaxy-ai-grafite/p/mlb52053098",
+    "titulo": "PRECINHO NO GALAXY WATCH 8",
+    "loja": "Mercado Livre",
+    "preco": 978,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2uYhdsZ",
+    "produto": "https://www.mercadolivre.com.br/samsung-galaxy-watch8-smartwatch-40mm-bt-galaxy-ai-grafite/p/mlb52053098",
+    "imagem": "img/3a00c437bd9f1c78.jpg",
+    "data": "2026-12-09T23:19:28.435Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/adidas-fragr%c3%a2ncia-esportiva-inspirada-futebol/dp/b0dcgpmfxm",
+    "titulo": "die meister, die besten, les grandes équipes, the champions 🎶",
+    "loja": "Amazon",
+    "preco": 81,
+    "precoAntigo": 140,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DCGPMFXM?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/adidas-fragr%c3%a2ncia-esportiva-inspirada-futebol/dp/b0dcgpmfxm",
+    "imagem": "img/82b6c18ace3412b6.jpg",
+    "data": "2026-12-09T23:17:58.641Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/fone-de-ouvido-basike-bluetooth-tws-esportivo-com-cancelamento-de-ruido-e-bateria-de-30h-na-cor-bege/p/mlb51438244",
     "titulo": "ATENÇÃO CORREDORES, esse não cai da orelha",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/monitor-portatil-156-tela-externa-hdr-ips-1080p-ultrafino/up/mlbu2939238991",
     "imagem": "img/312ecb388a4678fe.jpg",
     "data": "2026-12-08T18:37:27.494Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/samsung-galaxy-cancelamento-interprete-inteligente/dp/b0fp8t2rdc",
-    "titulo": "BUDS CORE NO PREÇÃO",
-    "loja": "Amazon",
-    "preco": 185,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FP8T2RDC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/samsung-galaxy-cancelamento-interprete-inteligente/dp/b0fp8t2rdc",
-    "imagem": "img/529abda4281a194c.jpg",
-    "data": "2026-12-08T18:29:59.647Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09k3mhlrc",
-    "titulo": "CASA PRO GELINHO",
-    "loja": "Amazon",
-    "preco": 686.77,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09K3MHLRC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09k3mhlrc",
-    "imagem": "img/3427a34900957b5e.jpg",
-    "data": "2026-12-08T18:29:57.490Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/multivitaminico-growth-supplements-em-capsula-sem-sabor-x-100g-de-120-un/p/mlb21555776",
-    "titulo": "SUA FALTA DE ENERGIA ACABA AGORA",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/34chMNG",
-    "produto": "https://www.mercadolivre.com.br/multivitaminico-growth-supplements-em-capsula-sem-sabor-x-100g-de-120-un/p/mlb21555776",
-    "imagem": "img/74a8461514ecabca.jpg",
-    "data": "2026-12-08T18:26:12.397Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/top-whey-bar-unidades-titanium/dp/b0b3241kvw",
-    "titulo": "PETISCO DE MAROMBA",
-    "loja": "Amazon",
-    "preco": 58.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0B3241KVW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/top-whey-bar-unidades-titanium/dp/b0b3241kvw",
-    "imagem": "img/a96f81c98fe2dfee.jpg",
-    "data": "2026-12-08T18:21:43.533Z"
   }
 ]
