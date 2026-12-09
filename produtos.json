@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0f496lhkn",
+    "titulo": "VERSÃO ELIXIR DO 212 BLACK",
+    "loja": "Amazon",
+    "preco": 442,
+    "precoAntigo": 838,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F496LHKN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f496lhkn",
+    "imagem": "img/ea1d8ab46006d5e6.jpg",
+    "data": "2026-12-09T19:30:47.753Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/aspirador-de-po-vertical-midea-1350w-2-em-1-cabo-de-5m-preto-e-azul/p/mlb54597339",
+    "titulo": "ASPIRADOR VERTICAL MIDEA: CASA LIMPA SEM DOR NAS COSTAS 🧹",
+    "loja": "Mercado Livre",
+    "preco": 136.16,
+    "precoAntigo": 299,
+    "cupom": "",
+    "link": "https://meli.la/2qzFoM1",
+    "produto": "https://www.mercadolivre.com.br/aspirador-de-po-vertical-midea-1350w-2-em-1-cabo-de-5m-preto-e-azul/p/mlb54597339",
+    "imagem": "img/a67f26eb8de668db.jpg",
+    "data": "2026-12-09T19:28:44.128Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/relogio-casio-feminino-original-vintage-prata-tamanho-mini/up/mlbu1449654932",
+    "titulo": "ESTILO RETRÔ DA CASIO",
+    "loja": "Mercado Livre",
+    "preco": 155,
+    "precoAntigo": 379,
+    "cupom": "MELIYR",
+    "link": "https://meli.la/2wAToEm",
+    "produto": "https://www.mercadolivre.com.br/relogio-casio-feminino-original-vintage-prata-tamanho-mini/up/mlbu1449654932",
+    "imagem": "img/b45d20172fc279ca.jpg",
+    "data": "2026-12-09T19:27:42.656Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3968615151-kit-2-bermudas-sarja-social-masculina-sport-fino-elastano-_jm",
+    "titulo": "KIT 2 BERMUDAS SARJA: ARRUMADO ATÉ NO CALOR",
+    "loja": "Mercado Livre",
+    "preco": 96.26,
+    "precoAntigo": 187.77,
+    "cupom": "MELIYR",
+    "link": "https://meli.la/28wQ4vx",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3968615151-kit-2-bermudas-sarja-social-masculina-sport-fino-elastano-_jm",
+    "imagem": "img/2f8afa9dd9ba8474.jpg",
+    "data": "2026-12-09T19:26:43.341Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5089419598-kit-6-cuecas-masculinas-boxer-variadas-alta-qualidade-aaa-_jm",
     "titulo": "CUPOM MERCADO LIVRE",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-arabe-hadi-niche-avenue-100-ml/p/mlb66794320",
     "imagem": "img/f05932cab49c9048.jpg",
     "data": "2026-12-08T15:17:56.637Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fmzrryfp",
-    "titulo": "DESPENCOU O PREÇO",
-    "loja": "Amazon",
-    "preco": 788,
-    "precoAntigo": 1999,
-    "cupom": "NATALFELIZ",
-    "link": "https://www.amazon.com.br/dp/B0FMZRRYFP?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fmzrryfp",
-    "imagem": "img/6dc5facfcb7da36a.jpg",
-    "data": "2026-12-08T15:15:42.070Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-sandrini-aero-rush-academia-confortavel/up/mlbu5567540316",
-    "titulo": "CXB DA SANDRINI PRA CORRIDA",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/2jobpHv",
-    "produto": "https://www.mercadolivre.com.br/tenis-sandrini-aero-rush-academia-confortavel/up/mlbu5567540316",
-    "imagem": "img/363deeda57dcd607.jpg",
-    "data": "2026-12-08T15:14:56.689Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/escrivaninha-industrial-em-l-berlim-mesa-escritorio-home-office-para-estudo-de-canto-em-mdf-cor-canela-preto/p/mlb50107021",
-    "titulo": "PRA COLOCAR NO SEU ESCRITÓRIO",
-    "loja": "Mercado Livre",
-    "preco": 189,
-    "precoAntigo": 399,
-    "cupom": "",
-    "link": "https://meli.la/2m4RkcJ",
-    "produto": "https://www.mercadolivre.com.br/escrivaninha-industrial-em-l-berlim-mesa-escritorio-home-office-para-estudo-de-canto-em-mdf-cor-canela-preto/p/mlb50107021",
-    "imagem": "img/1350a315f942a7c9.jpg",
-    "data": "2026-12-08T15:12:41.573Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mochila-classic-3-bars-logo-adidas-violeta-escuro-liso/p/mlb69355127",
-    "titulo": "MOCHILA ADIDAS DIFERENCIADA",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": 199,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/1GNDkHu",
-    "produto": "https://www.mercadolivre.com.br/mochila-classic-3-bars-logo-adidas-violeta-escuro-liso/p/mlb69355127",
-    "imagem": "img/dd0fb5b13226b076.jpg",
-    "data": "2026-12-08T15:10:27.171Z"
   }
 ]
