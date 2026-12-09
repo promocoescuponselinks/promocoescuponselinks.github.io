@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-6020414372-kit-10-calcinhas-feminina-algodo-tanga-lisa-macia-reforcada-_jm",
+    "titulo": "PRA DORMIR É MUITO CONFORTAVEL",
+    "loja": "Mercado Livre",
+    "preco": 33.54,
+    "precoAntigo": null,
+    "cupom": "MEGADESCONTO",
+    "link": "https://meli.la/2598ctt",
+    "produto": "https://produto.mercadolivre.com.br/mlb-6020414372-kit-10-calcinhas-feminina-algodo-tanga-lisa-macia-reforcada-_jm",
+    "imagem": "img/82fc575a0c035a9f.jpg",
+    "data": "2026-12-09T21:52:28.069Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dtvzyqqc",
+    "titulo": "SUA CHANCE DE TER UMA AIR FRYER",
+    "loja": "Amazon",
+    "preco": 110,
+    "precoAntigo": 174,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DTVZYQQC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dtvzyqqc",
+    "imagem": "img/7128136bc7a9407a.jpg",
+    "data": "2026-12-09T21:50:13.365Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b09vcj171s",
     "titulo": "ELE TÁ DE VOLTA, processador no precinho",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-3-camisetas-algodao-dia-dia-sandrini-basica-conforto/up/mlbu4521588980",
     "imagem": "img/dd75de8a701553d4.jpg",
     "data": "2026-12-08T17:30:42.290Z"
-  },
-  {
-    "id": "ae:1005007857255208",
-    "titulo": "CENRR 998000 PA aspirador de pó de carro poderoso portátil aspirador de pó para carro sem ",
-    "loja": "AliExpress",
-    "preco": 199.59,
-    "precoAntigo": 446,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4PsblK9",
-    "produto": "ae:1005007857255208",
-    "imagem": "img/2f35149dc2ed8e68.jpg",
-    "data": "2026-12-08T17:19:59.573Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5255550504-tinta-latex-anti-mofo-acrilica-parede-coral-coralar-cores-_jm",
-    "titulo": "BORA DAR UM TRATO NESSA PAREDE",
-    "loja": "Mercado Livre",
-    "preco": 53,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/2ZFPMmj",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5255550504-tinta-latex-anti-mofo-acrilica-parede-coral-coralar-cores-_jm",
-    "imagem": "img/044a03c765fd7154.jpg",
-    "data": "2026-12-08T17:16:27.329Z"
   }
 ]
