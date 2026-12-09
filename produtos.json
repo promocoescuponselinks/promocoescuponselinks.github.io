@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/stanley-flowstate-inoxid%c3%a1vel-isolamento-smoothies/dp/b0dy2nsyx6",
+    "titulo": "STANLEY PARCELADINHO",
+    "loja": "Amazon",
+    "preco": 139,
+    "precoAntigo": 319,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DY2NSYX6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/stanley-flowstate-inoxid%c3%a1vel-isolamento-smoothies/dp/b0dy2nsyx6",
+    "imagem": "img/d919707e3f505344.jpg",
+    "data": "2026-12-09T11:56:14.308Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/papel-toalha-snob-multiuso-folha-branca-360fls/dp/b0cfsdvhfr",
+    "titulo": "ESSE NÃO PODE FALTAR NA SUA CASA",
+    "loja": "Amazon",
+    "preco": 12,
+    "precoAntigo": 25,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CFSDVHFR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/papel-toalha-snob-multiuso-folha-branca-360fls/dp/b0cfsdvhfr",
+    "imagem": "img/758919b9c96d8f0c.jpg",
+    "data": "2026-12-09T11:56:12.197Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3893184499-bermuda-masculina-em-sarja-colorida-confort-elastano-koenig-_jm",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "CUPOMCOMDESCONTO",
+    "link": "https://meli.la/1NTCTmM",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3893184499-bermuda-masculina-em-sarja-colorida-confort-elastano-koenig-_jm",
+    "imagem": "img/7b6b751100cc20f9.jpg",
+    "data": "2026-12-09T11:51:41.760Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0fjsf5mp2",
+    "titulo": "CHEGA DE SENTAR NO DURO, por mais que você goste",
+    "loja": "Amazon",
+    "preco": 394,
+    "precoAntigo": 599,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FJSF5MP2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fjsf5mp2",
+    "imagem": "img/7639f7836e79f598.jpg",
+    "data": "2026-12-09T11:50:56.956Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b08932pldy",
     "titulo": "MENOS GORDURA NA SUA COZINHA",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-arabe-attar-al-wesal-wataniah-masculino-eau-de-perfum/p/mlb62129517",
     "imagem": "img/befdfc932893de72.jpg",
     "data": "2026-12-07T21:56:00.382Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b074lsyftj",
-    "titulo": "SEU CABELO AINDA TEM SALVAÇÃO...",
-    "loja": "Amazon",
-    "preco": 20.46,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B074LSYFTJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b074lsyftj",
-    "imagem": "img/998339bf0abebc1f.jpg",
-    "data": "2026-12-07T21:52:21.388Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1762179004-saltinho-baixo-feminino-sandalia-salto-grosso-nobuck-festa-_jm",
-    "titulo": "SANDÁLIA SALTINHO BAIXO, JÁ COMPROU TEU SAPATO PRA PASSAR O NATAL?",
-    "loja": "Mercado Livre",
-    "preco": 50.81,
-    "precoAntigo": 69.9,
-    "cupom": "",
-    "link": "https://meli.la/1jaGNtR",
-    "produto": "https://produto.mercadolivre.com.br/mlb-1762179004-saltinho-baixo-feminino-sandalia-salto-grosso-nobuck-festa-_jm",
-    "imagem": "img/1ea4b0147196f568.jpg",
-    "data": "2026-12-07T21:50:00.293Z"
-  },
-  {
-    "id": "ae:1005013288950013",
-    "titulo": "Brinquedo Fidget Clicker com Interruptor Mecânico, Keycap Iluminado DIY Impresso em 3D, In",
-    "loja": "AliExpress",
-    "preco": 11.07,
-    "precoAntigo": 23.3,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3bc049f",
-    "produto": "ae:1005013288950013",
-    "imagem": "img/6a2e077d95f0b2b1.jpg",
-    "data": "2026-12-07T21:49:59.758Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/copo-termico-stanley-quencher-887ml-com-alca-em-aco-inox-rose-quartz-08149-01/p/mlb23955685",
-    "titulo": "STANLEY QUENCHER 887ML: GELADO DE MANHÃ ATÉ A NOITE",
-    "loja": "Mercado Livre",
-    "preco": 164.43,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/2hTLf3W",
-    "produto": "https://www.mercadolivre.com.br/copo-termico-stanley-quencher-887ml-com-alca-em-aco-inox-rose-quartz-08149-01/p/mlb23955685",
-    "imagem": "img/98a96e3e5b1eb84f.jpg",
-    "data": "2026-12-07T21:42:00.104Z"
   }
 ]
