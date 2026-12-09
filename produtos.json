@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fpntyb2l",
+    "titulo": "CUIDADO PRA NÃO DERRUBAR AS PAREDES",
+    "loja": "Amazon",
+    "preco": 147.83,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FPNTYB2L?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fpntyb2l",
+    "imagem": "img/0e28c4dfba7fa3d6.jpg",
+    "data": "2026-12-09T00:52:02.173Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/pre-treino-prohibido-360g-sabor-cotton-candy-formula-avancada-contendo-creatina-beta-alanina-taurina-l-tirosina-l-alanina-cafeina-arginina-e-palatinose-extra-forte/p/mlb21140487",
+    "titulo": "PRA NÃO MORRER NA TERCEIRA SÉRIE",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 125,
+    "cupom": "VOLTAAQUI",
+    "link": "https://meli.la/12GDBif",
+    "produto": "https://www.mercadolivre.com.br/pre-treino-prohibido-360g-sabor-cotton-candy-formula-avancada-contendo-creatina-beta-alanina-taurina-l-tirosina-l-alanina-cafeina-arginina-e-palatinose-extra-forte/p/mlb21140487",
+    "imagem": "img/a00e3e3122c904c0.jpg",
+    "data": "2026-12-09T00:50:13.531Z"
+  },
+  {
+    "id": "ae:1005011991636922",
+    "titulo": "50 Folhas/Rolo de Pano de Microfibra Reutilizável Dupla Face para Limpeza de Louças, Utens",
+    "loja": "AliExpress",
+    "preco": 27.19,
+    "precoAntigo": 54.38,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3zk33gt",
+    "produto": "ae:1005011991636922",
+    "imagem": "img/a241a9cdb55cb597.jpg",
+    "data": "2026-12-09T00:49:59.539Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/coffret-armani-beauty-my-way-edp-feminino-90-ml-eau-de-parfum/p/mlb69621282",
     "titulo": "ARMANI MY WAY: O PRESENTE QUE ELA VAI AMAR 🎁",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-masculino-grand-court-base-30-adidas/up/mlbu5291996964",
     "imagem": "img/ce197016f117f43c.jpg",
     "data": "2026-12-07T19:30:00.268Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-presente-floratta-red-2-itens-o-boticario/up/mlbu5345755782",
-    "titulo": "KIT FLORATTA RED 2 ITENS: MIMO CERTEIRO PRO AMIGO SECRETO",
-    "loja": "Mercado Livre",
-    "preco": 70.71,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2hmEKyu",
-    "produto": "https://www.mercadolivre.com.br/kit-presente-floratta-red-2-itens-o-boticario/up/mlbu5345755782",
-    "imagem": "img/608eee0a7991f7a0.jpg",
-    "data": "2026-12-07T19:28:01.679Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/webcam-4k-microfone-foco-automatico-120-usb-camera-para-pc/up/mlbu3875221993",
-    "titulo": "MUITO CxB NESSA WEBCAM",
-    "loja": "Mercado Livre",
-    "preco": 133,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/2SSAxve",
-    "produto": "https://www.mercadolivre.com.br/webcam-4k-microfone-foco-automatico-120-usb-camera-para-pc/up/mlbu3875221993",
-    "imagem": "img/800c4e6bfa012082.jpg",
-    "data": "2026-12-07T19:23:05.748Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dr39grhw",
-    "titulo": "MACH3 CARBONO: BARBA FEITA SEM IRRITAR",
-    "loja": "Amazon",
-    "preco": 21.82,
-    "precoAntigo": 32.5,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DR39GRHW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dr39grhw",
-    "imagem": "img/91da5a15c56dbf78.jpg",
-    "data": "2026-12-07T19:22:03.860Z"
   }
 ]
