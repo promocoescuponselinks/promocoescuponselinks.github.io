@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005009045308370",
+    "titulo": "Conjunto de ferramentas manuais para automóveis, kit de ferramentas para desmontagem de au",
+    "loja": "AliExpress",
+    "preco": 11.42,
+    "precoAntigo": 24.31,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4PrwGgz",
+    "produto": "ae:1005009045308370",
+    "imagem": "img/3c894878fd93a8ad.jpg",
+    "data": "2026-12-09T15:36:43.247Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-growth-daily-whey-protein-chocolate-800g-creatina-monohidratada-250g/up/mlbu4047725260",
     "titulo": "KIT PRA GANHAR MASSA E FORÇA COM WHEY E CREATINA NO MESMO PACOTE",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/munhequeira-puxador-polia-pulley-crossover-ajustavel-o-par/up/mlbu4486490954",
     "imagem": "img/3e43e59ea496c2e5.jpg",
     "data": "2026-12-08T11:35:11.063Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/zaad-eau-de-parfum-50ml-o-boticario/up/mlbu6053977090",
-    "titulo": "PERFUMAÇO NACIONAL",
-    "loja": "Mercado Livre",
-    "preco": 167,
-    "precoAntigo": 259,
-    "cupom": "",
-    "link": "https://meli.la/1JZYQa5",
-    "produto": "https://www.mercadolivre.com.br/zaad-eau-de-parfum-50ml-o-boticario/up/mlbu6053977090",
-    "imagem": "img/e287ff542351e06d.jpg",
-    "data": "2026-12-08T11:29:56.266Z"
   }
 ]
