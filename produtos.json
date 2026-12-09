@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005010332470180",
+    "titulo": "Pinças de cozinha longas em aço inoxidável, antiderrapantes e resistentes ao calor, ideais",
+    "loja": "AliExpress",
+    "preco": 11.61,
+    "precoAntigo": 25.8,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3CpPFGD",
+    "produto": "ae:1005010332470180",
+    "imagem": "img/090c0738230a796a.jpg",
+    "data": "2026-12-09T04:19:54.973Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0h764vj3v",
     "titulo": "Oferta",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-10-potes-hermeticos-vidro-370ml-starhouse-marmita-forno-micro-ondas-airfryer-com-4-travas-de-super-vedacao/p/mlb53222545",
     "imagem": "img/d2b4d8343d94edca.jpg",
     "data": "2026-12-07T20:18:00.575Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/carregador-portatil-power-bank-20000mah-turbo-celular-carga-rapida-225w-premium-display-visor-grande-universal-usb-c-viagens-los-e-android-compativel-com-iphone-samsung-motorola-xiaomi-preto-nixzen/p/mlb70514531",
-    "titulo": "ATENCAO DONOS DE IPHONE",
-    "loja": "Mercado Livre",
-    "preco": 68,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/2kLnG6C",
-    "produto": "https://www.mercadolivre.com.br/carregador-portatil-power-bank-20000mah-turbo-celular-carga-rapida-225w-premium-display-visor-grande-universal-usb-c-viagens-los-e-android-compativel-com-iphone-samsung-motorola-xiaomi-preto-nixzen/p/mlb70514531",
-    "imagem": "img/c486eb804dace142.jpg",
-    "data": "2026-12-07T20:16:20.842Z"
   }
 ]
