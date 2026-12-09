@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/heinz-ketchup-zero-a%c3%a7%c3%bacar-530g/dp/b0gr1w4gcp",
+    "titulo": "BOTO ATÉ NO MIOJO",
+    "loja": "Amazon",
+    "preco": 10.42,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GR1W4GCP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/heinz-ketchup-zero-a%c3%a7%c3%bacar-530g/dp/b0gr1w4gcp",
+    "imagem": "img/09eb0c00cead36c9.jpg",
+    "data": "2026-12-09T01:53:37.267Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/coqueteleira-shaker-verde-tiffany-academia-600ml-3vs-nutrition/p/mlb50032140",
+    "titulo": "CHEGA DE FAZER O PRÉ TREINO NA GARRAFA DE DOLLY",
+    "loja": "Mercado Livre",
+    "preco": 14,
+    "precoAntigo": 29,
+    "cupom": "TOPACHADO",
+    "link": "https://meli.la/2DjgrR9",
+    "produto": "https://www.mercadolivre.com.br/coqueteleira-shaker-verde-tiffany-academia-600ml-3vs-nutrition/p/mlb50032140",
+    "imagem": "img/6c8c6f60e4006eb1.jpg",
+    "data": "2026-12-09T01:51:22.022Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/body-splash-natura-humor-proprio-colonia-corporal-feminino-200ml/p/mlb36619534",
     "titulo": "BORRIFA ANTES DE SAIR DE CASA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fonte-de-alimentacao-600w-gs600-80-plus-white-gamemax-cor-preto/p/mlb22211506",
     "imagem": "img/20f2aaaa14521555.jpg",
     "data": "2026-12-07T20:04:00.200Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-5-tapetes-banheiro-algodao-toalhas-brk-felpudo-mali-45x70cm/p/mlb46124530",
-    "titulo": "PRA NÃO MOLHAR O BANHEIRO TODO",
-    "loja": "Mercado Livre",
-    "preco": 45.92,
-    "precoAntigo": 53,
-    "cupom": "CANTONOVO",
-    "link": "https://meli.la/129UbLh",
-    "produto": "https://www.mercadolivre.com.br/kit-5-tapetes-banheiro-algodao-toalhas-brk-felpudo-mali-45x70cm/p/mlb46124530",
-    "imagem": "img/5cd39ce4b89de7d0.jpg",
-    "data": "2026-12-07T20:02:00.446Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/micro-ondas-philco-28l-pintura-limpa-facil-pmo30e/p/mlb54229792",
-    "titulo": "CHEGA DE COMER MARMITA GELADA",
-    "loja": "Mercado Livre",
-    "preco": 749,
-    "precoAntigo": 999,
-    "cupom": "",
-    "link": "https://meli.la/176aL5z",
-    "produto": "https://www.mercadolivre.com.br/micro-ondas-philco-28l-pintura-limpa-facil-pmo30e/p/mlb54229792",
-    "imagem": "img/59c327a65484b40b.jpg",
-    "data": "2026-12-07T20:00:00.305Z"
   }
 ]
