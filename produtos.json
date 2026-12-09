@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0h764vj3v",
+    "titulo": "Oferta",
+    "loja": "Amazon",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H764VJ3V?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h764vj3v",
+    "imagem": "img/35c415d4102191bb.jpg",
+    "data": "2026-12-09T03:27:22.421Z"
+  },
+  {
     "id": "ae:1005011587356095",
     "titulo": "Relógio Masculino, Relógio de Quartzo com Calendário para Homens de Negócios",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/carregador-portatil-power-bank-20000mah-turbo-celular-carga-rapida-225w-premium-display-visor-grande-universal-usb-c-viagens-los-e-android-compativel-com-iphone-samsung-motorola-xiaomi-preto-nixzen/p/mlb70514531",
     "imagem": "img/c486eb804dace142.jpg",
     "data": "2026-12-07T20:16:20.842Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-14-potes-hermeticos-organizador-mantimentos-cozinha-transparente-empilhavel-com-trava-de-vedacao-total-armazenamento-pratico-para-armario-e-despensa/p/mlb64365348",
-    "titulo": "ESSES POTES VALEM MUITO A PENA",
-    "loja": "Mercado Livre",
-    "preco": 88,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/31mTmTB",
-    "produto": "https://www.mercadolivre.com.br/jogo-14-potes-hermeticos-organizador-mantimentos-cozinha-transparente-empilhavel-com-trava-de-vedacao-total-armazenamento-pratico-para-armario-e-despensa/p/mlb64365348",
-    "imagem": "img/6c51d2baabd95c56.jpg",
-    "data": "2026-12-07T20:16:01.132Z"
   }
 ]
