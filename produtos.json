@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fqhcz6k5",
+    "titulo": "SÓ UMA LEMBRANCINHA DE NATAL...",
+    "loja": "Amazon",
+    "preco": 10299,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FQHCZ6K5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fqhcz6k5",
+    "imagem": "img/2594430f9db3f30c.jpg",
+    "data": "2026-12-09T12:11:57.001Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-9-pares-meias-kappa-sapatilha-soquete-invisivel-original/up/mlbu4518093634",
+    "titulo": "BAIXOU AS MEIAS DA KAPPA",
+    "loja": "Mercado Livre",
+    "preco": 56,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1qvt8Bj",
+    "produto": "https://www.mercadolivre.com.br/kit-9-pares-meias-kappa-sapatilha-soquete-invisivel-original/up/mlbu4518093634",
+    "imagem": "img/2d5672c6f4c23c21.jpg",
+    "data": "2026-12-09T12:08:56.746Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/bold-wafer-sabor-chocolate-ao-leite-10g-de-proteina-40g-12-un/p/mlb80343568",
     "titulo": "MEU CAFÉ DA MANHÃ FOI ESSE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b09smbb1kn",
     "imagem": "img/b5ee1266011cc5c8.jpg",
     "data": "2026-12-07T22:11:53.230Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4240314159-calca-legging-fitness-zero-transparncia-cintura-alta-koenig-_jm",
-    "titulo": "20 REAIS NA CALÇA LEGGING",
-    "loja": "Mercado Livre",
-    "preco": 22,
-    "precoAntigo": 59,
-    "cupom": "HORADOCUPOM",
-    "link": "https://meli.la/1QTLZUN",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4240314159-calca-legging-fitness-zero-transparncia-cintura-alta-koenig-_jm",
-    "imagem": "img/05ff97f0c604ea3b.jpg",
-    "data": "2026-12-07T22:10:20.909Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-7069019464-tnis-vans-ultrarange-vr3-neo-preto-azul-branco-34-ao-43-_jm",
-    "titulo": "VANS ULTRARANGE VR3 🏴‍☠️ PRA EXPLORAR A CIDADE",
-    "loja": "Mercado Livre",
-    "preco": 87.94,
-    "precoAntigo": 349,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/2FycL8m",
-    "produto": "https://produto.mercadolivre.com.br/mlb-7069019464-tnis-vans-ultrarange-vr3-neo-preto-azul-branco-34-ao-43-_jm",
-    "imagem": "img/66d52eb53a8a0967.jpg",
-    "data": "2026-12-07T22:01:59.802Z"
   }
 ]
