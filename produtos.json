@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b09vcj171s",
+    "titulo": "ELE TÁ DE VOLTA, processador no precinho",
+    "loja": "Amazon",
+    "preco": 453,
+    "precoAntigo": 799,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09VCJ171S?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09vcj171s",
+    "imagem": "img/44b4d6649a04f2dc.jpg",
+    "data": "2026-12-09T21:43:34.106Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/parmalat-wheyfit-bebida-chocolate-prote%c3%adna/dp/b0cls7b3cz",
+    "titulo": "Pack com 12 Unidades Parmalat WheyFit 250ml com 15g de Proteína",
+    "loja": "Amazon",
+    "preco": 129,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CLS7B3CZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/parmalat-wheyfit-bebida-chocolate-prote%c3%adna/dp/b0cls7b3cz",
+    "imagem": "img/cc7c644a829d4734.jpg",
+    "data": "2026-12-09T21:43:31.836Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mini-mixer-misturador-de-bebidas-eletrico-2-em-1-portatil-recarregavel-mexedor-de-ovos-leite-whey-cafe-espuma-shake-drinks-capuccino-suco-blackbom/p/mlb67146264",
+    "titulo": "CHEGA DE WHEY EMPELOTADO",
+    "loja": "Mercado Livre",
+    "preco": 19,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1tXQn8k",
+    "produto": "https://www.mercadolivre.com.br/mini-mixer-misturador-de-bebidas-eletrico-2-em-1-portatil-recarregavel-mexedor-de-ovos-leite-whey-cafe-espuma-shake-drinks-capuccino-suco-blackbom/p/mlb67146264",
+    "imagem": "img/53d424d444d4d593.jpg",
+    "data": "2026-12-09T21:38:58.528Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jogo-de-sobremesa-tigela-bowl-6-em-vidro-desenhado-transparente/p/mlb73970299",
+    "titulo": "PRA IMPRESSIONAR AS VISITAS",
+    "loja": "Mercado Livre",
+    "preco": 19,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://meli.la/1SSJhnz",
+    "produto": "https://www.mercadolivre.com.br/jogo-de-sobremesa-tigela-bowl-6-em-vidro-desenhado-transparente/p/mlb73970299",
+    "imagem": "img/6e664f9f4a395c4e.jpg",
+    "data": "2026-12-09T21:38:13.498Z"
+  },
+  {
+    "id": "ae:1005009407838048",
+    "titulo": "ATTACK SHARK X68HE X68Pro He Teclado Mecânico Magnético para Pro Gaming 0.01mm Trigg Rápid",
+    "loja": "AliExpress",
+    "preco": 272.26,
+    "precoAntigo": 649.02,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3GPpnSN",
+    "produto": "ae:1005009407838048",
+    "imagem": "img/dd2ef9d97f958e52.jpg",
+    "data": "2026-12-09T21:36:43.048Z"
+  },
+  {
     "id": "https://www.amazon.com.br/pequeno-pr%c3%adncipe-almofadada-aquarelas-originais/dp/6559801365",
     "titulo": "O HOMEM QUE NÃO LEU, AINDA É UM MENINO",
     "loja": "Amazon",
@@ -3538,65 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5255550504-tinta-latex-anti-mofo-acrilica-parede-coral-coralar-cores-_jm",
     "imagem": "img/044a03c765fd7154.jpg",
     "data": "2026-12-08T17:16:27.329Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-flyer-runner-mesh-feminino-puma/p/mlb65637350",
-    "titulo": "TÊNIS PUMA FEMININO PRA CORRER E TREINAR COM LEVEZA E VENTILAÇÃO NOS PÉS",
-    "loja": "Mercado Livre",
-    "preco": 187.99,
-    "precoAntigo": 249.99,
-    "cupom": "",
-    "link": "https://meli.la/1xa9ASr",
-    "produto": "https://www.mercadolivre.com.br/tenis-flyer-runner-mesh-feminino-puma/p/mlb65637350",
-    "imagem": "img/3ba7db0796e6d771.jpg",
-    "data": "2026-12-08T17:16:01.438Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/desodorante-antitranspirante-lavanda-balanceado-secret/dp/b07cn97914",
-    "titulo": "JÁ VIU O PREÇO DISSO NO MERCADO?",
-    "loja": "Amazon",
-    "preco": 17,
-    "precoAntigo": 27,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07CN97914?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/desodorante-antitranspirante-lavanda-balanceado-secret/dp/b07cn97914",
-    "imagem": "img/cf2cae449815c838.jpg",
-    "data": "2026-12-08T17:15:42.748Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/ra%c3%a7%c3%a3o-%c3%9amida-whiskas-frango-adultos/dp/b0f96f3cxl",
-    "titulo": "SEU BICHANO VAI ADORAR",
-    "loja": "Amazon",
-    "preco": 71,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F96F3CXL?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/ra%c3%a7%c3%a3o-%c3%9amida-whiskas-frango-adultos/dp/b0f96f3cxl",
-    "imagem": "img/a7f4dac0ca5cd566.jpg",
-    "data": "2026-12-08T17:12:42.530Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dqtz2pdd",
-    "titulo": "SHAMPOO DE QUALIDADE PREMIUM",
-    "loja": "Amazon",
-    "preco": 168,
-    "precoAntigo": 259,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DQTZ2PDD?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dqtz2pdd",
-    "imagem": "img/9d6fb8dd3061de15.jpg",
-    "data": "2026-12-08T17:09:44.398Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/proteina-atlhetica-nutrition-best-whey-em-po-sabor-toddy-x-900g/p/mlb40941628",
-    "titulo": "NÃO ESQUECE DO TODDY",
-    "loja": "Mercado Livre",
-    "preco": 165,
-    "precoAntigo": 228,
-    "cupom": "VIDASAUDAVEL",
-    "link": "https://meli.la/1Qbb9jm",
-    "produto": "https://www.mercadolivre.com.br/proteina-atlhetica-nutrition-best-whey-em-po-sabor-toddy-x-900g/p/mlb40941628",
-    "imagem": "img/13a9847435303a4c.jpg",
-    "data": "2026-12-08T17:09:42.446Z"
   }
 ]
