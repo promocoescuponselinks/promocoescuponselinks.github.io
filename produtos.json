@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/product/b0cqkfjx8s",
+    "titulo": "UM MIMO PRA SUA JUBA",
+    "loja": "Amazon",
+    "preco": 21.84,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CQKFJX8S?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b0cqkfjx8s",
+    "imagem": "img/f875d71f2f815e46.jpg",
+    "data": "2026-12-09T19:15:49.629Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-casual-democrata-jake-sapatenis-couro/up/mlbu4265608599",
+    "titulo": "DEMOCRATA PRA QUEM TEM ESTILO",
+    "loja": "Mercado Livre",
+    "preco": 175,
+    "precoAntigo": 319,
+    "cupom": "MELIYR",
+    "link": "https://meli.la/1RNgxRK",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-casual-democrata-jake-sapatenis-couro/up/mlbu4265608599",
+    "imagem": "img/095575cbadbfb81a.jpg",
+    "data": "2026-12-09T19:14:13.007Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-6032297150-dropset-control-trainer-adidas-_jm",
     "titulo": "ADIDAS DROPSET CONTROL: ESTABILIDADE PRA TREINAR BEM",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-arabe-opulent-dubai-eau-de-parfum-100-ml-original-com-nf/p/mlb79171114",
     "imagem": "img/1e73f34014ec37b4.jpg",
     "data": "2026-12-08T15:01:27.119Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5208803360-oculos-de-sol-esportivo-estilo-radar-ciclismo-ev-espelhado-_jm",
-    "titulo": "NOVO CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 999,
-    "precoAntigo": null,
-    "cupom": "5YMELI",
-    "link": "https://meli.la/22Qi8ZC",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5208803360-oculos-de-sol-esportivo-estilo-radar-ciclismo-ev-espelhado-_jm",
-    "imagem": "img/d6ae06aea2fff809.jpg",
-    "data": "2026-12-08T15:00:43.678Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-12-utensilios-de-silicone-com-cabo-de-madeira-marca-aristus-com-alta-resistencia-duravel-e-com-design-moderno-perfeito-para-sua-cozinha-cor-cinza/p/mlb57662272",
-    "titulo": "12 UTENSÍLIOS DE SILICONE NO PRECINHO PRA SUA COZINHA",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2NFazK1",
-    "produto": "https://www.mercadolivre.com.br/kit-12-utensilios-de-silicone-com-cabo-de-madeira-marca-aristus-com-alta-resistencia-duravel-e-com-design-moderno-perfeito-para-sua-cozinha-cor-cinza/p/mlb57662272",
-    "imagem": "img/6a92d85e9ca3ad2e.jpg",
-    "data": "2026-12-08T15:00:03.240Z"
   }
 ]
