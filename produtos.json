@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/faqueiro-inox-buzios-tramontina-23799/dp/b0789m146b",
+    "titulo": "JA PODE PARAR DE USAR TALHER DE PLASTICO",
+    "loja": "Amazon",
+    "preco": 58.74,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0789M146B?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/faqueiro-inox-buzios-tramontina-23799/dp/b0789m146b",
+    "imagem": "img/d88a9e85ca69b194.jpg",
+    "data": "2026-12-09T23:50:59.282Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/luminaria-noturno-robo-bluetooth-som-branco/p/mlb77979592",
     "titulo": "A GALÁXIA INTEIRA NO SEU QUARTO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-arabe-feminino-fakhar-rose-eau-de-parfum-100-ml/p/mlb28060225",
     "imagem": "img/5790150fbd38ba8a.jpg",
     "data": "2026-12-08T19:04:01.685Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/deo-parfum-natura-una-blush-feminino-75ml/p/mlb28111255",
-    "titulo": "NATURA UNA BLUSH: DELICADEZA QUE PERMANECE",
-    "loja": "Mercado Livre",
-    "preco": 150,
-    "precoAntigo": 177,
-    "cupom": "MELIUM",
-    "link": "https://meli.la/2db4Ndy",
-    "produto": "https://www.mercadolivre.com.br/deo-parfum-natura-una-blush-feminino-75ml/p/mlb28111255",
-    "imagem": "img/12c6b33113acbb27.jpg",
-    "data": "2026-12-08T19:02:02.770Z"
   }
 ]
