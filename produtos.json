@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4166639491-kit-4-short-tactel-leve-moda-praia-liso-bermuda-masculina-_jm",
+    "titulo": "4 SHORTS DE TACTEL PRA CURTIR O FDS NA PISCINA",
+    "loja": "Mercado Livre",
+    "preco": 64.79,
+    "precoAntigo": 129.9,
+    "cupom": "RELAXADOSTORE10",
+    "link": "https://meli.la/2RTdmbD",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4166639491-kit-4-short-tactel-leve-moda-praia-liso-bermuda-masculina-_jm",
+    "imagem": "img/05ed753ddbccd4a7.jpg",
+    "data": "2026-12-09T17:54:43.768Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4349746603-kit-4-camisetas-canelada-americana-masculina-ribana-premium-_jm",
+    "titulo": "Kit 4 Camisetas Canelada Americana Masculina Ribana",
+    "loja": "Mercado Livre",
+    "preco": 131.5,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2gMR9nj",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4349746603-kit-4-camisetas-canelada-americana-masculina-ribana-premium-_jm",
+    "imagem": "img/7cc99ec603984af2.jpg",
+    "data": "2026-12-09T17:50:43.546Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/polo-feminina-listrada-em-algodao-hering-adulto/up/mlbu5842718247",
+    "titulo": "LINDA E CONFORTÁVEL",
+    "loja": "Mercado Livre",
+    "preco": 73,
+    "precoAntigo": 169,
+    "cupom": "",
+    "link": "https://meli.la/1ct8S7X",
+    "produto": "https://www.mercadolivre.com.br/polo-feminina-listrada-em-algodao-hering-adulto/up/mlbu5842718247",
+    "imagem": "img/be359f2498e4018f.jpg",
+    "data": "2026-12-09T17:49:27.437Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/soprador-de-ar-turbo-21v-portatil-bateria-recarregavel-potente-para-folhas-po-limpeza-carro-tso-21a-the-black-tools/p/mlb55024225",
     "titulo": "SOPRADOR TURBO PRA LIMPAR TUDO EM SEGUNDOS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/freezer-horizontal-electrolux-400l-smart-bivolt-hi440t-cor-branco/p/mlb75491462",
     "imagem": "img/1999581728b52210.jpg",
     "data": "2026-12-08T13:01:26.237Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b000ieqqce",
-    "titulo": "VERSACE PARCELADINHO",
-    "loja": "Amazon",
-    "preco": 375,
-    "precoAntigo": 498,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B000IEQQCE?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b000ieqqce",
-    "imagem": "img/8ca38d440860e34c.jpg",
-    "data": "2026-12-08T12:56:11.439Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b0c3sm52xx",
-    "titulo": "REFIL DO SHAMPOO ANTI-CALVO",
-    "loja": "Amazon",
-    "preco": 52,
-    "precoAntigo": 84,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C3SM52XX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b0c3sm52xx",
-    "imagem": "img/db83cd164059426d.jpg",
-    "data": "2026-12-08T12:50:11.571Z"
-  },
-  {
-    "id": "ae:1005007987814586",
-    "titulo": "Mouse Gamer Tri-Mode ATTACK SHARK X11, Sensor PAW3311, 800-22000DPI, 400IPS, Aceleração de",
-    "loja": "AliExpress",
-    "preco": 129.59,
-    "precoAntigo": 289.59,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3ecg8lP",
-    "produto": "ae:1005007987814586",
-    "imagem": "img/4cdb0c1ef712ddf4.jpg",
-    "data": "2026-12-08T12:50:00.275Z"
   }
 ]
