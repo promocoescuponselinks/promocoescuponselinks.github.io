@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/paco-rabanne-million-homme-200ml/dp/b00384ybe6",
+    "titulo": "ONE MILLION PARCELADINHO 🤏",
+    "loja": "Amazon",
+    "preco": 547,
+    "precoAntigo": 959,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00384YBE6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/paco-rabanne-million-homme-200ml/dp/b00384ybe6",
+    "imagem": "img/ce4a680233496c52.jpg",
+    "data": "2026-12-09T19:52:32.773Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-2-cuecas-boxer-algodao-cotton-confortavel-calvin-klein/up/mlbu3917862892",
+    "titulo": "GAIOLA DE LUXO PRO SEU PASSARINHO",
+    "loja": "Mercado Livre",
+    "preco": 78,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://meli.la/1ahUXDs",
+    "produto": "https://www.mercadolivre.com.br/kit-2-cuecas-boxer-algodao-cotton-confortavel-calvin-klein/up/mlbu3917862892",
+    "imagem": "img/2e8513a30095defb.jpg",
+    "data": "2026-12-09T19:51:42.744Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/essence-parfum-intense-unissex-100ml/dp/b0d8j3gfbs",
+    "titulo": "PERFUMAÇO DA CALVIN KLEIN",
+    "loja": "Amazon",
+    "preco": 305,
+    "precoAntigo": 589,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D8J3GFBS?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/essence-parfum-intense-unissex-100ml/dp/b0d8j3gfbs",
+    "imagem": "img/a5fbf8cc35245b06.jpg",
+    "data": "2026-12-09T19:47:17.895Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-3-camisetas-regata-americana-masculina-treino-basica/up/mlbu5995765069",
     "titulo": "25 CONTO CADDAD REGATA AMERICANA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-jogo-de-ferramentas-oficina-222-itens-cr-v-master-maleta/up/mlbu3882784121",
     "imagem": "img/75ca47ed984c8301.jpg",
     "data": "2026-12-08T15:46:02.351Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-malha-peruana-masculina-premium-algodao/up/mlbu6165944599",
-    "titulo": "MENOS DE 50 CONTO PRA USAR MALHA PERUANA",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/1JFPH2S",
-    "produto": "https://www.mercadolivre.com.br/camiseta-malha-peruana-masculina-premium-algodao/up/mlbu6165944599",
-    "imagem": "img/0c339a398766313d.jpg",
-    "data": "2026-12-08T15:38:56.555Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/antitranspirante-gillette-cool-wave-113g/dp/b00104mlg6",
-    "titulo": "GILLETTE NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 24,
-    "precoAntigo": 37,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00104MLG6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/antitranspirante-gillette-cool-wave-113g/dp/b00104mlg6",
-    "imagem": "img/c440abada5cf7d4f.jpg",
-    "data": "2026-12-08T15:37:27.019Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/guarda-sol-grande-240m-inclinavel-praia-piscina-fps-bolsa/up/mlbu5816821497",
-    "titulo": "PRA NÃO PRECISAR ALUGAR NA PRAIA",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/2khiTu3",
-    "produto": "https://www.mercadolivre.com.br/guarda-sol-grande-240m-inclinavel-praia-piscina-fps-bolsa/up/mlbu5816821497",
-    "imagem": "img/71d07507275dc918.jpg",
-    "data": "2026-12-08T15:34:26.720Z"
   }
 ]
