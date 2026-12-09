@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/repara%c3%a7%c3%a3o-molecular-reconstr%c3%b3i-cut%c3%adculas-pr%c3%a9-lavagem/dp/b0f6nn7sbx",
+    "titulo": "SEU CABELO VAI TE AGRADECER",
+    "loja": "Amazon",
+    "preco": 65.89,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F6NN7SBX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/repara%c3%a7%c3%a3o-molecular-reconstr%c3%b3i-cut%c3%adculas-pr%c3%a9-lavagem/dp/b0f6nn7sbx",
+    "imagem": "img/2ce919028616ac53.jpg",
+    "data": "2026-12-09T14:50:12.339Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/barra-fixa-de-parede-pull-up-modelo-externo-interno-completa/up/mlbu1417690491",
     "titulo": "BARRA FIXA PRA TREINAR EM CASA COM TRÍCEPS E PARALELA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005010706708624",
     "imagem": "img/42e661a0267f65e1.jpg",
     "data": "2026-12-08T08:19:59.015Z"
-  },
-  {
-    "id": "ae:1005010254182888",
-    "titulo": "Conjunto de Utensílios de Silicone para Cozinha com 6 Peças, Espátula de Creme, Espátula, ",
-    "loja": "AliExpress",
-    "preco": 18.1,
-    "precoAntigo": 46.02,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c40TxNcD",
-    "produto": "ae:1005010254182888",
-    "imagem": "img/849a640f3c832f57.jpg",
-    "data": "2026-12-08T06:50:00.443Z"
   }
 ]
