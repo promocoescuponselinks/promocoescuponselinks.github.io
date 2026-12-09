@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/galaxy-tab-a11-64gb-4gb-ram-tela-de-87-bateria-5100ma-cinza/p/mlb65189679",
+    "titulo": "O TABLET DOS ESTUDANTES NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 895,
+    "precoAntigo": null,
+    "cupom": "AQUITEMPROMO",
+    "link": "https://meli.la/12FW6G5",
+    "produto": "https://www.mercadolivre.com.br/galaxy-tab-a11-64gb-4gb-ram-tela-de-87-bateria-5100ma-cinza/p/mlb65189679",
+    "imagem": "img/c21e94bc14f8eca8.jpg",
+    "data": "2026-12-09T13:14:11.971Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3970370255-opk-relogio-masculino-quartz-original-em-aco-inoxidavel-6026-_jm",
+    "titulo": "RELÓGIO OPK PRA TU ANDAR ESTILOSO",
+    "loja": "Mercado Livre",
+    "preco": 84,
+    "precoAntigo": 225.72,
+    "cupom": "MELICOMPRAAI",
+    "link": "https://meli.la/346v5YC",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3970370255-opk-relogio-masculino-quartz-original-em-aco-inoxidavel-6026-_jm",
+    "imagem": "img/cab63ed8f30cfb5e.jpg",
+    "data": "2026-12-09T13:12:43.661Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0gyq8q5qr",
+    "titulo": "TCL QLED DE 50\" VALENDO DEMAIS",
+    "loja": "Amazon",
+    "preco": 1899,
+    "precoAntigo": 2999,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GYQ8Q5QR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gyq8q5qr",
+    "imagem": "img/12043a0a89e279ac.jpg",
+    "data": "2026-12-09T13:08:57.350Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/smart-tv-55-panasonic-qled-w80cpb-google-tv-game-hup/up/mlbu4031247087",
     "titulo": "TV PANASONIC PRA ASSISTIR COM IMAGEM QLED E JOGOS FLUIDOS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-jada-feminino-puma/p/mlb65642448",
     "imagem": "img/7e5323abd3c3d16b.jpg",
     "data": "2026-12-07T23:52:00.654Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fg8gw28j",
-    "titulo": "MUNIÇÃO PRA SUA GILLETTE",
-    "loja": "Amazon",
-    "preco": 48.98,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FG8GW28J?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fg8gw28j",
-    "imagem": "img/e02be80e2ffaf42f.jpg",
-    "data": "2026-12-07T23:36:36.908Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-battle-masculino-oakley-liso/p/mlb45526332",
-    "titulo": "OAKLEY BATTLE: ROBUSTEZ COM ESTILO URBANO",
-    "loja": "Mercado Livre",
-    "preco": 249.99,
-    "precoAntigo": 599.9,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/2rRoDXp",
-    "produto": "https://www.mercadolivre.com.br/tenis-battle-masculino-oakley-liso/p/mlb45526332",
-    "imagem": "img/fabb320580e0cbe9.jpg",
-    "data": "2026-12-07T23:36:00.225Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1204735602-tnis-feminino-academia-corrida-caminhada-treino-olimp-sport-_jm",
-    "titulo": "TÊNIS KRUMP: TREINO LEVE DO AQUECIMENTO AO FIM",
-    "loja": "Mercado Livre",
-    "preco": 75,
-    "precoAntigo": 298.9,
-    "cupom": "MODA",
-    "link": "https://meli.la/212rBLb",
-    "produto": "https://produto.mercadolivre.com.br/mlb-1204735602-tnis-feminino-academia-corrida-caminhada-treino-olimp-sport-_jm",
-    "imagem": "img/30c9ed80a8c2f634.jpg",
-    "data": "2026-12-07T23:32:00.309Z"
   }
 ]
