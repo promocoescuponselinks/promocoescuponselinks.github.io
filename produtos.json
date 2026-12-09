@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/motorola-vm34-cor-branco-baba-eletronica-tela-lcd-43/p/mlb29855201",
+    "titulo": "PRA NÃO PERDER NENHUMA GOLFADA",
+    "loja": "Mercado Livre",
+    "preco": 200.37,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2ntk6EY",
+    "produto": "https://www.mercadolivre.com.br/motorola-vm34-cor-branco-baba-eletronica-tela-lcd-43/p/mlb29855201",
+    "imagem": "img/cb74c28ae4cb4eab.jpg",
+    "data": "2026-12-09T20:42:42.934Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hd1ms9wc",
+    "titulo": "Bicicleta Aro 29 Absolute Nero 6 24V Freio a Disco",
+    "loja": "Amazon",
+    "preco": 101,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HD1MS9WC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hd1ms9wc",
+    "imagem": "img/eb1057d945185fa6.jpg",
+    "data": "2026-12-09T20:39:43.048Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/caixa-de-som-mini-bluetooth-portatil-tws-20w-com-alca-de-transporte-radio-som-potente-pratica-para-praia-viagens-passeios-uso-diario-vermelho/p/mlb80770828",
     "titulo": "ESSA CABE NO BOLSO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/wap-girat%c3%b3ria-indicador-desligamento-autom%c3%a1tico/dp/b0ch5ptdy1",
     "imagem": "img/0949b64285fd2856.jpg",
     "data": "2026-12-08T16:17:14.195Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dxq9xtn8",
-    "titulo": "CADÊ OS GAMERS DO XET?",
-    "loja": "Amazon",
-    "preco": 251,
-    "precoAntigo": 419,
-    "cupom": "CASANATAL40",
-    "link": "https://www.amazon.com.br/dp/B0DXQ9XTN8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dxq9xtn8",
-    "imagem": "img/22d346fdf7244ec7.jpg",
-    "data": "2026-12-08T16:17:12.183Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-soundcore-by-anker-p20i-graves-poderosos-e-impactantes-bluetooth-53-30h-de-reproducao-resistencia-agua-2-mics-ia-para-chamadas-claras-personalizacao-de-som-via-app-cor-preto/p/mlb24028629",
-    "titulo": "FONE SEM FIO DE QUALIDADE",
-    "loja": "Mercado Livre",
-    "preco": 120,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/1mFT8X5",
-    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-soundcore-by-anker-p20i-graves-poderosos-e-impactantes-bluetooth-53-30h-de-reproducao-resistencia-agua-2-mics-ia-para-chamadas-claras-personalizacao-de-som-via-app-cor-preto/p/mlb24028629",
-    "imagem": "img/09cae77a35c3252e.jpg",
-    "data": "2026-12-08T16:16:28.426Z"
   }
 ]
