@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08932pldy",
+    "titulo": "MENOS GORDURA NA SUA COZINHA",
+    "loja": "Amazon",
+    "preco": 284,
+    "precoAntigo": 799,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08932PLDY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08932pldy",
+    "imagem": "img/f73d228d70eb6d7d.jpg",
+    "data": "2026-12-09T11:46:28.704Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/panasonic-lavadora-sistema-smartsense-programas/dp/b019hbg0qk",
+    "titulo": "19KG POR MENOS DE 2K",
+    "loja": "Amazon",
+    "preco": 1910,
+    "precoAntigo": 2707,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B019HBG0QK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/panasonic-lavadora-sistema-smartsense-programas/dp/b019hbg0qk",
+    "imagem": "img/99a830013f34e2ed.jpg",
+    "data": "2026-12-09T11:46:26.899Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/paco-rabanne-calandre-pour-femme-edt-100ml-beleza-na-web/up/mlbu1022916977",
+    "titulo": "CLÁSSICO DA RABANNE",
+    "loja": "Mercado Livre",
+    "preco": 355,
+    "precoAntigo": 470,
+    "cupom": "PELEILUMINADA",
+    "link": "https://meli.la/2LeuzQM",
+    "produto": "https://www.mercadolivre.com.br/paco-rabanne-calandre-pour-femme-edt-100ml-beleza-na-web/up/mlbu1022916977",
+    "imagem": "img/80c1b04f0c487d18.jpg",
+    "data": "2026-12-09T11:44:56.365Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-eardbud-aiwa-aws-eb-05-b-bluetooth-ipx4-24-horas-de-bateria/p/mlb47519001",
+    "titulo": "NINGUÉM É OBRIGADO A OUVIR SUA MÚSCA NO ÔNIBUS",
+    "loja": "Mercado Livre",
+    "preco": 84,
+    "precoAntigo": 189,
+    "cupom": "",
+    "link": "https://meli.la/2WUVBfM",
+    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-eardbud-aiwa-aws-eb-05-b-bluetooth-ipx4-24-horas-de-bateria/p/mlb47519001",
+    "imagem": "img/9ca43aac73d8204a.jpg",
+    "data": "2026-12-09T11:42:41.692Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/chocowheyfer-pacoquita-6g-proteina-mu-display-com-12-un-pacoquita/p/mlb68053464",
+    "titulo": "PAÇOQUITA COM PROTEÍNA, TÁ VALENDO",
+    "loja": "Mercado Livre",
+    "preco": 65,
+    "precoAntigo": 87,
+    "cupom": "",
+    "link": "https://meli.la/1XXhZLy",
+    "produto": "https://www.mercadolivre.com.br/chocowheyfer-pacoquita-6g-proteina-mu-display-com-12-un-pacoquita/p/mlb68053464",
+    "imagem": "img/3e5f087b7a98bc28.jpg",
+    "data": "2026-12-09T11:37:29.047Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/good-girl-bowtastic-edp-80-ml/p/mlb61953386",
+    "titulo": "O PRESENTE DE NATAL PERFEITO EXISTE",
+    "loja": "Mercado Livre",
+    "preco": 545,
+    "precoAntigo": 789,
+    "cupom": "",
+    "link": "https://meli.la/1oKZsEw",
+    "produto": "https://www.mercadolivre.com.br/good-girl-bowtastic-edp-80-ml/p/mlb61953386",
+    "imagem": "img/f75a63bbed0ce2a2.jpg",
+    "data": "2026-12-09T11:37:27.134Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/carolina-herrera-good-girl-hair-mist-perfume-para-cabelo/up/mlbu5333460634",
     "titulo": "MENOR VALOR HISTÓRICO HAIR MIST",
     "loja": "Mercado Livre",
@@ -3526,77 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/copo-termico-stanley-quencher-887ml-com-alca-em-aco-inox-rose-quartz-08149-01/p/mlb23955685",
     "imagem": "img/98a96e3e5b1eb84f.jpg",
     "data": "2026-12-07T21:42:00.104Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4070544227-kit-camisetas-tommy-hilfiger-basica-2-unidades-original-_jm",
-    "titulo": "UMA PRO NATAL E OUTRA PRO ANO NOVO",
-    "loja": "Mercado Livre",
-    "preco": 216,
-    "precoAntigo": 519,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/33VEyKX",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4070544227-kit-camisetas-tommy-hilfiger-basica-2-unidades-original-_jm",
-    "imagem": "img/07a9769903bece9b.jpg",
-    "data": "2026-12-07T21:40:21.021Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/chuveiro-eletrico-intense-fame-eletronica-7800w-branco-ajuste-de-temperatura/p/mlb37882219",
-    "titulo": "SINAL PRA TROCAR O SEU LORENZETTI VELHO",
-    "loja": "Mercado Livre",
-    "preco": 183,
-    "precoAntigo": 400,
-    "cupom": "BASEFORTE",
-    "link": "https://meli.la/1Zx9USf",
-    "produto": "https://www.mercadolivre.com.br/chuveiro-eletrico-intense-fame-eletronica-7800w-branco-ajuste-de-temperatura/p/mlb37882219",
-    "imagem": "img/41d66573572979c6.jpg",
-    "data": "2026-12-07T21:33:35.852Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4104441055-kit-6-pares-meias-zhamaro-algodo-sapatilha-invisivel-sport-_jm",
-    "titulo": "KIT 6 MEIAS ZHAMARO: OS PÉS AGRADECEM 🧦",
-    "loja": "Mercado Livre",
-    "preco": 39.99,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/1Ei65SG",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4104441055-kit-6-pares-meias-zhamaro-algodo-sapatilha-invisivel-sport-_jm",
-    "imagem": "img/857c0a64c265cfc1.jpg",
-    "data": "2026-12-07T21:28:00.145Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07h45xj2d",
-    "titulo": "SÓ ACORDO DE VERDADE DEPOIS DO CAFÉZINHO",
-    "loja": "Amazon",
-    "preco": 16.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07H45XJ2D?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07h45xj2d",
-    "imagem": "img/300e624a7c907e08.jpg",
-    "data": "2026-12-07T21:26:06.108Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dbrqglp3",
-    "titulo": "GLOSS DA FRANCINY PRAS MENINAS",
-    "loja": "Amazon",
-    "preco": 37,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DBRQGLP3?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dbrqglp3",
-    "imagem": "img/09bf072dc618f198.jpg",
-    "data": "2026-12-07T21:24:36.274Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/panela-de-pressao-6-litros-painel-digital-touch-wap-wppe6-127v/p/mlb55829830",
-    "titulo": "É MUITA TECNOLOGIA PRA FAZER UM FEIJÃO",
-    "loja": "Mercado Livre",
-    "preco": 581.89,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1vLBfTb",
-    "produto": "https://www.mercadolivre.com.br/panela-de-pressao-6-litros-painel-digital-touch-wap-wppe6-127v/p/mlb55829830",
-    "imagem": "img/36b5609a3e48409d.jpg",
-    "data": "2026-12-07T21:20:05.893Z"
   }
 ]
