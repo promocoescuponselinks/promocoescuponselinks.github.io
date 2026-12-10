@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-6-pares-meias-puma-algodao-cano-medio-alto-atoalhado/up/mlbu1725943855",
+    "titulo": "6 MEIAS PUMA: PÉS DE BOA O DIA INTEIRO",
+    "loja": "Mercado Livre",
+    "preco": 67.79,
+    "precoAntigo": 198.99,
+    "cupom": "",
+    "link": "https://meli.la/2d7e2WZ",
+    "produto": "https://www.mercadolivre.com.br/kit-6-pares-meias-puma-algodao-cano-medio-alto-atoalhado/up/mlbu1725943855",
+    "imagem": "img/b6ba577d51908895.jpg",
+    "data": "2026-12-10T01:55:37.030Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/colchao-inflavel-casal-queen-com-bomba-embutida-usb-intex-64159-azul/p/mlb23066758",
+    "titulo": "COLCHÃO INFLÁVEL INTEX QUEEN: VISITA DAS FESTAS BEM ACOMODADA 🎄",
+    "loja": "Mercado Livre",
+    "preco": 271.59,
+    "precoAntigo": 379,
+    "cupom": "",
+    "link": "https://meli.la/1AgCuHK",
+    "produto": "https://www.mercadolivre.com.br/colchao-inflavel-casal-queen-com-bomba-embutida-usb-intex-64159-azul/p/mlb23066758",
+    "imagem": "img/9cc1c94fc3b620ed.jpg",
+    "data": "2026-12-10T01:51:37.121Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/monitor-portatil-156com-usb-c-duplahdmi-fhd-1080p-60hz/p/mlb62751919",
+    "titulo": "MONITOR PORTÁTIL USB-C: PRODUTIVIDADE DOBRADA NA MOCHILA",
+    "loja": "Mercado Livre",
+    "preco": 386.1,
+    "precoAntigo": 1100,
+    "cupom": "",
+    "link": "https://meli.la/1dCBiQ1",
+    "produto": "https://www.mercadolivre.com.br/monitor-portatil-156com-usb-c-duplahdmi-fhd-1080p-60hz/p/mlb62751919",
+    "imagem": "img/89834b07f719a3a8.jpg",
+    "data": "2026-12-10T01:49:36.584Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0h127l18h",
     "titulo": "34 HORAS DE SOM NA MOCHILA",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4171110663-kit-6-pecas-conjunto-de-roupas-infantil-menina-sortida-vero-_jm",
     "imagem": "img/1679932faacf9efc.jpg",
     "data": "2026-12-08T21:02:58.344Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fcgqf9x7",
-    "titulo": "23 CONTO NESSE LISTERINE É LOUCURA",
-    "loja": "Amazon",
-    "preco": 23,
-    "precoAntigo": 40,
-    "cupom": "XETPROMO20",
-    "link": "https://www.amazon.com.br/dp/B0FCGQF9X7?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fcgqf9x7",
-    "imagem": "img/616f2649dd396fe5.jpg",
-    "data": "2026-12-08T20:59:58.008Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-esportivo-bluetooth-corrida-sem-fio-prova-gua-ciclismo/up/mlbu3170769568",
-    "titulo": "FONE ESPORTIVO BLUETOOTH: TRILHA SONORA PRO PEDAL",
-    "loja": "Mercado Livre",
-    "preco": 39.65,
-    "precoAntigo": 145.14,
-    "cupom": "OFERTAJA35",
-    "link": "https://meli.la/1wehU9M",
-    "produto": "https://www.mercadolivre.com.br/fone-esportivo-bluetooth-corrida-sem-fio-prova-gua-ciclismo/up/mlbu3170769568",
-    "imagem": "img/39562fcbfcc9374a.jpg",
-    "data": "2026-12-08T20:58:01.116Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0b91wq41j",
-    "titulo": "A FARMÁCIA TÁ TE ESTORQUINDO, vem com o xet",
-    "loja": "Amazon",
-    "preco": 54,
-    "precoAntigo": 122,
-    "cupom": "XETPROMO20",
-    "link": "https://www.amazon.com.br/dp/B0B91WQ41J?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0b91wq41j",
-    "imagem": "img/872990c9b0c1eea2.jpg",
-    "data": "2026-12-08T20:57:43.178Z"
   }
 ]
