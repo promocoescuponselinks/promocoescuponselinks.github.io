@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-lattafa-ana-abiyedh-passion-unisex-edp-60ml/p/mlb80705453",
+    "titulo": "ANA ABIYEDH PASSION: AROMA DOCE E MARCANTE QUE FICA NO AR",
+    "loja": "Mercado Livre",
+    "preco": 156.41,
+    "precoAntigo": 269.9,
+    "cupom": "",
+    "link": "https://meli.la/1ACDnBr",
+    "produto": "https://www.mercadolivre.com.br/perfume-lattafa-ana-abiyedh-passion-unisex-edp-60ml/p/mlb80705453",
+    "imagem": "img/af6fdc08272749c8.jpg",
+    "data": "2026-12-10T23:07:38.857Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/chaleira-eletrica-de-aco-inox-planetatech-1200w-18-litros-com-desligamento-automatico-e-base-giratoria/p/mlb65131723",
+    "titulo": "POUCAS COISAS SÃO TAO BOAS QUANTO UM CHÁ LOGO CEDO",
+    "loja": "Mercado Livre",
+    "preco": 35.82,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2XymV4W",
+    "produto": "https://www.mercadolivre.com.br/chaleira-eletrica-de-aco-inox-planetatech-1200w-18-litros-com-desligamento-automatico-e-base-giratoria/p/mlb65131723",
+    "imagem": "img/37e9c3488fd65c0a.jpg",
+    "data": "2026-12-10T23:04:24.997Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-50-cabides-adulto-preto-slim-de-plastico-para-roupas/p/mlb47770588",
+    "titulo": "GUARDA-ROUPA ORGANIZADO COM 50 CABIDES",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 42,
+    "cupom": "",
+    "link": "https://meli.la/13cyRr4",
+    "produto": "https://www.mercadolivre.com.br/kit-50-cabides-adulto-preto-slim-de-plastico-para-roupas/p/mlb47770588",
+    "imagem": "img/76053d0467efe189.jpg",
+    "data": "2026-12-10T23:02:09.827Z"
+  },
+  {
     "id": "https://www.amazon.com.br/gp/product/b00c12tab0",
     "titulo": "EU TE AMO JACK DE MEL, EU TE AMO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/soluco-montado-no-banguela-como-treinar-seu-dragao-luz-som/up/mlbu3628593220",
     "imagem": "img/17a46376f692a891.jpg",
     "data": "2026-12-09T20:26:59.978Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/aw/d/b0hmdcwwrn",
-    "titulo": "POKEMON 30 ANOS PARCELADINHO",
-    "loja": "Amazon",
-    "preco": 305,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HMDCWWRN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/aw/d/b0hmdcwwrn",
-    "imagem": "img/c9f8b974c8cfd149.jpg",
-    "data": "2026-12-09T20:26:58.090Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/climatizador-ventisol-clin16l-02-5-em-1-com-compartimento-para-gelo-reservatorio-16-litros-130w-oscilacao-automatica-e-rodizios/p/mlb26607986",
-    "titulo": "SÓ ELE PRA TE SALVAR NESSE CALOR",
-    "loja": "Mercado Livre",
-    "preco": 383.48,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/23faVMw",
-    "produto": "https://www.mercadolivre.com.br/climatizador-ventisol-clin16l-02-5-em-1-com-compartimento-para-gelo-reservatorio-16-litros-130w-oscilacao-automatica-e-rodizios/p/mlb26607986",
-    "imagem": "img/9444cb014e54e32a.jpg",
-    "data": "2026-12-09T20:20:58.133Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5043306490-calca-skinny-masculina-jeans-elastano-tradicional-_jm",
-    "titulo": "MENOS DE 70 CONTO PRA ANDAR TRAJAO",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/19VxGDQ",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5043306490-calca-skinny-masculina-jeans-elastano-tradicional-_jm",
-    "imagem": "img/97d58158cd7504ae.jpg",
-    "data": "2026-12-09T20:08:13.129Z"
   }
 ]
