@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4187709431-camisa-polo-tric-texturizada-masculina-manga-curta-classica-_jm",
+    "titulo": "DESPENCOU O PREÇO DA POLO",
+    "loja": "Mercado Livre",
+    "preco": 46,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/2jcqHPs",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4187709431-camisa-polo-tric-texturizada-masculina-manga-curta-classica-_jm",
+    "imagem": "img/e870d3a829df5dde.jpg",
+    "data": "2026-12-10T23:46:25.617Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-7646151328-kit-3-camisetas-masculina-100-algodo-vero-casual-premium-_jm",
+    "titulo": "TRÊS CAMISETAS E NENHUMA DESCULPA PRA REPETIR ROUPA",
+    "loja": "Mercado Livre",
+    "preco": 16,
+    "precoAntigo": 48,
+    "cupom": "",
+    "link": "https://meli.la/1poRExm",
+    "produto": "https://produto.mercadolivre.com.br/mlb-7646151328-kit-3-camisetas-masculina-100-algodo-vero-casual-premium-_jm",
+    "imagem": "img/8f14e3dc9728d877.jpg",
+    "data": "2026-12-10T23:42:39.994Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5697012874-tenis-feminino-puma-carina-30-branco-confortavel-basico-_jm",
     "titulo": "LINDO DEMAIS ESSE MENINAS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/gel-de-limpeza-facial-purificante-avene-cleanance-pele-oleosa-e-sensivel-400g/p/mlb26241166",
     "imagem": "img/2979650ea8f4375a.jpg",
     "data": "2026-12-09T21:12:44.001Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3746504707-chinelo-havaianas-masculino-top-max-comfort-anatmica-macia-_jm",
-    "titulo": "HAVAIANAS CONFORTÁVEIS NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 50,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/24sTTUD",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3746504707-chinelo-havaianas-masculino-top-max-comfort-anatmica-macia-_jm",
-    "imagem": "img/1b104c952a522f7a.jpg",
-    "data": "2026-12-09T21:07:28.625Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/motorola-vm34-cor-branco-baba-eletronica-tela-lcd-43/p/mlb29855201",
-    "titulo": "PRA NÃO PERDER NENHUMA GOLFADA",
-    "loja": "Mercado Livre",
-    "preco": 200.37,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2ntk6EY",
-    "produto": "https://www.mercadolivre.com.br/motorola-vm34-cor-branco-baba-eletronica-tela-lcd-43/p/mlb29855201",
-    "imagem": "img/cb74c28ae4cb4eab.jpg",
-    "data": "2026-12-09T20:42:42.934Z"
   }
 ]
