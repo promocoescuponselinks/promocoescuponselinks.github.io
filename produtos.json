@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-6-copos-oca-nadir-300ml-vidro-para-agua-e-suco/p/mlb32105423",
+    "titulo": "CONVENHAMOS QUE COPO NUNCA É DEMAIS",
+    "loja": "Mercado Livre",
+    "preco": 3.82,
+    "precoAntigo": 22,
+    "cupom": "",
+    "link": "https://meli.la/2ThBkUF",
+    "produto": "https://www.mercadolivre.com.br/kit-6-copos-oca-nadir-300ml-vidro-para-agua-e-suco/p/mlb32105423",
+    "imagem": "img/19de7f2399e2255e.jpg",
+    "data": "2026-12-10T19:14:07.982Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-10-pote-de-vidro-marmita-hermetico-370ml-freezer-vitrex/p/mlb78457348",
+    "titulo": "A MARMITINHA DO CUTTING",
+    "loja": "Mercado Livre",
+    "preco": 66,
+    "precoAntigo": 140,
+    "cupom": "",
+    "link": "https://meli.la/2zZ2UMb",
+    "produto": "https://www.mercadolivre.com.br/kit-10-pote-de-vidro-marmita-hermetico-370ml-freezer-vitrex/p/mlb78457348",
+    "imagem": "img/8a80a06d7fb36d00.jpg",
+    "data": "2026-12-10T19:11:37.008Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/whey-protein-concentrado-mu-em-po-sabor-pacoquinha-x-900g/p/mlb61058173",
+    "titulo": "WHEY DE PAÇOCA DA VAQUINHA",
+    "loja": "Mercado Livre",
+    "preco": 154,
+    "precoAntigo": 279,
+    "cupom": "VIDASAUDAVEL",
+    "link": "https://meli.la/2CSkFCu",
+    "produto": "https://www.mercadolivre.com.br/whey-protein-concentrado-mu-em-po-sabor-pacoquinha-x-900g/p/mlb61058173",
+    "imagem": "img/0e8676d212a58a15.jpg",
+    "data": "2026-12-10T19:09:37.721Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b000gkueve/ref=cm_sw_r_as_gl_apa_gl_i_dl_4kpb64xx75pem6j9hvfx",
     "titulo": "PRESENTE PERFEITO PRA CRIANÇADA",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/100-whey-protein-900g-sabores-dark-lab-sabor-baunilha/p/mlb72905790",
     "imagem": "img/e498fa0dce42cca2.jpg",
     "data": "2026-12-09T17:10:44.268Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dck1m2g2",
-    "titulo": "O APPLE WATCH DO TRABALHADOR",
-    "loja": "Amazon",
-    "preco": 91,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DCK1M2G2?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dck1m2g2",
-    "imagem": "img/ebf54d3a31dd9900.jpg",
-    "data": "2026-12-09T17:06:43.740Z"
-  },
-  {
-    "id": "ae:1005006967381610",
-    "titulo": "Fitas de luzes LED RGB com 24 teclas, controlo infravermelho, mudança de cor, intensidade ",
-    "loja": "AliExpress",
-    "preco": 15.89,
-    "precoAntigo": 34.67,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3Edyzm5",
-    "produto": "ae:1005006967381610",
-    "imagem": "img/5844d3585b310850.jpg",
-    "data": "2026-12-09T17:06:43.220Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pulverizador-eletrico-2-litros-com-3-bicos-para-lavagem-de-carros-jardim-e-limpeza/p/mlb82390023",
-    "titulo": "60 CONTO NO PULVERIZADOR ELÉTRICO 2L PRA LAVAR SEU VEÍCULO",
-    "loja": "Mercado Livre",
-    "preco": 60,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/32ZD4pa",
-    "produto": "https://www.mercadolivre.com.br/pulverizador-eletrico-2-litros-com-3-bicos-para-lavagem-de-carros-jardim-e-limpeza/p/mlb82390023",
-    "imagem": "img/1464780c8615c3c7.jpg",
-    "data": "2026-12-09T17:00:43.037Z"
   }
 ]
