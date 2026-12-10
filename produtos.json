@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/m/cupom-de-desconto",
+    "titulo": "CUPONS SHOPEE",
+    "loja": "Shopee",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/cupom-de-desconto?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/cupom-de-desconto",
+    "imagem": "img/f3ae8291a7efea57.jpg",
+    "data": "2026-12-10T03:00:37.013Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/short-fitness-seamless-sustentia-insider/up/mlbu4642890658",
     "titulo": "SHORT SEAMLESS INSIDER: SEM COSTURA, SEM INCÔMODO NO TREINO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4396956439-calca-sarja-masculina-slim-bolso-embutido-com-elastano-_jm",
     "imagem": "img/baed64248d88c6e2.jpg",
     "data": "2026-12-08T21:18:00.145Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/salgadinho-pringles-tripack-especial-futebol/dp/b0gtrkk1r2",
-    "titulo": "TEM DIA QUE ISSO VIRA ALMOÇO",
-    "loja": "Amazon",
-    "preco": 22.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GTRKK1R2?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/salgadinho-pringles-tripack-especial-futebol/dp/b0gtrkk1r2",
-    "imagem": "img/9f2c2a0fc294924b.jpg",
-    "data": "2026-12-08T21:17:58.050Z"
   }
 ]
