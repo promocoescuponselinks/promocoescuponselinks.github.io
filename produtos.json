@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0g4r4qzm5",
+    "titulo": "AR CONDICIONADO DE 12K POR MENOS DE 1.6K",
+    "loja": "Amazon",
+    "preco": 1598,
+    "precoAntigo": 2938,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0G4R4QZM5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0g4r4qzm5",
+    "imagem": "img/8323c6d47a40c6b3.jpg",
+    "data": "2026-12-10T17:16:22.851Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/aparelho-de-jantar-tramontina-lavinia-20-pecas-porcelana/up/mlbu5705428094",
+    "titulo": "AQUI É PRA FAZER INVEJA NA VISITA",
+    "loja": "Mercado Livre",
+    "preco": 256,
+    "precoAntigo": 449,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/aparelho-de-jantar-tramontina-lavinia-20-pecas-porcelana/up/MLBU5705428094?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://www.mercadolivre.com.br/aparelho-de-jantar-tramontina-lavinia-20-pecas-porcelana/up/mlbu5705428094",
+    "imagem": "img/5517cc6566dffac3.jpg",
+    "data": "2026-12-10T17:11:54.222Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-com-2-camisetas-masculina-crew-neck-calvin-klein/up/mlbu3128950805",
+    "titulo": "BÁSICAS DA CALVIN KLEIN",
+    "loja": "Mercado Livre",
+    "preco": 187,
+    "precoAntigo": 289,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/kit-com-2-camisetas-masculina-crew-neck-calvin-klein/up/MLBU3128950805?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://www.mercadolivre.com.br/kit-com-2-camisetas-masculina-crew-neck-calvin-klein/up/mlbu3128950805",
+    "imagem": "img/9b87c2dcee670fe7.jpg",
+    "data": "2026-12-10T17:11:52.732Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/whey-concentrado-750g-growth-supplements-variados-sabores/up/mlbu5072565147",
     "titulo": "WHEY DA GROWTH BAIXOU DE PREÇO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5408593708-tnis-casual-kappa-zenit-masculino-unissex-conforto-_jm",
     "imagem": "img/cf746a70a47a7ded.jpg",
     "data": "2026-12-09T14:28:44.492Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5826372818-camiseta-masculina-dry-fit-academia-treino-antiodor-koenig-_jm",
-    "titulo": "MENOS DE 20 CONTO A CAMISETA",
-    "loja": "Mercado Livre",
-    "preco": 18,
-    "precoAntigo": 49,
-    "cupom": "MELIVALEMAIS",
-    "link": "https://meli.la/2YB9DXE",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5826372818-camiseta-masculina-dry-fit-academia-treino-antiodor-koenig-_jm",
-    "imagem": "img/ed24fa2ec90ea318.jpg",
-    "data": "2026-12-09T14:26:57.082Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mini-caixa-de-som-bluetooth-portatil-inova-caixinha-som-potente-prova-dagua-tws-sem-fio-para-casafestasatividades-ao-ar-livrepraia-azul/p/mlb60726980",
-    "titulo": "CAIXA DE SOM À PROVA D'ÁGUA POR MENOS DE 80 REAIS",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1Wgj32f",
-    "produto": "https://www.mercadolivre.com.br/mini-caixa-de-som-bluetooth-portatil-inova-caixinha-som-potente-prova-dagua-tws-sem-fio-para-casafestasatividades-ao-ar-livrepraia-azul/p/mlb60726980",
-    "imagem": "img/c8ff183bc3e5665b.jpg",
-    "data": "2026-12-09T14:26:43.669Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cafeteira-expresso-philco-pcf04a-12l-e-aquecedor-de-xicaras-preto/p/mlb57460090",
-    "titulo": "ESSA É A CAFETEIRA DOS MEUS SONHOS 🤩☕️",
-    "loja": "Mercado Livre",
-    "preco": 496,
-    "precoAntigo": 743,
-    "cupom": "AQUITEMPROMO",
-    "link": "https://meli.la/24AEVai",
-    "produto": "https://www.mercadolivre.com.br/cafeteira-expresso-philco-pcf04a-12l-e-aquecedor-de-xicaras-preto/p/mlb57460090",
-    "imagem": "img/298aa53887b086cc.jpg",
-    "data": "2026-12-09T14:24:47.168Z"
   }
 ]
