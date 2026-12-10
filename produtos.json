@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0c24yrp11",
+    "titulo": "COSPLAY DE PASTEL NUNCA MAIS",
+    "loja": "Amazon",
+    "preco": 23.74,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C24YRP11?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0c24yrp11",
+    "imagem": "img/a4a6e67c27246d59.jpg",
+    "data": "2026-12-10T20:57:41.286Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3584439087-camiseta-polo-manga-longa-com-ziper-lancamento-_jm",
+    "titulo": "PRA QUEM ENTENDE DE CLASSE E FINESSE",
+    "loja": "Mercado Livre",
+    "preco": 42.51,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2V9PyTg",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3584439087-camiseta-polo-manga-longa-com-ziper-lancamento-_jm",
+    "imagem": "img/da30b05a0f48d69a.jpg",
+    "data": "2026-12-10T20:57:39.135Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b007qr1nk6",
+    "titulo": "TEM RICO ONLINE?",
+    "loja": "Amazon",
+    "preco": 963,
+    "precoAntigo": 1670,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B007QR1NK6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b007qr1nk6",
+    "imagem": "img/99a5ecf9a6e2922c.jpg",
+    "data": "2026-12-10T20:54:39.935Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/extreme-simracing-spro-preto-not_machine_specific/dp/b07ffbvnyv",
+    "titulo": "PRA VC TER A EXPERIENCIA COMPLETA DE CAMINHONEIRO",
+    "loja": "Amazon",
+    "preco": 407.55,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07FFBVNYV?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/extreme-simracing-spro-preto-not_machine_specific/dp/b07ffbvnyv",
+    "imagem": "img/71766a4c104b6c31.jpg",
+    "data": "2026-12-10T20:52:29.464Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b01n4vhnsu",
+    "titulo": "JÁ É FEIO, NÃO PRECISA SER FEDIDO",
+    "loja": "Amazon",
+    "preco": 162,
+    "precoAntigo": 339,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B01N4VHNSU?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b01n4vhnsu",
+    "imagem": "img/65ba3e77dceedad0.jpg",
+    "data": "2026-12-10T20:50:14.592Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/fritadeira-air-fryer-55l-widemax-com-interior-de-aluminio-1900w-midea/p/mlb50256671",
     "titulo": "IMAGINA O TANTO DE NORGUET QUE CABE...🤤",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/grill-philco-pgr19pi-revestimento-redstone-7-temperaturas-preto/p/mlb23391635",
     "imagem": "img/f9ae2f81dfb300ab.jpg",
     "data": "2026-12-09T18:46:43.363Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-aramis-stripe-knit-casual-confortavel-calce-facil/up/mlbu4614801251",
-    "titulo": "CORREE, MENOR VALOR NESSE ARAMIS",
-    "loja": "Mercado Livre",
-    "preco": 130,
-    "precoAntigo": 299,
-    "cupom": "MELIYR",
-    "link": "https://meli.la/2NDAVTR",
-    "produto": "https://www.mercadolivre.com.br/tenis-aramis-stripe-knit-casual-confortavel-calce-facil/up/mlbu4614801251",
-    "imagem": "img/571822f209b674b3.jpg",
-    "data": "2026-12-09T18:45:42.820Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4993070394-camiseta-americana-canelada-ribana-algodo-justa-premium-_jm",
-    "titulo": "CANELADA MODELO AMERICANA",
-    "loja": "Mercado Livre",
-    "preco": 23,
-    "precoAntigo": 62,
-    "cupom": "SUPERPROMO15",
-    "link": "https://meli.la/1tPdHVN",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4993070394-camiseta-americana-canelada-ribana-algodo-justa-premium-_jm",
-    "imagem": "img/51b598958a805dbc.jpg",
-    "data": "2026-12-09T18:44:57.575Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5361119404-tnis-fila-racer-speedzone-running-masculino-_jm",
-    "titulo": "TÊNIS FILA PRA CORRER COM VELOCIDADE E AMORTECIMENTO",
-    "loja": "Mercado Livre",
-    "preco": 254.98,
-    "precoAntigo": 749.98,
-    "cupom": "",
-    "link": "https://meli.la/1ZCrMyL",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5361119404-tnis-fila-racer-speedzone-running-masculino-_jm",
-    "imagem": "img/17346b5e214d49c7.jpg",
-    "data": "2026-12-09T18:42:43.091Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-12-cuecas-boxer-reebok-classic-microfibra-sem-costura/up/mlbu5386509851",
-    "titulo": "7 CONTO CADA CUECA DA REBOOK",
-    "loja": "Mercado Livre",
-    "preco": 84,
-    "precoAntigo": 237,
-    "cupom": "MELIYR",
-    "link": "https://meli.la/1mGTx9u",
-    "produto": "https://www.mercadolivre.com.br/kit-12-cuecas-boxer-reebok-classic-microfibra-sem-costura/up/mlbu5386509851",
-    "imagem": "img/2056bafd37ea74b4.jpg",
-    "data": "2026-12-09T18:41:57.597Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b019hbg0qk",
-    "titulo": "19KG POR 2K",
-    "loja": "Amazon",
-    "preco": 1205,
-    "precoAntigo": 2707,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B019HBG0QK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b019hbg0qk",
-    "imagem": "img/20a09253fb6c583d.jpg",
-    "data": "2026-12-09T18:40:44.351Z"
   }
 ]
