@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d7dsb3k6",
+    "titulo": "KIT DA LORÉAL NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 69,
+    "precoAntigo": 97,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D7DSB3K6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d7dsb3k6",
+    "imagem": "img/87808486627d14ff.jpg",
+    "data": "2026-12-10T12:08:52.453Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-arabe-lattafa-al-noble-safeer-original-eau-de-parfum-100ml/p/mlb22753519",
+    "titulo": "ÁRABE DIFERENCIADO, esse lembra meu amigo carlos",
+    "loja": "Mercado Livre",
+    "preco": 137,
+    "precoAntigo": 299,
+    "cupom": "MELI2Z",
+    "link": "https://meli.la/23sP1WQ",
+    "produto": "https://www.mercadolivre.com.br/perfume-arabe-lattafa-al-noble-safeer-original-eau-de-parfum-100ml/p/mlb22753519",
+    "imagem": "img/5bfdc66d59a6a25a.jpg",
+    "data": "2026-12-10T12:05:09.024Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/clash-extreme-desodorante-colonia-100ml/p/mlb80521737",
+    "titulo": "MENOR VALOR NO CLASH EXTREME",
+    "loja": "Mercado Livre",
+    "preco": 109,
+    "precoAntigo": 219,
+    "cupom": "MELI2Z",
+    "link": "https://meli.la/1a1ApHN",
+    "produto": "https://www.mercadolivre.com.br/clash-extreme-desodorante-colonia-100ml/p/mlb80521737",
+    "imagem": "img/5f6cdeaac59d0b44.jpg",
+    "data": "2026-12-10T12:04:21.807Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/haze-hardcore-pre-treino-300g-growth-supplements-sabor-acai-com-guarana/p/mlb25943978",
     "titulo": "PRA CHEGAR NO TREINO NO 220",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/creme-dental-oral-b-white-brilliant/dp/b07gmdzx9m",
     "imagem": "img/a7e7149b9f25fbde.jpg",
     "data": "2026-12-08T23:29:58.523Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09msb4x2g",
-    "titulo": "O MELHOR JOGO PRO FINAL DE ANO",
-    "loja": "Amazon",
-    "preco": 15,
-    "precoAntigo": 31,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09MSB4X2G?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09msb4x2g",
-    "imagem": "img/5ce24b15ea5cf120.jpg",
-    "data": "2026-12-08T23:26:58.479Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/argan-oleo-reparador-50ml-lola-from-rio/p/mlb19514465",
-    "titulo": "ÓLEO ARGAN LOLA: PONTAS NUTRIDAS E SEM FRIZZ 💆‍♀️",
-    "loja": "Mercado Livre",
-    "preco": 19.59,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2LMNRzQ",
-    "produto": "https://www.mercadolivre.com.br/argan-oleo-reparador-50ml-lola-from-rio/p/mlb19514465",
-    "imagem": "img/29883f1b26d7068f.jpg",
-    "data": "2026-12-08T23:22:02.100Z"
-  },
-  {
-    "id": "ae:1005013205496649",
-    "titulo": "Organizador de Cabos USB com 11/22 Compartimentos, Caixa de Gerenciamento de Fios, Acessór",
-    "loja": "AliExpress",
-    "preco": 29.71,
-    "precoAntigo": 66.4,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c32Equbj",
-    "produto": "ae:1005013205496649",
-    "imagem": "img/c4419f5610f5b5b6.jpg",
-    "data": "2026-12-08T23:20:00.372Z"
   }
 ]
