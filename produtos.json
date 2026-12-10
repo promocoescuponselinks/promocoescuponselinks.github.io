@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/carrinho-de-bebe-cosco-kids-toffy-preto-absoluto/p/mlb22508964",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 89,
+    "precoAntigo": 200,
+    "cupom": "MELIGO",
+    "link": "https://meli.la/1ozXk7S",
+    "produto": "https://www.mercadolivre.com.br/carrinho-de-bebe-cosco-kids-toffy-preto-absoluto/p/mlb22508964",
+    "imagem": "img/6f36c630ebec4cec.jpg",
+    "data": "2026-12-10T16:00:38.779Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-nike-air-max-alpha-trainer-6-masculino/up/mlbu4136121006",
     "titulo": "NIKE BRABO PRA ACADEMIA, corre que o cupom tá esgotando",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/ventilador-de-mesa-arno-air-force-va46-40cm-6-pas/p/mlb65072356",
     "imagem": "img/e87b971314430659.jpg",
     "data": "2026-12-09T13:58:43.417Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09k2n9gs7",
-    "titulo": "LEVE 3 E PAGUE 2",
-    "loja": "Amazon",
-    "preco": 40,
-    "precoAntigo": 75,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09K2N9GS7?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09k2n9gs7",
-    "imagem": "img/bf0c42b091c2b8e9.jpg",
-    "data": "2026-12-09T13:57:42.227Z"
   }
 ]
