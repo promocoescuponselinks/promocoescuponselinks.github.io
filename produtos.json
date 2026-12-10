@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/pacotes-especial-torrado-mo%c3%addo-coffee/dp/b0c3mz4k11",
+    "titulo": "SÓ 21 REAIS CADA PACOTE DE CAFÉ GOURMET",
+    "loja": "Amazon",
+    "preco": 107,
+    "precoAntigo": 189,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C3MZ4K11?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/pacotes-especial-torrado-mo%c3%addo-coffee/dp/b0c3mz4k11",
+    "imagem": "img/aa177d8aa7e19ec7.jpg",
+    "data": "2026-12-10T12:28:25.260Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0gkhpjgsb",
+    "titulo": "CAMISA AMASSADA NÃO, NÉ?",
+    "loja": "Amazon",
+    "preco": 135,
+    "precoAntigo": 189,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GKHPJGSB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gkhpjgsb",
+    "imagem": "img/705b531847898391.jpg",
+    "data": "2026-12-10T12:28:23.050Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/purificador-electrolux-agua-gelada-cinza-pe15x-bivolt/up/mlbu1987338483",
+    "titulo": "ÁGUA GELADA NO CALORÃO DESSE",
+    "loja": "Mercado Livre",
+    "preco": 373,
+    "precoAntigo": null,
+    "cupom": "MELI4A",
+    "link": "https://meli.la/1DViqna",
+    "produto": "https://www.mercadolivre.com.br/purificador-electrolux-agua-gelada-cinza-pe15x-bivolt/up/mlbu1987338483",
+    "imagem": "img/61e8e7f900dbe61e.jpg",
+    "data": "2026-12-10T12:24:36.811Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-coral-fantasy-uomo-valentino-born-in-roma-eau-de-toilette-masculino/up/mlbu6082168282",
+    "titulo": "RARIDADE APARECER NA PROMO",
+    "loja": "Mercado Livre",
+    "preco": 578,
+    "precoAntigo": 735,
+    "cupom": "MELI4A",
+    "link": "https://meli.la/1fgJV4U",
+    "produto": "https://www.mercadolivre.com.br/perfume-coral-fantasy-uomo-valentino-born-in-roma-eau-de-toilette-masculino/up/mlbu6082168282",
+    "imagem": "img/0dddf3ea2dfb1195.jpg",
+    "data": "2026-12-10T12:21:36.650Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/secador-de-cabelos-philcopsc3500-4-em-1dobravelmotorbldc-prateado/p/mlb50269368",
     "titulo": "O GOAT DOS SECADORES MENINAS",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/arbo-kit-presente-natal-o-boticario-2-itens/up/mlbu5365317863",
     "imagem": "img/fffe4b9ce1616808.jpg",
     "data": "2026-12-09T00:40:02.372Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0f3zmz45p",
-    "titulo": "CHEGA DE PICAR TUDO NA FACA",
-    "loja": "Amazon",
-    "preco": 113.32,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F3ZMZ45P?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0f3zmz45p",
-    "imagem": "img/51fb143d81f65f36.jpg",
-    "data": "2026-12-09T00:26:13.790Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5331250450-kit-9-pares-meias-wilson-cano-medio-masculino-adulto-_jm",
-    "titulo": "WILSOOOOOOONN 🏐✋",
-    "loja": "Mercado Livre",
-    "preco": 37,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/32894dU",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5331250450-kit-9-pares-meias-wilson-cano-medio-masculino-adulto-_jm",
-    "imagem": "img/aa0cd1a9155e5968.jpg",
-    "data": "2026-12-09T00:19:30.089Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3458027281-kit-3-shorts-bermuda-masculina-basico-mauricinho-tactel-_jm",
-    "titulo": "O SHORTS PRA NÃO FAZER NADA",
-    "loja": "Mercado Livre",
-    "preco": 58.92,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1ECVdoF",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3458027281-kit-3-shorts-bermuda-masculina-basico-mauricinho-tactel-_jm",
-    "imagem": "img/126dc1a371387070.jpg",
-    "data": "2026-12-08T23:54:42.977Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/presente-malbec-magnetic-2-itens-o-boticario/up/mlbu5460482368",
-    "titulo": "KIT MAGNETIC BOTICÁRIO: PRESENTE PRONTO PRO NATAL",
-    "loja": "Mercado Livre",
-    "preco": 73.81,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2FtgYKR",
-    "produto": "https://www.mercadolivre.com.br/presente-malbec-magnetic-2-itens-o-boticario/up/mlbu5460482368",
-    "imagem": "img/b6505e039231fb30.jpg",
-    "data": "2026-12-08T23:54:01.669Z"
   }
 ]
