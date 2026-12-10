@@ -1,5 +1,36 @@
 [
   {
+    "codigo": "SEUFAVORITO30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 30.12, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/1RMNBZ1",
+    "loja": "Mercado Livre",
+    "data": "2026-12-10T17:01:36.922Z"
+  },
+  {
+    "codigo": "OFERTAVIPML",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2avW6D5",
+    "loja": "Mercado Livre",
+    "data": "2026-12-10T17:01:36.922Z"
+  },
+  {
+    "codigo": "DESCONTODEHOJE",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2ygAXoA",
+    "loja": "Mercado Livre",
+    "data": "2026-12-10T17:01:36.922Z"
+  },
+  {
     "codigo": "BENEFICIONOML",
     "desconto": "30% OFF",
     "info": [
@@ -90,16 +121,6 @@
       "Compra mínima: R$1 | Desconto máx: R$500"
     ],
     "link": "https://meli.la/18uuUhK",
-    "loja": "Mercado Livre",
-    "data": "2026-12-09T13:54:43.640Z"
-  },
-  {
-    "codigo": "DESCONTODEHOJE",
-    "desconto": "25% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2EvLwhe",
     "loja": "Mercado Livre",
     "data": "2026-12-09T13:54:43.640Z"
   },
@@ -811,27 +832,5 @@
     "link": "https://lista.mercadolivre.com.br/_Container_aff-list-16?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
     "data": "2026-11-28T13:06:10.965Z"
-  },
-  {
-    "codigo": "MAISBLACK",
-    "desconto": "18% OFF",
-    "info": [
-      "Compra mín.: R$1.299 | Desconto máx: R$300",
-      "Válido somente hoje, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://www.mercadolivre.com.br/black-friday?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-28T01:03:44.071Z"
-  },
-  {
-    "codigo": "BLACKHOJE",
-    "desconto": "15% OFF",
-    "info": [
-      "Compra mín: R$1.199 | Desconto máx: R$350",
-      "Válido somente hoje, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://lista.mercadolivre.com.br/_Container_aff-list-80?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-28T00:04:44.679Z"
   }
 ]
