@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hky7z1p2",
+    "titulo": "AS SOQUETES DA UNDER ARMOUR",
+    "loja": "Amazon",
+    "preco": 29,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HKY7Z1P2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hky7z1p2",
+    "imagem": "img/91c9204e2e6b69a8.jpg",
+    "data": "2026-12-10T22:06:39.816Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-arabe-the-kingdom-feminino-eau-de-parfum-100ml/p/mlb84136276",
+    "titulo": "THE KINGDOM: AROMA MARCANTE COM TOQUE ORIENTAL SOFISTICADO",
+    "loja": "Mercado Livre",
+    "preco": 194.31,
+    "precoAntigo": 329.9,
+    "cupom": "",
+    "link": "https://meli.la/2R9don2",
+    "produto": "https://www.mercadolivre.com.br/perfume-arabe-the-kingdom-feminino-eau-de-parfum-100ml/p/mlb84136276",
+    "imagem": "img/da820394c8410258.jpg",
+    "data": "2026-12-10T21:59:36.836Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/climatizador-de-ar-ventisol-clin-16-5-em-1-130w-com-gelo-reservatorio-16l-filtro-colmeia-e-oscilacao-automatica/p/mlb26208174",
     "titulo": "O INIMIGO DO MORMAÇO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3605168503-sandalia-feminina-classica-salto-alto-fino-vizzano-_jm",
     "imagem": "img/807c1d64ce4a09ba.jpg",
     "data": "2026-12-09T19:38:43.869Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0f496lhkn",
-    "titulo": "VERSÃO ELIXIR DO 212 BLACK",
-    "loja": "Amazon",
-    "preco": 442,
-    "precoAntigo": 838,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F496LHKN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0f496lhkn",
-    "imagem": "img/ea1d8ab46006d5e6.jpg",
-    "data": "2026-12-09T19:30:47.753Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/aspirador-de-po-vertical-midea-1350w-2-em-1-cabo-de-5m-preto-e-azul/p/mlb54597339",
-    "titulo": "ASPIRADOR VERTICAL MIDEA: CASA LIMPA SEM DOR NAS COSTAS 🧹",
-    "loja": "Mercado Livre",
-    "preco": 136.16,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/2qzFoM1",
-    "produto": "https://www.mercadolivre.com.br/aspirador-de-po-vertical-midea-1350w-2-em-1-cabo-de-5m-preto-e-azul/p/mlb54597339",
-    "imagem": "img/a67f26eb8de668db.jpg",
-    "data": "2026-12-09T19:28:44.128Z"
   }
 ]
