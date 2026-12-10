@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gwn19vpn",
+    "titulo": "DESISTE DAS PLAYLIST DA ACADEMIA",
+    "loja": "Amazon",
+    "preco": 85,
+    "precoAntigo": 179,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GWN19VPN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gwn19vpn",
+    "imagem": "img/d45c6b9e3178db9e.jpg",
+    "data": "2026-12-10T17:33:37.816Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mini-compressor-de-ar-portatil-bateria-emergencia-ignicao-automotiva-potente-preto-compacto/p/mlb58030032",
     "titulo": "3 POTÕES DE VIDRO 1L COM DIVISÓRIA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/playstation-5-1tb-slim-disk-pacote-astro-bot-e-gran-turismo-7-branco/p/mlb57083347",
     "imagem": "img/a50e68c0824e9eb3.jpg",
     "data": "2026-12-09T14:56:43.214Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/repara%c3%a7%c3%a3o-molecular-reconstr%c3%b3i-cut%c3%adculas-pr%c3%a9-lavagem/dp/b0f6nn7sbx",
-    "titulo": "SEU CABELO VAI TE AGRADECER",
-    "loja": "Amazon",
-    "preco": 65.89,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F6NN7SBX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/repara%c3%a7%c3%a3o-molecular-reconstr%c3%b3i-cut%c3%adculas-pr%c3%a9-lavagem/dp/b0f6nn7sbx",
-    "imagem": "img/2ce919028616ac53.jpg",
-    "data": "2026-12-09T14:50:12.339Z"
   }
 ]
