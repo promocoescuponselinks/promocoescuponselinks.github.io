@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5283860816-luminaria-lustre-teto-moderno-pendente-para-sala-sputnik-_jm",
+    "titulo": "ESSE LUSTRE TA LINDO D+",
+    "loja": "Mercado Livre",
+    "preco": 51,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1jtLX68",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5283860816-luminaria-lustre-teto-moderno-pendente-para-sala-sputnik-_jm",
+    "imagem": "img/8fd6c8d64196abbe.jpg",
+    "data": "2026-12-10T01:33:37.231Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/sala-de-jantar-130x90-lisboa-4-cadeiras-bom-pastor-naturaleoff-linho-off/p/mlb75819848",
+    "titulo": "PRA RENOVAR A SALA DE JANTAR",
+    "loja": "Mercado Livre",
+    "preco": 916.35,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1AA3sYN",
+    "produto": "https://www.mercadolivre.com.br/sala-de-jantar-130x90-lisboa-4-cadeiras-bom-pastor-naturaleoff-linho-off/p/mlb75819848",
+    "imagem": "img/6eebc7c191cb5f88.jpg",
+    "data": "2026-12-10T01:31:36.694Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/chaleira-eletrica-inox-18l-automatica-110v-wassay/up/mlbu3524711257",
+    "titulo": "SEMPRE BOM TER UMA EM CASA",
+    "loja": "Mercado Livre",
+    "preco": 42.99,
+    "precoAntigo": 89,
+    "cupom": "",
+    "link": "https://meli.la/33zBQ5J",
+    "produto": "https://www.mercadolivre.com.br/chaleira-eletrica-inox-18l-automatica-110v-wassay/up/mlbu3524711257",
+    "imagem": "img/83d98ae46acbaa02.jpg",
+    "data": "2026-12-10T01:29:36.457Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0789m146b",
     "titulo": "PRECINHO NOS TALHERES TRAMONTINA",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/s",
     "imagem": "img/01ee4eba09a68553.jpg",
     "data": "2026-12-08T20:51:44.660Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0f8kq2qxv",
-    "titulo": "55 POLEGADAS DA LG",
-    "loja": "Amazon",
-    "preco": 2231,
-    "precoAntigo": 4999,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F8KQ2QXV?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0f8kq2qxv",
-    "imagem": "img/ad15c59102fafcfa.jpg",
-    "data": "2026-12-08T20:48:42.922Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/geladeira-lg-frostfree-gn-b452pff-duplex-smart-inverter-461l/up/mlbu5070731803",
-    "titulo": "DUPLEX COM 461L PARCELADINHA",
-    "loja": "Mercado Livre",
-    "preco": 3519,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/29sAi1b",
-    "produto": "https://www.mercadolivre.com.br/geladeira-lg-frostfree-gn-b452pff-duplex-smart-inverter-461l/up/mlbu5070731803",
-    "imagem": "img/494ffa735f3c001f.jpg",
-    "data": "2026-12-08T20:46:29.569Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-de-panelas-ceramico-triplo-inducao-vitrex-ecoglid-5-pecas-cor-preto-granito/p/mlb66891534",
-    "titulo": "PRECINHO NESSE JOGO DE PANELAS",
-    "loja": "Mercado Livre",
-    "preco": 217,
-    "precoAntigo": 699,
-    "cupom": "CANTONOVO",
-    "link": "https://meli.la/1R7kh1b",
-    "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-ceramico-triplo-inducao-vitrex-ecoglid-5-pecas-cor-preto-granito/p/mlb66891534",
-    "imagem": "img/9d0a260deb609d3f.jpg",
-    "data": "2026-12-08T20:41:12.823Z"
   }
 ]
