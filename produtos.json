@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b00g8301dy",
+    "titulo": "AINDA TÁ NO HORARIO DE TOMAR CAFÉ?",
+    "loja": "Amazon",
+    "preco": 22,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00G8301DY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b00g8301dy",
+    "imagem": "img/104febbfd54efd5b.jpg",
+    "data": "2026-12-10T11:44:51.849Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b076n2s8fv",
+    "titulo": "KIT FERRAMENTAS POR MENOS DE 70 REAIS",
+    "loja": "Amazon",
+    "preco": 67,
+    "precoAntigo": 140,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b076n2s8fv",
+    "imagem": "img/848bdaf0463fec79.jpg",
+    "data": "2026-12-10T11:41:52.230Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/caf%c3%a9-premium-torrado-gr%c3%a3os-kg/dp/b0gkh7p4gc",
+    "titulo": "PREÇÃO NESSE CAFÉ PREMIUM",
+    "loja": "Amazon",
+    "preco": 60,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GKH7P4GC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/caf%c3%a9-premium-torrado-gr%c3%a3os-kg/dp/b0gkh7p4gc",
+    "imagem": "img/5bbe58206c7ed233.jpg",
+    "data": "2026-12-10T11:41:06.954Z"
+  },
+  {
     "id": "https://www.amazon.com.br/cafe-melitta-fazenda-pouch-trad/dp/b00g8301dy",
     "titulo": "CAFÉ MELLITA NO PRECINHO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-sige-cauterizacao-dos-fios-shampoo-condicionador/p/mlb40009238",
     "imagem": "img/93e8ef138c874813.jpg",
     "data": "2026-12-08T22:54:43.139Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b0hmdcwwrn",
-    "titulo": "AGORA TU ACHA AQUELA CARTA QUE VALE UM GOL BOLINHA",
-    "loja": "Amazon",
-    "preco": 305.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HMDCWWRN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b0hmdcwwrn",
-    "imagem": "img/9068a860961c2d47.jpg",
-    "data": "2026-12-08T22:44:13.435Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml/p/mlb1024693613",
-    "titulo": "BANDERAS É ELEGÂNCIA",
-    "loja": "Mercado Livre",
-    "preco": 187,
-    "precoAntigo": 399,
-    "cupom": "",
-    "link": "https://meli.la/2SP4eLe",
-    "produto": "https://www.mercadolivre.com.br/perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml/p/mlb1024693613",
-    "imagem": "img/16cabb80dc00bf07.jpg",
-    "data": "2026-12-08T22:43:28.938Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-casual-slip-on-sapatenis-couro-confortavel/up/mlbu5376353606",
-    "titulo": "SLIP ON DE COURO: CALÇA E SAI SEM ESFORÇO",
-    "loja": "Mercado Livre",
-    "preco": 136,
-    "precoAntigo": 209.9,
-    "cupom": "",
-    "link": "https://meli.la/2ZjkYQ8",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-casual-slip-on-sapatenis-couro-confortavel/up/mlbu5376353606",
-    "imagem": "img/e57ce0dd2b474f2f.jpg",
-    "data": "2026-12-08T22:22:01.259Z"
   }
 ]
