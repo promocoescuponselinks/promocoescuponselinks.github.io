@@ -1,5 +1,27 @@
 [
   {
+    "codigo": "OFFHOJE",
+    "desconto": "10% OFF",
+    "info": [
+      "Eletrodoméstico",
+      "Compra mínima: R$199 | Desconto máx: R$150"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-10T13:05:36.078Z"
+  },
+  {
+    "codigo": "HORADAPROMO",
+    "desconto": "8% OFF",
+    "info": [
+      "Tech",
+      "Compra mínima: R$199 | Desconto máx: R$100"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-10T13:05:36.078Z"
+  },
+  {
     "codigo": "CUPOMDEHOJE30",
     "desconto": "30% OFF",
     "info": [
@@ -813,27 +835,5 @@
     "link": "https://www.mercadolivre.com.br/black-friday?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
     "data": "2026-11-27T19:08:27.601Z"
-  },
-  {
-    "codigo": "BLACKMELI",
-    "desconto": "20% OFF",
-    "info": [
-      "Compra mín.: R$199 | Desconto máx: R$60",
-      "Válido somente hoje, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://www.mercadolivre.com.br/black-friday?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-27T18:04:27.147Z"
-  },
-  {
-    "codigo": "SUPEROFF",
-    "desconto": "R$250 OFF",
-    "info": [
-      "Compra mín.: R$1.499",
-      "Válido somente hoje, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://www.mercadolivre.com.br/black-friday?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-27T17:04:27.065Z"
   }
 ]
