@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0789m146b",
+    "titulo": "PRECINHO NOS TALHERES TRAMONTINA",
+    "loja": "Amazon",
+    "preco": 58,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0789M146B?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0789m146b",
+    "imagem": "img/4f3e09f3b2be3bb0.jpg",
+    "data": "2026-12-10T01:26:51.351Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/gp/product/b09hxwrwb4",
+    "titulo": "TROQUE SUAS LÂMPADAS BURRAS",
+    "loja": "Amazon",
+    "preco": 23,
+    "precoAntigo": 49,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09HXWRWB4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b09hxwrwb4",
+    "imagem": "img/9a8551758846c3dc.jpg",
+    "data": "2026-12-10T01:24:35.518Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-olympikus-voa-2-esportivo/up/mlbu2977606495",
+    "titulo": "I BELIEVE I CAN FLY",
+    "loja": "Mercado Livre",
+    "preco": 119,
+    "precoAntigo": 329,
+    "cupom": "",
+    "link": "https://meli.la/2ttdeRF",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-olympikus-voa-2-esportivo/up/mlbu2977606495",
+    "imagem": "img/13bbf2c755d03c61.jpg",
+    "data": "2026-12-10T01:20:50.666Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b09hxwrwb4",
+    "titulo": "A LÂMPADA COM MAIS QI QUE VOCÊ",
+    "loja": "Amazon",
+    "preco": 23.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09HXWRWB4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09hxwrwb4",
+    "imagem": "img/3fec7b98de16c3c3.jpg",
+    "data": "2026-12-10T01:19:36.958Z"
+  },
+  {
     "id": "https://www.amazon.com.br/tramontina-l%c3%a2mpada-inteligente-compat%c3%advel-bluetooth/dp/b09hxwrwb4",
     "titulo": "A LÂMPADA COM MAIS QI QUE VOCÊ",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-ceramico-triplo-inducao-vitrex-ecoglid-5-pecas-cor-preto-granito/p/mlb66891534",
     "imagem": "img/9d0a260deb609d3f.jpg",
     "data": "2026-12-08T20:41:12.823Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-4-chillicake-franciny-ehlke-gloss-plump/p/mlb61842381",
-    "titulo": "KIT 4 GLOSS CHILLICAKE: UM PRA CADA MOOD",
-    "loja": "Mercado Livre",
-    "preco": 27.64,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/16iEsvt",
-    "produto": "https://www.mercadolivre.com.br/kit-4-chillicake-franciny-ehlke-gloss-plump/p/mlb61842381",
-    "imagem": "img/847485b739f4c2fd.jpg",
-    "data": "2026-12-08T20:40:02.224Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5721390972-calca-balo-jeans-masculina-marmorizada-streetwear-larga-bag-_jm",
-    "titulo": "CALÇA BALÃO MARMORIZADA: ADEUS, SKINNY DE SEMPRE 👖",
-    "loja": "Mercado Livre",
-    "preco": 68.38,
-    "precoAntigo": 109.8,
-    "cupom": "",
-    "link": "https://meli.la/1HtsVFw",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5721390972-calca-balo-jeans-masculina-marmorizada-streetwear-larga-bag-_jm",
-    "imagem": "img/bc191465f8df5591.jpg",
-    "data": "2026-12-08T20:30:01.123Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-mormaii-unissex-esportivo-academia-confortavel-casual/up/mlbu4069129415",
-    "titulo": "TÊNIS MORMAII: DA ACADEMIA AO PASSEIO SEM TROCAR",
-    "loja": "Mercado Livre",
-    "preco": 121.33,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/1KBewya",
-    "produto": "https://www.mercadolivre.com.br/tenis-mormaii-unissex-esportivo-academia-confortavel-casual/up/mlbu4069129415",
-    "imagem": "img/21a7d208f48e83a6.jpg",
-    "data": "2026-12-08T20:28:01.199Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3443993750-camiseta-nike-sportswear-icon-futura-masculina-_jm",
-    "titulo": "CAMISETA NIKE FUTURA: O LOGO QUE TODO MUNDO RECONHECE",
-    "loja": "Mercado Livre",
-    "preco": 79.99,
-    "precoAntigo": 129.99,
-    "cupom": "",
-    "link": "https://meli.la/2NxGnLT",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3443993750-camiseta-nike-sportswear-icon-futura-masculina-_jm",
-    "imagem": "img/9ebd4ff15d2c0e43.jpg",
-    "data": "2026-12-08T20:22:01.357Z"
   }
 ]
