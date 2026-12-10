@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0djdr74jx/ref=cm_sw_r_as_gl_apa_gl_i_dl_2mc7b1r755188x1g1q75",
+    "titulo": "APARELHO DE JANTAR LINDO D+",
+    "loja": "Amazon",
+    "preco": 214,
+    "precoAntigo": 363,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DJDR74JX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0djdr74jx/ref=cm_sw_r_as_gl_apa_gl_i_dl_2mc7b1r755188x1g1q75",
+    "imagem": "img/da354fca06efedf8.jpg",
+    "data": "2026-12-10T18:53:42.617Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4303101671-kit-3-pares-meia-poliamida-lupo-dry-corrida-compresso-15424-_jm",
+    "titulo": "ESSAS DEIXAM SEUS PÉS RESPIRAR",
+    "loja": "Mercado Livre",
+    "preco": 69,
+    "precoAntigo": 109,
+    "cupom": "",
+    "link": "https://meli.la/1NznU5T",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4303101671-kit-3-pares-meia-poliamida-lupo-dry-corrida-compresso-15424-_jm",
+    "imagem": "img/ac3e6d08d47704b3.jpg",
+    "data": "2026-12-10T18:50:07.979Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/cetaphil-locao-hidratante-corporal-e-facial-para-pele-sensivel-normal-a-seca-473ml-hidratacao-48h/p/mlb20772474",
+    "titulo": "CETAPHIL LOÇÃO HIDRATANTE: PELE SENSÍVEL CUIDADA POR 48H",
+    "loja": "Mercado Livre",
+    "preco": 80.91,
+    "precoAntigo": 134.9,
+    "cupom": "",
+    "link": "https://meli.la/2yUQgxq",
+    "produto": "https://www.mercadolivre.com.br/cetaphil-locao-hidratante-corporal-e-facial-para-pele-sensivel-normal-a-seca-473ml-hidratacao-48h/p/mlb20772474",
+    "imagem": "img/60431b02a83f5ec4.jpg",
+    "data": "2026-12-10T18:49:36.782Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0gc9l4rtz/ref=cm_sw_r_as_gl_apa_gl_i_awmmy2pazxnj11ppg57t",
     "titulo": "ELE VOLTOU, O STANLEY DIFERENCIADO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0dcm31sdg",
     "imagem": "img/86eb25639ff91591.jpg",
     "data": "2026-12-09T16:41:57.858Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/moto-eletrica-infantil-lambreta-verde-com-luz-led-musica-e-usb-scooter-crianca-passeio-moto-vespa-vintage/p/mlb65660051",
-    "titulo": "CUPOM NO MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 100,
-    "precoAntigo": null,
-    "cupom": "TOYSPLUS10",
-    "link": "https://meli.la/21K9jGd",
-    "produto": "https://www.mercadolivre.com.br/moto-eletrica-infantil-lambreta-verde-com-luz-led-musica-e-usb-scooter-crianca-passeio-moto-vespa-vintage/p/mlb65660051",
-    "imagem": "img/392d034e4d90f642.jpg",
-    "data": "2026-12-09T16:35:12.523Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cooktop-de-inducao-mueller-mcn4bk-4-bocas-7200w-painel-touch-preto/p/mlb61762688",
-    "titulo": "FOGÃO DE RICO NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 796,
-    "precoAntigo": 1699,
-    "cupom": "",
-    "link": "https://meli.la/1mdZpAo",
-    "produto": "https://www.mercadolivre.com.br/cooktop-de-inducao-mueller-mcn4bk-4-bocas-7200w-painel-touch-preto/p/mlb61762688",
-    "imagem": "img/29a18d9b9150f162.jpg",
-    "data": "2026-12-09T16:26:12.716Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/parafusadeira-com-2-baterias-e-maleta-de-acessorios-mackie-sem-fio-recarregavel-com-luz-de-led-uso-domestico/p/mlb74159344",
-    "titulo": "MENOS DE 80 CONTO NA PARAFUSADEIRA",
-    "loja": "Mercado Livre",
-    "preco": 72,
-    "precoAntigo": 219,
-    "cupom": "MELIFY",
-    "link": "https://meli.la/2Dwpisn",
-    "produto": "https://www.mercadolivre.com.br/parafusadeira-com-2-baterias-e-maleta-de-acessorios-mackie-sem-fio-recarregavel-com-luz-de-led-uso-domestico/p/mlb74159344",
-    "imagem": "img/f34c5442c4b24da0.jpg",
-    "data": "2026-12-09T16:17:57.946Z"
   }
 ]
