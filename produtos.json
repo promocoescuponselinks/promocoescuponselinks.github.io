@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/product/b00c12tab0",
+    "titulo": "EU TE AMO JACK DE MEL, EU TE AMO",
+    "loja": "Amazon",
+    "preco": 118,
+    "precoAntigo": 179,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00C12TAB0?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b00c12tab0",
+    "imagem": "img/67b917ef4d1d354e.jpg",
+    "data": "2026-12-10T22:57:40.063Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/rastreador-gps-veicular-4g-com-app-em-tempo-real-ideal-para-frotas-carro-moto-caminhao-e-veiculos-eletricos/p/mlb63990262",
+    "titulo": "PRA VC COLOCAR NO CARRO DO SEU AMOR",
+    "loja": "Mercado Livre",
+    "preco": 62,
+    "precoAntigo": 188,
+    "cupom": "",
+    "link": "https://meli.la/1xKUXhf",
+    "produto": "https://www.mercadolivre.com.br/rastreador-gps-veicular-4g-com-app-em-tempo-real-ideal-para-frotas-carro-moto-caminhao-e-veiculos-eletricos/p/mlb63990262",
+    "imagem": "img/2567af404ed2e692.jpg",
+    "data": "2026-12-10T22:53:54.670Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/relogio-feminino-tommy-hilfiger-simone-1782688-preto/p/mlb29654840",
     "titulo": "PRA CHEGAR NO HORÁRIO COM ESTILO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5043306490-calca-skinny-masculina-jeans-elastano-tradicional-_jm",
     "imagem": "img/97d58158cd7504ae.jpg",
     "data": "2026-12-09T20:08:13.129Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gqjpldf9",
-    "titulo": "GELADEIRA MIDEA COM 401L POR MENOS DE 3K",
-    "loja": "Amazon",
-    "preco": 2948,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GQJPLDF9?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gqjpldf9",
-    "imagem": "img/210e3bb5a08bafaf.jpg",
-    "data": "2026-12-09T20:06:56.547Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b009uaa60u",
-    "titulo": "QUEM NÃO GOSTA DE AMANDITA",
-    "loja": "Amazon",
-    "preco": 14,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B009UAA60U?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b009uaa60u",
-    "imagem": "img/33e31ec49497f55d.jpg",
-    "data": "2026-12-09T20:06:49.938Z"
   }
 ]
