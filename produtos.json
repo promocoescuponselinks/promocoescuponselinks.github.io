@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5697012874-tenis-feminino-puma-carina-30-branco-confortavel-basico-_jm",
+    "titulo": "LINDO DEMAIS ESSE MENINAS",
+    "loja": "Mercado Livre",
+    "preco": 180,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://meli.la/2biJ5N7",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5697012874-tenis-feminino-puma-carina-30-branco-confortavel-basico-_jm",
+    "imagem": "img/3792910227cf36dd.jpg",
+    "data": "2026-12-10T23:37:24.833Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-freeday-grandir-unissex-preto-branco-nf/up/mlbu5622117184",
     "titulo": "FREEDAY GRANDIR: VISUAL CLÁSSICO QUE COMBINA COM TUDO 🛹",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/motorola-vm34-cor-branco-baba-eletronica-tela-lcd-43/p/mlb29855201",
     "imagem": "img/cb74c28ae4cb4eab.jpg",
     "data": "2026-12-09T20:42:42.934Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hd1ms9wc",
-    "titulo": "Bicicleta Aro 29 Absolute Nero 6 24V Freio a Disco",
-    "loja": "Amazon",
-    "preco": 101,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HD1MS9WC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hd1ms9wc",
-    "imagem": "img/eb1057d945185fa6.jpg",
-    "data": "2026-12-09T20:39:43.048Z"
   }
 ]
