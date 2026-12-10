@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5709835758-calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf-_jm",
+    "titulo": "ESSA CALÇA É TENDÊNCIA",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/23EuW7J",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5709835758-calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf-_jm",
+    "imagem": "img/af51fa4d0d3ec9cb.jpg",
+    "data": "2026-12-10T14:55:22.364Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/notebook-lenovo-slim3-r7-8gb-256gb-ssd-153-fhd-linux-83mms00200/p/mlb62320878",
+    "titulo": "PREÇÃO NO PERFUME NATURA ESSENCIAL ATO",
+    "loja": "Mercado Livre",
+    "preco": 119,
+    "precoAntigo": 278,
+    "cupom": "PELEILUMINADA",
+    "link": "https://meli.la/1r4yius",
+    "produto": "https://www.mercadolivre.com.br/notebook-lenovo-slim3-r7-8gb-256gb-ssd-153-fhd-linux-83mms00200/p/mlb62320878",
+    "imagem": "img/98e9495d90885540.jpg",
+    "data": "2026-12-10T14:53:37.278Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/fone-bluetooth-samsung-galaxy-buds-core-preto/p/mlb52845211",
     "titulo": "ANO QUE VEM A RETROSPECTIVA DO SPOTIFY TEM Q SER MELHOR 😭",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/whisky-daniels-tennessee-whiskey-700ml/dp/b000tvhk26",
     "imagem": "img/c5f9f8ad9b4cc801.jpg",
     "data": "2026-12-09T12:56:57.200Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-samsung-50-crystal-uhd-4k-crystal-processor-4k-hdr10-bluetooth-wi-fi-lh50behhvggxzd/p/mlb81504518",
-    "titulo": "PREÇÃO NESSA 50\" SAMSUNG",
-    "loja": "Mercado Livre",
-    "preco": 2249,
-    "precoAntigo": 3284,
-    "cupom": "AQUITEMPROMO",
-    "link": "https://meli.la/1Sk6YTY",
-    "produto": "https://www.mercadolivre.com.br/smart-tv-samsung-50-crystal-uhd-4k-crystal-processor-4k-hdr10-bluetooth-wi-fi-lh50behhvggxzd/p/mlb81504518",
-    "imagem": "img/4254a5f68d3b087a.jpg",
-    "data": "2026-12-09T12:52:27.084Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ar-condicionado-electrolux-maxcomfort-9000-btus-frio-220v/up/mlbu5617245253",
-    "titulo": "AR CONDICIONADO POR MENOS DE 1.5K",
-    "loja": "Mercado Livre",
-    "preco": 1471,
-    "precoAntigo": 2089,
-    "cupom": "AQUITEMPROMO",
-    "link": "https://meli.la/1w39V7c",
-    "produto": "https://www.mercadolivre.com.br/ar-condicionado-electrolux-maxcomfort-9000-btus-frio-220v/up/mlbu5617245253",
-    "imagem": "img/1f1b676089ef7d4e.jpg",
-    "data": "2026-12-09T12:44:56.602Z"
   }
 ]
