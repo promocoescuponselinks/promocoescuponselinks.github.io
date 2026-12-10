@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1316514850/48366033895",
+    "titulo": "ESSE ENCHE SOZINHO EM 5 MINUTOS",
+    "loja": "Shopee",
+    "preco": 212,
+    "precoAntigo": 419,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1316514850/48366033895?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1316514850/48366033895",
+    "imagem": "img/0e89a19ac92b471a.jpg",
+    "data": "2026-12-10T20:26:11.532Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/relogio-garmin-forerunner-55-monitor-cardiaco-gps-42mm-preto-corrida-caminhada-ciclismo-natacao-monitoramento-sono-pace-calorias-distancia-cronometro-resistente-leve-esportivo-unissex-com-gps-rapido/p/mlb18347134",
+    "titulo": "BAIXOU SEU PACE SÓ DE OLHAR",
+    "loja": "Mercado Livre",
+    "preco": 1018,
+    "precoAntigo": 2229,
+    "cupom": "HORADAPROMO",
+    "link": "https://meli.la/21CeUBS",
+    "produto": "https://www.mercadolivre.com.br/relogio-garmin-forerunner-55-monitor-cardiaco-gps-42mm-preto-corrida-caminhada-ciclismo-natacao-monitoramento-sono-pace-calorias-distancia-cronometro-resistente-leve-esportivo-unissex-com-gps-rapido/p/mlb18347134",
+    "imagem": "img/09d008c99ec56d64.jpg",
+    "data": "2026-12-10T20:21:39.371Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/controle-sem-fio-bluetooth-para-p4-joystick-gamepad-manete-gamer-compativel-pc-notebook-smart-tv-android-celular-touchpad-vibracao-bateria-recarregavel-entrada-p2-preto-gatao/p/mlb79329059",
     "titulo": "CONTROLE BLUETOOTH P4: JOGA NO PC, NA TV E NO CELULAR",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-6292984198-calca-lupo-legging-fitness-academia-original-feminina-71053-_jm",
     "imagem": "img/548690ab15b46851.jpg",
     "data": "2026-12-09T18:17:12.882Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/protein-crisp-bar-creme-de-coco-12-und-integralmedica/p/mlb36557199",
-    "titulo": "A BARRINHA MAIS GOSTOSA DO MERCADO",
-    "loja": "Mercado Livre",
-    "preco": 75,
-    "precoAntigo": 154,
-    "cupom": "",
-    "link": "https://meli.la/2g4vCu2",
-    "produto": "https://www.mercadolivre.com.br/protein-crisp-bar-creme-de-coco-12-und-integralmedica/p/mlb36557199",
-    "imagem": "img/5f4526c3595e6343.jpg",
-    "data": "2026-12-09T18:09:43.066Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smartwatch-qcy-gt-s8-tela-amoled-chamadas-bluetooth-100-modos-esportivos-corrida-academia-treino-ipx8-a-prova-dagua-bateria-4-dias-compativel-android-e-ios/p/mlb29243287",
-    "titulo": "O APPLE WATCH DO DURO",
-    "loja": "Mercado Livre",
-    "preco": 201,
-    "precoAntigo": 349,
-    "cupom": "",
-    "link": "https://meli.la/1AwuoLU",
-    "produto": "https://www.mercadolivre.com.br/smartwatch-qcy-gt-s8-tela-amoled-chamadas-bluetooth-100-modos-esportivos-corrida-academia-treino-ipx8-a-prova-dagua-bateria-4-dias-compativel-android-e-ios/p/mlb29243287",
-    "imagem": "img/6af5c74fe9c58c98.jpg",
-    "data": "2026-12-09T18:08:57.590Z"
   }
 ]
