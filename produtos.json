@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gc9l4rtz/ref=cm_sw_r_as_gl_apa_gl_i_awmmy2pazxnj11ppg57t",
+    "titulo": "ELE VOLTOU, O STANLEY DIFERENCIADO",
+    "loja": "Amazon",
+    "preco": 99,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GC9L4RTZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gc9l4rtz/ref=cm_sw_r_as_gl_apa_gl_i_awmmy2pazxnj11ppg57t",
+    "imagem": "img/3cf8a9570e1bd05f.jpg",
+    "data": "2026-12-10T18:43:41.732Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5230657856-6-pares-meias-puma-original-cano-baixo-curto-soquete-algodo-_jm",
+    "titulo": "MEIAS PUMA SOQUETE: SEIS PARES PRA SEMANA TODA 🧦",
+    "loja": "Mercado Livre",
+    "preco": 48.99,
+    "precoAntigo": 148.45,
+    "cupom": "",
+    "link": "https://meli.la/1xVGNK8",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5230657856-6-pares-meias-puma-original-cano-baixo-curto-soquete-algodo-_jm",
+    "imagem": "img/28295ac751829493.jpg",
+    "data": "2026-12-10T18:41:36.741Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-brae-stages-nutrition-shampoo-condicionador/p/mlb38662854",
+    "titulo": "CABELO MAIS MACIO E NUTRIDO COM SHAMPOO E CONDICIONADOR NO MESMO KIT",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1vzCk9i",
+    "produto": "https://www.mercadolivre.com.br/kit-brae-stages-nutrition-shampoo-condicionador/p/mlb38662854",
+    "imagem": "img/689693ad29cd7fba.jpg",
+    "data": "2026-12-10T18:39:36.690Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/smart-tv-philco-60-p60vik-4k-uhd-led-roku-dolby-audio-wi-fi-hdr10/p/mlb76490088",
     "titulo": "GIGANTE DA PHILCO NO PRECINHO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/parafusadeira-com-2-baterias-e-maleta-de-acessorios-mackie-sem-fio-recarregavel-com-luz-de-led-uso-domestico/p/mlb74159344",
     "imagem": "img/f34c5442c4b24da0.jpg",
     "data": "2026-12-09T16:17:57.946Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-puma-darter-pro-masculino-corrida/up/mlbu3902000599",
-    "titulo": "TÊNIS PUMA PRA CORRER COM PISADA FIRME E DESIGN DIFERENCIADO",
-    "loja": "Mercado Livre",
-    "preco": 249,
-    "precoAntigo": 549,
-    "cupom": "",
-    "link": "https://meli.la/27ti5AV",
-    "produto": "https://www.mercadolivre.com.br/tenis-puma-darter-pro-masculino-corrida/up/mlbu3902000599",
-    "imagem": "img/5c76c2649a3faa84.jpg",
-    "data": "2026-12-09T16:14:43.407Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camisa-minimalista-100-algodao-gola-canelada-e-reforcada/up/mlbu5302524082",
-    "titulo": "MINIMALISTA NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 31,
-    "precoAntigo": 57,
-    "cupom": "",
-    "link": "https://meli.la/1sXvYzL",
-    "produto": "https://www.mercadolivre.com.br/camisa-minimalista-100-algodao-gola-canelada-e-reforcada/up/mlbu5302524082",
-    "imagem": "img/7cdafc8518ea922e.jpg",
-    "data": "2026-12-09T16:11:12.893Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/vaso-sanitario-tubrax-monobloco-vab0002-caixa-acoplada-completo-privada-cor-branco/p/mlb24273671",
-    "titulo": "CUPOM NO MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 40,
-    "precoAntigo": null,
-    "cupom": "MELIFY",
-    "link": "https://meli.la/2zHbetg",
-    "produto": "https://www.mercadolivre.com.br/vaso-sanitario-tubrax-monobloco-vab0002-caixa-acoplada-completo-privada-cor-branco/p/mlb24273671",
-    "imagem": "img/3523413236a62e84.jpg",
-    "data": "2026-12-09T16:00:42.603Z"
   }
 ]
