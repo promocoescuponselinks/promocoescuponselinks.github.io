@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/cafe-melitta-fazenda-pouch-trad/dp/b00g8301dy",
+    "titulo": "CAFÉ MELLITA NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 22,
+    "precoAntigo": 44,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00G8301DY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/cafe-melitta-fazenda-pouch-trad/dp/b00g8301dy",
+    "imagem": "img/79bcb62805ece9b5.jpg",
+    "data": "2026-12-10T11:38:52.107Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/stores/page/e6d3108b-6fda-4aca-9503-223322f2e065",
+    "titulo": "PANETTONE KOPENHAGEN EM PROMO",
+    "loja": "Amazon",
+    "preco": 69,
+    "precoAntigo": 139,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/stores/page/E6D3108B-6FDA-4ACA-9503-223322F2E065?btn_type=ss&btn_ref=srctok-7948474035815a5c&tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/stores/page/e6d3108b-6fda-4aca-9503-223322f2e065",
+    "imagem": "img/01b75105b169c4c5.jpg",
+    "data": "2026-12-10T11:35:54.500Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/faqueiro-pe%c3%a7as-a%c3%a7o-inox-%c3%93pera/dp/b0cbqps1f5",
+    "titulo": "RENOVE OS SEUS TALHERES",
+    "loja": "Amazon",
+    "preco": 47,
+    "precoAntigo": 82,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CBQPS1F5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/faqueiro-pe%c3%a7as-a%c3%a7o-inox-%c3%93pera/dp/b0cbqps1f5",
+    "imagem": "img/7b7998063430c308.jpg",
+    "data": "2026-12-10T11:34:22.399Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/100-creatine-nutrify-120-capsulas/p/mlb35819939",
+    "titulo": "PRA QUEM PREFERE CREATINA EM CÁPSULA",
+    "loja": "Mercado Livre",
+    "preco": 47,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/1vttz8K",
+    "produto": "https://www.mercadolivre.com.br/100-creatine-nutrify-120-capsulas/p/mlb35819939",
+    "imagem": "img/0ef7c7724bc379fe.jpg",
+    "data": "2026-12-10T11:32:51.843Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0bpmqkxqb",
     "titulo": "AGORA FICOU FÁCIL DE BATER A META DIÁRIA DE ÁGUA",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-masculino-casual-slip-on-sapatenis-couro-confortavel/up/mlbu5376353606",
     "imagem": "img/e57ce0dd2b474f2f.jpg",
     "data": "2026-12-08T22:22:01.259Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-oakley-halftrack-3-masculino-promocao-38-ao-43-casual/up/mlbu5483862233",
-    "titulo": "OAKLEY HALFTRACK 3: PISADA FIRME EM QUALQUER TERRENO 🥾",
-    "loja": "Mercado Livre",
-    "preco": 170.96,
-    "precoAntigo": 379.9,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/1CGoopP",
-    "produto": "https://www.mercadolivre.com.br/tenis-oakley-halftrack-3-masculino-promocao-38-ao-43-casual/up/mlbu5483862233",
-    "imagem": "img/1578087fa209c7aa.jpg",
-    "data": "2026-12-08T22:18:01.542Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-puma-trinity/up/mlbu4110076309",
-    "titulo": "PUMA TRINITY: VISUAL RETRÔ QUE CHAMA ATENÇÃO",
-    "loja": "Mercado Livre",
-    "preco": 369.9,
-    "precoAntigo": 599.9,
-    "cupom": "LOOKDODIA",
-    "link": "https://meli.la/1fn9kLF",
-    "produto": "https://www.mercadolivre.com.br/tenis-puma-trinity/up/mlbu4110076309",
-    "imagem": "img/d4f6fb98f284ed2f.jpg",
-    "data": "2026-12-08T22:12:01.487Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/chuteira-umbro-society-fast-ii-duravel-estavel-performance/up/mlbu4577799984",
-    "titulo": "HORA DE APOSENTAR SUA CHUTEIRA VELHA",
-    "loja": "Mercado Livre",
-    "preco": 72,
-    "precoAntigo": 169,
-    "cupom": "",
-    "link": "https://meli.la/17EyoeY",
-    "produto": "https://www.mercadolivre.com.br/chuteira-umbro-society-fast-ii-duravel-estavel-performance/up/mlbu4577799984",
-    "imagem": "img/ae92e3f7e53a7303.jpg",
-    "data": "2026-12-08T22:05:58.207Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08lknlf7k",
-    "titulo": "SSD Patriot Burst Elite 960GB 2,5\" SATA 3 - PBE960GS25SSDR",
-    "loja": "Amazon",
-    "preco": 368,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08LKNLF7K?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08lknlf7k",
-    "imagem": "img/5e149da984692b1e.jpg",
-    "data": "2026-12-08T22:00:43.063Z"
   }
 ]
