@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5225236028-opk-relogio-masculino-original-prata-prova-dagua-6010-_jm",
+    "titulo": "RELÓGIO PRATEADO PRA USAR NO DIA A DIA E NO BANHO SEM PREOCUPAÇÃO",
+    "loja": "Mercado Livre",
+    "preco": 72.37,
+    "precoAntigo": 240,
+    "cupom": "",
+    "link": "https://meli.la/1dzX6gw",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5225236028-opk-relogio-masculino-original-prata-prova-dagua-6010-_jm",
+    "imagem": "img/91a07513d6d667e3.jpg",
+    "data": "2026-12-10T13:17:38.070Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/freezer-elgin-142l-24c-a-5c-com-cesta-zafn142d1na-110v-branco-110v/p/mlb66667403",
+    "titulo": "FREEZER PRA GUARDAR CARNES E SORVETES COM ESPAÇO E ECONOMIA",
+    "loja": "Mercado Livre",
+    "preco": 1029,
+    "precoAntigo": 1809,
+    "cupom": "OFFHOJE",
+    "link": "https://meli.la/31dzTK1",
+    "produto": "https://www.mercadolivre.com.br/freezer-elgin-142l-24c-a-5c-com-cesta-zafn142d1na-110v-branco-110v/p/mlb66667403",
+    "imagem": "img/41ec8d62657f0423.jpg",
+    "data": "2026-12-10T13:17:36.607Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/robo-aspirador-de-po-wap-robot-w90-perola-automatico-3-em-1/p/mlb37886166",
+    "titulo": "SEU GATINHO VAI USAR DE TRANSPORTE ENQUANTO LIMPA A CASA",
+    "loja": "Mercado Livre",
+    "preco": 274,
+    "precoAntigo": 599,
+    "cupom": "OFFHOJE",
+    "link": "https://meli.la/267YnnG",
+    "produto": "https://www.mercadolivre.com.br/robo-aspirador-de-po-wap-robot-w90-perola-automatico-3-em-1/p/mlb37886166",
+    "imagem": "img/ec1446d66cc02e28.jpg",
+    "data": "2026-12-10T13:13:36.720Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/lava-louca-electrolux-8-servicos-lava-e-seca-50-min-lp08e-preto/p/mlb66585925",
     "titulo": "LAVA-LOUÇAS ELECTROLUX PRA ECONOMIZAR TEMPO NA COZINHA TODO DIA!!!",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005006996451872",
     "imagem": "img/0f1c18c568428dc2.jpg",
     "data": "2026-12-09T07:19:57.810Z"
-  },
-  {
-    "id": "ae:1005010323900130",
-    "titulo": "Extrator de Amassados para Carros, Kit de Ferramentas para Reparo Automotivo com 18 Abas d",
-    "loja": "AliExpress",
-    "preco": 15.16,
-    "precoAntigo": 33.67,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3jzXjUv",
-    "produto": "ae:1005010323900130",
-    "imagem": "img/200d0fe1bfd5b2a5.jpg",
-    "data": "2026-12-09T05:49:54.460Z"
-  },
-  {
-    "id": "ae:1005010332470180",
-    "titulo": "Pinças de cozinha longas em aço inoxidável, antiderrapantes e resistentes ao calor, ideais",
-    "loja": "AliExpress",
-    "preco": 11.61,
-    "precoAntigo": 25.8,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3CpPFGD",
-    "produto": "ae:1005010332470180",
-    "imagem": "img/090c0738230a796a.jpg",
-    "data": "2026-12-09T04:19:54.973Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0h764vj3v",
-    "titulo": "Oferta",
-    "loja": "Amazon",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H764VJ3V?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0h764vj3v",
-    "imagem": "img/35c415d4102191bb.jpg",
-    "data": "2026-12-09T03:27:22.421Z"
   }
 ]
