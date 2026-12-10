@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005008557120999",
+    "titulo": "Conjunto de Ferramentas Manuais para Carro iLMH, Kit de Ferramentas para Desmontagem de Ca",
+    "loja": "AliExpress",
+    "preco": 13.07,
+    "precoAntigo": 26.68,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c2IjwCA9",
+    "produto": "ae:1005008557120999",
+    "imagem": "img/f77a2270638a0d02.jpg",
+    "data": "2026-12-10T06:09:37.190Z"
+  },
+  {
     "id": "ae:1005010323716760",
     "titulo": "Dispensador de Azeite em Garrafa Plástica para Utensílios de Cozinha, Acessórios para Frit",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4358096987-tnis-puma-up-unissex-original-_jm",
     "imagem": "img/bfe092bbaf10032e.jpg",
     "data": "2026-12-08T21:22:01.457Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08hzhh47d",
-    "titulo": "DEPOIS DA AIR FRYER ESSE AQUI QUE É O GOAT",
-    "loja": "Amazon",
-    "preco": 80.75,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08HZHH47D?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08hzhh47d",
-    "imagem": "img/fcbc0d3daefc35f9.jpg",
-    "data": "2026-12-08T21:20:13.541Z"
   }
 ]
