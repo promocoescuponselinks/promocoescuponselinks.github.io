@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07l5v8fff",
+    "titulo": "COMPRA NA FARMACIA PELO DOBRO LA 👍",
+    "loja": "Amazon",
+    "preco": 120,
+    "precoAntigo": 239,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07L5V8FFF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07l5v8fff",
+    "imagem": "img/50cce757486fbb10.jpg",
+    "data": "2026-12-10T18:14:55.455Z"
+  },
+  {
+    "id": "ae:1005010706768525",
+    "titulo": "1 unidade, caixa misteriosa surpresa com uma taxa vencedora de 100%, contendo aleatoriamen",
+    "loja": "AliExpress",
+    "preco": 12.6,
+    "precoAntigo": 26.67,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3KgjxlR",
+    "produto": "ae:1005010706768525",
+    "imagem": "img/1128f3c3cae12d8c.jpg",
+    "data": "2026-12-10T18:09:36.518Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5111101050-kit-6-cuecas-boxer-mash-masculinas-de-microfibra-sem-costura-_jm",
     "titulo": "MASH É QUALIDADE DEMAIS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/suporte-tv-fixo-universal-10-a-100-polegadas-forte-para-todas-as-marcas/p/mlb45862017",
     "imagem": "img/9cff0d2f9409da36.jpg",
     "data": "2026-12-09T15:52:29.206Z"
-  },
-  {
-    "id": "ae:1005009045308370",
-    "titulo": "Conjunto de ferramentas manuais para automóveis, kit de ferramentas para desmontagem de au",
-    "loja": "AliExpress",
-    "preco": 11.42,
-    "precoAntigo": 24.31,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4PrwGgz",
-    "produto": "ae:1005009045308370",
-    "imagem": "img/3c894878fd93a8ad.jpg",
-    "data": "2026-12-09T15:36:43.247Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-growth-daily-whey-protein-chocolate-800g-creatina-monohidratada-250g/up/mlbu4047725260",
-    "titulo": "KIT PRA GANHAR MASSA E FORÇA COM WHEY E CREATINA NO MESMO PACOTE",
-    "loja": "Mercado Livre",
-    "preco": 117,
-    "precoAntigo": 137.8,
-    "cupom": "VIDASAUDAVEL",
-    "link": "https://meli.la/1sRTwVD",
-    "produto": "https://www.mercadolivre.com.br/kit-growth-daily-whey-protein-chocolate-800g-creatina-monohidratada-250g/up/mlbu4047725260",
-    "imagem": "img/6aaa8b8a25d330e5.jpg",
-    "data": "2026-12-09T15:24:42.958Z"
   }
 ]
