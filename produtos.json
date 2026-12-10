@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cp6cvjsg",
+    "titulo": "TROQUE SEU IPHONE DE BOTÃO",
+    "loja": "Amazon",
+    "preco": 3499,
+    "precoAntigo": 5999,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cp6cvjsg",
+    "imagem": "img/d3250c54d93712ee.jpg",
+    "data": "2026-12-10T19:28:27.955Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4112461965-calca-jeans-feminina-wide-leg-reta-cintura-alta-_jm",
+    "titulo": "FAMOSA CALÇA DE SHOPPING",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1Ya75cp",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4112461965-calca-jeans-feminina-wide-leg-reta-cintura-alta-_jm",
+    "imagem": "img/25582ee228b6dea1.jpg",
+    "data": "2026-12-10T19:23:53.067Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0flzpjyyr/ref=cm_sw_r_as_gl_apa_gl_i_e99mkqeevt577c5gbrww",
+    "titulo": "PREÇÂO NESSE MOEDOR OSTER",
+    "loja": "Amazon",
+    "preco": 116,
+    "precoAntigo": 259,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FLZPJYYR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0flzpjyyr/ref=cm_sw_r_as_gl_apa_gl_i_e99mkqeevt577c5gbrww",
+    "imagem": "img/5cb032e33df545b2.jpg",
+    "data": "2026-12-10T19:23:41.957Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-6-copos-oca-nadir-300ml-vidro-para-agua-e-suco/p/mlb32105423",
     "titulo": "CONVENHAMOS QUE COPO NUNCA É DEMAIS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/gp/product/b0hnm4k199",
     "imagem": "img/dc98194045e54ce2.jpg",
     "data": "2026-12-09T17:20:12.771Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/aspirador-philco-pas23-preto-bivolt/dp/b0dxftds8v",
-    "titulo": "APOSENTE SUA VASSOURA IMEDIATAMENTE",
-    "loja": "Amazon",
-    "preco": 306,
-    "precoAntigo": 590,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DXFTDS8V?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/aspirador-philco-pas23-preto-bivolt/dp/b0dxftds8v",
-    "imagem": "img/751050f62dc54475.jpg",
-    "data": "2026-12-09T17:19:27.794Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/banho-pe%c3%a7as-venus-select-camesa/dp/b0gnnqshwr",
-    "titulo": "AMBIENTE DE HOTEL COM ESSAS TOALHAS",
-    "loja": "Amazon",
-    "preco": 69,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GNNQSHWR?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/banho-pe%c3%a7as-venus-select-camesa/dp/b0gnnqshwr",
-    "imagem": "img/2562e8db018e1b62.jpg",
-    "data": "2026-12-09T17:11:57.970Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/100-whey-protein-900g-sabores-dark-lab-sabor-baunilha/p/mlb72905790",
-    "titulo": "WHEY PRA GANHAR MASSA E RECUPERAR MELHOR APÓS OS TREINOS",
-    "loja": "Mercado Livre",
-    "preco": 124.76,
-    "precoAntigo": 299.9,
-    "cupom": "VIDASAUDAVEL",
-    "link": "https://meli.la/1FgWYXJ",
-    "produto": "https://www.mercadolivre.com.br/100-whey-protein-900g-sabores-dark-lab-sabor-baunilha/p/mlb72905790",
-    "imagem": "img/e498fa0dce42cca2.jpg",
-    "data": "2026-12-09T17:10:44.268Z"
   }
 ]
