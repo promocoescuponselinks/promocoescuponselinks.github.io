@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://shopee.com.br/m/super-ofertas",
+    "titulo": "PRA DESCER PRA PRAIA NO FINAL DO MÊS",
+    "loja": "Shopee",
+    "preco": 1852,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/super-ofertas?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/super-ofertas",
+    "imagem": "img/25caaae55327239e.jpg",
+    "data": "2026-12-10T14:28:35.930Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4167684809-kit-bota-adventure-leve-casual-botina-masculina-com-chinelo-_jm",
+    "titulo": "BOTA + CHINELO NO PREÇÃO",
+    "loja": "Mercado Livre",
+    "preco": 85,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1i89Ved",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4167684809-kit-bota-adventure-leve-casual-botina-masculina-com-chinelo-_jm",
+    "imagem": "img/2480e0c5f4f50f6c.jpg",
+    "data": "2026-12-10T14:23:52.359Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-arabe-special-oud-al-wataniah-unisex-100-ml-original/up/mlbu3960351318",
+    "titulo": "ÁRABE BRABÍSSIMO, esse tem cheiro de rico",
+    "loja": "Mercado Livre",
+    "preco": 110,
+    "precoAntigo": 379,
+    "cupom": "",
+    "link": "https://meli.la/22U6c8h",
+    "produto": "https://www.mercadolivre.com.br/perfume-arabe-special-oud-al-wataniah-unisex-100-ml-original/up/mlbu3960351318",
+    "imagem": "img/8e7d03933a527cda.jpg",
+    "data": "2026-12-10T14:23:07.089Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/lego-icons-10330-mclaren-ayrton/dp/b0cgy57kkm",
+    "titulo": "PRESENTE PRA HOMENS DE TODAS AS IDADES",
+    "loja": "Amazon",
+    "preco": 375,
+    "precoAntigo": 799,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CGY57KKM?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/lego-icons-10330-mclaren-ayrton/dp/b0cgy57kkm",
+    "imagem": "img/3f838c8950b588c3.jpg",
+    "data": "2026-12-10T14:20:53.136Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-12-potes-marmita-800ml-com-travas-freezer-microondas-bpa/up/mlbu779104674",
     "titulo": "12 MARMITAS DE 750ML PRA SOBRAR NA SEMANA",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-9-pares-meias-kappa-sapatilha-soquete-invisivel-original/up/mlbu4518093634",
     "imagem": "img/2d5672c6f4c23c21.jpg",
     "data": "2026-12-09T12:08:56.746Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bold-wafer-sabor-chocolate-ao-leite-10g-de-proteina-40g-12-un/p/mlb80343568",
-    "titulo": "MEU CAFÉ DA MANHÃ FOI ESSE",
-    "loja": "Mercado Livre",
-    "preco": 72,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/1W7hEiL",
-    "produto": "https://www.mercadolivre.com.br/bold-wafer-sabor-chocolate-ao-leite-10g-de-proteina-40g-12-un/p/mlb80343568",
-    "imagem": "img/5f9dfd231b12def6.jpg",
-    "data": "2026-12-09T12:02:56.915Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5865985238-oculos-de-sol-steampunk-alok-quadrado-original-uv400-premium-_jm",
-    "titulo": "DIFERENCIADO PRA FICAR NO ESTILO",
-    "loja": "Mercado Livre",
-    "preco": 67,
-    "precoAntigo": 199,
-    "cupom": "FORTUNADEZEMBRO",
-    "link": "https://meli.la/2ZN8xTL",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5865985238-oculos-de-sol-steampunk-alok-quadrado-original-uv400-premium-_jm",
-    "imagem": "img/a4e283f948bca17e.jpg",
-    "data": "2026-12-09T12:01:26.637Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09h2vwytt",
-    "titulo": "INLAND Unidade de estado sólido SSD interna NVMe Performance Plus de 1 TB otimizada para PS5 - PCIe Gen4, M.2 2280, cache DRAM, TLC 3D NAND",
-    "loja": "Amazon",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09H2VWYTT?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09h2vwytt",
-    "imagem": "img/389e2705f772a2d1.jpg",
-    "data": "2026-12-09T11:57:41.648Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/stanley-flowstate-inoxid%c3%a1vel-isolamento-smoothies/dp/b0dy2nsyx6",
-    "titulo": "STANLEY PARCELADINHO",
-    "loja": "Amazon",
-    "preco": 139,
-    "precoAntigo": 319,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DY2NSYX6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/stanley-flowstate-inoxid%c3%a1vel-isolamento-smoothies/dp/b0dy2nsyx6",
-    "imagem": "img/d919707e3f505344.jpg",
-    "data": "2026-12-09T11:56:14.308Z"
   }
 ]
