@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5167766466-kit-3-calcas-masculinas-social-alfaiataria-sarja-lycra-chino-_jm",
+    "titulo": "3 CALÇAS PRA ANDAR ALINHADO NO TRAMPO E NAS FESTAS!",
+    "loja": "Mercado Livre",
+    "preco": 167,
+    "precoAntigo": 229,
+    "cupom": "",
+    "link": "https://meli.la/1h7nV8K",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5167766466-kit-3-calcas-masculinas-social-alfaiataria-sarja-lycra-chino-_jm",
+    "imagem": "img/5cc7639b4ec9f525.jpg",
+    "data": "2026-12-10T17:47:36.514Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/geladeira-smart-lg-frost-free-inverter-451l-inverse-inox-220v/p/mlb34292626",
+    "titulo": "GIGANTE DA LG POR MENOS DE 4K",
+    "loja": "Mercado Livre",
+    "preco": 3649,
+    "precoAntigo": 4209,
+    "cupom": "OFFHOJE",
+    "link": "https://meli.la/227GGUY",
+    "produto": "https://www.mercadolivre.com.br/geladeira-smart-lg-frost-free-inverter-451l-inverse-inox-220v/p/mlb34292626",
+    "imagem": "img/2f2a41848f419064.jpg",
+    "data": "2026-12-10T17:45:37.568Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creatina-beta-alanina-formula-avancada-para-treinos-de-alta-intensidade-com-zero-carboidrato-150g/p/mlb25814237",
+    "titulo": "CREATINA E OUTRAS PARADAS",
+    "loja": "Mercado Livre",
+    "preco": 23,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/1x7arx3",
+    "produto": "https://www.mercadolivre.com.br/creatina-beta-alanina-formula-avancada-para-treinos-de-alta-intensidade-com-zero-carboidrato-150g/p/mlb25814237",
+    "imagem": "img/e3bbba96d202c997.jpg",
+    "data": "2026-12-10T17:44:54.022Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0gwn19vpn",
     "titulo": "DESISTE DAS PLAYLIST DA ACADEMIA",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-12-potes-hermeticos-com-travas-plastico-cinza-plasutil/p/mlb52675726",
     "imagem": "img/5e37036c0a65613e.jpg",
     "data": "2026-12-09T15:02:43.685Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/body-splash-masculino-vibration-200ml-primacial-perfume-bergamota-fresco/p/mlb70449712",
-    "titulo": "O MAIS VENDIDO DO ML, lembra demais o vibrato",
-    "loja": "Mercado Livre",
-    "preco": 35,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/123AM2X",
-    "produto": "https://www.mercadolivre.com.br/body-splash-masculino-vibration-200ml-primacial-perfume-bergamota-fresco/p/mlb70449712",
-    "imagem": "img/c6d079ae2db9d800.jpg",
-    "data": "2026-12-09T15:02:12.987Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/vitamina-d3-2000ui-120-capsulas-nutrify/p/mlb25683624",
-    "titulo": "VITAMINA D3 PRA VC QUE NÃO TOMA SOL",
-    "loja": "Mercado Livre",
-    "preco": 43,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/2dPyMGe",
-    "produto": "https://www.mercadolivre.com.br/vitamina-d3-2000ui-120-capsulas-nutrify/p/mlb25683624",
-    "imagem": "img/8bee51168087ef6f.jpg",
-    "data": "2026-12-09T15:01:28.056Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/playstation-5-1tb-slim-disk-pacote-astro-bot-e-gran-turismo-7-branco/p/mlb57083347",
-    "titulo": "PS5 SLIM COM ASTRO BOT E GRAN TURISMO (versão de 1TB)",
-    "loja": "Mercado Livre",
-    "preco": 4844,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2ZrCayo",
-    "produto": "https://www.mercadolivre.com.br/playstation-5-1tb-slim-disk-pacote-astro-bot-e-gran-turismo-7-branco/p/mlb57083347",
-    "imagem": "img/a50e68c0824e9eb3.jpg",
-    "data": "2026-12-09T14:56:43.214Z"
   }
 ]
