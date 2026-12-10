@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/notebook-lenovo-slim3-i3-100u-8gb-512gb-ssd-153-fhd-linux-cinza-mlb66435520/p/mlb66435520",
+    "titulo": "PRA QUEM VIVE COM 20 ABAS ABERTAS",
+    "loja": "Mercado Livre",
+    "preco": 2609,
+    "precoAntigo": 4299,
+    "cupom": "",
+    "link": "https://meli.la/1ZpjAxu",
+    "produto": "https://www.mercadolivre.com.br/notebook-lenovo-slim3-i3-100u-8gb-512gb-ssd-153-fhd-linux-cinza-mlb66435520/p/mlb66435520",
+    "imagem": "img/57efa6849edc359e.jpg",
+    "data": "2026-12-10T22:38:56.360Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/relogio-tommy-hilfiger-ben-masculino-em-couro-preto-1710772/up/mlbu5949171502",
+    "titulo": "PURO LUXO ESSE RÉLOGIO DA TOMMY",
+    "loja": "Mercado Livre",
+    "preco": 501,
+    "precoAntigo": 999,
+    "cupom": "",
+    "link": "https://meli.la/1qvkvUb",
+    "produto": "https://www.mercadolivre.com.br/relogio-tommy-hilfiger-ben-masculino-em-couro-preto-1710772/up/mlbu5949171502",
+    "imagem": "img/4a8f349f50ab0465.jpg",
+    "data": "2026-12-10T22:36:39.701Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07ztpwjvy",
+    "titulo": "212 VIP MEN É DE CAFAJESTE",
+    "loja": "Amazon",
+    "preco": 356,
+    "precoAntigo": 719,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07ZTPWJVY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07ztpwjvy",
+    "imagem": "img/0d5c82a0c2ac522e.jpg",
+    "data": "2026-12-10T22:35:55.375Z"
+  },
+  {
     "id": "https://www.amazon.com.br/laruno-escrit%c3%b3rio-almirante-c600-reclin%c3%a1vel/dp/b0hb5w4cxt",
     "titulo": "CADEIRA ERGONÔMICA  > CADEIRA GAMER",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/montblanc-starwalker-homme-edt-75ml/dp/b000rppk76",
     "imagem": "img/47a4d5ff1b90f95a.jpg",
     "data": "2026-12-09T20:01:33.847Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fixador-de-maquiagem-power-finish-120ml-by-franciny-ehlke/p/mlb23765218",
-    "titulo": "ASSIM SUA MAKE DURA",
-    "loja": "Mercado Livre",
-    "preco": 36,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/1VUixJm",
-    "produto": "https://www.mercadolivre.com.br/fixador-de-maquiagem-power-finish-120ml-by-franciny-ehlke/p/mlb23765218",
-    "imagem": "img/a880712a35e05a1f.jpg",
-    "data": "2026-12-09T19:59:12.723Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/calvin-klein-euphoria-women-lotion/dp/b0fd56jmqy",
-    "titulo": "PRESENTAÇO PRA ELAS",
-    "loja": "Amazon",
-    "preco": 332,
-    "precoAntigo": 619,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FD56JMQY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/calvin-klein-euphoria-women-lotion/dp/b0fd56jmqy",
-    "imagem": "img/96e41a84aa5e063c.jpg",
-    "data": "2026-12-09T19:58:32.857Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/paco-rabanne-million-homme-200ml/dp/b00384ybe6",
-    "titulo": "ONE MILLION PARCELADINHO 🤏",
-    "loja": "Amazon",
-    "preco": 547,
-    "precoAntigo": 959,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00384YBE6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/paco-rabanne-million-homme-200ml/dp/b00384ybe6",
-    "imagem": "img/ce4a680233496c52.jpg",
-    "data": "2026-12-09T19:52:32.773Z"
   }
 ]
