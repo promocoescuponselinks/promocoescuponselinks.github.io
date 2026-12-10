@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b000gkueve/ref=cm_sw_r_as_gl_apa_gl_i_dl_4kpb64xx75pem6j9hvfx",
+    "titulo": "PRESENTE PERFEITO PRA CRIANÇADA",
+    "loja": "Amazon",
+    "preco": 54,
+    "precoAntigo": 84,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B000GKUEVE?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b000gkueve/ref=cm_sw_r_as_gl_apa_gl_i_dl_4kpb64xx75pem6j9hvfx",
+    "imagem": "img/fa77c063b1fdcbf8.jpg",
+    "data": "2026-12-10T19:07:41.813Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/vitamina-d-1000ui-60-caps-growth-supplements-sem-sabor-sem-sabor/p/mlb77717359",
+    "titulo": "PRA VC QUE NÃO TOMA SOL",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 45,
+    "cupom": "",
+    "link": "https://meli.la/2fYkWoy",
+    "produto": "https://www.mercadolivre.com.br/vitamina-d-1000ui-60-caps-growth-supplements-sem-sabor-sem-sabor/p/mlb77717359",
+    "imagem": "img/d92f0e8e02c6dce2.jpg",
+    "data": "2026-12-10T19:06:38.127Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/cuia-termica-mate-stanley-hammertone-green-236ml/p/mlb19779112",
+    "titulo": "PRA TOMAR AQUELE TERERÉ CUS GURI",
+    "loja": "Mercado Livre",
+    "preco": 85,
+    "precoAntigo": 175,
+    "cupom": "",
+    "link": "https://meli.la/183CeUr",
+    "produto": "https://www.mercadolivre.com.br/cuia-termica-mate-stanley-hammertone-green-236ml/p/mlb19779112",
+    "imagem": "img/9cca6448da378167.jpg",
+    "data": "2026-12-10T19:04:22.891Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5720730262-shorts-linho-masculino-premium-bermuda-mauricinho-praia-_jm",
+    "titulo": "LINHO BARATINHO E ESTILOSO",
+    "loja": "Mercado Livre",
+    "preco": 22,
+    "precoAntigo": 75,
+    "cupom": "MELISUPERCLUB",
+    "link": "https://meli.la/1mEwQ5b",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5720730262-shorts-linho-masculino-premium-bermuda-mauricinho-praia-_jm",
+    "imagem": "img/b4a89c42a0817b18.jpg",
+    "data": "2026-12-10T19:01:22.972Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3898556173-sapatenis-masculino-couro-denim-democrata-jay-_jm",
+    "titulo": "HOMENS ELEGANTES USAM DEMOCRATA",
+    "loja": "Mercado Livre",
+    "preco": 156,
+    "precoAntigo": 269,
+    "cupom": "",
+    "link": "https://meli.la/13HZioE",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3898556173-sapatenis-masculino-couro-denim-democrata-jay-_jm",
+    "imagem": "img/923a58b031973696.jpg",
+    "data": "2026-12-10T19:00:37.842Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0djdr74jx/ref=cm_sw_r_as_gl_apa_gl_i_dl_2mc7b1r755188x1g1q75",
     "titulo": "APARELHO DE JANTAR LINDO D+",
     "loja": "Amazon",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/pulverizador-eletrico-2-litros-com-3-bicos-para-lavagem-de-carros-jardim-e-limpeza/p/mlb82390023",
     "imagem": "img/1464780c8615c3c7.jpg",
     "data": "2026-12-09T17:00:43.037Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lixeira-sensor-inteligente-automatica-preto-de-proximidade-16-litros-cozinha-banheiro-escritorio/p/mlb66174675",
-    "titulo": "ESSA LIXEIRA É MAIS INTELIGENTE QUE VC",
-    "loja": "Mercado Livre",
-    "preco": 51,
-    "precoAntigo": 99,
-    "cupom": "EXCLUSIVONOMELI",
-    "link": "https://meli.la/23uDwQ7",
-    "produto": "https://www.mercadolivre.com.br/lixeira-sensor-inteligente-automatica-preto-de-proximidade-16-litros-cozinha-banheiro-escritorio/p/mlb66174675",
-    "imagem": "img/d3af70f0158034a1.jpg",
-    "data": "2026-12-09T16:57:42.641Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-5-potes-de-vidro-hermeticos-redondos-para-alimentos-com-tampa-vyrox/p/mlb66706193",
-    "titulo": "5 POTES DE VIDRO HERMÉTICOS REDONDOS COM TAMPA NO PRECINHO!",
-    "loja": "Mercado Livre",
-    "preco": 24,
-    "precoAntigo": 49,
-    "cupom": "",
-    "link": "https://meli.la/19iqWuj",
-    "produto": "https://www.mercadolivre.com.br/kit-5-potes-de-vidro-hermeticos-redondos-para-alimentos-com-tampa-vyrox/p/mlb66706193",
-    "imagem": "img/8931830a62623321.jpg",
-    "data": "2026-12-09T16:52:43.153Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/piscina-inflavel-cogumelo-45l-intex/p/mlb15777772",
-    "titulo": "PISCINA INFLÁVEL PRA REFRESCAR A FAMÍLIA NO CALOR",
-    "loja": "Mercado Livre",
-    "preco": 78.3,
-    "precoAntigo": 152.9,
-    "cupom": "",
-    "link": "https://meli.la/1C2xfYM",
-    "produto": "https://www.mercadolivre.com.br/piscina-inflavel-cogumelo-45l-intex/p/mlb15777772",
-    "imagem": "img/6770d29448d999b9.jpg",
-    "data": "2026-12-09T16:44:43.053Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/copa-do-mundo-da-fifa-2026-kit-com-12-envelopes-de-figurinhas-fifa-world-cup-2026-panini/p/mlb66864521",
-    "titulo": "1,64 CADA PACOTINHO DA COPA",
-    "loja": "Mercado Livre",
-    "preco": 19,
-    "precoAntigo": 84,
-    "cupom": "",
-    "link": "https://meli.la/1d6Cd68",
-    "produto": "https://www.mercadolivre.com.br/copa-do-mundo-da-fifa-2026-kit-com-12-envelopes-de-figurinhas-fifa-world-cup-2026-panini/p/mlb66864521",
-    "imagem": "img/593a2abefb9fd3a8.jpg",
-    "data": "2026-12-09T16:43:27.610Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dcm31sdg",
-    "titulo": "AS ÚNICAS BOCAS QUE VOCÊ CONSEGUE CHEGAR PERTO 👍",
-    "loja": "Amazon",
-    "preco": 64.29,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DCM31SDG?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dcm31sdg",
-    "imagem": "img/86eb25639ff91591.jpg",
-    "data": "2026-12-09T16:41:57.858Z"
   }
 ]
