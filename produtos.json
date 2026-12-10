@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4240054869-camiseta-new-era-new-york-yankees-branco-_jm",
+    "titulo": "A BRABA DA NEW ERA",
+    "loja": "Mercado Livre",
+    "preco": 77,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1wJ5A5D",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4240054869-camiseta-new-era-new-york-yankees-branco-_jm",
+    "imagem": "img/b6b7032a5c7d6587.jpg",
+    "data": "2026-12-10T16:58:22.574Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/maquina-cortar-cabelo-kemei-km-032-lamina-titanio-acabamento-oxae/p/mlb55800482",
     "titulo": "FIQUE SEMPRE NA RÉGUA MÁXIMA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4170807567-conjunto-calca-e-blusa-de-moletom-liso-masculino-unissex-_jm",
     "imagem": "img/c0f714931a43ae6f.jpg",
     "data": "2026-12-09T14:24:43.609Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0h7tchrqj",
-    "titulo": "PRA TE FAZER VONTADE, custa 150+ no site da kopenhagen",
-    "loja": "Amazon",
-    "preco": 97,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H7TCHRQJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0h7tchrqj",
-    "imagem": "img/c37227d218103032.jpg",
-    "data": "2026-12-09T14:24:00.530Z"
   }
 ]
