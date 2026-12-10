@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005010323716760",
+    "titulo": "Dispensador de Azeite em Garrafa Plástica para Utensílios de Cozinha, Acessórios para Frit",
+    "loja": "AliExpress",
+    "preco": 19.79,
+    "precoAntigo": 42.09,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3SMKODj",
+    "produto": "ae:1005010323716760",
+    "imagem": "img/543095b3656eb1e7.jpg",
+    "data": "2026-12-10T04:39:36.266Z"
+  },
+  {
     "id": "ae:1005010089183346",
     "titulo": "Organizador de Cabos Autoadesivo: Suporte Fixo para Gerenciamento de Fios em Casa, Escritó",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b08hzhh47d",
     "imagem": "img/fcbc0d3daefc35f9.jpg",
     "data": "2026-12-08T21:20:13.541Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lava-roupas-liquido-brilhante-limpeza-total-3l/p/mlb17000921",
-    "titulo": "LAVA-ROUPAS BRILHANTE 3L: ROUPA LIMPA POR MAIS TEMPO",
-    "loja": "Mercado Livre",
-    "preco": 23.68,
-    "precoAntigo": 31.49,
-    "cupom": "",
-    "link": "https://meli.la/14cVaqa",
-    "produto": "https://www.mercadolivre.com.br/lava-roupas-liquido-brilhante-limpeza-total-3l/p/mlb17000921",
-    "imagem": "img/a1cad41fd4129c7c.jpg",
-    "data": "2026-12-08T21:18:01.046Z"
   }
 ]
