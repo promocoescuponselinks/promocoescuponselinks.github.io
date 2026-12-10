@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/chaleira-eletrica-inox-18l-ferve-agua-rapido-cafe-220v-inox/p/mlb77365894",
+    "titulo": "NESSE PREÇO NÃO DÁ PRA DEIXAR PASSAR",
+    "loja": "Mercado Livre",
+    "preco": 30,
+    "precoAntigo": 89,
+    "cupom": "",
+    "link": "https://meli.la/1tzD71W",
+    "produto": "https://www.mercadolivre.com.br/chaleira-eletrica-inox-18l-ferve-agua-rapido-cafe-220v-inox/p/mlb77365894",
+    "imagem": "img/c4e4d3f037b8442d.jpg",
+    "data": "2026-12-10T19:33:38.066Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-1883035450-camiseta-henley-masculina-jsilver-slim-manga-curta-4-botoes-_jm",
+    "titulo": "HENLEY NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 52,
+    "precoAntigo": 77,
+    "cupom": "",
+    "link": "https://meli.la/1PYCj1e",
+    "produto": "https://produto.mercadolivre.com.br/mlb-1883035450-camiseta-henley-masculina-jsilver-slim-manga-curta-4-botoes-_jm",
+    "imagem": "img/670885431a077fce.jpg",
+    "data": "2026-12-10T19:29:52.909Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0cp6cvjsg",
     "titulo": "TROQUE SEU IPHONE DE BOTÃO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/pok%c3%a9mon-tcg-evolution-reinado-portugu%c3%aas/dp/b0hk1h7c2f",
     "imagem": "img/d27994e74ee506d2.jpg",
     "data": "2026-12-09T17:23:13.017Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cueca-reebok-boxer-masculino-kit-4-unidades-algodao-classic/up/mlbu4245276665",
-    "titulo": "CUECA DE ALGODÃO DA REEBOK",
-    "loja": "Mercado Livre",
-    "preco": 62,
-    "precoAntigo": 104,
-    "cupom": "",
-    "link": "https://meli.la/1jmFDus",
-    "produto": "https://www.mercadolivre.com.br/cueca-reebok-boxer-masculino-kit-4-unidades-algodao-classic/up/mlbu4245276665",
-    "imagem": "img/1e43f7b575aefbee.jpg",
-    "data": "2026-12-09T17:20:14.479Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b0hnm4k199",
-    "titulo": "CORRE, PREÇÃO NA BOOSTER BOX",
-    "loja": "Amazon",
-    "preco": 459,
-    "precoAntigo": null,
-    "cupom": "COLECIONAR20",
-    "link": "https://www.amazon.com.br/dp/B0HNM4K199?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b0hnm4k199",
-    "imagem": "img/dc98194045e54ce2.jpg",
-    "data": "2026-12-09T17:20:12.771Z"
   }
 ]
