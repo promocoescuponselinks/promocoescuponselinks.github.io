@@ -1,5 +1,47 @@
 [
   {
+    "codigo": "BENEFICIONOML",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2cMjqr6",
+    "loja": "Mercado Livre",
+    "data": "2026-12-10T13:39:36.800Z"
+  },
+  {
+    "codigo": "ECONOMIANOAPP",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2G3y9wR",
+    "loja": "Mercado Livre",
+    "data": "2026-12-10T13:39:36.800Z"
+  },
+  {
+    "codigo": "VALEAGORA35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 02.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/2zHckeF",
+    "loja": "Mercado Livre",
+    "data": "2026-12-10T13:39:36.800Z"
+  },
+  {
+    "codigo": "POUPAAGORA35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 02.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/1RU9Fxq",
+    "loja": "Mercado Livre",
+    "data": "2026-12-10T13:39:36.800Z"
+  },
+  {
     "codigo": "OFFHOJE",
     "desconto": "10% OFF",
     "info": [
@@ -791,49 +833,5 @@
     "link": "https://lista.mercadolivre.com.br/_Container_aff-list-80?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
     "data": "2026-11-28T00:04:44.679Z"
-  },
-  {
-    "codigo": "MELINABLACK",
-    "desconto": "R$300 OFF",
-    "info": [
-      "Compra mín.: R$1.999",
-      "Válido somente hoje, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://www.mercadolivre.com.br/black-friday?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-27T23:04:44.639Z"
-  },
-  {
-    "codigo": "OFERTABLACK",
-    "desconto": "R$250 OFF",
-    "info": [
-      "Compra mín.: R$1.499",
-      "Válido somente hoje, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://www.mercadolivre.com.br/black-friday?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-27T22:04:44.152Z"
-  },
-  {
-    "codigo": "ACABANDO",
-    "desconto": "15% OFF",
-    "info": [
-      "Compra mínima: R$599 | Desconto máx: R$200",
-      "Válido somente hoje, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://www.mercadolivre.com.br/black-friday?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-27T20:04:27.814Z"
-  },
-  {
-    "codigo": "MEUDESCONTOBLACK",
-    "desconto": "R$300 OFF",
-    "info": [
-      "Compra mín.: R$1.999",
-      "Válido somente hoje, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://www.mercadolivre.com.br/black-friday?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-27T19:08:27.601Z"
   }
 ]
