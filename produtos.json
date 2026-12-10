@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07r2fgw8v",
+    "titulo": "CHEGA DE DORMIR NO DURO",
+    "loja": "Amazon",
+    "preco": 1709,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07R2FGW8V?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07r2fgw8v",
+    "imagem": "img/3dc8291a40438b17.jpg",
+    "data": "2026-12-10T10:34:22.053Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/kopenhagen-panettone-kopenhagen-chokonut-680g/dp/b0h7td1ghq",
+    "titulo": "CHEGA DE PANETONE RUIM NA CEIA 🫵",
+    "loja": "Amazon",
+    "preco": 69.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H7TD1GHQ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/kopenhagen-panettone-kopenhagen-chokonut-680g/dp/b0h7td1ghq",
+    "imagem": "img/f2a41bdcf8facd4c.jpg",
+    "data": "2026-12-10T10:30:36.941Z"
+  },
+  {
     "id": "ae:1005012698570386",
     "titulo": "50 peças de cordões com fecho lagosta em cores sortidas, alças, pingentes, cordões para pu",
     "loja": "AliExpress",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005010806420441",
     "imagem": "img/11bf2ca389cf81c3.jpg",
     "data": "2026-12-08T21:50:00.644Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4057042938-chinelo-havaianas-dual-masculina-_jm",
-    "titulo": "HAVAIANAS CONFORTÁVEIS D+",
-    "loja": "Mercado Livre",
-    "preco": 45,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/25SSDxS",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4057042938-chinelo-havaianas-dual-masculina-_jm",
-    "imagem": "img/feb28b6ad82be5ef.jpg",
-    "data": "2026-12-08T21:48:42.927Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-10-potes-hermeticos-vidro-640ml-starhouse-marmita-forno-micro-ondas-airfryer-com-4-travas-de-super-vedacao/p/mlb53222689",
-    "titulo": "CORRE 7 CONTO CADA POTE DE VIDRO",
-    "loja": "Mercado Livre",
-    "preco": 75,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/2bSQpLh",
-    "produto": "https://www.mercadolivre.com.br/kit-10-potes-hermeticos-vidro-640ml-starhouse-marmita-forno-micro-ondas-airfryer-com-4-travas-de-super-vedacao/p/mlb53222689",
-    "imagem": "img/f2757810762630a8.jpg",
-    "data": "2026-12-08T21:40:28.073Z"
   }
 ]
