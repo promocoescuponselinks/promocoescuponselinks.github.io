@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/bis-xtra-black-display-unidades/dp/b0bgjh2ggk",
+    "titulo": "SÓ UMA NÃO É O SUFICIENTE",
+    "loja": "Amazon",
+    "preco": 71,
+    "precoAntigo": 112,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BGJH2GGK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/bis-xtra-black-display-unidades/dp/b0bgjh2ggk",
+    "imagem": "img/d9e760ff3430cfae.jpg",
+    "data": "2026-12-10T21:42:39.974Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/copo-e-caneca-de-mistura-automaticos-de-aco-inoxidavel-recar-cor-marrom-claro/p/mlb72993424",
+    "titulo": "MISTURE TUDO SEM ESFORÇO",
+    "loja": "Mercado Livre",
+    "preco": 33,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://meli.la/18ZAAHr",
+    "produto": "https://www.mercadolivre.com.br/copo-e-caneca-de-mistura-automaticos-de-aco-inoxidavel-recar-cor-marrom-claro/p/mlb72993424",
+    "imagem": "img/f34baf4ff7665f67.jpg",
+    "data": "2026-12-10T21:40:24.614Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/philips-barbeador-eletrico-serie-1000-com-cabecas-flutuantes-3d-barbear-rapido-e-confortavel-laminas-powercut-uso-seco-e-molhado-35-min-sem-fio-s188200/p/mlb61086590",
+    "titulo": "PRECINHO NESSE PHILIPS",
+    "loja": "Mercado Livre",
+    "preco": 176,
+    "precoAntigo": 224,
+    "cupom": "",
+    "link": "https://meli.la/2L79Gs8",
+    "produto": "https://www.mercadolivre.com.br/philips-barbeador-eletrico-serie-1000-com-cabecas-flutuantes-3d-barbear-rapido-e-confortavel-laminas-powercut-uso-seco-e-molhado-35-min-sem-fio-s188200/p/mlb61086590",
+    "imagem": "img/c57a4d273957a7b0.jpg",
+    "data": "2026-12-10T21:39:39.361Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4672569081-kit-5-camisetas-treino-masculina-lisa-basica-academia-secar-_jm",
+    "titulo": "KIT 5 CAMISETAS DE TREINO: UMA PRA CADA DIA DE ACADEMIA",
+    "loja": "Mercado Livre",
+    "preco": 65,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://meli.la/2ViXgAz",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4672569081-kit-5-camisetas-treino-masculina-lisa-basica-academia-secar-_jm",
+    "imagem": "img/099ab441782df11f.jpg",
+    "data": "2026-12-10T21:39:37.174Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cabo-usb-turbo-tipo-c-para-samsung-galaxy-s26-s25-s24-plus-s23-fe-s22-s21-s20-a16-a15-a22-a13-a14-a55-a53-a54-a06-a05s-a20-a21-apple-iphone-18-17-16-15-carplay-android-auto-br-branco-plus-do-brasil/p/mlb37993505",
     "titulo": "CABO DE CARREGDOR POR 11 CONTO, tá dado demais",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/relogio-casio-feminino-original-vintage-prata-tamanho-mini/up/mlbu1449654932",
     "imagem": "img/b45d20172fc279ca.jpg",
     "data": "2026-12-09T19:27:42.656Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3968615151-kit-2-bermudas-sarja-social-masculina-sport-fino-elastano-_jm",
-    "titulo": "KIT 2 BERMUDAS SARJA: ARRUMADO ATÉ NO CALOR",
-    "loja": "Mercado Livre",
-    "preco": 96.26,
-    "precoAntigo": 187.77,
-    "cupom": "MELIYR",
-    "link": "https://meli.la/28wQ4vx",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3968615151-kit-2-bermudas-sarja-social-masculina-sport-fino-elastano-_jm",
-    "imagem": "img/2f8afa9dd9ba8474.jpg",
-    "data": "2026-12-09T19:26:43.341Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5089419598-kit-6-cuecas-masculinas-boxer-variadas-alta-qualidade-aaa-_jm",
-    "titulo": "CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "VEMPROMELI",
-    "link": "https://meli.la/2h3ZYDy",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5089419598-kit-6-cuecas-masculinas-boxer-variadas-alta-qualidade-aaa-_jm",
-    "imagem": "img/579a48eed09c2e7c.jpg",
-    "data": "2026-12-09T19:22:28.284Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mouse-gamer-machenike-m7-pro-de-12800-dpi-com-fio-e-rgb/p/mlb42093365",
-    "titulo": "MOUSE GAMER NO PRECINHO 🤏",
-    "loja": "Mercado Livre",
-    "preco": 31,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/2CEtCL1",
-    "produto": "https://www.mercadolivre.com.br/mouse-gamer-machenike-m7-pro-de-12800-dpi-com-fio-e-rgb/p/mlb42093365",
-    "imagem": "img/ea2d095db3fbc71b.jpg",
-    "data": "2026-12-09T19:20:12.644Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5926156010-kit-6-regata-modelo-americano-canelada-premium-masculina-_jm",
-    "titulo": "15 CONTO CADA REGATA DO CJ",
-    "loja": "Mercado Livre",
-    "preco": 95,
-    "precoAntigo": 169,
-    "cupom": "MELIYR",
-    "link": "https://meli.la/1NUzEQp",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5926156010-kit-6-regata-modelo-americano-canelada-premium-masculina-_jm",
-    "imagem": "img/2aa488ee28505528.jpg",
-    "data": "2026-12-09T19:19:28.116Z"
   }
 ]
