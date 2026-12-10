@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5836696560-kit-5-bermudas-masculinas-dry-fit-secagem-rapida-academia-_jm",
+    "titulo": "KIT 5 BERMUDAS DRY FIT: UMA PRA CADA DIA DA SEMANA 💪",
+    "loja": "Mercado Livre",
+    "preco": 151.9,
+    "precoAntigo": 189.9,
+    "cupom": "",
+    "link": "https://meli.la/2xhmoJL",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5836696560-kit-5-bermudas-masculinas-dry-fit-secagem-rapida-academia-_jm",
+    "imagem": "img/0e7febac462c8605.jpg",
+    "data": "2026-12-10T00:00:43.579Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/purina-friskies-frango-molho-85g/dp/b08t1tw43g",
+    "titulo": "O ÁPICE DA CULINARIA PRO SEU BICHANO",
+    "loja": "Amazon",
+    "preco": 34.84,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08T1TW43G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/purina-friskies-frango-molho-85g/dp/b08t1tw43g",
+    "imagem": "img/85d8821a49d807bf.jpg",
+    "data": "2026-12-09T23:59:14.326Z"
+  },
+  {
     "id": "https://www.amazon.com.br/faqueiro-inox-buzios-tramontina-23799/dp/b0789m146b",
     "titulo": "JA PODE PARAR DE USAR TALHER DE PLASTICO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/neutrogena-hidratante-corporal-hydro-unidades/dp/b0hfyp1x31",
     "imagem": "img/ddae0b0e6b6ab729.jpg",
     "data": "2026-12-08T19:09:00.077Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09k2rxmr8",
-    "titulo": "OLHA O PREÇO NA FARMÁCIA",
-    "loja": "Amazon",
-    "preco": 17,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09K2RXMR8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09k2rxmr8",
-    "imagem": "img/719bbab7cf52816b.jpg",
-    "data": "2026-12-08T19:08:57.871Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-feminino-fakhar-rose-eau-de-parfum-100-ml/p/mlb28060225",
-    "titulo": "FAKHAR ROSE: PERFUME ÁRABE COM TOQUE DELICADO",
-    "loja": "Mercado Livre",
-    "preco": 184,
-    "precoAntigo": 214,
-    "cupom": "MELIUM",
-    "link": "https://meli.la/1SMU1NF",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-feminino-fakhar-rose-eau-de-parfum-100-ml/p/mlb28060225",
-    "imagem": "img/5790150fbd38ba8a.jpg",
-    "data": "2026-12-08T19:04:01.685Z"
   }
 ]
