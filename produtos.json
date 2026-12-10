@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/tramontina-l%c3%a2mpada-inteligente-compat%c3%advel-bluetooth/dp/b09hxwrwb4",
+    "titulo": "A LÂMPADA COM MAIS QI QUE VOCÊ",
+    "loja": "Amazon",
+    "preco": 23.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09HXWRWB4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/tramontina-l%c3%a2mpada-inteligente-compat%c3%advel-bluetooth/dp/b09hxwrwb4",
+    "imagem": "img/6a54598f7ad93bb2.jpg",
+    "data": "2026-12-10T01:16:20.441Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b08t1tw43g",
+    "titulo": "O ÁPICE DA CULINÁRIA PRO SEU BICHANO",
+    "loja": "Amazon",
+    "preco": 34.84,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08T1TW43G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08t1tw43g",
+    "imagem": "img/4efecfa9b4b334b6.jpg",
+    "data": "2026-12-10T01:13:37.329Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dccfrmx8",
+    "titulo": "SANDUBEIRA ELGIN DE 50 CONTO TÁ VALENDO DMS",
+    "loja": "Amazon",
+    "preco": 48.99,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DCCFRMX8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dccfrmx8",
+    "imagem": "img/e389c3e7658f7494.jpg",
+    "data": "2026-12-10T01:11:37.149Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/relogio-masculino-on-the-road-mopc21jar8v-com-5-atm-mormaii-preto/p/mlb20788832",
     "titulo": "RELOGIN PRO DIA A DIA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3443993750-camiseta-nike-sportswear-icon-futura-masculina-_jm",
     "imagem": "img/9ebd4ff15d2c0e43.jpg",
     "data": "2026-12-08T20:22:01.357Z"
-  },
-  {
-    "id": "ae:1005006982803541",
-    "titulo": "Relógio masculino para desportos ao ar livre, multifuncional, com ecrã grande, LED, eletró",
-    "loja": "AliExpress",
-    "preco": 17.32,
-    "precoAntigo": 38.5,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c36d8TBr",
-    "produto": "ae:1005006982803541",
-    "imagem": "img/b0ffa04cab3b6fdc.jpg",
-    "data": "2026-12-08T20:19:59.974Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0b94slnxk",
-    "titulo": "ANDAR COM ROUPA FEDENDO NÃO DÁ",
-    "loja": "Amazon",
-    "preco": 21.84,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0B94SLNXK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0b94slnxk",
-    "imagem": "img/d3d76ea926865be9.jpg",
-    "data": "2026-12-08T20:18:02.672Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/3-camera-automotiva-veicular-carro-hd-noturna-1080p/up/mlbu3732057577",
-    "titulo": "A PROVA QUE TODO MOTORISTA PRECISA",
-    "loja": "Mercado Livre",
-    "preco": 75,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/1joqt3D",
-    "produto": "https://www.mercadolivre.com.br/3-camera-automotiva-veicular-carro-hd-noturna-1080p/up/mlbu3732057577",
-    "imagem": "img/fd4c76b73a44fe46.jpg",
-    "data": "2026-12-08T20:09:43.096Z"
   }
 ]
