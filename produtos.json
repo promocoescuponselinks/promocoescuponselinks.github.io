@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hp3x3lt7",
+    "titulo": "PRECINHO HONESTO NA 9050",
+    "loja": "Amazon",
+    "preco": 1870,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HP3X3LT7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hp3x3lt7",
+    "imagem": "img/53dc2f591d90e86a.jpg",
+    "data": "2026-12-11T16:23:59.038Z"
+  },
+  {
     "id": "https://www.amazon.com.br/calvin-klein-eternity-edp-200ml/dp/b07yzk85kz",
     "titulo": "PERFUMAÇO DA CK",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-3-camisetas-esportivas-basicas-polo-wear/up/mlbu5708787858",
     "imagem": "img/1196fe3a455bfdd1.jpg",
     "data": "2026-12-10T14:35:07.774Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gm1gywr1",
-    "titulo": "FONE JBL VOLTOU NO PREÇÃO",
-    "loja": "Amazon",
-    "preco": 169,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GM1GYWR1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gm1gywr1",
-    "imagem": "img/7ff45cb5eaa05ab4.jpg",
-    "data": "2026-12-10T14:32:52.714Z"
   }
 ]
