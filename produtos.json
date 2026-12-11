@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-2178289241-camisa-termica-voker-academia-proteco-solar-uv-dry-fit-_jm",
+    "titulo": "BÁSICA DA VOKER PRA ACADEMIA",
+    "loja": "Mercado Livre",
+    "preco": 31,
+    "precoAntigo": 49,
+    "cupom": "",
+    "link": "https://meli.la/1S3CD4w",
+    "produto": "https://produto.mercadolivre.com.br/mlb-2178289241-camisa-termica-voker-academia-proteco-solar-uv-dry-fit-_jm",
+    "imagem": "img/e878fd38e5c48157.jpg",
+    "data": "2026-12-11T13:29:14.381Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-arabe-haya-100ml/p/mlb75492935",
+    "titulo": "INSPIRADO NO DELINA LA ROSÉE",
+    "loja": "Mercado Livre",
+    "preco": 207,
+    "precoAntigo": 329,
+    "cupom": "",
+    "link": "https://meli.la/2GwkVt9",
+    "produto": "https://www.mercadolivre.com.br/perfume-arabe-haya-100ml/p/mlb75492935",
+    "imagem": "img/f5ae153153cad70a.jpg",
+    "data": "2026-12-11T13:26:14.379Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/notebook-asus-vivobook-go-15-amd-athlon-silver-10-4gb-ram-128gb-ssd-windows-11-home-tela-156-lcd-led-fhd-nivel-ips-rose-pink-e1504fa-bq5313ws/p/mlb70387864",
+    "titulo": "NOTEBOOK ROSA PRA ESTUDAR COM ESTILO!",
+    "loja": "Mercado Livre",
+    "preco": 1799,
+    "precoAntigo": 2599,
+    "cupom": "TECHMELIHJ",
+    "link": "https://meli.la/2ESQcxa",
+    "produto": "https://www.mercadolivre.com.br/notebook-asus-vivobook-go-15-amd-athlon-silver-10-4gb-ram-128gb-ssd-windows-11-home-tela-156-lcd-led-fhd-nivel-ips-rose-pink-e1504fa-bq5313ws/p/mlb70387864",
+    "imagem": "img/39c50f96e7ebfbe5.jpg",
+    "data": "2026-12-11T13:23:37.349Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-brae-stages-nutrition-shampoo-250ml-mascara-200g/p/mlb45584457",
     "titulo": "VOU SALVAR SEU CABELO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b076n2s8fv",
     "imagem": "img/848bdaf0463fec79.jpg",
     "data": "2026-12-10T11:41:52.230Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/caf%c3%a9-premium-torrado-gr%c3%a3os-kg/dp/b0gkh7p4gc",
-    "titulo": "PREÇÃO NESSE CAFÉ PREMIUM",
-    "loja": "Amazon",
-    "preco": 60,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GKH7P4GC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/caf%c3%a9-premium-torrado-gr%c3%a3os-kg/dp/b0gkh7p4gc",
-    "imagem": "img/5bbe58206c7ed233.jpg",
-    "data": "2026-12-10T11:41:06.954Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/cafe-melitta-fazenda-pouch-trad/dp/b00g8301dy",
-    "titulo": "CAFÉ MELLITA NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 22,
-    "precoAntigo": 44,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00G8301DY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/cafe-melitta-fazenda-pouch-trad/dp/b00g8301dy",
-    "imagem": "img/79bcb62805ece9b5.jpg",
-    "data": "2026-12-10T11:38:52.107Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/stores/page/e6d3108b-6fda-4aca-9503-223322f2e065",
-    "titulo": "PANETTONE KOPENHAGEN EM PROMO",
-    "loja": "Amazon",
-    "preco": 69,
-    "precoAntigo": 139,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/stores/page/E6D3108B-6FDA-4ACA-9503-223322F2E065?btn_type=ss&btn_ref=srctok-7948474035815a5c&tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/stores/page/e6d3108b-6fda-4aca-9503-223322f2e065",
-    "imagem": "img/01b75105b169c4c5.jpg",
-    "data": "2026-12-10T11:35:54.500Z"
   }
 ]
