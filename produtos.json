@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cjt5fj97",
+    "titulo": "DUAS COISAS QUE NÃO PODEM FALTAR: DINHEIRO E CAFÉ",
+    "loja": "Amazon",
+    "preco": 80.73,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CJT5FJ97?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cjt5fj97",
+    "imagem": "img/2a2694c44114c54b.jpg",
+    "data": "2026-12-11T20:23:14.619Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/liquidificador-portatil-ninja-blast-sem-fio-copo-470ml-facil-de-limpar-ideal-para-vitaminas-shakes-e-bebidas-bivolt/p/mlb44704298",
+    "titulo": "CUPOM NO MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 70,
+    "precoAntigo": null,
+    "cupom": "NINJA5",
+    "link": "https://meli.la/1y84Pvp",
+    "produto": "https://www.mercadolivre.com.br/liquidificador-portatil-ninja-blast-sem-fio-copo-470ml-facil-de-limpar-ideal-para-vitaminas-shakes-e-bebidas-bivolt/p/mlb44704298",
+    "imagem": "img/b2797d16e13943fe.jpg",
+    "data": "2026-12-11T20:22:29.243Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4149333934-tnis-new-balance-flash-v7-masculino-preto-treino-_jm",
     "titulo": "NB PRA CORRER 5KM",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cesto-organizador-de-roupa-bambu-eps-3903-com-tampa-forro-e-alcas-dobravel-epsilon-grande/p/mlb81834421",
     "imagem": "img/4da735179e9324c1.jpg",
     "data": "2026-12-10T19:47:53.169Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bsvm7qs8",
-    "titulo": "AS LENDÁRIAS 16 PILHAS DO SONIC",
-    "loja": "Amazon",
-    "preco": 16,
-    "precoAntigo": 55,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BSVM7QS8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bsvm7qs8",
-    "imagem": "img/42cb9b24c8fe1621.jpg",
-    "data": "2026-12-10T19:47:13.102Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/console-mini-game-brick-game-9999-in-1-standard-cor-azul/p/mlb73160546",
-    "titulo": "RELEMBRAR É VIVER",
-    "loja": "Mercado Livre",
-    "preco": 19,
-    "precoAntigo": 36,
-    "cupom": "",
-    "link": "https://meli.la/238kuY7",
-    "produto": "https://www.mercadolivre.com.br/console-mini-game-brick-game-9999-in-1-standard-cor-azul/p/mlb73160546",
-    "imagem": "img/23eb627eb2441ae1.jpg",
-    "data": "2026-12-10T19:44:53.048Z"
   }
 ]
