@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3860454305-tech-t-shirt-insider-heavy-slim-masculino-_jm",
+    "titulo": "INSIDER HEAVY POR MENOS DE 90 CONTO",
+    "loja": "Mercado Livre",
+    "preco": 83,
+    "precoAntigo": 249,
+    "cupom": "GAMESELLER11",
+    "link": "https://meli.la/1Rjjp2N",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3860454305-tech-t-shirt-insider-heavy-slim-masculino-_jm",
+    "imagem": "img/30abb8bd447a6b8a.jpg",
+    "data": "2026-12-11T16:49:28.730Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camisa-casual-masculina-texturizada-com-botoes-old-money/up/mlbu3785569520",
+    "titulo": "OLD MONEY TEXTURIZADA",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1PNZ3NE",
+    "produto": "https://www.mercadolivre.com.br/camisa-casual-masculina-texturizada-com-botoes-old-money/up/mlbu3785569520",
+    "imagem": "img/2046335959c17b67.jpg",
+    "data": "2026-12-11T16:41:58.722Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3894591121-oculos-de-sol-quadrado-masculino-feminino-proteco-uv400-_jm",
+    "titulo": "IMPOSSÍVEL FICAR FEIO COM ESSE",
+    "loja": "Mercado Livre",
+    "preco": 63,
+    "precoAntigo": 109,
+    "cupom": "FORTUNATAL",
+    "link": "https://meli.la/28jVvEA",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3894591121-oculos-de-sol-quadrado-masculino-feminino-proteco-uv400-_jm",
+    "imagem": "img/8c1cb2bcae6e61b4.jpg",
+    "data": "2026-12-11T16:40:28.827Z"
+  },
+  {
+    "id": "ae:1005008580161794",
+    "titulo": "Xiaomi original usb tipo c cabo 120w 67w turbo carregador rápido mi 15 14 13 12t pro 12 11",
+    "loja": "AliExpress",
+    "preco": 14.61,
+    "precoAntigo": 31.56,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4DdIhVX",
+    "produto": "ae:1005008580161794",
+    "imagem": "img/9ad9fbda60e49e4e.jpg",
+    "data": "2026-12-11T16:39:36.698Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5345896520-tnis-nike-run-defy-masculino-_jm",
     "titulo": "TÊNIS NIKE PRA CORRER COM AMORTECIMENTO E LEVEZA NO TREINO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5709835758-calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf-_jm",
     "imagem": "img/af51fa4d0d3ec9cb.jpg",
     "data": "2026-12-10T14:55:22.364Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/notebook-lenovo-slim3-r7-8gb-256gb-ssd-153-fhd-linux-83mms00200/p/mlb62320878",
-    "titulo": "PREÇÃO NO PERFUME NATURA ESSENCIAL ATO",
-    "loja": "Mercado Livre",
-    "preco": 119,
-    "precoAntigo": 278,
-    "cupom": "PELEILUMINADA",
-    "link": "https://meli.la/1r4yius",
-    "produto": "https://www.mercadolivre.com.br/notebook-lenovo-slim3-r7-8gb-256gb-ssd-153-fhd-linux-83mms00200/p/mlb62320878",
-    "imagem": "img/98e9495d90885540.jpg",
-    "data": "2026-12-10T14:53:37.278Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-bluetooth-samsung-galaxy-buds-core-preto/p/mlb52845211",
-    "titulo": "ANO QUE VEM A RETROSPECTIVA DO SPOTIFY TEM Q SER MELHOR 😭",
-    "loja": "Mercado Livre",
-    "preco": 172.9,
-    "precoAntigo": null,
-    "cupom": "OFFHOJE",
-    "link": "https://meli.la/2hqiWz2",
-    "produto": "https://www.mercadolivre.com.br/fone-bluetooth-samsung-galaxy-buds-core-preto/p/mlb52845211",
-    "imagem": "img/f477bbacec29b1b6.jpg",
-    "data": "2026-12-10T14:44:07.283Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/essencial-ato-deo-parfum-natura-masculino-100-ml/p/mlb23248424",
-    "titulo": "PREÇÃO NO ESSENCIAL ATO, oferta exclusiva meli+",
-    "loja": "Mercado Livre",
-    "preco": 125,
-    "precoAntigo": 278,
-    "cupom": "",
-    "link": "https://meli.la/2aAF9wD",
-    "produto": "https://www.mercadolivre.com.br/essencial-ato-deo-parfum-natura-masculino-100-ml/p/mlb23248424",
-    "imagem": "img/8b27ef708d199bc9.jpg",
-    "data": "2026-12-10T14:40:22.736Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0djdr74jx",
-    "titulo": "APARELHO DE JANTAR LINDO D+",
-    "loja": "Amazon",
-    "preco": 214,
-    "precoAntigo": 363,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DJDR74JX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0djdr74jx",
-    "imagem": "img/6103af7ce12f7dfb.jpg",
-    "data": "2026-12-10T14:39:37.706Z"
   }
 ]
