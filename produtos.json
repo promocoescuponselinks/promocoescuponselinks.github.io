@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-2-tapete-banheiro-antiderrapante-absorvente-magico-40x60/up/mlbu3801219111",
+    "titulo": "CHEGA DE PATINAR NO BANHEIRO",
+    "loja": "Mercado Livre",
+    "preco": 27.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2cvEH8r",
+    "produto": "https://www.mercadolivre.com.br/kit-2-tapete-banheiro-antiderrapante-absorvente-magico-40x60/up/mlbu3801219111",
+    "imagem": "img/bae4528ba63f4209.jpg",
+    "data": "2026-12-11T21:35:14.378Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/principia-kit-trio-limpeza-facial-personalizada/up/mlbu3479054705",
+    "titulo": "SEU ROSTO IMPLORA POR ESSE TRIO",
+    "loja": "Mercado Livre",
+    "preco": 89,
+    "precoAntigo": 157,
+    "cupom": "VERAO20",
+    "link": "https://meli.la/19v36XK",
+    "produto": "https://www.mercadolivre.com.br/principia-kit-trio-limpeza-facial-personalizada/up/mlbu3479054705",
+    "imagem": "img/beceb694ad87b358.jpg",
+    "data": "2026-12-11T21:30:44.358Z"
+  },
+  {
     "id": "https://www.amazon.com.br/whey-core-protein-prote%c3%adnas-900g/dp/b0h5fj88pt",
     "titulo": "WHEY MUITO CxB POR SIX SEVEN",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-1237871753-cobre-leito-veneza-casal-3-pecas-variadas-cores-_jm",
     "imagem": "img/22126b10d709a0b7.jpg",
     "data": "2026-12-10T20:35:54.251Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-espartanos-em-po-sem-sabor-x-1kg/p/mlb27290865",
-    "titulo": "CREATINA ESPARTANOS 1KG: PUREZA COM LAUDO NA MÃO 🏋️",
-    "loja": "Mercado Livre",
-    "preco": 75.9,
-    "precoAntigo": 197.55,
-    "cupom": "",
-    "link": "https://meli.la/1FRHjCq",
-    "produto": "https://www.mercadolivre.com.br/creatina-espartanos-em-po-sem-sabor-x-1kg/p/mlb27290865",
-    "imagem": "img/42b58653a239ae3b.jpg",
-    "data": "2026-12-10T20:33:36.589Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1316514850/48366033895",
-    "titulo": "ESSE ENCHE SOZINHO EM 5 MINUTOS",
-    "loja": "Shopee",
-    "preco": 212,
-    "precoAntigo": 419,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1316514850/48366033895?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1316514850/48366033895",
-    "imagem": "img/0e89a19ac92b471a.jpg",
-    "data": "2026-12-10T20:26:11.532Z"
   }
 ]
