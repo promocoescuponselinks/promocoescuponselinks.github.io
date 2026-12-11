@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dk4975dj",
+    "titulo": "BAIXOU O HIDRATANTE GIGANTE",
+    "loja": "Amazon",
+    "preco": 15,
+    "precoAntigo": 53,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DK4975DJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dk4975dj",
+    "imagem": "img/403c9cda82328c54.jpg",
+    "data": "2026-12-11T19:21:44.493Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/principia-kit-cremes-hidratantes-rosto-e-corpo-ch-01-ch-02-seca-dianoite/p/mlb67209218",
+    "titulo": "PRINCIPIA PRO CORPO E ROSTO",
+    "loja": "Mercado Livre",
+    "preco": 58,
+    "precoAntigo": 88,
+    "cupom": "VERAO20",
+    "link": "https://meli.la/1cLRPbD",
+    "produto": "https://www.mercadolivre.com.br/principia-kit-cremes-hidratantes-rosto-e-corpo-ch-01-ch-02-seca-dianoite/p/mlb67209218",
+    "imagem": "img/44ba80f43703e26d.jpg",
+    "data": "2026-12-11T19:20:59.098Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-principia-para-rotina-de-skincare-pele-sensivel-com-protetor-solar-fps-60/p/mlb53618239",
     "titulo": "SKIN CARE DE QUALIDADE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4303101671-kit-3-pares-meia-poliamida-lupo-dry-corrida-compresso-15424-_jm",
     "imagem": "img/ac3e6d08d47704b3.jpg",
     "data": "2026-12-10T18:50:07.979Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cetaphil-locao-hidratante-corporal-e-facial-para-pele-sensivel-normal-a-seca-473ml-hidratacao-48h/p/mlb20772474",
-    "titulo": "CETAPHIL LOÇÃO HIDRATANTE: PELE SENSÍVEL CUIDADA POR 48H",
-    "loja": "Mercado Livre",
-    "preco": 80.91,
-    "precoAntigo": 134.9,
-    "cupom": "",
-    "link": "https://meli.la/2yUQgxq",
-    "produto": "https://www.mercadolivre.com.br/cetaphil-locao-hidratante-corporal-e-facial-para-pele-sensivel-normal-a-seca-473ml-hidratacao-48h/p/mlb20772474",
-    "imagem": "img/60431b02a83f5ec4.jpg",
-    "data": "2026-12-10T18:49:36.782Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gc9l4rtz/ref=cm_sw_r_as_gl_apa_gl_i_awmmy2pazxnj11ppg57t",
-    "titulo": "ELE VOLTOU, O STANLEY DIFERENCIADO",
-    "loja": "Amazon",
-    "preco": 99,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GC9L4RTZ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gc9l4rtz/ref=cm_sw_r_as_gl_apa_gl_i_awmmy2pazxnj11ppg57t",
-    "imagem": "img/3cf8a9570e1bd05f.jpg",
-    "data": "2026-12-10T18:43:41.732Z"
   }
 ]
