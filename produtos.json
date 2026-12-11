@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b094nqxlvn",
+    "titulo": "ESCONDE ESSES DO SEU AMIGO SOMMELIER DE CAFÉ",
+    "loja": "Amazon",
+    "preco": 90.82,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B094NQXLVN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b094nqxlvn",
+    "imagem": "img/78ccc1d01f622a07.jpg",
+    "data": "2026-12-11T11:10:38.286Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b086f848jg",
     "titulo": "SEM CAFÉ O DIA NEM COMEÇA",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/intelbras-porteiro-residencial-ipr-1010-preto/p/mlb36303892",
     "imagem": "img/8caadd1c7679b2f3.jpg",
     "data": "2026-12-10T00:57:35.464Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-americana-canelada-masculina-justa-ribana-premium/up/mlbu3506339581",
-    "titulo": "CAMISETA AMERICANA RIBANA: CAIMENTO QUE VALORIZA O LOOK",
-    "loja": "Mercado Livre",
-    "preco": 29.9,
-    "precoAntigo": 39.9,
-    "cupom": "",
-    "link": "https://meli.la/2svVCXB",
-    "produto": "https://www.mercadolivre.com.br/camiseta-americana-canelada-masculina-justa-ribana-premium/up/mlbu3506339581",
-    "imagem": "img/142a3548586806c0.jpg",
-    "data": "2026-12-10T00:31:36.114Z"
   }
 ]
