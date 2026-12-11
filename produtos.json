@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005007247038480",
+    "titulo": "Mouse Sem Fio VXE Dragonfly R1 com Sensor PAW3395, Nordic 52840, Mouse para Jogos 2KHz FPS",
+    "loja": "AliExpress",
+    "preco": 96.53,
+    "precoAntigo": 225.67,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c30Q0dPx",
+    "produto": "ae:1005007247038480",
+    "imagem": "img/cb6d72675b40b0dc.jpg",
+    "data": "2026-12-11T04:39:36.520Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0db5gc6qj",
     "titulo": "Conjunto de bagagens Tr008, Joyway, Unisex Adulto",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0gc93xgr6",
     "imagem": "img/ec4efa23998177f5.jpg",
     "data": "2026-12-09T23:30:44.123Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/chuveiro-eletrico-parede-maxi-ducha-5500w-x-lorenzetti/p/mlb29198670",
-    "titulo": "PREÇÃO NESSE LORENZETTI DE 5500W",
-    "loja": "Mercado Livre",
-    "preco": 64,
-    "precoAntigo": 136,
-    "cupom": "",
-    "link": "https://meli.la/22tLtSm",
-    "produto": "https://www.mercadolivre.com.br/chuveiro-eletrico-parede-maxi-ducha-5500w-x-lorenzetti/p/mlb29198670",
-    "imagem": "img/8464f1b735fc86da.jpg",
-    "data": "2026-12-09T23:30:43.595Z"
   }
 ]
