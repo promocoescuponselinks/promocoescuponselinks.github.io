@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-7448831150-kit-10-cuecas-boxer-algodo-polo-wear-sortido-_jm",
+    "titulo": "DEZ CUECAS, ADEUS GAVETA VAZIA",
+    "loja": "Mercado Livre",
+    "preco": 89,
+    "precoAntigo": null,
+    "cupom": "MELIKB",
+    "link": "https://meli.la/28uDZMT",
+    "produto": "https://produto.mercadolivre.com.br/mlb-7448831150-kit-10-cuecas-boxer-algodo-polo-wear-sortido-_jm",
+    "imagem": "img/e90462c44bb90e2c.jpg",
+    "data": "2026-12-11T03:42:40.261Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0cyc41jvx",
     "titulo": "Valor na Finalização",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/gp/product/b00861cc7y",
     "imagem": "img/abf08fcd839253c0.jpg",
     "data": "2026-12-09T23:26:13.600Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/samsung-galaxy-watch8-smartwatch-40mm-bt-galaxy-ai-grafite/p/mlb52053098",
-    "titulo": "PRECINHO NO GALAXY WATCH 8",
-    "loja": "Mercado Livre",
-    "preco": 978,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2uYhdsZ",
-    "produto": "https://www.mercadolivre.com.br/samsung-galaxy-watch8-smartwatch-40mm-bt-galaxy-ai-grafite/p/mlb52053098",
-    "imagem": "img/3a00c437bd9f1c78.jpg",
-    "data": "2026-12-09T23:19:28.435Z"
   }
 ]
