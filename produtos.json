@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b086f848jg",
+    "titulo": "SEM CAFÉ O DIA NEM COMEÇA",
+    "loja": "Amazon",
+    "preco": 21.98,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B086F848JG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b086f848jg",
+    "imagem": "img/8cd5fc42559c686d.jpg",
+    "data": "2026-12-11T11:08:11.748Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dvt7gm9c",
+    "titulo": "JÁ PODE COMEÇAR OU TÁ CEDO?",
+    "loja": "Amazon",
+    "preco": 219.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DVT7GM9C?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dvt7gm9c",
+    "imagem": "img/1ffbc202b268f67d.jpg",
+    "data": "2026-12-11T11:03:42.002Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-812854627-maquina-de-algodo-doce-preco-p-pgt-com-boleto-_jm",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 199,
+    "precoAntigo": null,
+    "cupom": "APROVEITAHJ",
+    "link": "https://meli.la/1awmw3e",
+    "produto": "https://produto.mercadolivre.com.br/mlb-812854627-maquina-de-algodo-doce-preco-p-pgt-com-boleto-_jm",
+    "imagem": "img/4e9940457d3cfa46.jpg",
+    "data": "2026-12-11T11:02:57.331Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/geladeira-electrolux-frost-free-inverter-490l-experience-inverse-branca-ib51/p/mlb61779090",
+    "titulo": "PERFEITA PRA ENCHER DE OVO E AGUA",
+    "loja": "Mercado Livre",
+    "preco": 3044,
+    "precoAntigo": null,
+    "cupom": "MELILCMAIS",
+    "link": "https://meli.la/1HD7fjh",
+    "produto": "https://www.mercadolivre.com.br/geladeira-electrolux-frost-free-inverter-490l-experience-inverse-branca-ib51/p/mlb61779090",
+    "imagem": "img/df41ad49b5e0e28d.jpg",
+    "data": "2026-12-11T11:02:11.491Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/lixeira-automatica-branco-15l-3-modos-abertura-silenciosa-anti-odor-recarregavel-usb/p/mlb73680113",
     "titulo": "LIXEIRA INTELIGENTE 15L NO PRECINHO PRA SUA CASA",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/camiseta-americana-canelada-masculina-justa-ribana-premium/up/mlbu3506339581",
     "imagem": "img/142a3548586806c0.jpg",
     "data": "2026-12-10T00:31:36.114Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/coffret-polo-67-ralph-lauren-eau-de-toilette-125-ml-masculino-tradicional/up/mlbu5659859593",
-    "titulo": "PRESENTE DE NATAL JÁ RESOLVIDO",
-    "loja": "Mercado Livre",
-    "preco": 536,
-    "precoAntigo": 869,
-    "cupom": "",
-    "link": "https://meli.la/27ciksk",
-    "produto": "https://www.mercadolivre.com.br/coffret-polo-67-ralph-lauren-eau-de-toilette-125-ml-masculino-tradicional/up/mlbu5659859593",
-    "imagem": "img/d0a51a554bae5d6f.jpg",
-    "data": "2026-12-10T00:26:04.904Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-freeday-nostal-furta-cor-preto-branco/up/mlbu5676896578",
-    "titulo": "FREEDAY NOSTAL: VISUAL QUE MUDA COM A LUZ ✨",
-    "loja": "Mercado Livre",
-    "preco": 98.57,
-    "precoAntigo": 399.99,
-    "cupom": "",
-    "link": "https://meli.la/1CwTrdm",
-    "produto": "https://www.mercadolivre.com.br/tenis-freeday-nostal-furta-cor-preto-branco/up/mlbu5676896578",
-    "imagem": "img/4bc93431d3597d02.jpg",
-    "data": "2026-12-10T00:25:36.410Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pisca-pisca-de-natal-10m-8-funcoes-100-led-interiorexterior/up/mlbu3441932019",
-    "titulo": "Pisca Pisca De Natal 10m 8 Funções 100 Led Interior/exterior - Branco-frio ou Colorido, 220v",
-    "loja": "Mercado Livre",
-    "preco": 9.5,
-    "precoAntigo": 19,
-    "cupom": "",
-    "link": "https://meli.la/1PsyPPy",
-    "produto": "https://www.mercadolivre.com.br/pisca-pisca-de-natal-10m-8-funcoes-100-led-interiorexterior/up/mlbu3441932019",
-    "imagem": "img/7ad288d7ec838132.jpg",
-    "data": "2026-12-10T00:15:36.633Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b075y7h8v6",
-    "titulo": "PRECINHO NESSA MOCHILA",
-    "loja": "Amazon",
-    "preco": 65,
-    "precoAntigo": 91,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B075Y7H8V6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b075y7h8v6",
-    "imagem": "img/bd8683e43cb5d029.jpg",
-    "data": "2026-12-10T00:11:51.211Z"
   }
 ]

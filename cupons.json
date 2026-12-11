@@ -1,5 +1,28 @@
 [
   {
+    "codigo": "APROVEITAHJ",
+    "desconto": "10% OFF",
+    "info": [
+      "Compra mín.: R$199 | Desconto máx: R$100",
+      "Válido em produtos elegíveis."
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-11T11:01:36.295Z"
+  },
+  {
+    "codigo": "TECHMELIHJ",
+    "desconto": "10% OFF",
+    "info": [
+      "Tecnologia",
+      "Compra mín.: R$199 | Desconto máx: R$200",
+      "Válido em até 90% da categoria."
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-11T11:01:36.295Z"
+  },
+  {
     "codigo": "SEUFAVORITO30",
     "desconto": "30% OFF",
     "info": [
@@ -814,22 +837,6 @@
     "desconto": "25% OFF",
     "info": [],
     "link": "https://lista.mercadolivre.com.br/_Container_aff-list-14?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-28T13:06:10.965Z"
-  },
-  {
-    "codigo": "QUEROPROMOS22",
-    "desconto": "22% OFF",
-    "info": [],
-    "link": "https://lista.mercadolivre.com.br/_Container_aff-list-15?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-28T13:06:10.965Z"
-  },
-  {
-    "codigo": "CORREPROAPP25",
-    "desconto": "25% OFF",
-    "info": [],
-    "link": "https://lista.mercadolivre.com.br/_Container_aff-list-16?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
     "data": "2026-11-28T13:06:10.965Z"
   }
