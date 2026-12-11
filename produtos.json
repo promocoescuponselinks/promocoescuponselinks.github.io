@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4149333934-tnis-new-balance-flash-v7-masculino-preto-treino-_jm",
+    "titulo": "NB PRA CORRER 5KM",
+    "loja": "Mercado Livre",
+    "preco": 269,
+    "precoAntigo": 599,
+    "cupom": "",
+    "link": "https://meli.la/2khJNtB",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4149333934-tnis-new-balance-flash-v7-masculino-preto-treino-_jm",
+    "imagem": "img/2aec478738f7a9b7.jpg",
+    "data": "2026-12-11T20:14:14.183Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/philco-paf15c-fritadeira-air-fryer-oven-15-litros-revestimento-redstone-porta-removivel-luz-interna-10-funcoes-preta/p/mlb66271625",
     "titulo": "AIR FRYER OVEN DE 15 LITROS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/console-mini-game-brick-game-9999-in-1-standard-cor-azul/p/mlb73160546",
     "imagem": "img/23eb627eb2441ae1.jpg",
     "data": "2026-12-10T19:44:53.048Z"
-  },
-  {
-    "id": "ae:1005010759542356",
-    "titulo": "Relógio de Quartzo Masculino com Duplo Calendário e Mostrador Luminoso para Negócios",
-    "loja": "AliExpress",
-    "preco": 52.49,
-    "precoAntigo": 111.08,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4bISXlJ",
-    "produto": "ae:1005010759542356",
-    "imagem": "img/f495d1844fb260c1.jpg",
-    "data": "2026-12-10T19:39:37.776Z"
   }
 ]
