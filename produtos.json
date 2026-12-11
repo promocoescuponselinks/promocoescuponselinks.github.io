@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/maquina-de-acabamento-kemei-profissional-km-2299-original/up/mlbu3827898734",
+    "titulo": "DUAS VEZES QUE VC VAI NO BARBEIRO JÁ GASTA ISSO",
+    "loja": "Mercado Livre",
+    "preco": 57,
+    "precoAntigo": 145,
+    "cupom": "",
+    "link": "https://meli.la/1u2krqz",
+    "produto": "https://www.mercadolivre.com.br/maquina-de-acabamento-kemei-profissional-km-2299-original/up/mlbu3827898734",
+    "imagem": "img/6b48be2635d4518b.jpg",
+    "data": "2026-12-11T19:54:44.064Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0gsgrt678",
+    "titulo": "ISSO AQUI COM LEITINHO 🤤",
+    "loja": "Amazon",
+    "preco": 6,
+    "precoAntigo": 22,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GSGRT678?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gsgrt678",
+    "imagem": "img/b47327e1d4c5372f.jpg",
+    "data": "2026-12-11T19:51:44.278Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/smart-tv-pro-lg-65-4k-ultra-hd-ai-65un85c/p/mlb75681241",
     "titulo": "TELÃO DE 65” LG VALENDO DEMAIS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-1883035450-camiseta-henley-masculina-jsilver-slim-manga-curta-4-botoes-_jm",
     "imagem": "img/670885431a077fce.jpg",
     "data": "2026-12-10T19:29:52.909Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cp6cvjsg",
-    "titulo": "TROQUE SEU IPHONE DE BOTÃO",
-    "loja": "Amazon",
-    "preco": 3499,
-    "precoAntigo": 5999,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cp6cvjsg",
-    "imagem": "img/d3250c54d93712ee.jpg",
-    "data": "2026-12-10T19:28:27.955Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4112461965-calca-jeans-feminina-wide-leg-reta-cintura-alta-_jm",
-    "titulo": "FAMOSA CALÇA DE SHOPPING",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/1Ya75cp",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4112461965-calca-jeans-feminina-wide-leg-reta-cintura-alta-_jm",
-    "imagem": "img/25582ee228b6dea1.jpg",
-    "data": "2026-12-10T19:23:53.067Z"
   }
 ]
