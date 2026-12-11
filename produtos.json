@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0f1y6fc83",
+    "titulo": "HiCOZY F3 Slushie Machine & Soft Serve Sorvete 5 Predefinições",
+    "loja": "Amazon",
+    "preco": 113,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F1Y6FC83?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f1y6fc83",
+    "imagem": "img/d6ff8cd26781d335.jpg",
+    "data": "2026-12-11T04:14:10.741Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-7448831150-kit-10-cuecas-boxer-algodo-polo-wear-sortido-_jm",
     "titulo": "DEZ CUECAS, ADEUS GAVETA VAZIA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/stanley-texturizado-tampa-black-gloss/dp/b0gc93xgr6",
     "imagem": "img/78109539b7f62b4f.jpg",
     "data": "2026-12-09T23:26:15.650Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b00861cc7y",
-    "titulo": "JÁ TÁ PODENDO COMEÇAR OS TRABALHOS ?",
-    "loja": "Amazon",
-    "preco": 89.91,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00861CC7Y?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b00861cc7y",
-    "imagem": "img/abf08fcd839253c0.jpg",
-    "data": "2026-12-09T23:26:13.600Z"
   }
 ]
