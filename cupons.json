@@ -1,5 +1,17 @@
 [
   {
+    "codigo": "MELIMAIS",
+    "desconto": "R$100 OFF",
+    "info": [
+      "Exclusivo para assinantes Meli+",
+      "Compra mín.: R$799",
+      "Válido somente hoje, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-11T13:05:36.252Z"
+  },
+  {
     "codigo": "APROVEITAHJ",
     "desconto": "10% OFF",
     "info": [
@@ -829,14 +841,6 @@
     "desconto": "25% OFF",
     "info": [],
     "link": "https://lista.mercadolivre.com.br/_Container_aff-list-13?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-28T13:06:10.965Z"
-  },
-  {
-    "codigo": "CORREAQUIML25",
-    "desconto": "25% OFF",
-    "info": [],
-    "link": "https://lista.mercadolivre.com.br/_Container_aff-list-14?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
     "data": "2026-11-28T13:06:10.965Z"
   }

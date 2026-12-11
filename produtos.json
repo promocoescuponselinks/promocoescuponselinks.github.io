@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/combo-de-cozinha-madesa-emilly-top-completa-branco-com-balcao-e-armario/p/mlb27445489",
+    "titulo": "COZINHA COMPLETA COM BALCÃO E ARMÁRIO POR MENOS DE 600 CONTO",
+    "loja": "Mercado Livre",
+    "preco": 580,
+    "precoAntigo": 905.87,
+    "cupom": "",
+    "link": "https://meli.la/1MC7nBG",
+    "produto": "https://www.mercadolivre.com.br/combo-de-cozinha-madesa-emilly-top-completa-branco-com-balcao-e-armario/p/mlb27445489",
+    "imagem": "img/823b4a9fccadb6ad.jpg",
+    "data": "2026-12-11T13:03:37.811Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-club-de-nuit-intense-da-armaf-edt-105ml-masculino/up/mlbu4793518944",
+    "titulo": "INSPIRADO NO AVENTUS, corre que o cupom acaba rápido",
+    "loja": "Mercado Livre",
+    "preco": 201,
+    "precoAntigo": 399,
+    "cupom": "X0MELI",
+    "link": "https://meli.la/15yYY54",
+    "produto": "https://www.mercadolivre.com.br/perfume-club-de-nuit-intense-da-armaf-edt-105ml-masculino/up/mlbu4793518944",
+    "imagem": "img/2d488eebf5915d07.jpg",
+    "data": "2026-12-11T13:00:43.213Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jogo-de-panelas-brinox-ceramico-5-pcs-carbon-ceramic-inducao-cor-preto/p/mlb35506889",
     "titulo": "O JOGO DE PANELAS DOS MEUS SONHOS 🤩 🙌🏻",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/100-creatine-nutrify-120-capsulas/p/mlb35819939",
     "imagem": "img/0ef7c7724bc379fe.jpg",
     "data": "2026-12-10T11:32:51.843Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bpmqkxqb",
-    "titulo": "AGORA FICOU FÁCIL DE BATER A META DIÁRIA DE ÁGUA",
-    "loja": "Amazon",
-    "preco": 34.4,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BPMQKXQB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bpmqkxqb",
-    "imagem": "img/2c990f303d368e18.jpg",
-    "data": "2026-12-10T11:23:06.866Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dljf5d89",
-    "titulo": "O OVO NEM SONHA EM GRUDAR NESSA",
-    "loja": "Amazon",
-    "preco": 40,
-    "precoAntigo": null,
-    "cupom": "P4NELAS10",
-    "link": "https://www.amazon.com.br/dp/B0DLJF5D89?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dljf5d89",
-    "imagem": "img/f454b9bdedc311e8.jpg",
-    "data": "2026-12-10T11:20:07.714Z"
   }
 ]
