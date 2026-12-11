@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4723862613-chinelo-nuvem-original-retro-100-eva-confortavel-lanc-_jm",
+    "titulo": "PRA VC PISAR FOFO",
+    "loja": "Mercado Livre",
+    "preco": 35,
+    "precoAntigo": 59,
+    "cupom": "",
+    "link": "https://meli.la/281EuZm",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4723862613-chinelo-nuvem-original-retro-100-eva-confortavel-lanc-_jm",
+    "imagem": "img/7c44c92bcf44ca10.jpg",
+    "data": "2026-12-11T11:49:26.855Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jaqueta-inverno-puffer-bobojaco-nylon-impermeavel-com-capuz/up/mlbu3993739568",
+    "titulo": "FRIO CHEGANDO E VOCÊ SEM BOBOJACO?",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://meli.la/2JDGbks",
+    "produto": "https://www.mercadolivre.com.br/jaqueta-inverno-puffer-bobojaco-nylon-impermeavel-com-capuz/up/mlbu3993739568",
+    "imagem": "img/4e0a881b593209f1.jpg",
+    "data": "2026-12-11T11:47:56.861Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/ar-condicionado-split-philco-hi-wall-inverter-12000-btuh-frio-monofasico-branco-pac12fc/p/mlb47722168",
+    "titulo": "É QUASE CASTIGO VIVER SEM AR NESSE CALOR",
+    "loja": "Mercado Livre",
+    "preco": 1691,
+    "precoAntigo": null,
+    "cupom": "TECHMELIHJ",
+    "link": "https://meli.la/2grLshb",
+    "produto": "https://www.mercadolivre.com.br/ar-condicionado-split-philco-hi-wall-inverter-12000-btuh-frio-monofasico-branco-pac12fc/p/mlb47722168",
+    "imagem": "img/ef4051e85acb33fa.jpg",
+    "data": "2026-12-11T11:46:26.878Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/chuveiro-eletronico-fame-intense-black-7800w-pretocromado-parede/p/mlb49706917",
+    "titulo": "BANHO QUENTINHO COM CHUVEIRO PRETO DE RESPEITO! 🚿🖤",
+    "loja": "Mercado Livre",
+    "preco": 256.71,
+    "precoAntigo": 453.66,
+    "cupom": "BASEFORTE",
+    "link": "https://meli.la/1rFktS5",
+    "produto": "https://www.mercadolivre.com.br/chuveiro-eletronico-fame-intense-black-7800w-pretocromado-parede/p/mlb49706917",
+    "imagem": "img/0c9528ebfa773656.jpg",
+    "data": "2026-12-11T11:45:38.680Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tablet-vaio-tl10-4gb-ram-128gb-octa-core-tela-104-2k-4g-wifi-dual-band-camera-8mp-selfie-5mp-7000mah-android-16-com-teclado-magnetico-de-conexao-inteligente-preto/p/mlb67468569",
     "titulo": "O TABLET PRO SEUS ESTUDOS",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0789m146b",
     "imagem": "img/4f3e09f3b2be3bb0.jpg",
     "data": "2026-12-10T01:26:51.351Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b09hxwrwb4",
-    "titulo": "TROQUE SUAS LÂMPADAS BURRAS",
-    "loja": "Amazon",
-    "preco": 23,
-    "precoAntigo": 49,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09HXWRWB4?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b09hxwrwb4",
-    "imagem": "img/9a8551758846c3dc.jpg",
-    "data": "2026-12-10T01:24:35.518Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-olympikus-voa-2-esportivo/up/mlbu2977606495",
-    "titulo": "I BELIEVE I CAN FLY",
-    "loja": "Mercado Livre",
-    "preco": 119,
-    "precoAntigo": 329,
-    "cupom": "",
-    "link": "https://meli.la/2ttdeRF",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-olympikus-voa-2-esportivo/up/mlbu2977606495",
-    "imagem": "img/13bbf2c755d03c61.jpg",
-    "data": "2026-12-10T01:20:50.666Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09hxwrwb4",
-    "titulo": "A LÂMPADA COM MAIS QI QUE VOCÊ",
-    "loja": "Amazon",
-    "preco": 23.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09HXWRWB4?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09hxwrwb4",
-    "imagem": "img/3fec7b98de16c3c3.jpg",
-    "data": "2026-12-10T01:19:36.958Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/tramontina-l%c3%a2mpada-inteligente-compat%c3%advel-bluetooth/dp/b09hxwrwb4",
-    "titulo": "A LÂMPADA COM MAIS QI QUE VOCÊ",
-    "loja": "Amazon",
-    "preco": 23.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09HXWRWB4?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/tramontina-l%c3%a2mpada-inteligente-compat%c3%advel-bluetooth/dp/b09hxwrwb4",
-    "imagem": "img/6a54598f7ad93bb2.jpg",
-    "data": "2026-12-10T01:16:20.441Z"
   }
 ]
