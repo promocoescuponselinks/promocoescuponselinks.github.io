@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/jogo-de-panelas-brinox-ceramico-5-pcs-carbon-ceramic-inducao-cor-preto/p/mlb35506889",
+    "titulo": "O JOGO DE PANELAS DOS MEUS SONHOS 🤩 🙌🏻",
+    "loja": "Mercado Livre",
+    "preco": 367,
+    "precoAntigo": 429.9,
+    "cupom": "X0MELI",
+    "link": "https://meli.la/2ZUaK3G",
+    "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-brinox-ceramico-5-pcs-carbon-ceramic-inducao-cor-preto/p/mlb35506889",
+    "imagem": "img/030555881bc2dc13.jpg",
+    "data": "2026-12-11T12:55:37.123Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/nutriol-med-anticoceira-darrow-390g/p/mlb20677594",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "DARROW15",
+    "link": "https://meli.la/32c191o",
+    "produto": "https://www.mercadolivre.com.br/nutriol-med-anticoceira-darrow-390g/p/mlb20677594",
+    "imagem": "img/c9deb7eb60a5bf4d.jpg",
+    "data": "2026-12-11T12:52:28.101Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/split-lg-dual-inverter-ai-compact-9000-btuh-frio-220-v/up/mlbu5287622380",
+    "titulo": "AR CONDICIONADO LG 9.000 BTUS INVERTER",
+    "loja": "Mercado Livre",
+    "preco": 1762,
+    "precoAntigo": null,
+    "cupom": "TECHMELIHJ",
+    "link": "https://meli.la/2U5sgpz",
+    "produto": "https://www.mercadolivre.com.br/split-lg-dual-inverter-ai-compact-9000-btuh-frio-220-v/up/mlbu5287622380",
+    "imagem": "img/1d218ef3f0019421.jpg",
+    "data": "2026-12-11T12:49:36.903Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-nike-downshifter-14-masculino/up/mlbu3801550999",
     "titulo": "TÊNIS NIKE LINDASSO PRA TU CORRER E TREINAR",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0dljf5d89",
     "imagem": "img/f454b9bdedc311e8.jpg",
     "data": "2026-12-10T11:20:07.714Z"
-  },
-  {
-    "id": "ae:1005007010409279",
-    "titulo": "Tapete de rato grande, antiderrapante, com base de borracha, para PC, computador, jogadore",
-    "loja": "AliExpress",
-    "preco": 18.69,
-    "precoAntigo": 39.08,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3DfIowz",
-    "produto": "ae:1005007010409279",
-    "imagem": "img/298fcb0ff33bec74.jpg",
-    "data": "2026-12-10T10:39:37.072Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07r2fgw8v",
-    "titulo": "CHEGA DE DORMIR NO DURO",
-    "loja": "Amazon",
-    "preco": 1709,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07R2FGW8V?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07r2fgw8v",
-    "imagem": "img/3dc8291a40438b17.jpg",
-    "data": "2026-12-10T10:34:22.053Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/kopenhagen-panettone-kopenhagen-chokonut-680g/dp/b0h7td1ghq",
-    "titulo": "CHEGA DE PANETONE RUIM NA CEIA 🫵",
-    "loja": "Amazon",
-    "preco": 69.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H7TD1GHQ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/kopenhagen-panettone-kopenhagen-chokonut-680g/dp/b0h7td1ghq",
-    "imagem": "img/f2a41bdcf8facd4c.jpg",
-    "data": "2026-12-10T10:30:36.941Z"
   }
 ]
