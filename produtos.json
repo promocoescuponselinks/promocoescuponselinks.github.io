@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/calvin-klein-eternity-edp-200ml/dp/b07yzk85kz",
+    "titulo": "PERFUMAÇO DA CK",
+    "loja": "Amazon",
+    "preco": 469,
+    "precoAntigo": 599,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07YZK85KZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/calvin-klein-eternity-edp-200ml/dp/b07yzk85kz",
+    "imagem": "img/b7488b5bcfb3383a.jpg",
+    "data": "2026-12-11T16:15:45.733Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/coenzima-q10-200mg-pura-alta-concentracao-60-capsulas-forged-nutrition-sem-sabor/p/mlb30465601",
+    "titulo": "PRA QUEM TEM MEMÓRIA FRACA",
+    "loja": "Mercado Livre",
+    "preco": 45,
+    "precoAntigo": 139,
+    "cupom": "OFERTAS35",
+    "link": "https://meli.la/2nV84Kp",
+    "produto": "https://www.mercadolivre.com.br/coenzima-q10-200mg-pura-alta-concentracao-60-capsulas-forged-nutrition-sem-sabor/p/mlb30465601",
+    "imagem": "img/2c3d12fdbe4da0df.jpg",
+    "data": "2026-12-11T16:15:43.663Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-antonio-banderas-the-icon-the-perfume-eau-de-parfum-masculino-100ml/p/mlb1032847477",
     "titulo": "THE ICON CHEIROSO DEMAIS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0gm1gywr1",
     "imagem": "img/7ff45cb5eaa05ab4.jpg",
     "data": "2026-12-10T14:32:52.714Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/6-luminaria-emergencia-lampada-30-leds-recarregavel-bivolt/up/mlbu1358700150",
-    "titulo": "NÃO FIQUE MAIS NO BREU QUANDO FALTAR LUZ AÍ NO TEU SETOR",
-    "loja": "Mercado Livre",
-    "preco": 51,
-    "precoAntigo": 75,
-    "cupom": "",
-    "link": "https://meli.la/2oYzR4S",
-    "produto": "https://www.mercadolivre.com.br/6-luminaria-emergencia-lampada-30-leds-recarregavel-bivolt/up/mlbu1358700150",
-    "imagem": "img/f6fecbb90ccc417d.jpg",
-    "data": "2026-12-10T14:29:37.161Z"
-  },
-  {
-    "id": "https://shopee.com.br/m/super-ofertas",
-    "titulo": "PRA DESCER PRA PRAIA NO FINAL DO MÊS",
-    "loja": "Shopee",
-    "preco": 1852,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://shopee.com.br/m/super-ofertas?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/m/super-ofertas",
-    "imagem": "img/25caaae55327239e.jpg",
-    "data": "2026-12-10T14:28:35.930Z"
   }
 ]
