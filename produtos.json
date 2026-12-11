@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cn9nzb43",
+    "titulo": "JÁ VIU O PREÇO DESSA NO MERCADO",
+    "loja": "Amazon",
+    "preco": 35,
+    "precoAntigo": 59,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CN9NZB43?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cn9nzb43",
+    "imagem": "img/fa3549e7364a8685.jpg",
+    "data": "2026-12-11T20:59:16.788Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-3-blusa-regatinhas-feminina-basica-suplex-forro-duplo/up/mlbu5286560403",
+    "titulo": "REGATINHA PARA AS MENINAS",
+    "loja": "Mercado Livre",
+    "preco": 43,
+    "precoAntigo": 68,
+    "cupom": "",
+    "link": "https://meli.la/1paFCph",
+    "produto": "https://www.mercadolivre.com.br/kit-3-blusa-regatinhas-feminina-basica-suplex-forro-duplo/up/mlbu5286560403",
+    "imagem": "img/5b7012cf073d1388.jpg",
+    "data": "2026-12-11T20:59:14.144Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/principia-kit-creme-hidratante-ch-01-agua-micelar-am-01-todo-tipo-de-pele-dianoite/p/mlb60020191",
     "titulo": "NÃO SEI PRA QUE SERVE, mas tá barato 👍",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/camera-de-seguranca-dome-1mp-720p-hd-25mts-lente-28mm-agl/p/mlb42245172",
     "imagem": "img/c97f53f410bc3d9b.jpg",
     "data": "2026-12-10T20:01:23.385Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mop-flash-limp-mop-spray-fit-com-reservatorio-365ml/p/mlb21956926",
-    "titulo": "MOP SPRAY FLASH LIMP: CHÃO BRILHANDO SEM BALDE",
-    "loja": "Mercado Livre",
-    "preco": 95.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2YRzQDB",
-    "produto": "https://www.mercadolivre.com.br/mop-flash-limp-mop-spray-fit-com-reservatorio-365ml/p/mlb21956926",
-    "imagem": "img/931f92a46f73dc05.jpg",
-    "data": "2026-12-10T19:57:36.864Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-alive-tiger-preto-promocao/up/mlbu4255037656",
-    "titulo": "CAMISETA ALIVE TIGER: ESTAMPA COM ATITUDE DE RUA",
-    "loja": "Mercado Livre",
-    "preco": 48.9,
-    "precoAntigo": 109.9,
-    "cupom": "",
-    "link": "https://meli.la/2M79Mqh",
-    "produto": "https://www.mercadolivre.com.br/camiseta-alive-tiger-preto-promocao/up/mlbu4255037656",
-    "imagem": "img/54becb55acdec306.jpg",
-    "data": "2026-12-10T19:55:37.242Z"
   }
 ]
