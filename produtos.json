@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-2096199252-tnis-nike-air-max-excee-feminino-_jm",
+    "titulo": "AIR MAX PARCELADINHO",
+    "loja": "Mercado Livre",
+    "preco": 351,
+    "precoAntigo": 799,
+    "cupom": "FXMELIMAIS",
+    "link": "https://meli.la/21ViwQ6",
+    "produto": "https://produto.mercadolivre.com.br/mlb-2096199252-tnis-nike-air-max-excee-feminino-_jm",
+    "imagem": "img/702b1731e49bd36f.jpg",
+    "data": "2026-12-11T22:23:59.870Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/creatina-100-pura-60-capsulas-integralmedica/p/mlb19533185",
     "titulo": "POTINHO DE CREATINA EM CÁPSULA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/proteina-mu-chocowheyfer-em-barra-de-proteina-sabor-chocolate-branco-12-un/p/mlb19551189",
     "imagem": "img/c223eb29d0633730.jpg",
     "data": "2026-12-10T20:45:46.634Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/maionese-hellmanns-supreme-squeeze-330g/dp/b0b3nhtpgy",
-    "titulo": "TEM QUEM DIGA QUE É MELHOR QUE KETCHUP",
-    "loja": "Amazon",
-    "preco": 9.78,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0B3NHTPGY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/maionese-hellmanns-supreme-squeeze-330g/dp/b0b3nhtpgy",
-    "imagem": "img/412c8f50b38e42be.jpg",
-    "data": "2026-12-10T20:45:44.546Z"
   }
 ]
