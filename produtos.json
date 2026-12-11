@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/whey-core-protein-prote%c3%adnas-900g/dp/b0h5fj88pt",
+    "titulo": "WHEY MUITO CxB POR SIX SEVEN",
+    "loja": "Amazon",
+    "preco": 67,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H5FJ88PT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/whey-core-protein-prote%c3%adnas-900g/dp/b0h5fj88pt",
+    "imagem": "img/086aa1481e8df8fe.jpg",
+    "data": "2026-12-11T21:28:29.821Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-3-camisetas-algodao-dia-dia-basica-conforto/up/mlbu4967102719",
+    "titulo": "CHEGA DE USAR SÓ CAMISA DE TIME",
+    "loja": "Mercado Livre",
+    "preco": 37.9,
+    "precoAntigo": null,
+    "cupom": "BOAESCOLHAMELI",
+    "link": "https://meli.la/2bRVwMM",
+    "produto": "https://www.mercadolivre.com.br/kit-3-camisetas-algodao-dia-dia-basica-conforto/up/mlbu4967102719",
+    "imagem": "img/4d4ea0c1ed6adef4.jpg",
+    "data": "2026-12-11T21:24:44.144Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-4-radios-comunicadores-baofeng-bf-777s-alta-performance-walkie-talkie-profissional-esportivo-sem-fio-seguranca-comunicacao-show-eventos-400-470mhz-127220v-16ch-ht-walk-talk-raytechno/p/mlb68356726",
     "titulo": "STARTER PACK DO CARIOCA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/1316514850/48366033895",
     "imagem": "img/0e89a19ac92b471a.jpg",
     "data": "2026-12-10T20:26:11.532Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-garmin-forerunner-55-monitor-cardiaco-gps-42mm-preto-corrida-caminhada-ciclismo-natacao-monitoramento-sono-pace-calorias-distancia-cronometro-resistente-leve-esportivo-unissex-com-gps-rapido/p/mlb18347134",
-    "titulo": "BAIXOU SEU PACE SÓ DE OLHAR",
-    "loja": "Mercado Livre",
-    "preco": 1018,
-    "precoAntigo": 2229,
-    "cupom": "HORADAPROMO",
-    "link": "https://meli.la/21CeUBS",
-    "produto": "https://www.mercadolivre.com.br/relogio-garmin-forerunner-55-monitor-cardiaco-gps-42mm-preto-corrida-caminhada-ciclismo-natacao-monitoramento-sono-pace-calorias-distancia-cronometro-resistente-leve-esportivo-unissex-com-gps-rapido/p/mlb18347134",
-    "imagem": "img/09d008c99ec56d64.jpg",
-    "data": "2026-12-10T20:21:39.371Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/controle-sem-fio-bluetooth-para-p4-joystick-gamepad-manete-gamer-compativel-pc-notebook-smart-tv-android-celular-touchpad-vibracao-bateria-recarregavel-entrada-p2-preto-gatao/p/mlb79329059",
-    "titulo": "CONTROLE BLUETOOTH P4: JOGA NO PC, NA TV E NO CELULAR",
-    "loja": "Mercado Livre",
-    "preco": 49.41,
-    "precoAntigo": 129.9,
-    "cupom": "",
-    "link": "https://meli.la/2AZ7kZi",
-    "produto": "https://www.mercadolivre.com.br/controle-sem-fio-bluetooth-para-p4-joystick-gamepad-manete-gamer-compativel-pc-notebook-smart-tv-android-celular-touchpad-vibracao-bateria-recarregavel-entrada-p2-preto-gatao/p/mlb79329059",
-    "imagem": "img/9aac9dc546cd1b12.jpg",
-    "data": "2026-12-10T20:17:36.600Z"
   }
 ]
