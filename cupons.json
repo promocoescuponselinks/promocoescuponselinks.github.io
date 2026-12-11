@@ -1,5 +1,47 @@
 [
   {
+    "codigo": "MELIGARANTE35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mín.: R$1 | Desconto máx: R$500",
+      "Válido até 02.01, ou enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/2bfXbPk",
+    "loja": "Mercado Livre",
+    "data": "2026-12-11T14:03:37.574Z"
+  },
+  {
+    "codigo": "COMPREPORMENOS",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mín.: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2N3Fo62",
+    "loja": "Mercado Livre",
+    "data": "2026-12-11T14:03:37.574Z"
+  },
+  {
+    "codigo": "SELECAODEOFERTAS",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mín.: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2moGGqi",
+    "loja": "Mercado Livre",
+    "data": "2026-12-11T14:03:37.574Z"
+  },
+  {
+    "codigo": "CHEGUEIML30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mín.: R$1 | Desconto máx: R$500",
+      "Válido até 31.12, ou enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/2mvm11E",
+    "loja": "Mercado Livre",
+    "data": "2026-12-11T14:03:37.574Z"
+  },
+  {
     "codigo": "MELIMAIS",
     "desconto": "R$100 OFF",
     "info": [
@@ -808,40 +850,5 @@
     "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
     "data": "2026-12-01T13:02:57.871Z"
-  },
-  {
-    "codigo": "MODODIVA",
-    "desconto": "10% OFF",
-    "info": [
-      "Moda",
-      "Compra mínima: R$79 | Desconto máx: R$30"
-    ],
-    "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-01T13:02:57.871Z"
-  },
-  {
-    "codigo": "CORREAQUIML30",
-    "desconto": "30% OFF",
-    "info": [],
-    "link": "https://lista.mercadolivre.com.br/_Container_aff-list-70?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-28T13:06:10.965Z"
-  },
-  {
-    "codigo": "PROMOFLASH18",
-    "desconto": "18% OFF",
-    "info": [],
-    "link": "https://lista.mercadolivre.com.br/_Container_aff-list-12?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-28T13:06:10.965Z"
-  },
-  {
-    "codigo": "CHEGUEIML25",
-    "desconto": "25% OFF",
-    "info": [],
-    "link": "https://lista.mercadolivre.com.br/_Container_aff-list-13?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-11-28T13:06:10.965Z"
   }
 ]
