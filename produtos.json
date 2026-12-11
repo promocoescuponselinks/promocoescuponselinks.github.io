@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/bold-cookies-cream-40g/p/mlb54464622",
+    "titulo": "ABSURDO O SABOR DISSO",
+    "loja": "Mercado Livre",
+    "preco": 77,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/12puuiG",
+    "produto": "https://www.mercadolivre.com.br/bold-cookies-cream-40g/p/mlb54464622",
+    "imagem": "img/90d4372e99bab5a5.jpg",
+    "data": "2026-12-11T23:11:15.229Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mala-de-viagem-abs-rodas-duplas-360o-tokio-swiss-move/up/mlbu3918090480",
     "titulo": "MALA DE QUALIDADE NO PRECINHO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-mercedes-benz-club-for-men-edt-100ml/up/mlbu3137475507",
     "imagem": "img/835e844bb29dc7d0.jpg",
     "data": "2026-12-10T21:05:09.443Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-shampoo-e-condicionador-wella-nutri-enrich-invigo/p/mlb22343821",
-    "titulo": "KIT WELLA NUTRI ENRICH 1L: FIOS NUTRIDOS NÍVEL SALÃO",
-    "loja": "Mercado Livre",
-    "preco": 200.66,
-    "precoAntigo": 234.06,
-    "cupom": "PELEILUMINADA",
-    "link": "https://meli.la/1U6vzmb",
-    "produto": "https://www.mercadolivre.com.br/kit-shampoo-e-condicionador-wella-nutri-enrich-invigo/p/mlb22343821",
-    "imagem": "img/3bb3f48eb3998cb4.jpg",
-    "data": "2026-12-10T21:03:37.015Z"
   }
 ]
