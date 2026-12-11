@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gkw4cmrd",
+    "titulo": "VOCÊ PRECISA DE TOALHAS NOVAS",
+    "loja": "Amazon",
+    "preco": 67,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GKW4CMRD?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gkw4cmrd",
+    "imagem": "img/50236e68e2fa6dca.jpg",
+    "data": "2026-12-11T17:18:44.057Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/geladeira-frost-free-electrolux-3-portas-inverter-596l-im8b/up/mlbu6012338079",
+    "titulo": "TUA GELADEIRA 3 PORTAS DOS SONHOS POR MENOS DE 6K PARCELADINHA",
+    "loja": "Mercado Livre",
+    "preco": 5999,
+    "precoAntigo": null,
+    "cupom": "MELHORESPRECOS",
+    "link": "https://meli.la/1HjDH61",
+    "produto": "https://www.mercadolivre.com.br/geladeira-frost-free-electrolux-3-portas-inverter-596l-im8b/up/mlbu6012338079",
+    "imagem": "img/2afb40cf2238d185.jpg",
+    "data": "2026-12-11T17:13:37.667Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-brae-stages-nutrition-shampoocondmasc-essential-60ml/p/mlb50949075",
+    "titulo": "100 CONTO NO KIT COMPLETO BRAÉ, VALE CADA CENTAVO!",
+    "loja": "Mercado Livre",
+    "preco": 103,
+    "precoAntigo": 149.9,
+    "cupom": "GAMESELLER11",
+    "link": "https://meli.la/2ToZofK",
+    "produto": "https://www.mercadolivre.com.br/kit-brae-stages-nutrition-shampoocondmasc-essential-60ml/p/mlb50949075",
+    "imagem": "img/9b63a760f68119d1.jpg",
+    "data": "2026-12-11T17:11:37.813Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-teclado-e-mouse-logitech-mx-keys-s-e-mx-master-3s-sem-fio-grafite/p/mlb50026195",
     "titulo": "NOVO CUPOM MERCADO LIVRE 🚨",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0gc9l4rtz",
     "imagem": "img/436db8c534756c36.jpg",
     "data": "2026-12-10T15:21:37.624Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-le-male-elixir-parfum-75-ml-masculino/p/mlb24630800",
-    "titulo": "LE MALE ELIXIR É CHEIROSO D+",
-    "loja": "Mercado Livre",
-    "preco": 408,
-    "precoAntigo": 689,
-    "cupom": "2OMELI",
-    "link": "https://meli.la/1w3zuHZ",
-    "produto": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-le-male-elixir-parfum-75-ml-masculino/p/mlb24630800",
-    "imagem": "img/b06a468854d8d677.jpg",
-    "data": "2026-12-10T15:17:07.375Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-nike-ebernon-low-premium-masculino/up/mlbu4047229900",
-    "titulo": "EBERNON PANDA VOLTOU NA PROMO",
-    "loja": "Mercado Livre",
-    "preco": 269,
-    "precoAntigo": 369,
-    "cupom": "2OMELI",
-    "link": "https://meli.la/1CX1Hzb",
-    "produto": "https://www.mercadolivre.com.br/tenis-nike-ebernon-low-premium-masculino/up/mlbu4047229900",
-    "imagem": "img/7a195bdd43e6c543.jpg",
-    "data": "2026-12-10T15:15:37.280Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2608041830-tnis-nike-sb-force-58-masculino-_jm",
-    "titulo": "SB FORCE É UM CLÁSSICO",
-    "loja": "Mercado Livre",
-    "preco": 299,
-    "precoAntigo": 449,
-    "cupom": "2OMELI",
-    "link": "https://meli.la/1uc8hc5",
-    "produto": "https://produto.mercadolivre.com.br/mlb-2608041830-tnis-nike-sb-force-58-masculino-_jm",
-    "imagem": "img/e5e5b99f8db80892.jpg",
-    "data": "2026-12-10T15:11:07.455Z"
   }
 ]
