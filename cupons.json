@@ -1,5 +1,25 @@
 [
   {
+    "codigo": "DESCONTODAHORA",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2TpLFb3",
+    "loja": "Mercado Livre",
+    "data": "2026-12-11T20:33:36.942Z"
+  },
+  {
+    "codigo": "PRECOREDUZIDO",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2fAwpk2",
+    "loja": "Mercado Livre",
+    "data": "2026-12-11T20:33:36.942Z"
+  },
+  {
     "codigo": "MELHORESPRECOS",
     "desconto": "R$300 OFF",
     "info": [
@@ -827,29 +847,5 @@
     "link": "https://meli.la/21rttoy",
     "loja": "Mercado Livre",
     "data": "2026-12-01T13:31:43.668Z"
-  },
-  {
-    "codigo": "HOMETECH",
-    "desconto": "10% OFF",
-    "info": [
-      "Eletrônicos e Tecnologia",
-      "Compra mínima: R$199 | Desconto máx: R$150",
-      "Válido somente hoje, enquanto durarem os estoques, em até 90% da categoria."
-    ],
-    "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-01T13:02:57.871Z"
-  },
-  {
-    "codigo": "CASAINTELIGENTE",
-    "desconto": "8% OFF",
-    "info": [
-      "Tecnologia",
-      "Compra mínima: R$199 | Desconto máx: R$100",
-      "Válido somente hoje, enquanto durarem os estoques, em até 90% da categoria."
-    ],
-    "link": "https://www.mercadolivre.com.br/?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-01T13:02:57.871Z"
   }
 ]

@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/samsung-galaxy-buds3-fe-sm-r420/p/mlb58012436",
+    "titulo": "ESSE FONE É BRABO D+",
+    "loja": "Mercado Livre",
+    "preco": 501,
+    "precoAntigo": 1099,
+    "cupom": "",
+    "link": "https://meli.la/2vpzBY6",
+    "produto": "https://www.mercadolivre.com.br/samsung-galaxy-buds3-fe-sm-r420/p/mlb58012436",
+    "imagem": "img/f5f8b478392b70e1.jpg",
+    "data": "2026-12-11T20:39:00.061Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5298077614-bolsa-moleca-transversal-feminina-preto-leve-tira-colo-_jm",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "PRECOREDUZIDO",
+    "link": "https://meli.la/1N82kwj",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5298077614-bolsa-moleca-transversal-feminina-preto-leve-tira-colo-_jm",
+    "imagem": "img/213a350c0b244f3b.jpg",
+    "data": "2026-12-11T20:32:59.434Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0cjt5fj97",
     "titulo": "DUAS COISAS QUE NÃO PODEM FALTAR: DINHEIRO E CAFÉ",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4093835553-bolsa-em-lona-para-ferramentas-bl-005-com-8-divisoes-vonder-amarelo-_jm",
     "imagem": "img/0c9cc3f726154b75.jpg",
     "data": "2026-12-10T19:53:36.893Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5226420562-oculos-de-sol-uv400-original-acetato-unissex-premium-case-_jm",
-    "titulo": "A ÚLTIMA MODA EM IBIZA",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 160,
-    "cupom": "",
-    "link": "https://meli.la/1kUj2z4",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5226420562-oculos-de-sol-uv400-original-acetato-unissex-premium-case-_jm",
-    "imagem": "img/66849867327676f5.jpg",
-    "data": "2026-12-10T19:50:53.041Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cesto-organizador-de-roupa-bambu-eps-3903-com-tampa-forro-e-alcas-dobravel-epsilon-grande/p/mlb81834421",
-    "titulo": "MENOS DE 50 CONTO NO CESTO DE BAMBU",
-    "loja": "Mercado Livre",
-    "preco": 44,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://meli.la/1mkkzA1",
-    "produto": "https://www.mercadolivre.com.br/cesto-organizador-de-roupa-bambu-eps-3903-com-tampa-forro-e-alcas-dobravel-epsilon-grande/p/mlb81834421",
-    "imagem": "img/4da735179e9324c1.jpg",
-    "data": "2026-12-10T19:47:53.169Z"
   }
 ]
