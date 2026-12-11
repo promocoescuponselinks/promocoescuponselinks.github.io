@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cyc41jvx",
+    "titulo": "Valor na Finalização",
+    "loja": "Amazon",
+    "preco": 109,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CYC41JVX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cyc41jvx",
+    "imagem": "img/ab09bfe2172a1c69.jpg",
+    "data": "2026-12-11T03:20:10.959Z"
+  },
+  {
     "id": "ae:1005012066024130",
     "titulo": "50 Peças Organizador de Cabos, Gerenciamento de Fios, Fita Protetora para Cabos, Acessório",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/samsung-galaxy-watch8-smartwatch-40mm-bt-galaxy-ai-grafite/p/mlb52053098",
     "imagem": "img/3a00c437bd9f1c78.jpg",
     "data": "2026-12-09T23:19:28.435Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/adidas-fragr%c3%a2ncia-esportiva-inspirada-futebol/dp/b0dcgpmfxm",
-    "titulo": "die meister, die besten, les grandes équipes, the champions 🎶",
-    "loja": "Amazon",
-    "preco": 81,
-    "precoAntigo": 140,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DCGPMFXM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/adidas-fragr%c3%a2ncia-esportiva-inspirada-futebol/dp/b0dcgpmfxm",
-    "imagem": "img/82b6c18ace3412b6.jpg",
-    "data": "2026-12-09T23:17:58.641Z"
   }
 ]
