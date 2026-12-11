@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gh2bts86",
+    "titulo": "CALOR DE JANEIRO NÃO AVISA",
+    "loja": "Amazon",
+    "preco": 67,
+    "precoAntigo": null,
+    "cupom": "CC15",
+    "link": "https://www.amazon.com.br/dp/B0GH2BTS86?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gh2bts86",
+    "imagem": "img/db48e5657cec97df.jpg",
+    "data": "2026-12-11T05:37:26.662Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0fy6yrgrs",
+    "titulo": "ESSE DUALSENSE TÁ LINDO DEMAIS",
+    "loja": "Amazon",
+    "preco": 303,
+    "precoAntigo": 499,
+    "cupom": "GAMEAWARDS20",
+    "link": "https://www.amazon.com.br/dp/B0FY6YRGRS?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fy6yrgrs",
+    "imagem": "img/c734cbc04cae450e.jpg",
+    "data": "2026-12-11T05:35:56.960Z"
+  },
+  {
     "id": "ae:1005007247038480",
     "titulo": "Mouse Sem Fio VXE Dragonfly R1 com Sensor PAW3395, Nordic 52840, Mouse para Jogos 2KHz FPS",
     "loja": "AliExpress",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/deo-colonia-natura-humor-da-minha-vida-75ml/p/mlb23182173",
     "imagem": "img/9fd732bb743257f4.jpg",
     "data": "2026-12-09T23:40:28.525Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/maquina-kemei-km-1845-sem-fio-recarregavel/p/mlb56328375",
-    "titulo": "CUIDADO COM AS ESFERAS DO DRAGÃO",
-    "loja": "Mercado Livre",
-    "preco": 71,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/2nwJkrY",
-    "produto": "https://www.mercadolivre.com.br/maquina-kemei-km-1845-sem-fio-recarregavel/p/mlb56328375",
-    "imagem": "img/d68958bdf3876b20.jpg",
-    "data": "2026-12-09T23:31:30.069Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gc93xgr6",
-    "titulo": "ELE VOLTOU, O STANLEY DIFERENCIADO",
-    "loja": "Amazon",
-    "preco": 104,
-    "precoAntigo": 219,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GC93XGR6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gc93xgr6",
-    "imagem": "img/ec4efa23998177f5.jpg",
-    "data": "2026-12-09T23:30:44.123Z"
   }
 ]
