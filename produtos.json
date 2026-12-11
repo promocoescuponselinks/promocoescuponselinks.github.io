@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0db5gc6qj",
+    "titulo": "Conjunto de bagagens Tr008, Joyway, Unisex Adulto",
+    "loja": "Amazon",
+    "preco": 151,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DB5GC6QJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0db5gc6qj",
+    "imagem": "img/56dbd3047fd29d32.jpg",
+    "data": "2026-12-11T04:35:55.898Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0f1y6fc83",
     "titulo": "HiCOZY F3 Slushie Machine & Soft Serve Sorvete 5 Predefinições",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/chuveiro-eletrico-parede-maxi-ducha-5500w-x-lorenzetti/p/mlb29198670",
     "imagem": "img/8464f1b735fc86da.jpg",
     "data": "2026-12-09T23:30:43.595Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/stanley-texturizado-tampa-black-gloss/dp/b0gc93xgr6",
-    "titulo": "ELE VOLTOU, o stanley diferenciado",
-    "loja": "Amazon",
-    "preco": 104,
-    "precoAntigo": 219,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GC93XGR6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/stanley-texturizado-tampa-black-gloss/dp/b0gc93xgr6",
-    "imagem": "img/78109539b7f62b4f.jpg",
-    "data": "2026-12-09T23:26:15.650Z"
   }
 ]
