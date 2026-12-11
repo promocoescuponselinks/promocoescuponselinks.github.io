@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/m/adega-shopee",
+    "titulo": "CUPOM SHOPEE EM BEBIDAS",
+    "loja": "Shopee",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/adega-shopee?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/adega-shopee",
+    "imagem": "img/cbcd480a27315c18.jpg",
+    "data": "2026-12-11T03:05:57.742Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/lustre-teto-led-pendente-moderno-para-sala-quarto-cozinha/up/mlbu3521618922",
     "titulo": "LUSTRE LED PENDENTE: CASA COM CARA NOVA PRO ANO NOVO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-basike-bluetooth-tws-esportivo-com-cancelamento-de-ruido-e-bateria-de-30h-na-cor-bege/p/mlb51438244",
     "imagem": "img/300d1f90a900a92d.jpg",
     "data": "2026-12-09T23:08:58.492Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/viseira-feminina-esportiva-4f-atacado-preto-ajustavel-sol-e-praia/p/mlb57267048",
-    "titulo": "QUEM CORRE NO SOL DA TARDE?",
-    "loja": "Mercado Livre",
-    "preco": 21,
-    "precoAntigo": 32,
-    "cupom": "",
-    "link": "https://meli.la/2DH2vX5",
-    "produto": "https://www.mercadolivre.com.br/viseira-feminina-esportiva-4f-atacado-preto-ajustavel-sol-e-praia/p/mlb57267048",
-    "imagem": "img/b225d3fcaa615158.jpg",
-    "data": "2026-12-09T23:08:13.556Z"
   }
 ]
