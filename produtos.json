@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-presente-malbec-o-boticario-3-itens/up/mlbu5406865816",
+    "titulo": "O PRESENTÃO DE NATAL",
+    "loja": "Mercado Livre",
+    "preco": 209,
+    "precoAntigo": 296,
+    "cupom": "03MELI",
+    "link": "https://meli.la/1vVgBhk",
+    "produto": "https://www.mercadolivre.com.br/kit-presente-malbec-o-boticario-3-itens/up/mlbu5406865816",
+    "imagem": "img/6ed2dfbeaac2e379.jpg",
+    "data": "2026-12-11T15:49:28.524Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4000191921-kit-4-calcas-masculinas-azul-elastano-lycra-jeans-trabalho-_jm",
+    "titulo": "32 CONTO CADA JEANS PRO TRAMPO",
+    "loja": "Mercado Livre",
+    "preco": 129,
+    "precoAntigo": 246,
+    "cupom": "03MELI",
+    "link": "https://meli.la/1ZX74eW",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4000191921-kit-4-calcas-masculinas-azul-elastano-lycra-jeans-trabalho-_jm",
+    "imagem": "img/64e0269507faae36.jpg",
+    "data": "2026-12-11T15:43:29.558Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-arabe-shagaf-al-ward-feminino-edp-100ml/p/mlb77246916",
+    "titulo": "PERFUMAÇO FEMININO, lembra demais o good girl",
+    "loja": "Mercado Livre",
+    "preco": 139,
+    "precoAntigo": 349,
+    "cupom": "03MELI",
+    "link": "https://meli.la/243MPBL",
+    "produto": "https://www.mercadolivre.com.br/perfume-arabe-shagaf-al-ward-feminino-edp-100ml/p/mlb77246916",
+    "imagem": "img/5ce3221113513b99.jpg",
+    "data": "2026-12-11T15:41:58.687Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-para-cabelos-212-vip-rose-carolina-herrera-hair-mist/up/mlbu5333466256",
     "titulo": "PREÇÃO NO 212 VIP PRO CABELO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/lego-icons-10330-mclaren-ayrton/dp/b0cgy57kkm",
     "imagem": "img/3f838c8950b588c3.jpg",
     "data": "2026-12-10T14:20:53.136Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-12-potes-marmita-800ml-com-travas-freezer-microondas-bpa/up/mlbu779104674",
-    "titulo": "12 MARMITAS DE 750ML PRA SOBRAR NA SEMANA",
-    "loja": "Mercado Livre",
-    "preco": 34.13,
-    "precoAntigo": 39,
-    "cupom": "",
-    "link": "https://meli.la/1iR2viZ",
-    "produto": "https://www.mercadolivre.com.br/kit-12-potes-marmita-800ml-com-travas-freezer-microondas-bpa/up/mlbu779104674",
-    "imagem": "img/a094e217d110f4ac.jpg",
-    "data": "2026-12-10T14:15:36.923Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/wheels-pacote-sortidos-mattel-multicor/dp/b000gkueve",
-    "titulo": "PRESENTE PERFEITO PRA CRIANÇADA",
-    "loja": "Amazon",
-    "preco": 54,
-    "precoAntigo": 84,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B000GKUEVE?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/wheels-pacote-sortidos-mattel-multicor/dp/b000gkueve",
-    "imagem": "img/f87a7d488125c2a0.jpg",
-    "data": "2026-12-10T14:14:52.697Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cvsbkf4n",
-    "titulo": "5 LITROS DE LYSOFORM",
-    "loja": "Amazon",
-    "preco": 37,
-    "precoAntigo": 62,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CVSBKF4N?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cvsbkf4n",
-    "imagem": "img/ad0e5603ddc6f8dc.jpg",
-    "data": "2026-12-10T14:14:07.584Z"
   }
 ]
