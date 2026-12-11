@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/mala-de-viagem-abs-rodas-duplas-360o-tokio-swiss-move/up/mlbu3918090480",
+    "titulo": "MALA DE QUALIDADE NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 134,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://meli.la/26QMzSV",
+    "produto": "https://www.mercadolivre.com.br/mala-de-viagem-abs-rodas-duplas-360o-tokio-swiss-move/up/mlbu3918090480",
+    "imagem": "img/2d5c0b0aaa5ae4cd.jpg",
+    "data": "2026-12-11T23:05:14.606Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mixer-power-oster-black-inox-3-em-1-omix-570-220v/p/mlb82662888",
+    "titulo": "SEU MAIOR AJUDANTE DA COZINHA",
+    "loja": "Mercado Livre",
+    "preco": 194.58,
+    "precoAntigo": null,
+    "cupom": "APROVEITAHJ",
+    "link": "https://meli.la/1Nebvs4",
+    "produto": "https://www.mercadolivre.com.br/mixer-power-oster-black-inox-3-em-1-omix-570-220v/p/mlb82662888",
+    "imagem": "img/169a910811b004e6.jpg",
+    "data": "2026-12-11T23:04:29.490Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0d98vk8pp",
     "titulo": "PRECINHO NA AIR FRYER PHILIPS WALITA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-shampoo-e-condicionador-wella-nutri-enrich-invigo/p/mlb22343821",
     "imagem": "img/3bb3f48eb3998cb4.jpg",
     "data": "2026-12-10T21:03:37.015Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cgy57kkm",
-    "titulo": "AYRTON, AYRTON, AYRTON SENNA DO BRASIL 🇧🇷",
-    "loja": "Amazon",
-    "preco": 375.33,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CGY57KKM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cgy57kkm",
-    "imagem": "img/6f24b1d5dcbef9a7.jpg",
-    "data": "2026-12-10T21:01:25.469Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0h6tcp8bm",
-    "titulo": "NEW BALANCE NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 179,
-    "precoAntigo": 399,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H6TCP8BM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0h6tcp8bm",
-    "imagem": "img/7144ccd6bccacd57.jpg",
-    "data": "2026-12-10T20:59:54.655Z"
   }
 ]
