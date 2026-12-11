@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d98vk8pp",
+    "titulo": "PRECINHO NA AIR FRYER PHILIPS WALITA",
+    "loja": "Amazon",
+    "preco": 260,
+    "precoAntigo": 549,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D98VK8PP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d98vk8pp",
+    "imagem": "img/d5b0e71be80eeb0b.jpg",
+    "data": "2026-12-11T22:57:00.052Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/fechadura-eletronica-digital-com-puxador-wave-cor-preto/p/mlb47867407",
     "titulo": "PROIBIDO PROS ESQUECIDOS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0h6tcp8bm",
     "imagem": "img/7144ccd6bccacd57.jpg",
     "data": "2026-12-10T20:59:54.655Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0c24yrp11",
-    "titulo": "COSPLAY DE PASTEL NUNCA MAIS",
-    "loja": "Amazon",
-    "preco": 23.74,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C24YRP11?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0c24yrp11",
-    "imagem": "img/a4a6e67c27246d59.jpg",
-    "data": "2026-12-10T20:57:41.286Z"
   }
 ]
