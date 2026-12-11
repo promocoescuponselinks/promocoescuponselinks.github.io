@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/maquina-de-lavar-electrolux-13-kg-superior-automatica-branca-let13/p/mlb77881984",
+    "titulo": "CHEGA DE LAVAR A ROUPA NA MÃO",
+    "loja": "Mercado Livre",
+    "preco": 1439,
+    "precoAntigo": null,
+    "cupom": "TECHMELIHJ",
+    "link": "https://meli.la/1qGQTCK",
+    "produto": "https://www.mercadolivre.com.br/maquina-de-lavar-electrolux-13-kg-superior-automatica-branca-let13/p/mlb77881984",
+    "imagem": "img/60f1656aefcd77a8.jpg",
+    "data": "2026-12-11T13:33:43.082Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-7418193102-kit-3-camisetas-masculinas-algodo-polo-wear-_jm",
+    "titulo": "MENOS DE 29 CONTO CADA CAMISETA",
+    "loja": "Mercado Livre",
+    "preco": 84,
+    "precoAntigo": 179,
+    "cupom": "",
+    "link": "https://meli.la/336bK93",
+    "produto": "https://produto.mercadolivre.com.br/mlb-7418193102-kit-3-camisetas-masculinas-algodo-polo-wear-_jm",
+    "imagem": "img/3cedcc4fcbf8a47c.jpg",
+    "data": "2026-12-11T13:32:58.093Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-2-camisas-slim-fit-polo-wear/up/mlbu3922905495",
+    "titulo": "66 CONTO CADA CAMISA DA POLO WEAR",
+    "loja": "Mercado Livre",
+    "preco": 132,
+    "precoAntigo": 319,
+    "cupom": "X0MELI",
+    "link": "https://meli.la/25WVjgz",
+    "produto": "https://www.mercadolivre.com.br/kit-2-camisas-slim-fit-polo-wear/up/mlbu3922905495",
+    "imagem": "img/d2b184811f8b8d44.jpg",
+    "data": "2026-12-11T13:31:29.892Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-2178289241-camisa-termica-voker-academia-proteco-solar-uv-dry-fit-_jm",
     "titulo": "BÁSICA DA VOKER PRA ACADEMIA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/bolsa-em-lona-para-ferramentas-bl-005-com-8-divisoes-vonder/p/mlb25861336",
     "imagem": "img/bcff662370aa20d7.jpg",
     "data": "2026-12-10T11:54:37.029Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4707967269-olevs-relogio-feminino-a-prova-dagua-aco-elegante-9970-_jm",
-    "titulo": "CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "VALEAGORA35",
-    "link": "https://meli.la/2wN1fP3",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4707967269-olevs-relogio-feminino-a-prova-dagua-aco-elegante-9970-_jm",
-    "imagem": "img/059b672eabff6f85.jpg",
-    "data": "2026-12-10T11:53:07.060Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b00g8301dy",
-    "titulo": "AINDA TÁ NO HORARIO DE TOMAR CAFÉ?",
-    "loja": "Amazon",
-    "preco": 22,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00G8301DY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b00g8301dy",
-    "imagem": "img/104febbfd54efd5b.jpg",
-    "data": "2026-12-10T11:44:51.849Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b076n2s8fv",
-    "titulo": "KIT FERRAMENTAS POR MENOS DE 70 REAIS",
-    "loja": "Amazon",
-    "preco": 67,
-    "precoAntigo": 140,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b076n2s8fv",
-    "imagem": "img/848bdaf0463fec79.jpg",
-    "data": "2026-12-10T11:41:52.230Z"
   }
 ]
