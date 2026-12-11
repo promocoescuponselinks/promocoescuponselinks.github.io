@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1379143262/22498067516",
+    "titulo": "ESSE TÁ VALENDO",
+    "loja": "Shopee",
+    "preco": 37.07,
+    "precoAntigo": 60,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1379143262/22498067516?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1379143262/22498067516",
+    "imagem": "img/34ae3bb812dcd389.jpg",
+    "data": "2026-12-11T18:57:43.168Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1655516706/23994607481",
+    "titulo": "SEU PET VAI AMAR ESSA NOTÍCIA",
+    "loja": "Shopee",
+    "preco": 58.95,
+    "precoAntigo": 77.57,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1655516706/23994607481?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1655516706/23994607481",
+    "imagem": "img/f6e2dc901e192a30.jpg",
+    "data": "2026-12-11T18:57:39.693Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07rhvj9sl",
+    "titulo": "POTENCIA É O SOBRENOME DESSE AQUI",
+    "loja": "Amazon",
+    "preco": 209,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07RHVJ9SL?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07rhvj9sl",
+    "imagem": "img/492c1237ec16a49c.jpg",
+    "data": "2026-12-11T18:53:59.442Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3403422149-bola-de-futevlei-diadora-elite-r-bomba-de-ar-_jm",
+    "titulo": "CUPOM NO MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 50,
+    "precoAntigo": null,
+    "cupom": "ESPORTE1212",
+    "link": "https://meli.la/2PWpk7M",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3403422149-bola-de-futevlei-diadora-elite-r-bomba-de-ar-_jm",
+    "imagem": "img/cf3c67d73f541fd0.jpg",
+    "data": "2026-12-11T18:51:43.980Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-2718664560-kit-5-camiseta-100-agodo-premium-lisas-esporte-treino-dzm-_jm",
+    "titulo": "RENOVANDO SEU GUARDA-ROUPA",
+    "loja": "Mercado Livre",
+    "preco": 76,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1GeYyrW",
+    "produto": "https://produto.mercadolivre.com.br/mlb-2718664560-kit-5-camiseta-100-agodo-premium-lisas-esporte-treino-dzm-_jm",
+    "imagem": "img/c26cdd37ffbfc425.jpg",
+    "data": "2026-12-11T18:50:58.965Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/body-splah-geleia-perfume-capilar-living-grace-barbours/p/mlb65439144",
     "titulo": "KITZÃO DA BARBOURS",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/aspirador-automotivo-portatil-wap-car-filtro-hepa-cabo-de-37m-180w-12v2/p/mlb26814317",
     "imagem": "img/ef5bb30957295a10.jpg",
     "data": "2026-12-10T17:59:52.847Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-4-camiseta-regata-dry-fit-masculina-lisa-academia-casual/up/mlbu3890264294",
-    "titulo": "19 CONTO CADA REGATA DRY",
-    "loja": "Mercado Livre",
-    "preco": 76,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/1EgZfJL",
-    "produto": "https://www.mercadolivre.com.br/kit-4-camiseta-regata-dry-fit-masculina-lisa-academia-casual/up/mlbu3890264294",
-    "imagem": "img/ecef8c528340d9a8.jpg",
-    "data": "2026-12-10T17:53:52.869Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/piscina-inflavel-infantil-coberta-macaquinho-53-litros/up/mlbu6023273078",
-    "titulo": "PISCININHA COM COBERTURA PROS PEQUENOS SE REFRESCAR NO CALOR!",
-    "loja": "Mercado Livre",
-    "preco": 113.39,
-    "precoAntigo": 159.9,
-    "cupom": "",
-    "link": "https://meli.la/2CRpuRt",
-    "produto": "https://www.mercadolivre.com.br/piscina-inflavel-infantil-coberta-macaquinho-53-litros/up/mlbu6023273078",
-    "imagem": "img/1e827e736fbed6cb.jpg",
-    "data": "2026-12-10T17:53:36.724Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-5-estilete-profissional-18mm-emborrachado-com-trava/p/mlb41211069",
-    "titulo": "SE VC NAO TIVER O RICARDÃO VAI TER",
-    "loja": "Mercado Livre",
-    "preco": 42,
-    "precoAntigo": 160,
-    "cupom": "",
-    "link": "https://meli.la/1YVhc7H",
-    "produto": "https://www.mercadolivre.com.br/kit-5-estilete-profissional-18mm-emborrachado-com-trava/p/mlb41211069",
-    "imagem": "img/f64ef96e881776a5.jpg",
-    "data": "2026-12-10T17:53:07.846Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-aura-beauty-eau-de-toilette-jade-picon-100ml/p/mlb56215843",
-    "titulo": "PERFUME AURA DA JADE PICON NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 135,
-    "precoAntigo": 189,
-    "cupom": "",
-    "link": "https://meli.la/1ArB7V7",
-    "produto": "https://www.mercadolivre.com.br/perfume-aura-beauty-eau-de-toilette-jade-picon-100ml/p/mlb56215843",
-    "imagem": "img/809b70cd2c05ca67.jpg",
-    "data": "2026-12-10T17:51:36.560Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5167766466-kit-3-calcas-masculinas-social-alfaiataria-sarja-lycra-chino-_jm",
-    "titulo": "3 CALÇAS PRA ANDAR ALINHADO NO TRAMPO E NAS FESTAS!",
-    "loja": "Mercado Livre",
-    "preco": 167,
-    "precoAntigo": 229,
-    "cupom": "",
-    "link": "https://meli.la/1h7nV8K",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5167766466-kit-3-calcas-masculinas-social-alfaiataria-sarja-lycra-chino-_jm",
-    "imagem": "img/5cc7639b4ec9f525.jpg",
-    "data": "2026-12-10T17:47:36.514Z"
   }
 ]
