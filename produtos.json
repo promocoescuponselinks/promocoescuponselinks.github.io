@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08ksvq62g",
+    "titulo": "TO VENDO SEU ESTOQUE AI ACABANDO",
+    "loja": "Amazon",
+    "preco": 16.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08KSVQ62G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08ksvq62g",
+    "imagem": "img/a1867521da7662d6.jpg",
+    "data": "2026-12-11T23:33:45.283Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/pasta-amendoim-peanut-beijinho-600g/dp/b0d79dxnhh",
+    "titulo": "EU ME ACABO COM UM POTE DESSE",
+    "loja": "Amazon",
+    "preco": 38.95,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D79DXNHH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/pasta-amendoim-peanut-beijinho-600g/dp/b0d79dxnhh",
+    "imagem": "img/5c01636d17e1ef87.jpg",
+    "data": "2026-12-11T23:29:59.950Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-20-whiskas-premium-carne-ao-molho-para-gato-adulto/p/mlb24744234",
     "titulo": "KIT 20 WHISKAS: O BICHANO FELIZ O MÊS INTEIRO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005010332327677",
     "imagem": "img/ce4effe3d914e38b.jpg",
     "data": "2026-12-10T21:09:38.616Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/porta-temperos-giratorio-circular-preto-com-9-potes-de-vidro/p/mlb50192985",
-    "titulo": "PELO FIM DOS TEMPEROS DESARRUMADOS 🙏",
-    "loja": "Mercado Livre",
-    "preco": 32,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/2yzT7FZ",
-    "produto": "https://www.mercadolivre.com.br/porta-temperos-giratorio-circular-preto-com-9-potes-de-vidro/p/mlb50192985",
-    "imagem": "img/a4a39d81907b10c4.jpg",
-    "data": "2026-12-10T21:05:56.903Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/top-whey-bar-unidades-chocolate/dp/b0b321tdnx",
-    "titulo": "O UNICO DOCE QUE NÃO ACABA COM A SUA DIETA",
-    "loja": "Amazon",
-    "preco": 55.94,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0B321TDNX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/top-whey-bar-unidades-chocolate/dp/b0b321tdnx",
-    "imagem": "img/9bb7af241f4ecae5.jpg",
-    "data": "2026-12-10T21:05:55.102Z"
   }
 ]
