@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5345896520-tnis-nike-run-defy-masculino-_jm",
+    "titulo": "TÊNIS NIKE PRA CORRER COM AMORTECIMENTO E LEVEZA NO TREINO",
+    "loja": "Mercado Livre",
+    "preco": 249.99,
+    "precoAntigo": 349.99,
+    "cupom": "",
+    "link": "https://meli.la/1z63tyN",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5345896520-tnis-nike-run-defy-masculino-_jm",
+    "imagem": "img/4332905e8125bf4b.jpg",
+    "data": "2026-12-11T16:37:37.701Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/smart-tv-4k-85-lg-qned-mini-led-ai-qned70-2026-processador-7-ger9-hdr10-xbox-bluetooth-wi-fi-ai-search-google-gemini-webos-26-85qned70bsa/p/mlb76669025",
+    "titulo": "TENHO NEM PAREDE PRA TUDO ISSO",
+    "loja": "Mercado Livre",
+    "preco": 5997,
+    "precoAntigo": null,
+    "cupom": "7KMELIMAIS",
+    "link": "https://meli.la/1HGQ5wB",
+    "produto": "https://www.mercadolivre.com.br/smart-tv-4k-85-lg-qned-mini-led-ai-qned70-2026-processador-7-ger9-hdr10-xbox-bluetooth-wi-fi-ai-search-google-gemini-webos-26-85qned70bsa/p/mlb76669025",
+    "imagem": "img/6c346e36b5f68940.jpg",
+    "data": "2026-12-11T16:30:43.671Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0hp3x3lt7",
     "titulo": "PRECINHO HONESTO NA 9050",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0djdr74jx",
     "imagem": "img/6103af7ce12f7dfb.jpg",
     "data": "2026-12-10T14:39:37.706Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/multiprocessador-britania-multifuncoes-5-em-1-1300w-bmp2000-220v/p/mlb32491047",
-    "titulo": "MULTIPROCESSADOR COMPLETO NO PREÇÃO",
-    "loja": "Mercado Livre",
-    "preco": 224,
-    "precoAntigo": 389,
-    "cupom": "OFFHOJE",
-    "link": "https://meli.la/2tC17T8",
-    "produto": "https://www.mercadolivre.com.br/multiprocessador-britania-multifuncoes-5-em-1-1300w-bmp2000-220v/p/mlb32491047",
-    "imagem": "img/aded71c5eeaee06c.jpg",
-    "data": "2026-12-10T14:37:22.606Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-3-camisetas-esportivas-basicas-polo-wear/up/mlbu5708787858",
-    "titulo": "Kit com 3 Camisetas Esportiva Polo Wear",
-    "loja": "Mercado Livre",
-    "preco": 33,
-    "precoAntigo": 179,
-    "cupom": "",
-    "link": "https://meli.la/2wEA3UN",
-    "produto": "https://www.mercadolivre.com.br/kit-3-camisetas-esportivas-basicas-polo-wear/up/mlbu5708787858",
-    "imagem": "img/1196fe3a455bfdd1.jpg",
-    "data": "2026-12-10T14:35:07.774Z"
   }
 ]
