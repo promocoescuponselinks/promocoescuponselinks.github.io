@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07lfgwrc7",
+    "titulo": "SHAMPOO MAIS VENDIDO DA AMAZON",
+    "loja": "Amazon",
+    "preco": 22,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07LFGWRC7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07lfgwrc7",
+    "imagem": "img/510fbfbc6757f9b5.jpg",
+    "data": "2026-12-11T19:38:14.545Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/top-puma-original-feminino-alta-sustentacao-academia-fitness/up/mlbu1675672258",
+    "titulo": "TOP DA PUMA PRAS MENINAS",
+    "loja": "Mercado Livre",
+    "preco": 39,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://meli.la/2vZB3G7",
+    "produto": "https://www.mercadolivre.com.br/top-puma-original-feminino-alta-sustentacao-academia-fitness/up/mlbu1675672258",
+    "imagem": "img/b47a5d7ea6f822e6.jpg",
+    "data": "2026-12-11T19:37:28.978Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/principia-kit-shampoo-e-condicionador-antiqueda-aq-01/up/mlbu1986586777",
+    "titulo": "PRECINHO NESSE KIT ANTIQUEDA",
+    "loja": "Mercado Livre",
+    "preco": 68,
+    "precoAntigo": 103,
+    "cupom": "VERAO20",
+    "link": "https://meli.la/1oovoB9",
+    "produto": "https://www.mercadolivre.com.br/principia-kit-shampoo-e-condicionador-antiqueda-aq-01/up/mlbu1986586777",
+    "imagem": "img/1ad3a35b8648d935.jpg",
+    "data": "2026-12-11T19:32:14.317Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/teclado-mecanico-gamer-husky-anchorage-rgb-gateron-ef-brown/up/mlbu5860222174",
+    "titulo": "TECLADO HUSKY ANCHORAGE: CLIQUE MECÂNICO GOSTOSINHO",
+    "loja": "Mercado Livre",
+    "preco": 189.99,
+    "precoAntigo": 211.1,
+    "cupom": "APROVEITAHJ",
+    "link": "https://meli.la/1MiUGBV",
+    "produto": "https://www.mercadolivre.com.br/teclado-mecanico-gamer-husky-anchorage-rgb-gateron-ef-brown/up/mlbu5860222174",
+    "imagem": "img/5178eb404b248a5a.jpg",
+    "data": "2026-12-11T19:29:39.482Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0dk4975dj",
     "titulo": "BAIXOU O HIDRATANTE GIGANTE",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cuia-termica-mate-stanley-hammertone-green-236ml/p/mlb19779112",
     "imagem": "img/9cca6448da378167.jpg",
     "data": "2026-12-10T19:04:22.891Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5720730262-shorts-linho-masculino-premium-bermuda-mauricinho-praia-_jm",
-    "titulo": "LINHO BARATINHO E ESTILOSO",
-    "loja": "Mercado Livre",
-    "preco": 22,
-    "precoAntigo": 75,
-    "cupom": "MELISUPERCLUB",
-    "link": "https://meli.la/1mEwQ5b",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5720730262-shorts-linho-masculino-premium-bermuda-mauricinho-praia-_jm",
-    "imagem": "img/b4a89c42a0817b18.jpg",
-    "data": "2026-12-10T19:01:22.972Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3898556173-sapatenis-masculino-couro-denim-democrata-jay-_jm",
-    "titulo": "HOMENS ELEGANTES USAM DEMOCRATA",
-    "loja": "Mercado Livre",
-    "preco": 156,
-    "precoAntigo": 269,
-    "cupom": "",
-    "link": "https://meli.la/13HZioE",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3898556173-sapatenis-masculino-couro-denim-democrata-jay-_jm",
-    "imagem": "img/923a58b031973696.jpg",
-    "data": "2026-12-10T19:00:37.842Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0djdr74jx/ref=cm_sw_r_as_gl_apa_gl_i_dl_2mc7b1r755188x1g1q75",
-    "titulo": "APARELHO DE JANTAR LINDO D+",
-    "loja": "Amazon",
-    "preco": 214,
-    "precoAntigo": 363,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DJDR74JX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0djdr74jx/ref=cm_sw_r_as_gl_apa_gl_i_dl_2mc7b1r755188x1g1q75",
-    "imagem": "img/da354fca06efedf8.jpg",
-    "data": "2026-12-10T18:53:42.617Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4303101671-kit-3-pares-meia-poliamida-lupo-dry-corrida-compresso-15424-_jm",
-    "titulo": "ESSAS DEIXAM SEUS PÉS RESPIRAR",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/1NznU5T",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4303101671-kit-3-pares-meia-poliamida-lupo-dry-corrida-compresso-15424-_jm",
-    "imagem": "img/ac3e6d08d47704b3.jpg",
-    "data": "2026-12-10T18:50:07.979Z"
   }
 ]
