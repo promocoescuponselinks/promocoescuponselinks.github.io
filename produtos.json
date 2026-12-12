@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/notebook-samsung-galaxy-book4-intel-u300-120-ghz-ate-44ghz-8-mb-l3-cache-windows-11-home-8gb-256gb-ssd-uhd-graphics-156-full-hd-led-155kg/p/mlb40347107",
+    "titulo": "NOTEBOOK LEVE PRA TRABALHAR E ESTUDAR",
+    "loja": "Mercado Livre",
+    "preco": 2834.99,
+    "precoAntigo": 3299,
+    "cupom": "",
+    "link": "https://meli.la/21dv8Xe",
+    "produto": "https://www.mercadolivre.com.br/notebook-samsung-galaxy-book4-intel-u300-120-ghz-ate-44ghz-8-mb-l3-cache-windows-11-home-8gb-256gb-ssd-uhd-graphics-156-full-hd-led-155kg/p/mlb40347107",
+    "imagem": "img/3a91a61d93924a4a.jpg",
+    "data": "2026-12-12T22:45:39.946Z"
+  },
+  {
+    "id": "ae:1005012723748147",
+    "titulo": "Ventilador Turbo Jet 160000RPM, Soprador Elétrico Potente, Aspirador de Poeira Portátil, V",
+    "loja": "AliExpress",
+    "preco": 79.69,
+    "precoAntigo": 172.13,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3K8ffy1",
+    "produto": "ae:1005012723748147",
+    "imagem": "img/441ea6a93144fb05.jpg",
+    "data": "2026-12-12T22:39:37.370Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0dccgjqzs",
     "titulo": "SANDUICHEIRA POR MENOS DE 50 CONTO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/carolina-herrera-bad-boy-extreme-edp-50ml/up/mlbu799747276",
     "imagem": "img/97580ceec4244b8c.jpg",
     "data": "2026-12-12T03:21:44.901Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-liquid-brun-masculino-eau-de-parfum-100ml/p/mlb81014460",
-    "titulo": "PERFUMAÇO ÁRABE, praticamente igualzinho ao marly",
-    "loja": "Mercado Livre",
-    "preco": 232,
-    "precoAntigo": 419,
-    "cupom": "OQMELI",
-    "link": "https://meli.la/2MMbaEC",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-liquid-brun-masculino-eau-de-parfum-100ml/p/mlb81014460",
-    "imagem": "img/cbf5180e84afc53d.jpg",
-    "data": "2026-12-12T03:21:00.196Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cafeteira-nescafe-dolce-gusto-mini-me-20/p/mlb81300766",
-    "titulo": "SIMPLESMENTE O SONHO DE QUALQUER ADULTO",
-    "loja": "Mercado Livre",
-    "preco": 329,
-    "precoAntigo": 579,
-    "cupom": "OQMELI",
-    "link": "https://meli.la/2UXfLZD",
-    "produto": "https://www.mercadolivre.com.br/cafeteira-nescafe-dolce-gusto-mini-me-20/p/mlb81300766",
-    "imagem": "img/1f2d091e6949588b.jpg",
-    "data": "2026-12-12T03:18:44.968Z"
   }
 ]
