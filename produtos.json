@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/deo-parfum-natura-homem-absoluto-100ml/up/mlbu3798195346",
+    "titulo": "PREÇÃO NESSE NACIONAL, oferta exclusiva meli+",
+    "loja": "Mercado Livre",
+    "preco": 132,
+    "precoAntigo": 244,
+    "cupom": "",
+    "link": "https://meli.la/2JPGB87",
+    "produto": "https://www.mercadolivre.com.br/deo-parfum-natura-homem-absoluto-100ml/up/mlbu3798195346",
+    "imagem": "img/f2b85cefd1434996.jpg",
+    "data": "2026-12-12T14:25:31.936Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/piscina-infantil-quadrada-estrutural-pvc-400-litros-mor/p/mlb9900673",
+    "titulo": "VAI SER A ALEGRIA DO SEU FILHO",
+    "loja": "Mercado Livre",
+    "preco": 63,
+    "precoAntigo": 169,
+    "cupom": "",
+    "link": "https://meli.la/1zNTA92",
+    "produto": "https://www.mercadolivre.com.br/piscina-infantil-quadrada-estrutural-pvc-400-litros-mor/p/mlb9900673",
+    "imagem": "img/61cf2243230145c1.jpg",
+    "data": "2026-12-12T14:24:47.162Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4214420731-kit-2-calcas-jeans-masculina-skinny-com-lycra-elastano-_jm",
+    "titulo": "35 CONTO CADA JEANS SKINNY",
+    "loja": "Mercado Livre",
+    "preco": 70,
+    "precoAntigo": 199,
+    "cupom": "MODA1212",
+    "link": "https://meli.la/2Rt4Mnu",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4214420731-kit-2-calcas-jeans-masculina-skinny-com-lycra-elastano-_jm",
+    "imagem": "img/d1e2c6bd5df5bb97.jpg",
+    "data": "2026-12-12T14:20:19.458Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-le-male-eau-de-toilette-200-ml-masculino/p/mlb6198268",
+    "titulo": "SACUDO DE 200ML POR MENOS DE 600",
+    "loja": "Mercado Livre",
+    "preco": 599,
+    "precoAntigo": 1079,
+    "cupom": "OFFAQUIHOJE",
+    "link": "https://meli.la/2bgCaUH",
+    "produto": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-le-male-eau-de-toilette-200-ml-masculino/p/mlb6198268",
+    "imagem": "img/f449dae345abaced.jpg",
+    "data": "2026-12-12T14:20:17.822Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/samsung-vision-ai-tv-55-oled-4k-s85h-2027/p/mlb76166063",
     "titulo": "A GOAT DAS TELEVISÕES",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0fdbjz8df",
     "imagem": "img/126dba7e34c68923.jpg",
     "data": "2026-12-11T14:27:43.625Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/bicicleta-ergom%c3%a9trica-spinning-profissional-wizo/dp/b0gnn42nbm",
-    "titulo": "BIKE SPINNING DIFERENCIADA",
-    "loja": "Amazon",
-    "preco": 684,
-    "precoAntigo": 999,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GNN42NBM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/bicicleta-ergom%c3%a9trica-spinning-profissional-wizo/dp/b0gnn42nbm",
-    "imagem": "img/d98ccacdfb736abd.jpg",
-    "data": "2026-12-11T14:26:15.123Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4228780485-kit-3-short-mauricinho-linho-masculino-bermuda-vero-praia-_jm",
-    "titulo": "KIT DE SHORTS MAIS QUERIDO DO CANAL",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 129.9,
-    "cupom": "",
-    "link": "https://meli.la/1WUdxzs",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4228780485-kit-3-short-mauricinho-linho-masculino-bermuda-vero-praia-_jm",
-    "imagem": "img/93cbf95838ae9d6a.jpg",
-    "data": "2026-12-11T14:25:37.603Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0chz9xxpx",
-    "titulo": "PREÇÃO PARA OS ASSADOS DO XET",
-    "loja": "Amazon",
-    "preco": 17,
-    "precoAntigo": 37,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CHZ9XXPX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0chz9xxpx",
-    "imagem": "img/0a9c31a782f70ad6.jpg",
-    "data": "2026-12-11T14:25:28.708Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4039471005-capa-protetor-de-colcho-elastico-queen-impermeavel-matelado-_jm",
-    "titulo": "CAPA PROTETORA DE COLCHÃO IMPERMEÁVEL",
-    "loja": "Mercado Livre",
-    "preco": 33,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1YPbSt1",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4039471005-capa-protetor-de-colcho-elastico-queen-impermeavel-matelado-_jm",
-    "imagem": "img/6bcc6efb80420a3a.jpg",
-    "data": "2026-12-11T14:21:38.076Z"
   }
 ]
