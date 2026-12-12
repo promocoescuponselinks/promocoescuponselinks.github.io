@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b097nrkzyh",
+    "titulo": "7 CONTO CADA CREME SENSITIVE",
+    "loja": "Amazon",
+    "preco": 20,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B097NRKZYH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b097nrkzyh",
+    "imagem": "img/852349abb0fe99be.jpg",
+    "data": "2026-12-12T18:18:48.342Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/blusa-kimono-farm-florido-luna/up/mlbu4195980664",
+    "titulo": "CADÊ AS MENINAS DO XET? pra ficar estilosa demais",
+    "loja": "Mercado Livre",
+    "preco": 218,
+    "precoAntigo": 429,
+    "cupom": "",
+    "link": "https://meli.la/2FKhXn8",
+    "produto": "https://www.mercadolivre.com.br/blusa-kimono-farm-florido-luna/up/mlbu4195980664",
+    "imagem": "img/5707754495ccb49b.jpg",
+    "data": "2026-12-12T18:18:02.935Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/chuteira-futsal-umbro-manchester-indoor-alta-performance/up/mlbu5192177491",
+    "titulo": "FUI CAMPEÃO DO INTERCLASSE USANDO ESSA",
+    "loja": "Mercado Livre",
+    "preco": 79,
+    "precoAntigo": 299,
+    "cupom": "GAMESELLER12",
+    "link": "https://meli.la/1hxByiP",
+    "produto": "https://www.mercadolivre.com.br/chuteira-futsal-umbro-manchester-indoor-alta-performance/up/mlbu5192177491",
+    "imagem": "img/65c00a519e25ef32.jpg",
+    "data": "2026-12-12T18:12:48.337Z"
+  },
+  {
+    "id": "ae:1005012524162015",
+    "titulo": "Mouse Gamer Sem Fio KYSONA Jupiter X Ultra PAW3950 8000Hz 54L15 MCU Fibra de Carbono Compo",
+    "loja": "AliExpress",
+    "preco": 261.9,
+    "precoAntigo": 548.48,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3c68edB",
+    "produto": "ae:1005012524162015",
+    "imagem": "img/68f5282bae0c2277.jpg",
+    "data": "2026-12-12T18:09:39.482Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/smart-tv-65-4k-uhd-qled-65q6qv-65q6qv-hdr10-dolby-hisense/up/mlbu5639347788",
     "titulo": "CORRE, 65 POLEGADAS QLED NO PREÇÃO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/1379143262/22498067516",
     "imagem": "img/34ae3bb812dcd389.jpg",
     "data": "2026-12-11T18:57:43.168Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1655516706/23994607481",
-    "titulo": "SEU PET VAI AMAR ESSA NOTÍCIA",
-    "loja": "Shopee",
-    "preco": 58.95,
-    "precoAntigo": 77.57,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1655516706/23994607481?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1655516706/23994607481",
-    "imagem": "img/f6e2dc901e192a30.jpg",
-    "data": "2026-12-11T18:57:39.693Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07rhvj9sl",
-    "titulo": "POTENCIA É O SOBRENOME DESSE AQUI",
-    "loja": "Amazon",
-    "preco": 209,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07RHVJ9SL?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07rhvj9sl",
-    "imagem": "img/492c1237ec16a49c.jpg",
-    "data": "2026-12-11T18:53:59.442Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3403422149-bola-de-futevlei-diadora-elite-r-bomba-de-ar-_jm",
-    "titulo": "CUPOM NO MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 50,
-    "precoAntigo": null,
-    "cupom": "ESPORTE1212",
-    "link": "https://meli.la/2PWpk7M",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3403422149-bola-de-futevlei-diadora-elite-r-bomba-de-ar-_jm",
-    "imagem": "img/cf3c67d73f541fd0.jpg",
-    "data": "2026-12-11T18:51:43.980Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2718664560-kit-5-camiseta-100-agodo-premium-lisas-esporte-treino-dzm-_jm",
-    "titulo": "RENOVANDO SEU GUARDA-ROUPA",
-    "loja": "Mercado Livre",
-    "preco": 76,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/1GeYyrW",
-    "produto": "https://produto.mercadolivre.com.br/mlb-2718664560-kit-5-camiseta-100-agodo-premium-lisas-esporte-treino-dzm-_jm",
-    "imagem": "img/c26cdd37ffbfc425.jpg",
-    "data": "2026-12-11T18:50:58.965Z"
   }
 ]
