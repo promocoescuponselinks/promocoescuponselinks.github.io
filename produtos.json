@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005007345439848",
+    "titulo": "Baseus aspirador de pó de carro sem fio, pistola sopradora de ar para carro, poderoso apar",
+    "loja": "AliExpress",
+    "preco": 174.74,
+    "precoAntigo": 447.48,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c2v2szmZ",
+    "produto": "ae:1005007345439848",
+    "imagem": "img/51306cf890cd3fcc.jpg",
+    "data": "2026-12-12T04:39:36.186Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0cytcqzqc",
     "titulo": "WHISKY ROYAL SALUTE",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-7448831150-kit-10-cuecas-boxer-algodo-polo-wear-sortido-_jm",
     "imagem": "img/e90462c44bb90e2c.jpg",
     "data": "2026-12-11T03:42:40.261Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cyc41jvx",
-    "titulo": "Valor na Finalização",
-    "loja": "Amazon",
-    "preco": 109,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CYC41JVX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cyc41jvx",
-    "imagem": "img/ab09bfe2172a1c69.jpg",
-    "data": "2026-12-11T03:20:10.959Z"
   }
 ]
