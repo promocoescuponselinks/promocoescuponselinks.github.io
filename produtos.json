@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/collagen-capilar-cabelos-pept%c3%addeos-col%c3%a1geno/dp/b0g3ygyw4z",
+    "titulo": "UM MIMO PRO SEU CABELO",
+    "loja": "Amazon",
+    "preco": 29.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0G3YGYW4Z?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/collagen-capilar-cabelos-pept%c3%addeos-col%c3%a1geno/dp/b0g3ygyw4z",
+    "imagem": "img/d2cd559d995996b2.jpg",
+    "data": "2026-12-12T00:06:00.091Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/headphone-bluetooth-microfone-multim%c3%addia-multiponto/dp/b0c3dmvvvz",
+    "titulo": "SEM FIO E SEM ESTRESSE",
+    "loja": "Amazon",
+    "preco": 79,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C3DMVVVZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/headphone-bluetooth-microfone-multim%c3%addia-multiponto/dp/b0c3dmvvvz",
+    "imagem": "img/7177635e28687dd4.jpg",
+    "data": "2026-12-12T00:02:15.055Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/intercomunicador-bluetooth-para-capacete-de-moto-v10-com-fone-sem-fio-e-led-rgb/p/mlb85063602",
     "titulo": "ATENÇÃO MOTOQUEIROS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/philips-barbeador-eletrico-serie-1000-com-cabecas-flutuantes-3d-barbear-rapido-e-confortavel-laminas-powercut-uso-seco-e-molhado-35-min-sem-fio-s188200/p/mlb61086590",
     "imagem": "img/c57a4d273957a7b0.jpg",
     "data": "2026-12-10T21:39:39.361Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4672569081-kit-5-camisetas-treino-masculina-lisa-basica-academia-secar-_jm",
-    "titulo": "KIT 5 CAMISETAS DE TREINO: UMA PRA CADA DIA DE ACADEMIA",
-    "loja": "Mercado Livre",
-    "preco": 65,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://meli.la/2ViXgAz",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4672569081-kit-5-camisetas-treino-masculina-lisa-basica-academia-secar-_jm",
-    "imagem": "img/099ab441782df11f.jpg",
-    "data": "2026-12-10T21:39:37.174Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cabo-usb-turbo-tipo-c-para-samsung-galaxy-s26-s25-s24-plus-s23-fe-s22-s21-s20-a16-a15-a22-a13-a14-a55-a53-a54-a06-a05s-a20-a21-apple-iphone-18-17-16-15-carplay-android-auto-br-branco-plus-do-brasil/p/mlb37993505",
-    "titulo": "CABO DE CARREGDOR POR 11 CONTO, tá dado demais",
-    "loja": "Mercado Livre",
-    "preco": 11,
-    "precoAntigo": 49,
-    "cupom": "OFERTAJA35",
-    "link": "https://meli.la/1qdPUXW",
-    "produto": "https://www.mercadolivre.com.br/cabo-usb-turbo-tipo-c-para-samsung-galaxy-s26-s25-s24-plus-s23-fe-s22-s21-s20-a16-a15-a22-a13-a14-a55-a53-a54-a06-a05s-a20-a21-apple-iphone-18-17-16-15-carplay-android-auto-br-branco-plus-do-brasil/p/mlb37993505",
-    "imagem": "img/06a41dc85e6ff32a.jpg",
-    "data": "2026-12-10T21:30:39.540Z"
   }
 ]
