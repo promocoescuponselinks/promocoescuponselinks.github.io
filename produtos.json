@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-feminino-l-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-notas-de-iris-nobre-baunilha-e-praline-la-vie-est-belle-lancome-frasco-com-100ml/p/mlb6140723",
+    "titulo": "LA VIE PARCELADINHO",
+    "loja": "Mercado Livre",
+    "preco": 597,
+    "precoAntigo": 1129,
+    "cupom": "BOASFESTAS",
+    "link": "https://meli.la/2a2HKpd",
+    "produto": "https://www.mercadolivre.com.br/perfume-feminino-l-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-notas-de-iris-nobre-baunilha-e-praline-la-vie-est-belle-lancome-frasco-com-100ml/p/mlb6140723",
+    "imagem": "img/eeb2399f591b4197.jpg",
+    "data": "2026-12-12T12:37:31.816Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/ralphs-club-new-york-eau-de-parfum-110ml/p/mlb55145898",
+    "titulo": "PREÇÃO NESSE RALPH",
+    "loja": "Mercado Livre",
+    "preco": 483,
+    "precoAntigo": 889,
+    "cupom": "BOASFESTAS",
+    "link": "https://meli.la/2y5Wtq2",
+    "produto": "https://www.mercadolivre.com.br/ralphs-club-new-york-eau-de-parfum-110ml/p/mlb55145898",
+    "imagem": "img/390a06062e91bb3b.jpg",
+    "data": "2026-12-12T12:33:01.837Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/fragrancia-masculina-azzaro-the-most-wanted-eau-de-toilette-intense-100ml/p/mlb39180300",
     "titulo": "AZZARO NA VERSÃO EDT, esse é cheiroso demais",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005007010160680",
     "imagem": "img/f7e3dd29e141e0a2.jpg",
     "data": "2026-12-11T12:09:36.852Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/caixa-de-som-jbl-amplificada-partybox-club-130-200w-branca/p/mlb75868879",
-    "titulo": "PRA DESCER PRA PRAIA NO FINAL DE ANO",
-    "loja": "Mercado Livre",
-    "preco": 1820,
-    "precoAntigo": null,
-    "cupom": "TECHMELIHJ",
-    "link": "https://meli.la/2ihS5Y9",
-    "produto": "https://www.mercadolivre.com.br/caixa-de-som-jbl-amplificada-partybox-club-130-200w-branca/p/mlb75868879",
-    "imagem": "img/3f27c5e8d9f52849.jpg",
-    "data": "2026-12-11T12:06:43.308Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/barra-whey-grego-40g-display-com-12-unidades-dulce-de-leche-havanna-nutrata/p/mlb75241648",
-    "titulo": "LANCHE DA TARDE RESOLVIDO",
-    "loja": "Mercado Livre",
-    "preco": 67,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1TmoMPs",
-    "produto": "https://www.mercadolivre.com.br/barra-whey-grego-40g-display-com-12-unidades-dulce-de-leche-havanna-nutrata/p/mlb75241648",
-    "imagem": "img/c969bab5faeea185.jpg",
-    "data": "2026-12-11T11:59:58.722Z"
   }
 ]
