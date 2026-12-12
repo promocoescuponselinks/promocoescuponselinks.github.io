@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/samsung-vision-ai-tv-55-oled-4k-s85h-2027/p/mlb76166063",
+    "titulo": "A GOAT DAS TELEVISÕES",
+    "loja": "Mercado Livre",
+    "preco": 5218,
+    "precoAntigo": 7899,
+    "cupom": "OFERTAHOJE",
+    "link": "https://meli.la/1eyiYPa",
+    "produto": "https://www.mercadolivre.com.br/samsung-vision-ai-tv-55-oled-4k-s85h-2027/p/mlb76166063",
+    "imagem": "img/584aee035b7e569b.jpg",
+    "data": "2026-12-12T14:18:02.223Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07ynymp5b",
+    "titulo": "WHISKY PRO FINAL DE ANO",
+    "loja": "Amazon",
+    "preco": 54,
+    "precoAntigo": 84,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07YNYMP5B?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07ynymp5b",
+    "imagem": "img/74e083f5ba7d6ffb.jpg",
+    "data": "2026-12-12T14:14:17.392Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0cxf9fz94",
     "titulo": "24 Unidades YoPRO 15g Proteína 250ml",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4039471005-capa-protetor-de-colcho-elastico-queen-impermeavel-matelado-_jm",
     "imagem": "img/6bcc6efb80420a3a.jpg",
     "data": "2026-12-11T14:21:38.076Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07dhrs6rn",
-    "titulo": "PARA OS BEBÊS DO XET",
-    "loja": "Amazon",
-    "preco": 28,
-    "precoAntigo": 47,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07DHRS6RN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07dhrs6rn",
-    "imagem": "img/90b0d7b996ce6e74.jpg",
-    "data": "2026-12-11T14:20:13.846Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-20ml/p/mlb25904875",
-    "titulo": "CICAPLAST MINI 🤏",
-    "loja": "Mercado Livre",
-    "preco": 40,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://meli.la/26Uqwxe",
-    "produto": "https://www.mercadolivre.com.br/creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-20ml/p/mlb25904875",
-    "imagem": "img/e542033e20dc3c5a.jpg",
-    "data": "2026-12-11T14:18:43.254Z"
   }
 ]
