@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08fd2yl1g",
+    "titulo": "6L DE DOWNY NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 58,
+    "precoAntigo": 140,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08FD2YL1G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08fd2yl1g",
+    "imagem": "img/9124b3c8e9bae665.jpg",
+    "data": "2026-12-12T12:58:32.255Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0gprpvcyk",
+    "titulo": "HEADSET DA JBL NA PROMO",
+    "loja": "Amazon",
+    "preco": 144,
+    "precoAntigo": 229,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GPRPVCYK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gprpvcyk",
+    "imagem": "img/1d182e1d57ae1334.jpg",
+    "data": "2026-12-12T12:57:47.225Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit4-body-splash-feminino-rabe-importado-200mlalta-fixacao/up/mlbu3820665528",
+    "titulo": "ATENÇÃO MENINAS, preção nos body splash árabe",
+    "loja": "Mercado Livre",
+    "preco": 57,
+    "precoAntigo": 125,
+    "cupom": "",
+    "link": "https://meli.la/2MvMGQy",
+    "produto": "https://www.mercadolivre.com.br/kit4-body-splash-feminino-rabe-importado-200mlalta-fixacao/up/mlbu3820665528",
+    "imagem": "img/cfeb1960be58f388.jpg",
+    "data": "2026-12-12T12:55:32.964Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0fqjyvn8j",
+    "titulo": "SONHO DE TODO FILMMAKER",
+    "loja": "Amazon",
+    "preco": 8449,
+    "precoAntigo": 10990,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FQJYVN8J?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fqjyvn8j",
+    "imagem": "img/66fc2b16f5ed5f01.jpg",
+    "data": "2026-12-12T12:51:47.130Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/armani-beauty-perfume-feminino-s-passione-eau-de-parfum-50ml/p/mlb18965803",
+    "titulo": "PERFUMAÇO NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 415,
+    "precoAntigo": 999,
+    "cupom": "BOASFESTAS",
+    "link": "https://meli.la/1p9Uc3A",
+    "produto": "https://www.mercadolivre.com.br/armani-beauty-perfume-feminino-s-passione-eau-de-parfum-50ml/p/mlb18965803",
+    "imagem": "img/18eefcd6cc7a659b.jpg",
+    "data": "2026-12-12T12:50:18.593Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/electrolux-jogo-de-panelas-em-inox-com-5-pecas-design-com-fundo-triplo/p/mlb24264822",
     "titulo": "JOGÃO DE PANELAS ELETROLUX",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/headset-gamer-havit-h2002cu-usb-p2-drivers-53mm-cor-preto-e-cor-preto-e-roxo/p/mlb47198016",
     "imagem": "img/f4c55ce04834e2e4.jpg",
     "data": "2026-12-11T12:34:29.546Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lava-loucas-14-servicos-touch-plus-branca-midea/up/mlbu4920717917",
-    "titulo": "VOU SALVAR SEU CASAMENTO",
-    "loja": "Mercado Livre",
-    "preco": 2699,
-    "precoAntigo": 3199,
-    "cupom": "TECHMELIHJ",
-    "link": "https://meli.la/22VYp4a",
-    "produto": "https://www.mercadolivre.com.br/lava-loucas-14-servicos-touch-plus-branca-midea/up/mlbu4920717917",
-    "imagem": "img/026d2d8cee137edc.jpg",
-    "data": "2026-12-11T12:34:27.809Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/garrafa-termica-stanley-adventure-20-com-tampa-antivazamento-matte-black-1l/p/mlb25397348",
-    "titulo": "BOM PREÇO NESSA GARRAFA STANLEY",
-    "loja": "Mercado Livre",
-    "preco": 179,
-    "precoAntigo": 299,
-    "cupom": "X0MELI",
-    "link": "https://meli.la/1THhaj1",
-    "produto": "https://www.mercadolivre.com.br/garrafa-termica-stanley-adventure-20-com-tampa-antivazamento-matte-black-1l/p/mlb25397348",
-    "imagem": "img/941c998ac7110c52.jpg",
-    "data": "2026-12-11T12:33:43.125Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-samsung-galaxy-a17-sm-a175f-256gb-8gb-ram-dual-sim-desbloqueado-galaxy-buds-core/up/mlbu3597820193",
-    "titulo": "COMBÃO DA SAMSUNG COM BUDS CORE PARCELADO",
-    "loja": "Mercado Livre",
-    "preco": 1258,
-    "precoAntigo": 1899,
-    "cupom": "TECHMELIHJ",
-    "link": "https://meli.la/2Ny1LJq",
-    "produto": "https://www.mercadolivre.com.br/kit-samsung-galaxy-a17-sm-a175f-256gb-8gb-ram-dual-sim-desbloqueado-galaxy-buds-core/up/mlbu3597820193",
-    "imagem": "img/4c86785bedc51f13.jpg",
-    "data": "2026-12-11T12:32:58.941Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-monohidratada-nutrata-300g-refil-em-po-pura/p/mlb26966027",
-    "titulo": "O SEGREDO NÃO É SÓ O TREINO",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://meli.la/1fRdUtV",
-    "produto": "https://www.mercadolivre.com.br/creatina-monohidratada-nutrata-300g-refil-em-po-pura/p/mlb26966027",
-    "imagem": "img/b5341e552fee9f9c.jpg",
-    "data": "2026-12-11T12:29:12.900Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/garrafa-termica-stanley-aerolight-flip-straw-heat-wave-frost-11l/p/mlb47220983",
-    "titulo": "MAIS DE 1 LITRO ESSA DA STANLEY",
-    "loja": "Mercado Livre",
-    "preco": 177,
-    "precoAntigo": 369,
-    "cupom": "",
-    "link": "https://meli.la/2EGE4PF",
-    "produto": "https://www.mercadolivre.com.br/garrafa-termica-stanley-aerolight-flip-straw-heat-wave-frost-11l/p/mlb47220983",
-    "imagem": "img/c03c2eedc8083fe0.jpg",
-    "data": "2026-12-11T12:28:27.907Z"
   }
 ]
