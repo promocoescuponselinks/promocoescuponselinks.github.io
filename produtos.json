@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/sabonete-liquido-em-gel-tododia-alecrim-e-salvia/p/mlb24656857",
+    "titulo": "SABONETE TODODIA: BANHO COM CARA DE SPA",
+    "loja": "Mercado Livre",
+    "preco": 34.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1CtN5P6",
+    "produto": "https://www.mercadolivre.com.br/sabonete-liquido-em-gel-tododia-alecrim-e-salvia/p/mlb24656857",
+    "imagem": "img/4143c6735fe8b613.jpg",
+    "data": "2026-12-12T00:37:38.005Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-3-regata-blusinha-feminina-suplex-duplo-basica-moda/up/mlbu3985828380",
+    "titulo": "KIT 3 REGATAS SUPLEX: FRESQUINHAS PRO CALOR",
+    "loja": "Mercado Livre",
+    "preco": 56.04,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2wbrzSE",
+    "produto": "https://www.mercadolivre.com.br/kit-3-regata-blusinha-feminina-suplex-duplo-basica-moda/up/mlbu3985828380",
+    "imagem": "img/89779a09389a28b7.jpg",
+    "data": "2026-12-12T00:29:37.495Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/arvore-natal-pinheiro-luxo-cor-verde-150cm-220-galhos-pinheirinho-premium-facil-de-montar-dekasa/p/mlb23689774",
     "titulo": "ÁRVORE DE NATAL 1,50M: MONTA RAPIDINHO E JÁ ENCHE A SALA DE ESPÍRITO NATALINO 🎄",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0d9gr8fjt",
     "imagem": "img/cc1d71ffae8297ad.jpg",
     "data": "2026-12-10T22:10:27.724Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/multiprocessadorbritania-bmp9001000w3em1inox-preto/p/mlb49822223",
-    "titulo": "SEU FAZ TUDO DA COZINHA",
-    "loja": "Mercado Livre",
-    "preco": 179.1,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1kdzsdT",
-    "produto": "https://www.mercadolivre.com.br/multiprocessadorbritania-bmp9001000w3em1inox-preto/p/mlb49822223",
-    "imagem": "img/f68c06f5cb675917.jpg",
-    "data": "2026-12-10T22:10:25.496Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hky7z1p2",
-    "titulo": "AS SOQUETES DA UNDER ARMOUR",
-    "loja": "Amazon",
-    "preco": 29,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HKY7Z1P2?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hky7z1p2",
-    "imagem": "img/91c9204e2e6b69a8.jpg",
-    "data": "2026-12-10T22:06:39.816Z"
   }
 ]
