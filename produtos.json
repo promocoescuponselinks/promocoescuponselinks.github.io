@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3969906536-tnis-aramis-journey-knit-preto-_jm",
+    "titulo": "DESPENCOU ESSE ARAMIS",
+    "loja": "Mercado Livre",
+    "preco": 141,
+    "precoAntigo": 219,
+    "cupom": "GARANTENOML",
+    "link": "https://meli.la/2hJdJrU",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3969906536-tnis-aramis-journey-knit-preto-_jm",
+    "imagem": "img/024e462d1b393994.jpg",
+    "data": "2026-12-12T15:17:17.808Z"
+  },
+  {
+    "id": "ae:1005010439199972",
+    "titulo": "Luz noturna de cristal com efeito de chama e ondas de água rotativas, com 16 cores RGB, pr",
+    "loja": "AliExpress",
+    "preco": 32.89,
+    "precoAntigo": 66.78,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4O1HzMp",
+    "produto": "ae:1005010439199972",
+    "imagem": "img/3399cc586661a7df.jpg",
+    "data": "2026-12-12T15:09:37.057Z"
+  },
+  {
     "id": "https://www.amazon.com.br/glycolic-shampoo-condicionador-acidificante-tratamento/dp/b0czy1n1jy",
     "titulo": "KITZÃO DA ELSEVE NO PREÇÃO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cadeira-de-escritorio-presidente-levitus-marqs-home-ergonomica-com-apoio-para-pes-e-suporte-lombar/p/mlb80273960",
     "imagem": "img/c916120b85d04a0e.jpg",
     "data": "2026-12-11T15:35:23.410Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/teclado-gamer-mecanico-machenike-k500f-b81-crystal-transparente-com-rgb-e-layout-ingles-us/p/mlb62337046",
-    "titulo": "Cupom no anúncio + PIX",
-    "loja": "Mercado Livre",
-    "preco": 97.85,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/teclado-gamer-mecanico-machenike-k500f-b81-crystal-transparente-com-rgb-e-layout-ingles-us/p/MLB62337046?pdp_filters=item_id%3AMLB4316176011&matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://www.mercadolivre.com.br/teclado-gamer-mecanico-machenike-k500f-b81-crystal-transparente-com-rgb-e-layout-ingles-us/p/mlb62337046",
-    "imagem": "img/fddd8eff65d60a3a.jpg",
-    "data": "2026-12-11T15:24:53.429Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-badee-al-oud-for-glory-100ml-masculino-edp/p/mlb72981525",
-    "titulo": "INSPIRADO NO OUD FOR GREATNESS",
-    "loja": "Mercado Livre",
-    "preco": 159,
-    "precoAntigo": 319,
-    "cupom": "X0MELI",
-    "link": "https://meli.la/1aG1FHy",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-badee-al-oud-for-glory-100ml-masculino-edp/p/mlb72981525",
-    "imagem": "img/e32e0e4bfe6cd281.jpg",
-    "data": "2026-12-11T15:21:00.645Z"
   }
 ]
