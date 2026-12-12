@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d84wrdbb",
+    "titulo": "CORRE, DESPENCOU O PREÇO",
+    "loja": "Amazon",
+    "preco": 37,
+    "precoAntigo": 103,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D84WRDBB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d84wrdbb",
+    "imagem": "img/854c1989f48c8cbb.jpg",
+    "data": "2026-12-12T11:56:17.052Z"
+  },
+  {
     "id": "https://www.amazon.com.br/gp/product/b0fdclcbzb",
     "titulo": "O DIA COMEÇA MELHOR COM ISSO AQUI",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b086f848jg",
     "imagem": "img/8cd5fc42559c686d.jpg",
     "data": "2026-12-11T11:08:11.748Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dvt7gm9c",
-    "titulo": "JÁ PODE COMEÇAR OU TÁ CEDO?",
-    "loja": "Amazon",
-    "preco": 219.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DVT7GM9C?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dvt7gm9c",
-    "imagem": "img/1ffbc202b268f67d.jpg",
-    "data": "2026-12-11T11:03:42.002Z"
   }
 ]
