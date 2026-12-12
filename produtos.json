@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0c6r7mpbb",
+    "titulo": "1,16 CADA ROLO DE FOLHA TRIPLA, sempre acaba rápido",
+    "loja": "Amazon",
+    "preco": 27,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C6R7MPBB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0c6r7mpbb",
+    "imagem": "img/e0767d988d0edaa7.jpg",
+    "data": "2026-12-12T10:36:02.344Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b079vpmxhf",
+    "titulo": "CETAPHIL TEM MUITA QUALIDADE",
+    "loja": "Amazon",
+    "preco": 71,
+    "precoAntigo": 134,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B079VPMXHF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b079vpmxhf",
+    "imagem": "img/2cff52d2a352ac69.jpg",
+    "data": "2026-12-12T10:34:32.204Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/lavadora-e-desobstruidora-de-alta-pressao-wap-ousada-wl-2610-ultra/p/mlb29410135",
     "titulo": "NOVO CUPOM MERCADO LIVRE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005007476831436",
     "imagem": "img/9b482c8cc3c001a2.jpg",
     "data": "2026-12-11T07:39:36.636Z"
-  },
-  {
-    "id": "ae:1005012058461660",
-    "titulo": "Cabo USB Tipo C Espiral com Conector Aviador para Teclado, Cabo de Nylon Trançado em Espir",
-    "loja": "AliExpress",
-    "preco": 32.5,
-    "precoAntigo": 66.32,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3O1zuzj",
-    "produto": "ae:1005012058461660",
-    "imagem": "img/f72aa5446d8c4728.jpg",
-    "data": "2026-12-11T06:09:36.757Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gh2bts86",
-    "titulo": "CALOR DE JANEIRO NÃO AVISA",
-    "loja": "Amazon",
-    "preco": 67,
-    "precoAntigo": null,
-    "cupom": "CC15",
-    "link": "https://www.amazon.com.br/dp/B0GH2BTS86?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gh2bts86",
-    "imagem": "img/db48e5657cec97df.jpg",
-    "data": "2026-12-11T05:37:26.662Z"
   }
 ]
