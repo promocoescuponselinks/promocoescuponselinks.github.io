@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005010806621191",
+    "titulo": "Relógios de Luxo NIBOSI para Homens, Relógio Masculino à Prova d'Água, Luminosa, com Pulse",
+    "loja": "AliExpress",
+    "preco": 65.09,
+    "precoAntigo": 136.32,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c44S1Rtx",
+    "produto": "ae:1005010806621191",
+    "imagem": "img/5a1fd2baf7b2a1a5.jpg",
+    "data": "2026-12-12T07:39:37.756Z"
+  },
+  {
     "id": "ae:1005006863903100",
     "titulo": "protetor de cabeca para bebe protetor de cabeça Protetor de cabeça do bebê mochila travess",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0db5gc6qj",
     "imagem": "img/56dbd3047fd29d32.jpg",
     "data": "2026-12-11T04:35:55.898Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0f1y6fc83",
-    "titulo": "HiCOZY F3 Slushie Machine & Soft Serve Sorvete 5 Predefinições",
-    "loja": "Amazon",
-    "preco": 113,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F1Y6FC83?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0f1y6fc83",
-    "imagem": "img/d6ff8cd26781d335.jpg",
-    "data": "2026-12-11T04:14:10.741Z"
   }
 ]
