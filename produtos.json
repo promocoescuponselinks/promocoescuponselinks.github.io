@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/whey-protein-dr-peanut-100-whey-900g-sabor-buenissimo/p/mlb27944382",
+    "titulo": "WHEY DR. PEANUT COM GOSTINHO DE SOBREMESA",
+    "loja": "Mercado Livre",
+    "preco": 162.69,
+    "precoAntigo": 299.9,
+    "cupom": "",
+    "link": "https://meli.la/1HJcZSc",
+    "produto": "https://www.mercadolivre.com.br/whey-protein-dr-peanut-100-whey-900g-sabor-buenissimo/p/mlb27944382",
+    "imagem": "img/fa79643612304c78.jpg",
+    "data": "2026-12-12T22:05:40.083Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-2752159036-edredom-casal-dupla-face-estampas-variadas-1-peca-cobertor-_jm",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 119,
+    "precoAntigo": null,
+    "cupom": "EMMELI",
+    "link": "https://meli.la/1WALuPz",
+    "produto": "https://produto.mercadolivre.com.br/mlb-2752159036-edredom-casal-dupla-face-estampas-variadas-1-peca-cobertor-_jm",
+    "imagem": "img/ee92ed7285f597e1.jpg",
+    "data": "2026-12-12T22:00:48.328Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/robo-aspirador-com-mapeamento-wap-robot-w1000-alexa-google/p/mlb40340788",
     "titulo": "WAP W1000 MAPEIA A CASA E ACABA COM A SUJEIRA SOZINHO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/electrolux-lava-lou%c3%a7a-servi%c3%a7os-programa-ls08e/dp/b0flqhx22j",
     "imagem": "img/074a09b660b66503.jpg",
     "data": "2026-12-12T03:12:06.231Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/robo-aspirador-passa-pano-panda-plus-r1-wi-fi-app-alexa-google-base-carregamento-automatico-preto-bivolt/p/mlb70600781",
-    "titulo": "PREÇO ABSURDO NO ROBÔ ASPIRADOR",
-    "loja": "Mercado Livre",
-    "preco": 326,
-    "precoAntigo": null,
-    "cupom": "TTMELI",
-    "link": "https://meli.la/1EgpPfZ",
-    "produto": "https://www.mercadolivre.com.br/robo-aspirador-passa-pano-panda-plus-r1-wi-fi-app-alexa-google-base-carregamento-automatico-preto-bivolt/p/mlb70600781",
-    "imagem": "img/7a29e261fa439032.jpg",
-    "data": "2026-12-12T03:11:37.784Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-vulcan-feu-french-avenue-edp-100ml-masculino-feminino-com-nf/p/mlb80630141",
-    "titulo": "INSPIRADO NO GOD OF FIRE",
-    "loja": "Mercado Livre",
-    "preco": 223,
-    "precoAntigo": 499,
-    "cupom": "OQMELI",
-    "link": "https://meli.la/2WMUeKx",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-vulcan-feu-french-avenue-edp-100ml-masculino-feminino-com-nf/p/mlb80630141",
-    "imagem": "img/19b5de7e9f83cabe.jpg",
-    "data": "2026-12-12T03:11:18.705Z"
   }
 ]
