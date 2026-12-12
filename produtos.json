@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cxf9fz94",
+    "titulo": "24 Unidades YoPRO 15g Proteína 250ml",
+    "loja": "Amazon",
+    "preco": 219,
+    "precoAntigo": null,
+    "cupom": "YOPROQUINZE",
+    "link": "https://www.amazon.com.br/dp/B0CXF9FZ94?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cxf9fz94",
+    "imagem": "img/cca8412085c43f2d.jpg",
+    "data": "2026-12-12T14:05:18.845Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-772193854-kit-giratorio-issi-grill-7-espetos-inox-motor-removivel-_jm",
+    "titulo": "CUPOM NO MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 200,
+    "precoAntigo": null,
+    "cupom": "OFERTAHOJE",
+    "link": "https://meli.la/2gbVfKT",
+    "produto": "https://produto.mercadolivre.com.br/mlb-772193854-kit-giratorio-issi-grill-7-espetos-inox-motor-removivel-_jm",
+    "imagem": "img/f414553c1bc50866.jpg",
+    "data": "2026-12-12T14:00:47.169Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/pulseira-life-coracao-em-prata-925/up/mlbu3832445224",
+    "titulo": "PRESENTE DE NATAL PRA GATA",
+    "loja": "Mercado Livre",
+    "preco": 260,
+    "precoAntigo": 590,
+    "cupom": "OFFAQUIHOJE",
+    "link": "https://meli.la/24VVtjD",
+    "produto": "https://www.mercadolivre.com.br/pulseira-life-coracao-em-prata-925/up/mlbu3832445224",
+    "imagem": "img/94a7e0db06af92e3.jpg",
+    "data": "2026-12-12T14:00:04.150Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/notebook-vaio-fe16-amd-ryzen-3-7330u-linux-8gb-ram-256gb-ssd-16-ips-full-hd-antirreflexo-permite-expansao-de-ram-e-ssd-cinza-grafite/p/mlb79377679",
+    "titulo": "PRA TRABALHAR EM QUALQUER LUGAR",
+    "loja": "Mercado Livre",
+    "preco": 2464,
+    "precoAntigo": null,
+    "cupom": "OFFAQUIHOJE",
+    "link": "https://meli.la/2nQUDkj",
+    "produto": "https://www.mercadolivre.com.br/notebook-vaio-fe16-amd-ryzen-3-7330u-linux-8gb-ram-256gb-ssd-16-ips-full-hd-antirreflexo-permite-expansao-de-ram-e-ssd-cinza-grafite/p/mlb79377679",
+    "imagem": "img/43951a64a4e0e009.jpg",
+    "data": "2026-12-12T14:00:02.171Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-15-pares-meias-sport-algodao-cano-medio-sandrini-confort/up/mlbu1142202325",
     "titulo": "3,19 CADA PAR DE MEIAS",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-20ml/p/mlb25904875",
     "imagem": "img/e542033e20dc3c5a.jpg",
     "data": "2026-12-11T14:18:43.254Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/maquina-cortar-cabelo-aparar-barba-kemei-km-032-acabamento/up/mlbu3798592491",
-    "titulo": "TÁ BARATO PRA VOCÊ FICAR ALINHADO",
-    "loja": "Mercado Livre",
-    "preco": 35,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/2kPNXx2",
-    "produto": "https://www.mercadolivre.com.br/maquina-cortar-cabelo-aparar-barba-kemei-km-032-acabamento/up/mlbu3798592491",
-    "imagem": "img/1e244a21e96c25cd.jpg",
-    "data": "2026-12-11T14:17:15.155Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4486290011-camiseta-masculina-basica-slim-algodo-varias-cores-ogochi-_jm",
-    "titulo": "OGOCHI É QUALIDADE 👍",
-    "loja": "Mercado Livre",
-    "preco": 53,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/2hFtAts",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4486290011-camiseta-masculina-basica-slim-algodo-varias-cores-ogochi-_jm",
-    "imagem": "img/0dacfdc34302ff97.jpg",
-    "data": "2026-12-11T14:15:42.972Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-wella-oil-reflections-shampoo-condicionador-oleo-c/p/mlb2055729511",
-    "titulo": "KIT DA WELLA QUE VOCÊ PRECISA",
-    "loja": "Mercado Livre",
-    "preco": 228,
-    "precoAntigo": 319,
-    "cupom": "",
-    "link": "https://meli.la/1Gzwx6a",
-    "produto": "https://www.mercadolivre.com.br/kit-wella-oil-reflections-shampoo-condicionador-oleo-c/p/mlb2055729511",
-    "imagem": "img/0530cf19080eb405.jpg",
-    "data": "2026-12-11T14:14:13.458Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-feminino-floral-almiscarado-com-baunilha-glaceada-almiscar-branco-e-jasmim-solar-alta-fixacao-e-fragrancia-de-longa-duracao-la-vie-est-belle-vanille-nude-lancome-30ml/p/mlb57080574",
-    "titulo": "DESPENCOU O LA VIE VANILLE",
-    "loja": "Mercado Livre",
-    "preco": 279,
-    "precoAntigo": 530,
-    "cupom": "",
-    "link": "https://meli.la/2ZDEVZ8",
-    "produto": "https://www.mercadolivre.com.br/perfume-feminino-floral-almiscarado-com-baunilha-glaceada-almiscar-branco-e-jasmim-solar-alta-fixacao-e-fragrancia-de-longa-duracao-la-vie-est-belle-vanille-nude-lancome-30ml/p/mlb57080574",
-    "imagem": "img/3d78d1b05efc03a8.jpg",
-    "data": "2026-12-11T14:11:58.491Z"
   }
 ]
