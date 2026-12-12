@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/malbec-desodorante-colonia-100ml-o-boticario/up/mlbu5796642034",
+    "titulo": "TRADICIONAL NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 161,
+    "precoAntigo": 284,
+    "cupom": "DATADUPLAMELI",
+    "link": "https://meli.la/32YyCSR",
+    "produto": "https://www.mercadolivre.com.br/malbec-desodorante-colonia-100ml-o-boticario/up/mlbu5796642034",
+    "imagem": "img/4461329b28b623f8.jpg",
+    "data": "2026-12-12T22:15:03.667Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/principia-kit-c-2-protetor-solar-facial-ps-01-fps-40/p/mlb60434833",
+    "titulo": "KIT 2 PROTETORES PRINCIPIA: VERÃO INTEIRO COM A PELE PROTEGIDA",
+    "loja": "Mercado Livre",
+    "preco": 67.76,
+    "precoAntigo": 88,
+    "cupom": "",
+    "link": "https://meli.la/1AjC3mc",
+    "produto": "https://www.mercadolivre.com.br/principia-kit-c-2-protetor-solar-facial-ps-01-fps-40/p/mlb60434833",
+    "imagem": "img/5db2a6dd28b53b56.jpg",
+    "data": "2026-12-12T22:11:39.874Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fire-black-60-capsulas-cafeina-100-pura-termogenico-max-titanium-sabor-sem-sabor/p/mlb29432022",
+    "titulo": "COM ESSE QUERO VER VC NÃO SECAR",
+    "loja": "Mercado Livre",
+    "preco": 36,
+    "precoAntigo": 77,
+    "cupom": "",
+    "link": "https://meli.la/2AM4jXB",
+    "produto": "https://www.mercadolivre.com.br/fire-black-60-capsulas-cafeina-100-pura-termogenico-max-titanium-sabor-sem-sabor/p/mlb29432022",
+    "imagem": "img/47e00e455d48e578.jpg",
+    "data": "2026-12-12T22:10:33.840Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/whey-protein-dr-peanut-100-whey-900g-sabor-buenissimo/p/mlb27944382",
     "titulo": "WHEY DR. PEANUT COM GOSTINHO DE SOBREMESA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/robo-aspirador-e-passa-pano-kabum-robot-smart100-preto-biv-preto/p/mlb70497846",
     "imagem": "img/ebd60ec75d1accb7.jpg",
     "data": "2026-12-12T03:13:39.201Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cafeteira-nescafe-dolce-gusto-mini-me-20/p/mlb81300344",
-    "titulo": "Cafeteira Nescafé Dolce Gusto Mini Me 2.0",
-    "loja": "Mercado Livre",
-    "preco": 265,
-    "precoAntigo": null,
-    "cupom": "TTMELI",
-    "link": "https://meli.la/1BTr1Bk",
-    "produto": "https://www.mercadolivre.com.br/cafeteira-nescafe-dolce-gusto-mini-me-20/p/mlb81300344",
-    "imagem": "img/0f42fa325bed13f6.jpg",
-    "data": "2026-12-12T03:13:37.629Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/285615675/23394371294",
-    "titulo": "QUE BELAS CURVAS...",
-    "loja": "Shopee",
-    "preco": 804.08,
-    "precoAntigo": null,
-    "cupom": "1212D4SH0",
-    "link": "https://shopee.com.br/opaanlp/285615675/23394371294?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/285615675/23394371294",
-    "imagem": "img/f90aa65402f30e30.jpg",
-    "data": "2026-12-12T03:13:32.147Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/electrolux-lava-lou%c3%a7a-servi%c3%a7os-programa-ls08e/dp/b0flqhx22j",
-    "titulo": "PREÇO BIZARRO NESSA LAVA-LOUÇA",
-    "loja": "Amazon",
-    "preco": 1569,
-    "precoAntigo": 2499,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FLQHX22J?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/electrolux-lava-lou%c3%a7a-servi%c3%a7os-programa-ls08e/dp/b0flqhx22j",
-    "imagem": "img/074a09b660b66503.jpg",
-    "data": "2026-12-12T03:12:06.231Z"
   }
 ]
