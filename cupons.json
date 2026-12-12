@@ -1,5 +1,16 @@
 [
   {
+    "codigo": "GARANTENOML",
+    "desconto": "20% OFF",
+    "info": [
+      "Compra mín: R$129 | Desconto máx: R$60",
+      "Válido somente hoje, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-12T15:01:37.927Z"
+  },
+  {
     "codigo": "OFERTAHOJE",
     "desconto": "10% OFF",
     "info": [
@@ -837,15 +848,5 @@
     "link": "https://lista.mercadolivre.com.br/_Container_aff-list-73?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
     "data": "2026-12-01T17:30:49.460Z"
-  },
-  {
-    "codigo": "MAISPORMENOS30",
-    "desconto": "30% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2frkBr6",
-    "loja": "Mercado Livre",
-    "data": "2026-12-01T17:04:51.317Z"
   }
 ]
