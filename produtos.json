@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3266365297-kit-com-10-cuecas-zorba-slip-algodo-791-_jm",
+    "titulo": "CALCINHAS DE MACHO",
+    "loja": "Mercado Livre",
+    "preco": 96,
+    "precoAntigo": 199,
+    "cupom": "MODA1212",
+    "link": "https://meli.la/2mmEBj6",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3266365297-kit-com-10-cuecas-zorba-slip-algodo-791-_jm",
+    "imagem": "img/6ef45166a2416389.jpg",
+    "data": "2026-12-12T16:19:32.403Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-3-bermuda-masculina-tactel-com-elastano-academia-treino/up/mlbu3427878714",
+    "titulo": "18 CONTO CADA SHORT DE TACTEL",
+    "loja": "Mercado Livre",
+    "preco": 56,
+    "precoAntigo": 129,
+    "cupom": "MODA1212",
+    "link": "https://meli.la/2WDaHqq",
+    "produto": "https://www.mercadolivre.com.br/kit-3-bermuda-masculina-tactel-com-elastano-academia-treino/up/mlbu3427878714",
+    "imagem": "img/d15fb3b3f6e7a7fe.jpg",
+    "data": "2026-12-12T16:15:47.686Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/cetaphil-creme-hidratante-corporal-para-pele-seca-e-sensivel-453g/p/mlb18390579",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 99,
+    "precoAntigo": null,
+    "cupom": "NATALCETAPHIL",
+    "link": "https://meli.la/1YdRE9j",
+    "produto": "https://www.mercadolivre.com.br/cetaphil-creme-hidratante-corporal-para-pele-seca-e-sensivel-453g/p/mlb18390579",
+    "imagem": "img/39ecf9a8f2f8dc8c.jpg",
+    "data": "2026-12-12T16:13:35.081Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3925287566-camiseta-black-skull-dry-fit-soldado-bope-preta-original-_jm",
     "titulo": "PRECINHO NA CAMISETA DRY FIT BLACK SKULL",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-teclado-e-mouse-logitech-mx-keys-s-e-mx-master-3s-sem-fio-grafite/p/mlb50026195",
     "imagem": "img/449f97dca3d7e4fc.jpg",
     "data": "2026-12-11T17:03:37.918Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1473758753-kit-10-cuecas-boxer-lupo-algodo-confortavel-box-original-_jm",
-    "titulo": "ESSA ABRAÇA SEU AMIGÃO",
-    "loja": "Mercado Livre",
-    "preco": 140,
-    "precoAntigo": 399,
-    "cupom": "GAMESELLER11",
-    "link": "https://meli.la/2HHHc95",
-    "produto": "https://produto.mercadolivre.com.br/mlb-1473758753-kit-10-cuecas-boxer-lupo-algodo-confortavel-box-original-_jm",
-    "imagem": "img/830b6a88587990f0.jpg",
-    "data": "2026-12-11T17:01:28.848Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/maleta-container-com-48-carrinhos-inclui-tapete-pista-e-estacionamento-brinquedo-infantil-presente-crianca/p/mlb76323083",
-    "titulo": "PAPO DE MONTAR UMA COLEÇÃO",
-    "loja": "Mercado Livre",
-    "preco": 46,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/2YsFDJ9",
-    "produto": "https://www.mercadolivre.com.br/maleta-container-com-48-carrinhos-inclui-tapete-pista-e-estacionamento-brinquedo-infantil-presente-crianca/p/mlb76323083",
-    "imagem": "img/3dac5ad45b518d3f.jpg",
-    "data": "2026-12-11T16:58:29.410Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/notebook-positivo-vision-n15m-intel-n100-8gb-ram-128gb-ssd-windows-11-home-tela-156-full-hd-ips-antirreflexo-preto/p/mlb63236522",
-    "titulo": "NOTEBOOK PRA DOMINAR O HOME OFFICE",
-    "loja": "Mercado Livre",
-    "preco": 1915,
-    "precoAntigo": null,
-    "cupom": "TECHMELIHJ",
-    "link": "https://meli.la/2LzWcLA",
-    "produto": "https://www.mercadolivre.com.br/notebook-positivo-vision-n15m-intel-n100-8gb-ram-128gb-ssd-windows-11-home-tela-156-full-hd-ips-antirreflexo-preto/p/mlb63236522",
-    "imagem": "img/bfcd8f67d63712d0.jpg",
-    "data": "2026-12-11T16:57:37.574Z"
   }
 ]
