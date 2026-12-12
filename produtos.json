@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dccgjqzs",
+    "titulo": "SANDUICHEIRA POR MENOS DE 50 CONTO",
+    "loja": "Amazon",
+    "preco": 49,
+    "precoAntigo": 81,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DCCGJQZS?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dccgjqzs",
+    "imagem": "img/f968c271c5e22418.jpg",
+    "data": "2026-12-12T22:36:03.918Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3906352859-kit-chuveiro-ducha-slim-20x20-quadrada-inox-cano-40-cm-cores-_jm",
+    "titulo": "MENOS DE 50 CONTO NO CHUVEIRO DE DUBLÊ DE RICO",
+    "loja": "Mercado Livre",
+    "preco": 48,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1btTKXJ",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3906352859-kit-chuveiro-ducha-slim-20x20-quadrada-inox-cano-40-cm-cores-_jm",
+    "imagem": "img/7a7b7d358b738a4e.jpg",
+    "data": "2026-12-12T22:33:39.126Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/auxiliar-de-partida-automotivo-wpe-variedades-com-compressor-de-ar-digital-portatil-e-calibrador-de-pneus-para-carros-motos-e-bicicletas/p/mlb84482106",
+    "titulo": "ESSE É O FAMOSO FAZ TUDO",
+    "loja": "Mercado Livre",
+    "preco": 122,
+    "precoAntigo": 259,
+    "cupom": "CORREAGORA",
+    "link": "https://meli.la/194nAUA",
+    "produto": "https://www.mercadolivre.com.br/auxiliar-de-partida-automotivo-wpe-variedades-com-compressor-de-ar-digital-portatil-e-calibrador-de-pneus-para-carros-motos-e-bicicletas/p/mlb84482106",
+    "imagem": "img/b7b6f19963921c7c.jpg",
+    "data": "2026-12-12T22:32:18.561Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-kappa-treviso-original-unissex-confortavel-academia/up/mlbu3682455715",
     "titulo": "PRECINHO NO KAPPA TREVISO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cafeteira-nescafe-dolce-gusto-mini-me-20/p/mlb81300766",
     "imagem": "img/1f2d091e6949588b.jpg",
     "data": "2026-12-12T03:18:44.968Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/placa-mae-asus-tuf-gaming-b550m-plus-ddr4-amd-am4-matx-rgb/p/mlb36476927",
-    "titulo": "NÃO TEM MÃE MELHOR PRO SEU PC",
-    "loja": "Mercado Livre",
-    "preco": 548.1,
-    "precoAntigo": null,
-    "cupom": "TTMELI",
-    "link": "https://meli.la/2Zf8gF6",
-    "produto": "https://www.mercadolivre.com.br/placa-mae-asus-tuf-gaming-b550m-plus-ddr4-amd-am4-matx-rgb/p/mlb36476927",
-    "imagem": "img/7f01f0b760bdf831.jpg",
-    "data": "2026-12-12T03:17:59.946Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0flqhx22j/ref=cm_sw_r_as_gl_apa_gl_i_dl_t1hx7zgya7vwk5vhfqe2",
-    "titulo": "PREÇO BIZARRO NESSA LAVA-LOUÇA ELECTROLUX QUE LAVA E SECA",
-    "loja": "Amazon",
-    "preco": 1569,
-    "precoAntigo": 2499,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FLQHX22J?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0flqhx22j/ref=cm_sw_r_as_gl_apa_gl_i_dl_t1hx7zgya7vwk5vhfqe2",
-    "imagem": "img/2e185da4132af284.jpg",
-    "data": "2026-12-12T03:17:36.759Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5897347282-tinta-acrilico-coralar-desempenho-cobertura-coral-cores-_jm",
-    "titulo": "SUA PAREDE TÁ PEDINDO UMA DESSA",
-    "loja": "Mercado Livre",
-    "preco": 164,
-    "precoAntigo": 479,
-    "cupom": "OQMELI",
-    "link": "https://meli.la/169pDDq",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5897347282-tinta-acrilico-coralar-desempenho-cobertura-coral-cores-_jm",
-    "imagem": "img/9c23441927306688.jpg",
-    "data": "2026-12-12T03:16:33.943Z"
   }
 ]
