@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07g7kbwbw",
+    "titulo": "PREÇÃO NAS BARRINHAS DA INTEGRAL",
+    "loja": "Amazon",
+    "preco": 66,
+    "precoAntigo": 125,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07G7KBWBW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07g7kbwbw",
+    "imagem": "img/b946e1eb0e576ecb.jpg",
+    "data": "2026-12-12T21:48:48.806Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5325410758-pijama-feminino-americano-botoes-para-amamentaco-baby-doll-_jm",
+    "titulo": "ESSE É CONFORTO MÁXIMO",
+    "loja": "Mercado Livre",
+    "preco": 31,
+    "precoAntigo": 69,
+    "cupom": "PROMOFLASH18",
+    "link": "https://meli.la/33WWVqK",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5325410758-pijama-feminino-americano-botoes-para-amamentaco-baby-doll-_jm",
+    "imagem": "img/75f971de2607b7e4.jpg",
+    "data": "2026-12-12T21:45:03.155Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/blister-triplo-pokemon-me05-escuridao-absoluta/p/mlb74743819",
+    "titulo": "BLISTER TRIPLO POKÉMON PRA CAÇAR CARTA RARA NO NATAL!",
+    "loja": "Mercado Livre",
+    "preco": 29.99,
+    "precoAntigo": 42.99,
+    "cupom": "",
+    "link": "https://meli.la/2FBFphj",
+    "produto": "https://www.mercadolivre.com.br/blister-triplo-pokemon-me05-escuridao-absoluta/p/mlb74743819",
+    "imagem": "img/7d0d54484bfe52ff.jpg",
+    "data": "2026-12-12T21:43:39.628Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4361147807-tnis-de-corrida-mizuno-neo-pryzma-_jm",
+    "titulo": "PRAS CORREDORAS INICIANTES",
+    "loja": "Mercado Livre",
+    "preco": 269,
+    "precoAntigo": 599,
+    "cupom": "DATADUPLAMELI",
+    "link": "https://meli.la/2W5sGbq",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4361147807-tnis-de-corrida-mizuno-neo-pryzma-_jm",
+    "imagem": "img/eaa20ce91ee3a757.jpg",
+    "data": "2026-12-12T21:40:33.247Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/ferro-vertical-vaporizador-amvox-af-006-1500w-220v/up/mlbu2863256849",
     "titulo": "VAPORIZADOR VERTICAL QUE DESAMASSA A ROUPA NO CABIDE",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "ae:1005011942832560",
     "imagem": "img/84a16c3058a0ed89.jpg",
     "data": "2026-12-12T03:09:37.195Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/condicionado-split-lg-inverter-12-000/dp/b0fy6ry66n",
-    "titulo": "TÁ VALENDO DEMAIS, pra não passar calor",
-    "loja": "Amazon",
-    "preco": 1954,
-    "precoAntigo": 2799,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FY6RY66N?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/condicionado-split-lg-inverter-12-000/dp/b0fy6ry66n",
-    "imagem": "img/3ec2e77ba9889f9c.jpg",
-    "data": "2026-12-12T03:09:07.732Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/monitor-lg-com-tela-de-24-144hz-full-hd-24u411b-b/up/mlbu5317078207",
-    "titulo": "SEU SETUP MERECE",
-    "loja": "Mercado Livre",
-    "preco": 353.56,
-    "precoAntigo": null,
-    "cupom": "TTMELI",
-    "link": "https://meli.la/22Rtstn",
-    "produto": "https://www.mercadolivre.com.br/monitor-lg-com-tela-de-24-144hz-full-hd-24u411b-b/up/mlbu5317078207",
-    "imagem": "img/b046b59a6fd773b0.jpg",
-    "data": "2026-12-12T03:09:00.165Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/protetor-solar-facial-fps-60-sem-cor-anthelios-la-roche-posay-45ml/p/mlb53658333",
-    "titulo": "O GOAT DOS PROTETORES",
-    "loja": "Mercado Livre",
-    "preco": 72,
-    "precoAntigo": 124,
-    "cupom": "LAROCHENOMELI",
-    "link": "https://meli.la/1yUGyyr",
-    "produto": "https://www.mercadolivre.com.br/protetor-solar-facial-fps-60-sem-cor-anthelios-la-roche-posay-45ml/p/mlb53658333",
-    "imagem": "img/e9110acd0d3f89c1.jpg",
-    "data": "2026-12-12T03:08:15.245Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/monitor-lg-ultragear-27-144hz-1msmbr-preto-27g411b/up/mlbu5081658851",
-    "titulo": "Monitor LG UltraGear 27\" 144Hz 1ms Preto 27G411B 127/220V",
-    "loja": "Mercado Livre",
-    "preco": 551,
-    "precoAntigo": null,
-    "cupom": "TTMELI",
-    "link": "https://meli.la/1EmEncA",
-    "produto": "https://www.mercadolivre.com.br/monitor-lg-ultragear-27-144hz-1msmbr-preto-27g411b/up/mlbu5081658851",
-    "imagem": "img/7af765aa9fb8fce9.jpg",
-    "data": "2026-12-12T03:05:37.625Z"
   }
 ]
