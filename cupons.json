@@ -1,5 +1,17 @@
 [
   {
+    "codigo": "MELIHOJE",
+    "desconto": "8% OFF",
+    "info": [
+      "Tecnologia",
+      "Compra mín: R$199 | Desconto máx: R$100",
+      "Válido somente hoje, enquanto durarem os estoques, em até 90% da categoria."
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-12T18:01:38.490Z"
+  },
+  {
     "codigo": "TECHPRACASA",
     "desconto": "R$300 OFF",
     "info": [
@@ -837,16 +849,6 @@
       "Compra mínima: R$1 | Desconto máx: R$500"
     ],
     "link": "https://lista.mercadolivre.com.br/_Container_aff-list-22?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-01T17:30:49.460Z"
-  },
-  {
-    "codigo": "COMMELI30",
-    "desconto": "30% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://lista.mercadolivre.com.br/_Container_aff-list-23?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
     "data": "2026-12-01T17:30:49.460Z"
   }
