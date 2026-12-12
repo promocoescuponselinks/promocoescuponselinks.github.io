@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/product/b0fdclcbzb",
+    "titulo": "O DIA COMEÇA MELHOR COM ISSO AQUI",
+    "loja": "Amazon",
+    "preco": 17,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FDCLCBZB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b0fdclcbzb",
+    "imagem": "img/f6aae6e4ef2a8100.jpg",
+    "data": "2026-12-12T11:49:32.109Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/echo-dot-6-ger-grafite/up/mlbu5808215154",
     "titulo": "ALEXA GERAÇÃO MAIS RECENTE NO PRECINHO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0dvt7gm9c",
     "imagem": "img/1ffbc202b268f67d.jpg",
     "data": "2026-12-11T11:03:42.002Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-812854627-maquina-de-algodo-doce-preco-p-pgt-com-boleto-_jm",
-    "titulo": "CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 199,
-    "precoAntigo": null,
-    "cupom": "APROVEITAHJ",
-    "link": "https://meli.la/1awmw3e",
-    "produto": "https://produto.mercadolivre.com.br/mlb-812854627-maquina-de-algodo-doce-preco-p-pgt-com-boleto-_jm",
-    "imagem": "img/4e9940457d3cfa46.jpg",
-    "data": "2026-12-11T11:02:57.331Z"
   }
 ]
