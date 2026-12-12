@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cytcqzqc",
+    "titulo": "WHISKY ROYAL SALUTE",
+    "loja": "Amazon",
+    "preco": 749,
+    "precoAntigo": 1364,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CYTCQZQC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cytcqzqc",
+    "imagem": "img/a9e711212ae40765.jpg",
+    "data": "2026-12-12T03:58:35.464Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hcrmfq3b",
+    "titulo": "50\" NANO POR MENOS DE 2K",
+    "loja": "Amazon",
+    "preco": 1996,
+    "precoAntigo": 2489,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HCRMFQ3B?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hcrmfq3b",
+    "imagem": "img/60ac57e3722a1bbe.jpg",
+    "data": "2026-12-12T03:57:05.508Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0f38jybzb/ref=cm_sw_r_as_gl_apa_gl_i_0zzae58kafrfz5yf567a",
+    "titulo": "TVZINHA OU MONITORZÃO?",
+    "loja": "Amazon",
+    "preco": 889,
+    "precoAntigo": 1499,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F38JYBZB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f38jybzb/ref=cm_sw_r_as_gl_apa_gl_i_0zzae58kafrfz5yf567a",
+    "imagem": "img/f13bd56ded0ba3c6.jpg",
+    "data": "2026-12-12T03:55:37.357Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/samsung-smart-tv-h5000f-2025/dp/b0f38jybzb",
+    "titulo": "MONITORZÃO OU TVZINHA?",
+    "loja": "Amazon",
+    "preco": 889,
+    "precoAntigo": 1499,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F38JYBZB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/samsung-smart-tv-h5000f-2025/dp/b0f38jybzb",
+    "imagem": "img/023ca21b405a28a6.jpg",
+    "data": "2026-12-12T03:51:07.699Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/aspirador-de-po-compacto-britania-3-acessorios-1250w-bas1430/p/mlb16078592",
+    "titulo": "ESSE AQUI SUGA TUDO",
+    "loja": "Mercado Livre",
+    "preco": 119,
+    "precoAntigo": 289,
+    "cupom": "",
+    "link": "https://meli.la/19KnPEL",
+    "produto": "https://www.mercadolivre.com.br/aspirador-de-po-compacto-britania-3-acessorios-1250w-bas1430/p/mlb16078592",
+    "imagem": "img/86dd2b55d010226d.jpg",
+    "data": "2026-12-12T03:50:15.215Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/air-fryer-britania-8l-3-em-1-redstone-cesto-quadrado-baf80a/p/mlb58032776",
     "titulo": "CABE 2 URUBUS AÍ DENTRO",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0cyc41jvx",
     "imagem": "img/ab09bfe2172a1c69.jpg",
     "data": "2026-12-11T03:20:10.959Z"
-  },
-  {
-    "id": "ae:1005012066024130",
-    "titulo": "50 Peças Organizador de Cabos, Gerenciamento de Fios, Fita Protetora para Cabos, Acessório",
-    "loja": "AliExpress",
-    "preco": 13.59,
-    "precoAntigo": 28.75,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3q9ymbf",
-    "produto": "ae:1005012066024130",
-    "imagem": "img/4420e1c49d77d393.jpg",
-    "data": "2026-12-11T03:09:36.718Z"
-  },
-  {
-    "id": "https://shopee.com.br/m/adega-shopee",
-    "titulo": "CUPOM SHOPEE EM BEBIDAS",
-    "loja": "Shopee",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://shopee.com.br/m/adega-shopee?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/m/adega-shopee",
-    "imagem": "img/cbcd480a27315c18.jpg",
-    "data": "2026-12-11T03:05:57.742Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lustre-teto-led-pendente-moderno-para-sala-quarto-cozinha/up/mlbu3521618922",
-    "titulo": "LUSTRE LED PENDENTE: CASA COM CARA NOVA PRO ANO NOVO",
-    "loja": "Mercado Livre",
-    "preco": 148.2,
-    "precoAntigo": 300,
-    "cupom": "",
-    "link": "https://meli.la/1ZDuW1f",
-    "produto": "https://www.mercadolivre.com.br/lustre-teto-led-pendente-moderno-para-sala-quarto-cozinha/up/mlbu3521618922",
-    "imagem": "img/6efe8d8103ffbe6b.jpg",
-    "data": "2026-12-11T02:01:36.837Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5386205188-conjunto-legging-e-top-fitness-cintura-alta-roupa-academia-_jm",
-    "titulo": "CONJUNTO LEGGING E TOP: PRONTA PRA ACADEMIA EM UM SEGUNDO 🏋️‍♀️",
-    "loja": "Mercado Livre",
-    "preco": 58.93,
-    "precoAntigo": 89.9,
-    "cupom": "",
-    "link": "https://meli.la/1NY5oH4",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5386205188-conjunto-legging-e-top-fitness-cintura-alta-roupa-academia-_jm",
-    "imagem": "img/2075f1fd6b085ce9.jpg",
-    "data": "2026-12-11T01:55:36.704Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mochila-notebook-156-executiva-usb-expansivel-impermeavel/up/mlbu5887447444",
-    "titulo": "CASA NOVA PRO SEU NOTE",
-    "loja": "Mercado Livre",
-    "preco": 52.42,
-    "precoAntigo": null,
-    "cupom": "OFERTAVIPML",
-    "link": "https://meli.la/12Q6WJ1",
-    "produto": "https://www.mercadolivre.com.br/mochila-notebook-156-executiva-usb-expansivel-impermeavel/up/mlbu5887447444",
-    "imagem": "img/4aa0e0a443813321.jpg",
-    "data": "2026-12-11T01:54:40.167Z"
   }
 ]
