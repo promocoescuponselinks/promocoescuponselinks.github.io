@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b076hrgxlb",
+    "titulo": "SEU MELHOR AMIGO NESSE CALOR",
+    "loja": "Amazon",
+    "preco": 166.22,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B076HRGXLB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b076hrgxlb",
+    "imagem": "img/f26c5879f21f6f5a.jpg",
+    "data": "2026-12-12T13:08:22.951Z"
+  },
+  {
+    "id": "https://shopee.com.br/monitor-gamer-lg-ultragear%e2%84%a2-curvo-34-quadhd-2k-ultrawide-160hz-hdr10-i.1343318906.55363931627",
+    "titulo": "CHEGA DE BOTAR A CULPA NO MONITOR",
+    "loja": "Shopee",
+    "preco": 1314,
+    "precoAntigo": null,
+    "cupom": "NASH0COMPENSAF",
+    "link": "https://shopee.com.br/Monitor-Gamer-LG-UltraGear%E2%84%A2-Curvo-34-QuadHD-2K-UltraWide-160Hz-HDR10-i.1343318906.55363931627?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/monitor-gamer-lg-ultragear%e2%84%a2-curvo-34-quadhd-2k-ultrawide-160hz-hdr10-i.1343318906.55363931627",
+    "imagem": "img/b8622bef6539ba2f.jpg",
+    "data": "2026-12-12T13:08:19.895Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/batedeira-planet%c3%a1ria-oster-bowl-obat641/dp/b0c4cflzpb",
+    "titulo": "PREÇÃO NESSE BATEDEIRA, se fechar o olho lembra a kitchenAid",
+    "loja": "Amazon",
+    "preco": 339,
+    "precoAntigo": 545,
+    "cupom": "ELETROPORT10",
+    "link": "https://www.amazon.com.br/dp/B0C4CFLZPB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/batedeira-planet%c3%a1ria-oster-bowl-obat641/dp/b0c4cflzpb",
+    "imagem": "img/2e0cf8e6853c01a7.jpg",
+    "data": "2026-12-12T13:02:17.448Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0f2gmt6t3",
+    "titulo": "7 REAIS CADA BARRINHA, a melhor que existe",
+    "loja": "Amazon",
+    "preco": 84,
+    "precoAntigo": 154,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F2GMT6T3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f2gmt6t3",
+    "imagem": "img/60f7f540a70f9fdd.jpg",
+    "data": "2026-12-12T13:01:41.067Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-fila-sprint-masculino-academia-caminhada-treino-leve/up/mlbu5331305202",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 199,
+    "precoAntigo": null,
+    "cupom": "OFFAQUIHOJE",
+    "link": "https://meli.la/2LgsLvp",
+    "produto": "https://www.mercadolivre.com.br/tenis-fila-sprint-masculino-academia-caminhada-treino-leve/up/mlbu5331305202",
+    "imagem": "img/7e1dc34175bd48e2.jpg",
+    "data": "2026-12-12T13:00:47.341Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b08fd2yl1g",
     "titulo": "6L DE DOWNY NO PRECINHO",
     "loja": "Amazon",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/nutriol-med-anticoceira-darrow-390g/p/mlb20677594",
     "imagem": "img/c9deb7eb60a5bf4d.jpg",
     "data": "2026-12-11T12:52:28.101Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/split-lg-dual-inverter-ai-compact-9000-btuh-frio-220-v/up/mlbu5287622380",
-    "titulo": "AR CONDICIONADO LG 9.000 BTUS INVERTER",
-    "loja": "Mercado Livre",
-    "preco": 1762,
-    "precoAntigo": null,
-    "cupom": "TECHMELIHJ",
-    "link": "https://meli.la/2U5sgpz",
-    "produto": "https://www.mercadolivre.com.br/split-lg-dual-inverter-ai-compact-9000-btuh-frio-220-v/up/mlbu5287622380",
-    "imagem": "img/1d218ef3f0019421.jpg",
-    "data": "2026-12-11T12:49:36.903Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-nike-downshifter-14-masculino/up/mlbu3801550999",
-    "titulo": "TÊNIS NIKE LINDASSO PRA TU CORRER E TREINAR",
-    "loja": "Mercado Livre",
-    "preco": 349,
-    "precoAntigo": 449,
-    "cupom": "",
-    "link": "https://meli.la/2YnsUZH",
-    "produto": "https://www.mercadolivre.com.br/tenis-nike-downshifter-14-masculino/up/mlbu3801550999",
-    "imagem": "img/3af2edc97124ea35.jpg",
-    "data": "2026-12-11T12:45:37.179Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3946585125-saco-de-lixo-preto-reforcado-resistente-uso-pesado-embalar-_jm",
-    "titulo": "CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "LEVEAGORA25",
-    "link": "https://meli.la/1jzEuvi",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3946585125-saco-de-lixo-preto-reforcado-resistente-uso-pesado-embalar-_jm",
-    "imagem": "img/083f9bb8361699b0.jpg",
-    "data": "2026-12-11T12:35:59.363Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cooktop-de-inducao-itatiaia-master-4q-220v-preto/p/mlb43253853",
-    "titulo": "SÓ PASSAR O PANO E TÁ LIMPO",
-    "loja": "Mercado Livre",
-    "preco": 793,
-    "precoAntigo": 1800,
-    "cupom": "APROVEITAHJ",
-    "link": "https://meli.la/2Fj488z",
-    "produto": "https://www.mercadolivre.com.br/cooktop-de-inducao-itatiaia-master-4q-220v-preto/p/mlb43253853",
-    "imagem": "img/1635b35850123775.jpg",
-    "data": "2026-12-11T12:35:57.847Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/headset-gamer-havit-h2002cu-usb-p2-drivers-53mm-cor-preto-e-cor-preto-e-roxo/p/mlb47198016",
-    "titulo": "OUVI OS PASSOS DO INIMIGO ANTES DELE APARECER",
-    "loja": "Mercado Livre",
-    "preco": 188,
-    "precoAntigo": 298,
-    "cupom": "APROVEITAHJ",
-    "link": "https://meli.la/2fUtrMU",
-    "produto": "https://www.mercadolivre.com.br/headset-gamer-havit-h2002cu-usb-p2-drivers-53mm-cor-preto-e-cor-preto-e-roxo/p/mlb47198016",
-    "imagem": "img/f4c55ce04834e2e4.jpg",
-    "data": "2026-12-11T12:34:29.546Z"
   }
 ]

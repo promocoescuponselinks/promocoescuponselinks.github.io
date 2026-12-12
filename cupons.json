@@ -1,5 +1,46 @@
 [
   {
+    "codigo": "OFFAQUIHOJE",
+    "desconto": "10% OFF",
+    "info": [
+      "Compra mín: R$199 | Desconto máx: R$200",
+      "Válido somente em 12.12, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-12T13:01:39.776Z"
+  },
+  {
+    "codigo": "MELIVALEMAIS",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mín.: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2YH9xNh",
+    "loja": "Mercado Livre",
+    "data": "2026-12-12T13:01:39.776Z"
+  },
+  {
+    "codigo": "VALEAGORA35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mín.: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2548JhP",
+    "loja": "Mercado Livre",
+    "data": "2026-12-12T13:01:39.776Z"
+  },
+  {
+    "codigo": "POUPAAGORA35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mín.: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2SejJw7",
+    "loja": "Mercado Livre",
+    "data": "2026-12-12T13:01:39.776Z"
+  },
+  {
     "codigo": "SEMPREOFF",
     "desconto": "15% OFF",
     "info": [
@@ -211,28 +252,6 @@
       "Compra mínima: R$1 | Desconto máx: R$500"
     ],
     "link": "https://meli.la/2G3y9wR",
-    "loja": "Mercado Livre",
-    "data": "2026-12-10T13:39:36.800Z"
-  },
-  {
-    "codigo": "VALEAGORA35",
-    "desconto": "35% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500",
-      "Válido até 02.01, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://meli.la/2zHckeF",
-    "loja": "Mercado Livre",
-    "data": "2026-12-10T13:39:36.800Z"
-  },
-  {
-    "codigo": "POUPAAGORA35",
-    "desconto": "35% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500",
-      "Válido até 02.01, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://meli.la/1RU9Fxq",
     "loja": "Mercado Livre",
     "data": "2026-12-10T13:39:36.800Z"
   },
@@ -824,26 +843,6 @@
       "Compra mínima: R$1 | Desconto máx: R$500"
     ],
     "link": "https://meli.la/2diYTuf",
-    "loja": "Mercado Livre",
-    "data": "2026-12-01T17:04:51.317Z"
-  },
-  {
-    "codigo": "PEGAESSA25",
-    "desconto": "25% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2j1kJqL",
-    "loja": "Mercado Livre",
-    "data": "2026-12-01T17:04:51.317Z"
-  },
-  {
-    "codigo": "PEGUEISEU25",
-    "desconto": "25% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/1mXq8Bn",
     "loja": "Mercado Livre",
     "data": "2026-12-01T17:04:51.317Z"
   }
