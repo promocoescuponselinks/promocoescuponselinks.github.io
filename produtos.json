@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/robo-aspirador-com-mapeamento-wap-robot-w1000-alexa-google/p/mlb40340788",
+    "titulo": "WAP W1000 MAPEIA A CASA E ACABA COM A SUJEIRA SOZINHO",
+    "loja": "Mercado Livre",
+    "preco": 999,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2eCSR5A",
+    "produto": "https://www.mercadolivre.com.br/robo-aspirador-com-mapeamento-wap-robot-w1000-alexa-google/p/mlb40340788",
+    "imagem": "img/2b9c05b434a49dd6.jpg",
+    "data": "2026-12-12T21:55:40.524Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b079vxjk79",
+    "titulo": "TÁ DADO O POTÃO DE CETAPHIL",
+    "loja": "Amazon",
+    "preco": 61,
+    "precoAntigo": 134,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B079VXJK79?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b079vxjk79",
+    "imagem": "img/b517bacc9af4f64d.jpg",
+    "data": "2026-12-12T21:55:34.487Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4913920770-kit-2-banquetas-altas-banco-balco-bistr-cozinha-_jm",
+    "titulo": "KIT DE BANQUETAS PRA USAR NO BALCÃO",
+    "loja": "Mercado Livre",
+    "preco": 280,
+    "precoAntigo": 329,
+    "cupom": "",
+    "link": "https://meli.la/1RVH6yt",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4913920770-kit-2-banquetas-altas-banco-balco-bistr-cozinha-_jm",
+    "imagem": "img/bfe16d8d6acfd663.jpg",
+    "data": "2026-12-12T21:53:40.236Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07g7kbwbw",
     "titulo": "PREÇÃO NAS BARRINHAS DA INTEGRAL",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-arabe-vulcan-feu-french-avenue-edp-100ml-masculino-feminino-com-nf/p/mlb80630141",
     "imagem": "img/19b5de7e9f83cabe.jpg",
     "data": "2026-12-12T03:11:18.705Z"
-  },
-  {
-    "id": "https://shopee.com.br/ar-condicionado-split-hisense-12.000-btus-inverter-wi-fi-frio-branco-as-12tw2rld-220v-i.1009975506.53820014531",
-    "titulo": "É QUASE CASTIGO VIVER SEM AR NESSE CALOR",
-    "loja": "Shopee",
-    "preco": 1585,
-    "precoAntigo": null,
-    "cupom": "1212D4SH0",
-    "link": "https://shopee.com.br/Ar-Condicionado-Split-Hisense-12.000-Btus-Inverter-Wi-fi-Frio-Branco-As-12tw2rld-220v-i.1009975506.53820014531?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/ar-condicionado-split-hisense-12.000-btus-inverter-wi-fi-frio-branco-as-12tw2rld-220v-i.1009975506.53820014531",
-    "imagem": "img/63d57c9fccf197af.jpg",
-    "data": "2026-12-12T03:11:17.262Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/geladeira-inteligente-bre66ak-litros-brastemp/dp/b0gl3b4fz8",
-    "titulo": "GIGANTE DA BRASTEMP NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 3273,
-    "precoAntigo": 5049,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GL3B4FZ8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/geladeira-inteligente-bre66ak-litros-brastemp/dp/b0gl3b4fz8",
-    "imagem": "img/6868a10fda7832ea.jpg",
-    "data": "2026-12-12T03:09:50.439Z"
-  },
-  {
-    "id": "ae:1005011942832560",
-    "titulo": "Óculos Inteligentes 4K 8MP 2026 para Homens e Mulheres com Câmera HD, Tradução em Mais de ",
-    "loja": "AliExpress",
-    "preco": 14.05,
-    "precoAntigo": 29.43,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3Cctcv7",
-    "produto": "ae:1005011942832560",
-    "imagem": "img/84a16c3058a0ed89.jpg",
-    "data": "2026-12-12T03:09:37.195Z"
   }
 ]
