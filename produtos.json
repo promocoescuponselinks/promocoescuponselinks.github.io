@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/go-energy-gel-sach%c3%aas-atlhetica/dp/b07g7jvfqf",
+    "titulo": "Pack com 10 Sachês Energy Now Gel Atlhetica Nutrition GO! 30g Morango",
+    "loja": "Amazon",
+    "preco": 18,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07G7JVFQF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/go-energy-gel-sach%c3%aas-atlhetica/dp/b07g7jvfqf",
+    "imagem": "img/295b3efdb1924d35.jpg",
+    "data": "2026-12-12T20:59:19.461Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mouse-vertical-ergonomico-sem-fio-previne-tendinite-dores/up/mlbu728261437",
+    "titulo": "MOUSE QUE NÃO PESA DURANTE O USO",
+    "loja": "Mercado Livre",
+    "preco": 44,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/1VEXRK9",
+    "produto": "https://www.mercadolivre.com.br/mouse-vertical-ergonomico-sem-fio-previne-tendinite-dores/up/mlbu728261437",
+    "imagem": "img/d0964830f3dedcee.jpg",
+    "data": "2026-12-12T20:57:40.999Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-6082321792-kit-4-shorts-2-em-1-masculino-dry-bermuda-academia-treino-_jm",
+    "titulo": "Kit 4 Shorts 2 Em 1 Masculino Dryfit",
+    "loja": "Mercado Livre",
+    "preco": 17,
+    "precoAntigo": 78.99,
+    "cupom": "MODAMELI15",
+    "link": "https://meli.la/2XFx2H2",
+    "produto": "https://produto.mercadolivre.com.br/mlb-6082321792-kit-4-shorts-2-em-1-masculino-dry-bermuda-academia-treino-_jm",
+    "imagem": "img/72c32b2a64dfa172.jpg",
+    "data": "2026-12-12T20:57:39.079Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4608214240-camiseta-calvin-klein-flame-front-logo-azul-marinho-_jm",
+    "titulo": "DE PATRÃO A CK MINIMALISTA",
+    "loja": "Mercado Livre",
+    "preco": 111,
+    "precoAntigo": 240,
+    "cupom": "MODAMELI15",
+    "link": "https://meli.la/2D6GAwi",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4608214240-camiseta-calvin-klein-flame-front-logo-azul-marinho-_jm",
+    "imagem": "img/6f7b9355ee8fa7b1.jpg",
+    "data": "2026-12-12T20:52:33.028Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5857442960-tnis-kappa-pulse-supra-unissex-de-corrida-conforto-_jm",
     "titulo": "KAPPA SUPRA BAIXOU DE PREÇO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/multiprocessador-de-alimentos-mondial-preto/up/mlbu5629339365",
     "imagem": "img/8f64423eeee3ace9.jpg",
     "data": "2026-12-11T23:48:44.369Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-brae-stages-nutrition-shampoo-condicionador-mascara/p/mlb38836680",
-    "titulo": "KIT BRAÉ STAGES NUTRITION: TRATAMENTO DE SALÃO EM 3 PASSOS",
-    "loja": "Mercado Livre",
-    "preco": 100,
-    "precoAntigo": 139,
-    "cupom": "",
-    "link": "https://meli.la/2hPhd5y",
-    "produto": "https://www.mercadolivre.com.br/kit-brae-stages-nutrition-shampoo-condicionador-mascara/p/mlb38836680",
-    "imagem": "img/0e5e111fd303e5ba.jpg",
-    "data": "2026-12-11T23:43:37.695Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08ksvq62g",
-    "titulo": "TO VENDO SEU ESTOQUE AI ACABANDO",
-    "loja": "Amazon",
-    "preco": 16.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08KSVQ62G?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08ksvq62g",
-    "imagem": "img/a1867521da7662d6.jpg",
-    "data": "2026-12-11T23:33:45.283Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/pasta-amendoim-peanut-beijinho-600g/dp/b0d79dxnhh",
-    "titulo": "EU ME ACABO COM UM POTE DESSE",
-    "loja": "Amazon",
-    "preco": 38.95,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0D79DXNHH?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/pasta-amendoim-peanut-beijinho-600g/dp/b0d79dxnhh",
-    "imagem": "img/5c01636d17e1ef87.jpg",
-    "data": "2026-12-11T23:29:59.950Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-20-whiskas-premium-carne-ao-molho-para-gato-adulto/p/mlb24744234",
-    "titulo": "KIT 20 WHISKAS: O BICHANO FELIZ O MÊS INTEIRO",
-    "loja": "Mercado Livre",
-    "preco": 47.59,
-    "precoAntigo": 86.9,
-    "cupom": "",
-    "link": "https://meli.la/1td6zMj",
-    "produto": "https://www.mercadolivre.com.br/kit-20-whiskas-premium-carne-ao-molho-para-gato-adulto/p/mlb24744234",
-    "imagem": "img/08148c1d05bdb566.jpg",
-    "data": "2026-12-11T23:23:37.931Z"
   }
 ]
