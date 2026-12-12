@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d79dxnhh",
+    "titulo": "NÃO DURA UMA SEMANA EM CASA",
+    "loja": "Amazon",
+    "preco": 38,
+    "precoAntigo": 62,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D79DXNHH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d79dxnhh",
+    "imagem": "img/d115269f57603256.jpg",
+    "data": "2026-12-12T10:51:02.083Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/o-boticario-egeo-dolce-kit-presente-2-itens/up/mlbu5365034983",
     "titulo": "NÃO DEIXE PRA PEGAR O PRESENTE DO AMIGO SECRETO NA ÚLTIMA HORA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/colchao-casal-luuna-essential-espuma-ergo-firme-d28-15cm-ortopedico-branco/p/mlb27010786",
     "imagem": "img/99a5b54f91f67f6a.jpg",
     "data": "2026-12-11T10:47:11.873Z"
-  },
-  {
-    "id": "ae:1005013137563528",
-    "titulo": "Chaveiro com pingente de boneca fofa Jikikawa Hachiware Usagi, com expressão de desenho an",
-    "loja": "AliExpress",
-    "preco": 15.89,
-    "precoAntigo": 33.98,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4bW6trb",
-    "produto": "ae:1005013137563528",
-    "imagem": "img/235a46a4a263ca33.jpg",
-    "data": "2026-12-11T10:39:37.679Z"
   }
 ]
