@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/mouse-gamer-world-of-warcraft-horda-paw3395-vermelho/p/mlb50518142",
+    "titulo": "NOVO CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 599,
+    "precoAntigo": null,
+    "cupom": "RBMELI",
+    "link": "https://meli.la/2kEMw2x",
+    "produto": "https://www.mercadolivre.com.br/mouse-gamer-world-of-warcraft-horda-paw3395-vermelho/p/mlb50518142",
+    "imagem": "img/7df59e12d3ac2806.jpg",
+    "data": "2026-12-12T10:00:46.645Z"
+  },
+  {
     "id": "ae:1005009508910625",
     "titulo": "Fone de ouvido MCHOSE V9 Pro 2 com microfone, três modos, Bluetooth, sem fio, para computa",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0fy6yrgrs",
     "imagem": "img/c734cbc04cae450e.jpg",
     "data": "2026-12-11T05:35:56.960Z"
-  },
-  {
-    "id": "ae:1005007247038480",
-    "titulo": "Mouse Sem Fio VXE Dragonfly R1 com Sensor PAW3395, Nordic 52840, Mouse para Jogos 2KHz FPS",
-    "loja": "AliExpress",
-    "preco": 96.53,
-    "precoAntigo": 225.67,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c30Q0dPx",
-    "produto": "ae:1005007247038480",
-    "imagem": "img/cb6d72675b40b0dc.jpg",
-    "data": "2026-12-11T04:39:36.520Z"
   }
 ]
