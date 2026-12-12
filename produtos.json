@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-yves-saint-laurent-myslf-edp-masculino-100ml/p/mlb79396769",
+    "titulo": "MYSLF É ABSURDO, no shopping custa 1k+",
+    "loja": "Mercado Livre",
+    "preco": 609,
+    "precoAntigo": 959,
+    "cupom": "GAMESELLER12",
+    "link": "https://meli.la/1CT28aW",
+    "produto": "https://www.mercadolivre.com.br/perfume-yves-saint-laurent-myslf-edp-masculino-100ml/p/mlb79396769",
+    "imagem": "img/7fa16564f4d1cb71.jpg",
+    "data": "2026-12-12T16:45:03.417Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/vestido-midi-farm-bordado-alca-bicolor/up/mlbu4143581041",
+    "titulo": "OUTRO VESTIDO DA FARM NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 165,
+    "precoAntigo": 349,
+    "cupom": "",
+    "link": "https://meli.la/197dKro",
+    "produto": "https://www.mercadolivre.com.br/vestido-midi-farm-bordado-alca-bicolor/up/mlbu4143581041",
+    "imagem": "img/982fac0b4859f0fa.jpg",
+    "data": "2026-12-12T16:41:17.648Z"
+  },
+  {
+    "id": "ae:1005006863847501",
+    "titulo": "Suporte de Anel MagSafe para Celular, Compatível com Ímãs MagSafe, Acessórios para iPhone ",
+    "loja": "AliExpress",
+    "preco": 45.49,
+    "precoAntigo": 94.76,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3FyEG89",
+    "produto": "ae:1005006863847501",
+    "imagem": "img/c36c78da9833e42e.jpg",
+    "data": "2026-12-12T16:39:36.115Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/bolsa-challenger-extra-small-puma/p/mlb64103546",
     "titulo": "BOLSA PUMA NO PRECINHO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/camiseta-masculina-ess-logo-tee-puma/up/mlbu3448275084",
     "imagem": "img/5958c1df7a14882c.jpg",
     "data": "2026-12-11T17:23:37.579Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/batedeira-mondial-pratica-b-44-b/p/mlb16016316",
-    "titulo": "AGORA VOU BATER COM VONTADE",
-    "loja": "Mercado Livre",
-    "preco": 85,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/1pstNGG",
-    "produto": "https://www.mercadolivre.com.br/batedeira-mondial-pratica-b-44-b/p/mlb16016316",
-    "imagem": "img/142da0ea69effeba.jpg",
-    "data": "2026-12-11T17:21:43.650Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/geladeira-com-freezer-inverter-midea-frost-free-duplex-mdrt533evd461-con-capacidad-de-394l-inox/p/mlb58033020",
-    "titulo": "GELADEIRA INVERTER 394L INOX POR MENOS DE 2,3K",
-    "loja": "Mercado Livre",
-    "preco": 2279,
-    "precoAntigo": null,
-    "cupom": "MELHORESPRECOS",
-    "link": "https://meli.la/2b4jGuW",
-    "produto": "https://www.mercadolivre.com.br/geladeira-com-freezer-inverter-midea-frost-free-duplex-mdrt533evd461-con-capacidad-de-394l-inox/p/mlb58033020",
-    "imagem": "img/ed7674c0efb63228.jpg",
-    "data": "2026-12-11T17:21:37.323Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/antitranspirante-aerossol-original-dove-250ml/dp/b09k2h94yb",
-    "titulo": "NÃO QUERO SEGUIDOR FEDIDO",
-    "loja": "Amazon",
-    "preco": 16.23,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09K2H94YB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/antitranspirante-aerossol-original-dove-250ml/dp/b09k2h94yb",
-    "imagem": "img/a03188cda2284667.jpg",
-    "data": "2026-12-11T17:20:59.102Z"
   }
 ]
