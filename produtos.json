@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/lavadora-e-desobstruidora-de-alta-pressao-wap-ousada-wl-2610-ultra/p/mlb29410135",
+    "titulo": "NOVO CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "RBMELI",
+    "link": "https://meli.la/26SWQkx",
+    "produto": "https://www.mercadolivre.com.br/lavadora-e-desobstruidora-de-alta-pressao-wap-ousada-wl-2610-ultra/p/mlb29410135",
+    "imagem": "img/54a2009286c0a034.jpg",
+    "data": "2026-12-12T10:11:38.666Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mouse-gamer-world-of-warcraft-horda-paw3395-vermelho/p/mlb50518142",
     "titulo": "NOVO CUPOM MERCADO LIVRE",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0gh2bts86",
     "imagem": "img/db48e5657cec97df.jpg",
     "data": "2026-12-11T05:37:26.662Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fy6yrgrs",
-    "titulo": "ESSE DUALSENSE TÁ LINDO DEMAIS",
-    "loja": "Amazon",
-    "preco": 303,
-    "precoAntigo": 499,
-    "cupom": "GAMEAWARDS20",
-    "link": "https://www.amazon.com.br/dp/B0FY6YRGRS?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fy6yrgrs",
-    "imagem": "img/c734cbc04cae450e.jpg",
-    "data": "2026-12-11T05:35:56.960Z"
   }
 ]
