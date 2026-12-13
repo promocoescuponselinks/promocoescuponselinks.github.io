@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0g448l8s1",
+    "titulo": "CABE A FEIRA DO MÊS INTEIRA",
+    "loja": "Amazon",
+    "preco": 1781,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0G448L8S1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0g448l8s1",
+    "imagem": "img/ea7899ec60649fac.jpg",
+    "data": "2026-12-13T12:29:11.665Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cvxt2k1s",
+    "titulo": "ESSE FAZ MILAGRE NO CABELO",
+    "loja": "Amazon",
+    "preco": 23,
+    "precoAntigo": 38,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CVXT2K1S?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cvxt2k1s",
+    "imagem": "img/23b22fe7456461d0.jpg",
+    "data": "2026-12-13T12:27:43.475Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/boneca-reborn-bebe-realista-vinil-siliconado-recem-nascida/p/mlb73212051",
+    "titulo": "CUPOM NO MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 50,
+    "precoAntigo": null,
+    "cupom": "PARABABYS",
+    "link": "https://meli.la/1behGjq",
+    "produto": "https://www.mercadolivre.com.br/boneca-reborn-bebe-realista-vinil-siliconado-recem-nascida/p/mlb73212051",
+    "imagem": "img/4d76d3ab83ddf5c4.jpg",
+    "data": "2026-12-13T12:27:40.588Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camiseta-estampada-camo-tres-barras-adidas/up/mlbu4061277914",
+    "titulo": "3 LISTRAS CAMUFLADA",
+    "loja": "Mercado Livre",
+    "preco": 89,
+    "precoAntigo": 149,
+    "cupom": "W9MELI",
+    "link": "https://meli.la/1NotDge",
+    "produto": "https://www.mercadolivre.com.br/camiseta-estampada-camo-tres-barras-adidas/up/mlbu4061277914",
+    "imagem": "img/6eac15ad9a423170.jpg",
+    "data": "2026-12-13T12:26:10.534Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/maquina-inversora-de-solda-eletrica-portatil-120a-mi150-oz/p/mlb36761812",
+    "titulo": "PRA VOCÊ FAZER TUAS GAMBIARRAS EM PAZ",
+    "loja": "Mercado Livre",
+    "preco": 153,
+    "precoAntigo": 498,
+    "cupom": "",
+    "link": "https://meli.la/33uZ9sB",
+    "produto": "https://www.mercadolivre.com.br/maquina-inversora-de-solda-eletrica-portatil-120a-mi150-oz/p/mlb36761812",
+    "imagem": "img/09198ad26832fa23.jpg",
+    "data": "2026-12-13T12:24:40.732Z"
+  },
+  {
+    "id": "ae:1005012650227040",
+    "titulo": "Carregador USB rápido 120W para Xiaomi 11 12 13 14 Redmi Note 11T 12 12T 13 14 Pro POCO F4",
+    "loja": "AliExpress",
+    "preco": 29.09,
+    "precoAntigo": 60.92,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4XdBLXX",
+    "produto": "ae:1005012650227040",
+    "imagem": "img/190d7422425ec780.jpg",
+    "data": "2026-12-13T12:21:42.673Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mesa-suporte-lateral-mdf-e-metal-sofa-sala-quarto-decorativa/up/mlbu4116085007",
     "titulo": "O APOIO QUE VC TAVA PRECISANDO",
     "loja": "Mercado Livre",
@@ -3526,77 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-15-pares-meias-sport-algodao-cano-medio-sandrini-confort/up/mlbu1142202325",
     "imagem": "img/405b57ad71e85674.jpg",
     "data": "2026-12-12T13:58:31.755Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5365327772-tnis-rbd-game-low-puma-_jm",
-    "titulo": "IMPOSSÍVEL DIZER QUE ESSE É FEIO",
-    "loja": "Mercado Livre",
-    "preco": 188.99,
-    "precoAntigo": null,
-    "cupom": "OFFAQUIHOJE",
-    "link": "https://meli.la/21HKoCw",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5365327772-tnis-rbd-game-low-puma-_jm",
-    "imagem": "img/8f800d85642c9902.jpg",
-    "data": "2026-12-12T13:57:46.771Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-rabanne-olympea-parfum-80ml-feminino/p/mlb36240047",
-    "titulo": "DESPENCOU O PREÇO, outro presentaço pra sua amada",
-    "loja": "Mercado Livre",
-    "preco": 459,
-    "precoAntigo": 989,
-    "cupom": "OFFAQUIHOJE",
-    "link": "https://meli.la/2q9nvcH",
-    "produto": "https://www.mercadolivre.com.br/perfume-rabanne-olympea-parfum-80ml-feminino/p/mlb36240047",
-    "imagem": "img/f4bcc0d0aacec105.jpg",
-    "data": "2026-12-12T13:55:34.986Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4210056475-relogio-masculino-de-pulso-social-classico-casual-original-_jm",
-    "titulo": "ESSE DÁ UM UP NO STATUS SOCIAL",
-    "loja": "Mercado Livre",
-    "preco": 58,
-    "precoAntigo": 119,
-    "cupom": "MODA1212",
-    "link": "https://meli.la/1FFqARy",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4210056475-relogio-masculino-de-pulso-social-classico-casual-original-_jm",
-    "imagem": "img/1c65fced64d955b5.jpg",
-    "data": "2026-12-12T13:55:32.421Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6218798094-tnis-fila-clip-masculino-confortavel-leve-esportivo-casual-_jm",
-    "titulo": "FILA 🤝 CxB",
-    "loja": "Mercado Livre",
-    "preco": 161,
-    "precoAntigo": 351,
-    "cupom": "OFFAQUIHOJE",
-    "link": "https://meli.la/2bSLr8V",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6218798094-tnis-fila-clip-masculino-confortavel-leve-esportivo-casual-_jm",
-    "imagem": "img/0d6ae21989928ddc.jpg",
-    "data": "2026-12-12T13:52:31.828Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-kappa-kontroll-20-masculino-feminino-corrida-academia/up/mlbu5252984443",
-    "titulo": "KAPPA KONTROLL NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 208,
-    "precoAntigo": 399,
-    "cupom": "",
-    "link": "https://meli.la/1d3Zv6x",
-    "produto": "https://www.mercadolivre.com.br/tenis-kappa-kontroll-20-masculino-feminino-corrida-academia/up/mlbu5252984443",
-    "imagem": "img/dfd9ae3eca6792cd.jpg",
-    "data": "2026-12-12T13:50:18.141Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/granado-perfume-vintage-infus%c3%a3o-bot%c3%a2nica/dp/b0g21vg7kc",
-    "titulo": "PERFUMAÇO DA GRANADO",
-    "loja": "Amazon",
-    "preco": 199,
-    "precoAntigo": 365,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0G21VG7KC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/granado-perfume-vintage-infus%c3%a3o-bot%c3%a2nica/dp/b0g21vg7kc",
-    "imagem": "img/b40dbdec7baa062a.jpg",
-    "data": "2026-12-12T13:48:02.583Z"
   }
 ]
