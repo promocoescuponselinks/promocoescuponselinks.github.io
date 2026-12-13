@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hnl53htf",
+    "titulo": "PRA NÃO VOLTAR DA PRAIA VERMELHO",
+    "loja": "Amazon",
+    "preco": 49,
+    "precoAntigo": 115,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HNL53HTF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hnl53htf",
+    "imagem": "img/9584a08c12c12a25.jpg",
+    "data": "2026-12-13T19:05:12.602Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/beta-alanina-500g-100-pura-dark-lab/p/mlb37171918",
+    "titulo": "AQUELE FORMIGAMENTO JÁ É PRESENÇA",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 128,
+    "cupom": "PAGUEMENOS",
+    "link": "https://meli.la/2XJR9vg",
+    "produto": "https://www.mercadolivre.com.br/beta-alanina-500g-100-pura-dark-lab/p/mlb37171918",
+    "imagem": "img/b975722935716594.jpg",
+    "data": "2026-12-13T19:02:11.864Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/caixa-de-som-portatil-jbl-partybox-club-120-jbl-pro-sound-ate-12h-de-bateria-show-de-luzes-ai-sound-boost-auracast-ipx4-e-bateria-substituivel-preta/p/mlb45674934",
     "titulo": "RELAXA VIZINHO, VAI SER SÓ UMA FESTINHA...",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-3-luminaria-luz-emergencia-led-recarregavel-bivolt-30-leds-cozinha-sala-corredor-aquattro-techome-variedades/p/mlb80553508",
     "imagem": "img/ba85b77d604ea260.jpg",
     "data": "2026-12-12T18:59:40.290Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4552672181-kit-8-pecas-dry-fit-4-camisetas-4-shorts-academia-sandrini-sortidos-liso-m-_jm",
-    "titulo": "KIT DRY FIT PRA TREINAR TODO DIA SEM REPETIR ROUPA",
-    "loja": "Mercado Livre",
-    "preco": 104.99,
-    "precoAntigo": 189.99,
-    "cupom": "TQMELI1",
-    "link": "https://produto.mercadolivre.com.br/MLB-4552672181-kit-8-pecas-dry-fit-4-camisetas-4-shorts-academia-sandrini-sortidos-liso-m-_JM?matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4552672181-kit-8-pecas-dry-fit-4-camisetas-4-shorts-academia-sandrini-sortidos-liso-m-_jm",
-    "imagem": "img/96dab7a4aa63f33d.jpg",
-    "data": "2026-12-12T18:53:39.256Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-life-splash-feminino-aco-prateado/up/mlbu3543507600",
-    "titulo": "RELÓGIO DA VIVARA PRA ELAS",
-    "loja": "Mercado Livre",
-    "preco": 375,
-    "precoAntigo": 829,
-    "cupom": "TQMELI1",
-    "link": "https://meli.la/1LZfaUD",
-    "produto": "https://www.mercadolivre.com.br/relogio-life-splash-feminino-aco-prateado/up/mlbu3543507600",
-    "imagem": "img/f11b72172b85f7df.jpg",
-    "data": "2026-12-12T18:47:17.865Z"
   }
 ]
