@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1759816797/58271259826",
+    "titulo": "ACABOU O EMPRÉSTIMO COM A VIZINHA",
+    "loja": "Shopee",
+    "preco": 22.8,
+    "precoAntigo": 69.09,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1759816797/58271259826?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1759816797/58271259826",
+    "imagem": "img/b738ae7e472de6da.jpg",
+    "data": "2026-12-13T09:55:50.521Z"
+  },
+  {
     "id": "ae:1005006994544782",
     "titulo": "Kit de escova para limpeza de para-brisas de carro com cabo longo, ferramenta para lavar v",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0c4cflzpb",
     "imagem": "img/20e554c9401c8366.jpg",
     "data": "2026-12-12T13:21:40.482Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-adidas-latin-run-30-corrida-leve-respiravel/up/mlbu5596535786",
-    "titulo": "É SÓ NÃO PULAR O CARDIO AGORA",
-    "loja": "Mercado Livre",
-    "preco": 283.49,
-    "precoAntigo": null,
-    "cupom": "OFFAQUIHOJE",
-    "link": "https://meli.la/26Qssg1",
-    "produto": "https://www.mercadolivre.com.br/tenis-adidas-latin-run-30-corrida-leve-respiravel/up/mlbu5596535786",
-    "imagem": "img/898b5646e5850828.jpg",
-    "data": "2026-12-12T13:20:17.040Z"
   }
 ]
