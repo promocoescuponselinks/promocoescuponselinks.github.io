@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4161657131-kit-10-cuecas-masculinas-boxer-microfibra-polo-wear-sortido-_jm",
+    "titulo": "TROCA ESSA GAVETA INTEIRA AGORA",
+    "loja": "Mercado Livre",
+    "preco": 80,
+    "precoAntigo": null,
+    "cupom": "CORREAGORA",
+    "link": "https://meli.la/25KDgdU",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4161657131-kit-10-cuecas-masculinas-boxer-microfibra-polo-wear-sortido-_jm",
+    "imagem": "img/0e4bf9c2136c990d.jpg",
+    "data": "2026-12-13T01:27:39.872Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/lixeira-inteligente-18l-sensor-infravermelho-recarregavel-usb-c-anti-odor-cozinha-banheiro/p/mlb62387232",
+    "titulo": "LIXEIRA COM SENSOR É ELITE",
+    "loja": "Mercado Livre",
+    "preco": 58,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/1eWTX1K",
+    "produto": "https://www.mercadolivre.com.br/lixeira-inteligente-18l-sensor-infravermelho-recarregavel-usb-c-anti-odor-cozinha-banheiro/p/mlb62387232",
+    "imagem": "img/0c2513b797514a74.jpg",
+    "data": "2026-12-13T01:22:33.947Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-2661075847-camiseta-basicas-malwee-masculina-original-100-algodo-_jm",
     "titulo": "CAMISETA MALWEE BÁSICA DE ALGODÃO PRO DIA A DIA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/bolsa-casual-fundamental-medium-sports-puma/p/mlb47858124",
     "imagem": "img/fd8c29640af0f0e4.jpg",
     "data": "2026-12-12T12:27:46.786Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-toilette-ralph-lauren-polo-red-125-ml/p/mlb6072150",
-    "titulo": "POLO RED NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 375,
-    "precoAntigo": 719,
-    "cupom": "BOASFESTAS",
-    "link": "https://meli.la/2kmR9dd",
-    "produto": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-toilette-ralph-lauren-polo-red-125-ml/p/mlb6072150",
-    "imagem": "img/2d5d4b0865d7084b.jpg",
-    "data": "2026-12-12T12:24:46.606Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/armani-beauty-perfume-feminino-acqua-di-gioia-eau-de-parfum-100ml/p/mlb3820782",
-    "titulo": "PREÇÃO NESSE PERFUMAÇO PRA ELAS",
-    "loja": "Mercado Livre",
-    "preco": 565,
-    "precoAntigo": 1029,
-    "cupom": "BOASFESTAS",
-    "link": "https://meli.la/1pYQe1J",
-    "produto": "https://www.mercadolivre.com.br/armani-beauty-perfume-feminino-acqua-di-gioia-eau-de-parfum-100ml/p/mlb3820782",
-    "imagem": "img/ea593e190f4634c1.jpg",
-    "data": "2026-12-12T12:24:02.304Z"
   }
 ]
