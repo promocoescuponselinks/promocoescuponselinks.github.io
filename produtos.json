@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/957546053/58203480864",
+    "titulo": "ANOTA AÍ QUE A PROVA VAI SER DIFÍCIL",
+    "loja": "Shopee",
+    "preco": 11.5,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/957546053/58203480864?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/957546053/58203480864",
+    "imagem": "img/fd16e2acc4550271.jpg",
+    "data": "2026-12-13T08:45:50.308Z"
+  },
+  {
     "id": "ae:1005007014397317",
     "titulo": "Afiador de Facas de 4 Segmentos, Afiadores para Facas de Cozinha, Pedra de Afiar de Aço In",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/683223635/10491480934",
     "imagem": "img/ca7975ea694897a7.jpg",
     "data": "2026-12-12T13:12:03.927Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fmlbq136",
-    "titulo": "ESSE FOI MEU CAFÉ DA MANHÃ",
-    "loja": "Amazon",
-    "preco": 22,
-    "precoAntigo": 31,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FMLBQ136?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fmlbq136",
-    "imagem": "img/9203c00499f04e0c.jpg",
-    "data": "2026-12-12T13:11:17.997Z"
   }
 ]
