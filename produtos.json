@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/mochila-nike-elemental-unissex/up/mlbu3821645495",
+    "titulo": "A NIKE SABE FAZER MOCHILA",
+    "loja": "Mercado Livre",
+    "preco": 161,
+    "precoAntigo": 349,
+    "cupom": "JRMELI",
+    "link": "https://meli.la/2SgxEsN",
+    "produto": "https://www.mercadolivre.com.br/mochila-nike-elemental-unissex/up/mlbu3821645495",
+    "imagem": "img/79c02877e447d363.jpg",
+    "data": "2026-12-13T15:23:55.849Z"
+  },
+  {
+    "id": "ae:1005007499830997",
+    "titulo": "Balança Digital de Cozinha 10/5kg-1g com Display LED, Painel de Aço Inoxidável, Balanças E",
+    "loja": "AliExpress",
+    "preco": 48.39,
+    "precoAntigo": 95.35,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3mAUolP",
+    "produto": "ae:1005007499830997",
+    "imagem": "img/1587561a5f29e4aa.jpg",
+    "data": "2026-12-13T15:21:41.360Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-kappa-kontroll-20-masculino-feminino-corrida-academia/up/mlbu5252984441",
     "titulo": "LANÇAMENTO BRABO DA KAPPA PRA CORRIDA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-presente-cuide-se-bem-deleite-o-boticario-4-itens/up/mlbu5404859310",
     "imagem": "img/6a542b72dd3c8c41.jpg",
     "data": "2026-12-12T15:50:17.208Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/armani-beauty-perfume-feminino-my-way-ylang-eau-de-parfum-30ml/p/mlb47568762",
-    "titulo": "MY WAY YLANG PARCELADINHO",
-    "loja": "Mercado Livre",
-    "preco": 283,
-    "precoAntigo": 589,
-    "cupom": "GARANTENOML",
-    "link": "https://meli.la/2RouMS3",
-    "produto": "https://www.mercadolivre.com.br/armani-beauty-perfume-feminino-my-way-ylang-eau-de-parfum-30ml/p/mlb47568762",
-    "imagem": "img/18a030d8d01424b2.jpg",
-    "data": "2026-12-12T15:49:33.958Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/panela-de-pressao-mecanica-preta-e-inox-4l-midea/p/mlb45406063",
-    "titulo": "TA NA HORA DE PERDER O MEDO JA",
-    "loja": "Mercado Livre",
-    "preco": 199.2,
-    "precoAntigo": null,
-    "cupom": "GARANTENOML",
-    "link": "https://meli.la/2Xvxjir",
-    "produto": "https://www.mercadolivre.com.br/panela-de-pressao-mecanica-preta-e-inox-4l-midea/p/mlb45406063",
-    "imagem": "img/72c1e175a2e4b0e3.jpg",
-    "data": "2026-12-12T15:49:32.124Z"
   }
 ]
