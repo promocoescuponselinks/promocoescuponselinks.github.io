@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-feminino-club-ii-puma/up/mlbu3841848633",
+    "titulo": "LINDÃO ESSE DA PUMA",
+    "loja": "Mercado Livre",
+    "preco": 146,
+    "precoAntigo": 449,
+    "cupom": "",
+    "link": "https://meli.la/1t61ryn",
+    "produto": "https://www.mercadolivre.com.br/tenis-feminino-club-ii-puma/up/mlbu3841848633",
+    "imagem": "img/b9592b8cc87ac2d5.jpg",
+    "data": "2026-12-13T14:19:25.995Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0brjvrz6l",
+    "titulo": "O CAFEZINHO DAS 15H TÁ GARANTIDO",
+    "loja": "Amazon",
+    "preco": 10,
+    "precoAntigo": 21,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BRJVRZ6L?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0brjvrz6l",
+    "imagem": "img/53fcf04a4323300b.jpg",
+    "data": "2026-12-13T14:17:57.028Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jogo-xicaras-cafe-com-pires-porcelana-branca-12-pecas/up/mlbu2175517543",
+    "titulo": "PERFEITAS PRO CAFÉZINHA DA TARDE",
+    "loja": "Mercado Livre",
+    "preco": 61,
+    "precoAntigo": 89,
+    "cupom": "",
+    "link": "https://meli.la/2qCUs3S",
+    "produto": "https://www.mercadolivre.com.br/jogo-xicaras-cafe-com-pires-porcelana-branca-12-pecas/up/mlbu2175517543",
+    "imagem": "img/744adb1ded7690e3.jpg",
+    "data": "2026-12-13T14:15:40.952Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5044170500-kit-2-calcas-jogger-tactel-com-elastano-impulse-_jm",
+    "titulo": "CALÇAS PRO TREINO",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 59,
+    "cupom": "VESTIDOSMELI",
+    "link": "https://meli.la/1WawBvb",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5044170500-kit-2-calcas-jogger-tactel-com-elastano-impulse-_jm",
+    "imagem": "img/208ad094a82b624f.jpg",
+    "data": "2026-12-13T14:13:25.969Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0dpxrvfvb",
     "titulo": "SEU SHAKE BATIDO NA HORA",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-cetaphil-1-creme-hidratante-neutra-453g-1-locao-hidratante-neutra-473ml/up/mlbu3721832026",
     "imagem": "img/719b369526140ff6.jpg",
     "data": "2026-12-12T15:20:19.639Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3969906536-tnis-aramis-journey-knit-preto-_jm",
-    "titulo": "DESPENCOU ESSE ARAMIS",
-    "loja": "Mercado Livre",
-    "preco": 141,
-    "precoAntigo": 219,
-    "cupom": "GARANTENOML",
-    "link": "https://meli.la/2hJdJrU",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3969906536-tnis-aramis-journey-knit-preto-_jm",
-    "imagem": "img/024e462d1b393994.jpg",
-    "data": "2026-12-12T15:17:17.808Z"
-  },
-  {
-    "id": "ae:1005010439199972",
-    "titulo": "Luz noturna de cristal com efeito de chama e ondas de água rotativas, com 16 cores RGB, pr",
-    "loja": "AliExpress",
-    "preco": 32.89,
-    "precoAntigo": 66.78,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4O1HzMp",
-    "produto": "ae:1005010439199972",
-    "imagem": "img/3399cc586661a7df.jpg",
-    "data": "2026-12-12T15:09:37.057Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/glycolic-shampoo-condicionador-acidificante-tratamento/dp/b0czy1n1jy",
-    "titulo": "KITZÃO DA ELSEVE NO PREÇÃO",
-    "loja": "Amazon",
-    "preco": 108,
-    "precoAntigo": 185,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CZY1N1JY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/glycolic-shampoo-condicionador-acidificante-tratamento/dp/b0czy1n1jy",
-    "imagem": "img/5da5a7455331318e.jpg",
-    "data": "2026-12-12T15:06:48.316Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1971552076-havaianas-top-branca-original-em-promoco-_jm",
-    "titulo": "CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": null,
-    "cupom": "GARANTENOML",
-    "link": "https://meli.la/1AbRdNV",
-    "produto": "https://produto.mercadolivre.com.br/mlb-1971552076-havaianas-top-branca-original-em-promoco-_jm",
-    "imagem": "img/9f1f5479a4c44dbb.jpg",
-    "data": "2026-12-12T15:01:31.851Z"
   }
 ]
