@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/camiseta-estampada-novelty-pong-adidas/up/mlbu4061277592",
+    "titulo": "CANSOU DE CAMISETA LISA?",
+    "loja": "Mercado Livre",
+    "preco": 98,
+    "precoAntigo": 149,
+    "cupom": "W9MELI",
+    "link": "https://meli.la/1f6mynu",
+    "produto": "https://www.mercadolivre.com.br/camiseta-estampada-novelty-pong-adidas/up/mlbu4061277592",
+    "imagem": "img/b19158d73b1a7f23.jpg",
+    "data": "2026-12-13T12:50:55.706Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-arabe-9am-dive-afnan-edp-100ml-original/p/mlb75829244",
+    "titulo": "PREÇÃO NESSE AFNAN, inspirado no ysl Y",
+    "loja": "Mercado Livre",
+    "preco": 206,
+    "precoAntigo": 320,
+    "cupom": "",
+    "link": "https://meli.la/2rxhMfv",
+    "produto": "https://www.mercadolivre.com.br/perfume-arabe-9am-dive-afnan-edp-100ml-original/p/mlb75829244",
+    "imagem": "img/e9fbbf9f0f4b3ca5.jpg",
+    "data": "2026-12-13T12:44:10.677Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/fritadeira-eletrica-air-fryer-8-em-1-wap-barbecue-heat-digital-wc-ab1030-220v/p/mlb55253153",
     "titulo": "JÁ COLOQUEI A CARNE PRA ASSAR",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07ynymp5b",
     "imagem": "img/74e083f5ba7d6ffb.jpg",
     "data": "2026-12-12T14:14:17.392Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cxf9fz94",
-    "titulo": "24 Unidades YoPRO 15g Proteína 250ml",
-    "loja": "Amazon",
-    "preco": 219,
-    "precoAntigo": null,
-    "cupom": "YOPROQUINZE",
-    "link": "https://www.amazon.com.br/dp/B0CXF9FZ94?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cxf9fz94",
-    "imagem": "img/cca8412085c43f2d.jpg",
-    "data": "2026-12-12T14:05:18.845Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-772193854-kit-giratorio-issi-grill-7-espetos-inox-motor-removivel-_jm",
-    "titulo": "CUPOM NO MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 200,
-    "precoAntigo": null,
-    "cupom": "OFERTAHOJE",
-    "link": "https://meli.la/2gbVfKT",
-    "produto": "https://produto.mercadolivre.com.br/mlb-772193854-kit-giratorio-issi-grill-7-espetos-inox-motor-removivel-_jm",
-    "imagem": "img/f414553c1bc50866.jpg",
-    "data": "2026-12-12T14:00:47.169Z"
   }
 ]
