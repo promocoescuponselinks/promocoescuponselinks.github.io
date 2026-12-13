@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005007014397317",
+    "titulo": "Afiador de Facas de 4 Segmentos, Afiadores para Facas de Cozinha, Pedra de Afiar de Aço In",
+    "loja": "AliExpress",
+    "preco": 14.18,
+    "precoAntigo": 28.94,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3oAautn",
+    "produto": "ae:1005007014397317",
+    "imagem": "img/deec324d93fc90e5.jpg",
+    "data": "2026-12-13T07:39:38.617Z"
+  },
+  {
     "id": "ae:1005007010457279",
     "titulo": "Carregador de Cabo USB Tipo C Xiaomi 6A 120W Turbo Tipo Carregamento Rápido para Redmi 13 ",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0fmlbq136",
     "imagem": "img/9203c00499f04e0c.jpg",
     "data": "2026-12-12T13:11:17.997Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b076hrgxlb",
-    "titulo": "SEU MELHOR AMIGO NESSE CALOR",
-    "loja": "Amazon",
-    "preco": 166.22,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B076HRGXLB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b076hrgxlb",
-    "imagem": "img/f26c5879f21f6f5a.jpg",
-    "data": "2026-12-12T13:08:22.951Z"
   }
 ]
