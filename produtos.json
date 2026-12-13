@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/notebook-asus-vivobook-go-15-amd-ryzen-5-7520u-8gb-ram-512gb-ssd-keeposlinux-tela-156-fhd-mixed-black-e1504fa-nj732/p/mlb35715045",
+    "titulo": "NOTEBOOK COM RYZEN 5 E SSD DE 512GB PRA TRABALHAR E ESTUDAR",
+    "loja": "Mercado Livre",
+    "preco": 3099,
+    "precoAntigo": 3299,
+    "cupom": "MELIS0",
+    "link": "https://meli.la/2PEXA1q",
+    "produto": "https://www.mercadolivre.com.br/notebook-asus-vivobook-go-15-amd-ryzen-5-7520u-8gb-ram-512gb-ssd-keeposlinux-tela-156-fhd-mixed-black-e1504fa-nj732/p/mlb35715045",
+    "imagem": "img/40ff6599ed867511.jpg",
+    "data": "2026-12-13T18:19:40.620Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jogo-de-toalhas-banho-velvet-4-pecas-barra-aveludada-toque-macio-alta-absorcao-antipiling-altenburg/p/mlb70040495",
+    "titulo": "TOALHA FELPUDA DEPOIS DO BANHO QUENTE",
+    "loja": "Mercado Livre",
+    "preco": 86,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://meli.la/19DTeYX",
+    "produto": "https://www.mercadolivre.com.br/jogo-de-toalhas-banho-velvet-4-pecas-barra-aveludada-toque-macio-alta-absorcao-antipiling-altenburg/p/mlb70040495",
+    "imagem": "img/66e92db6756087df.jpg",
+    "data": "2026-12-13T18:14:56.690Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4187629583-kit-trilho-1m-4-spots-10w-pretobranco-6500k-4000k-3000k-_jm",
     "titulo": "ILUMINA AQUELE CANTINHO DA SALA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005012524162015",
     "imagem": "img/68f5282bae0c2277.jpg",
     "data": "2026-12-12T18:09:39.482Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-65-4k-uhd-qled-65q6qv-65q6qv-hdr10-dolby-hisense/up/mlbu5639347788",
-    "titulo": "CORRE, 65 POLEGADAS QLED NO PREÇÃO",
-    "loja": "Mercado Livre",
-    "preco": 2499,
-    "precoAntigo": 5499,
-    "cupom": "TECHPRACASA",
-    "link": "https://meli.la/2Hwqpka",
-    "produto": "https://www.mercadolivre.com.br/smart-tv-65-4k-uhd-qled-65q6qv-65q6qv-hdr10-dolby-hisense/up/mlbu5639347788",
-    "imagem": "img/0df37128d7c2c8e7.jpg",
-    "data": "2026-12-12T18:03:02.554Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6112254092-smart-tv-hisense-hi-qled-4k-65-polegadas-com-dolby-atmos-dolby-gaming-e-alexa-65q6qv-_jm",
-    "titulo": "Smart Tv Hisense Hi-Qled 4K 65\" Polegadas com Dolby Atmos, Dolby Gaming e Alexa - 65Q6qv",
-    "loja": "Mercado Livre",
-    "preco": 2499.99,
-    "precoAntigo": null,
-    "cupom": "TECHPRACASA",
-    "link": "https://produto.mercadolivre.com.br/MLB-6112254092-smart-tv-hisense-hi-qled-4k-65-polegadas-com-dolby-atmos-dolby-gaming-e-alexa-65q6qv-_JM?matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6112254092-smart-tv-hisense-hi-qled-4k-65-polegadas-com-dolby-atmos-dolby-gaming-e-alexa-65q6qv-_jm",
-    "imagem": "img/2e9b3affec9f70fe.jpg",
-    "data": "2026-12-12T17:59:17.087Z"
   }
 ]
