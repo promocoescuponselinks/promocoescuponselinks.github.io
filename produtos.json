@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1600988094/23694486645",
+    "titulo": "TÁ DADO",
+    "loja": "Shopee",
+    "preco": 42,
+    "precoAntigo": 130,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1600988094/23694486645?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1600988094/23694486645",
+    "imagem": "img/13316fa87410fafa.jpg",
+    "data": "2026-12-13T20:39:42.651Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/soundcore-alto-falante-imperme%c3%a1vel-equalizador-personalizado/dp/b0cq6wnxkf",
+    "titulo": "SE TORNE O PESADELO DA SUA VIZINHANÇA",
+    "loja": "Amazon",
+    "preco": 768.53,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CQ6WNXKF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/soundcore-alto-falante-imperme%c3%a1vel-equalizador-personalizado/dp/b0cq6wnxkf",
+    "imagem": "img/7cad6435637d828a.jpg",
+    "data": "2026-12-13T20:38:57.175Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camesa-colcha-king-evolution-patchwork-jogo-3pcs-260x280cm/p/mlb67486225",
+    "titulo": "COLCHA PRA SUA CAMA KING FICAR BONITA E CONFORTÁVEL",
+    "loja": "Mercado Livre",
+    "preco": 71.17,
+    "precoAntigo": 153.3,
+    "cupom": "",
+    "link": "https://meli.la/2GP3z14",
+    "produto": "https://www.mercadolivre.com.br/camesa-colcha-king-evolution-patchwork-jogo-3pcs-260x280cm/p/mlb67486225",
+    "imagem": "img/64366daafb1ce10b.jpg",
+    "data": "2026-12-13T20:31:40.657Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5144922448-bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-_jm",
     "titulo": "BERMUDA DE SARJA COM LYCRA PRA FICAR BONITO NO NATAL",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005013266330240",
     "imagem": "img/6a8e02fcd186979b.jpg",
     "data": "2026-12-12T19:39:37.225Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1929663743/58219289475",
-    "titulo": "CHEGA DE BATER MASSA NO BRAÇO",
-    "loja": "Shopee",
-    "preco": 71,
-    "precoAntigo": 129.9,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1929663743/58219289475?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1929663743/58219289475",
-    "imagem": "img/211d0e7c5268f7c4.jpg",
-    "data": "2026-12-12T19:31:46.911Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4674055682",
-    "titulo": "O 12.12 ainda tem dessas aqui ó:",
-    "loja": "Mercado Livre",
-    "preco": 456,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1BJJrk1",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4674055682",
-    "imagem": "img/54be68954a21d5a6.jpg",
-    "data": "2026-12-12T19:31:43.073Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-de-corrida-wing-2-se-unissex-under-armour/up/mlbu5326374855",
-    "titulo": "TENINHO UNDER ARMOUR PRA CORRER IGUAL PROFISSA",
-    "loja": "Mercado Livre",
-    "preco": 197.09,
-    "precoAntigo": 429.9,
-    "cupom": "OFFAQUIHOJE",
-    "link": "https://meli.la/25qgrSw",
-    "produto": "https://www.mercadolivre.com.br/tenis-de-corrida-wing-2-se-unissex-under-armour/up/mlbu5326374855",
-    "imagem": "img/60c3eea341dae366.jpg",
-    "data": "2026-12-12T19:29:40.588Z"
   }
 ]
