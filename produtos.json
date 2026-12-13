@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/909400500/21597675448",
+    "titulo": "ACHADO DO DIA",
+    "loja": "Shopee",
+    "preco": 66.8,
+    "precoAntigo": 150,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/909400500/21597675448?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/909400500/21597675448",
+    "imagem": "img/9260bcfdecf3bd6b.jpg",
+    "data": "2026-12-13T19:45:43.568Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b00dauyqx4",
+    "titulo": "O FAMOSO SALVE FEIO, esse faz você pegar mulher",
+    "loja": "Amazon",
+    "preco": 388,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00DAUYQX4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b00dauyqx4",
+    "imagem": "img/485e15e11591076c.jpg",
+    "data": "2026-12-13T19:45:43.281Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/varal-retratil-aco-inox-de-parede-51m-banheiro-apartamento/up/mlbu5634698309",
     "titulo": "VARAL RETRÁTIL PRA EXTENDER SUAS ROUPAS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cafeteira-filtro-arno-preferita-cfpf-inox-750ml/p/mlb15295245",
     "imagem": "img/f2142108c420c961.jpg",
     "data": "2026-12-12T19:11:39.375Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1725941855-secador-taiff-style-2000w-profissional-3-niveis-temperatura-_jm",
-    "titulo": "SECADOR TAIFF 2000W PRA SECAR O CABELO EM MINUTOS! 💇‍♀️💨",
-    "loja": "Mercado Livre",
-    "preco": 177,
-    "precoAntigo": 299,
-    "cupom": "MELHORESOFERTAS",
-    "link": "https://meli.la/2ZmQnQH",
-    "produto": "https://produto.mercadolivre.com.br/mlb-1725941855-secador-taiff-style-2000w-profissional-3-niveis-temperatura-_jm",
-    "imagem": "img/c616ba1b44172bbb.jpg",
-    "data": "2026-12-12T19:09:39.225Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4165181807-par-de-aliancas-banhada-a-ouro-24k-casamento-nf-e-garantia-_jm",
-    "titulo": "CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "MELIVALEMAIS",
-    "link": "https://meli.la/1QEQBkd",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4165181807-par-de-aliancas-banhada-a-ouro-24k-casamento-nf-e-garantia-_jm",
-    "imagem": "img/bf767a65cb20f2e5.jpg",
-    "data": "2026-12-12T19:06:07.947Z"
   }
 ]
