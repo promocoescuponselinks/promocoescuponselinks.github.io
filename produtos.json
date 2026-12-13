@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4430492525-oculos-esportivo-pace-premium-proteco-uv400-baixa-ciclismo-_jm",
+    "titulo": "CORRE, DESPENCOU O PREÇO DO BAIXA PACE",
+    "loja": "Mercado Livre",
+    "preco": 51,
+    "precoAntigo": 199,
+    "cupom": "FORTUNATAL",
+    "link": "https://meli.la/2yTqNJd",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4430492525-oculos-esportivo-pace-premium-proteco-uv400-baixa-ciclismo-_jm",
+    "imagem": "img/1c384c7ab0422226.jpg",
+    "data": "2026-12-13T16:31:26.505Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hcrppxb1",
+    "titulo": "CINEMA EM CASA NESSAS 55 POLEGADAS",
+    "loja": "Amazon",
+    "preco": 2198,
+    "precoAntigo": 3099,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HCRPPXB1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hcrppxb1",
+    "imagem": "img/e0363b542bfea2c7.jpg",
+    "data": "2026-12-13T16:30:42.256Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/torneira-gourmet-flexivel-de-parede-preta-2-jatos-premium/up/mlbu4146326808",
+    "titulo": "A SUA TORNEIRA TE DEFINE",
+    "loja": "Mercado Livre",
+    "preco": 25,
+    "precoAntigo": 55,
+    "cupom": "",
+    "link": "https://meli.la/1qMxD3k",
+    "produto": "https://www.mercadolivre.com.br/torneira-gourmet-flexivel-de-parede-preta-2-jatos-premium/up/mlbu4146326808",
+    "imagem": "img/f5f6c6cd8d7c2b43.jpg",
+    "data": "2026-12-13T16:26:56.213Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-copo-termico-12l600ml-inox-garrafa-com-tampa-e-canudo/up/mlbu5491742606",
     "titulo": "UM PRO WHISKY E OUTRO PRO ENERGÉTICO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/projetor-hy320-hardline-smart-tv-android-wifi-6-390-ansi-lumens-full-hd-suporte-4k-hdmi-bluetooth-85-200-polegadas-alto-falante-com-controle-remoto-bivolt-portatil-mini/p/mlb59660744",
     "imagem": "img/74c689ffc00d3157.jpg",
     "data": "2026-12-12T17:00:47.501Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-meia-kappa-3-pares-cano-medio-branca-cinza-e-preta/up/mlbu1755675899",
-    "titulo": "MEIAS DA KAPPA NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 26,
-    "precoAntigo": 49,
-    "cupom": "",
-    "link": "https://meli.la/1xB5yuH",
-    "produto": "https://www.mercadolivre.com.br/kit-meia-kappa-3-pares-cano-medio-branca-cinza-e-preta/up/mlbu1755675899",
-    "imagem": "img/96d4a9103bd12a40.jpg",
-    "data": "2026-12-12T17:00:02.579Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/extensao-eletrica-30mts-3-tomadas-20a-10a-bivolt-reforcada-preto-127220v/p/mlb68929894",
-    "titulo": "30 METROS DE EXTENSÃO NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 41,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/1TMWdWM",
-    "produto": "https://www.mercadolivre.com.br/extensao-eletrica-30mts-3-tomadas-20a-10a-bivolt-reforcada-preto-127220v/p/mlb68929894",
-    "imagem": "img/979cdf8bd6678191.jpg",
-    "data": "2026-12-12T16:57:02.513Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/vestido-feminino-curto-nara-floral-farm/up/mlbu3840950205",
-    "titulo": "CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 1009,
-    "precoAntigo": null,
-    "cupom": "D4MELI",
-    "link": "https://meli.la/2LkL2Lm",
-    "produto": "https://www.mercadolivre.com.br/vestido-feminino-curto-nara-floral-farm/up/mlbu3840950205",
-    "imagem": "img/44ba83279368e289.jpg",
-    "data": "2026-12-12T16:56:17.395Z"
   }
 ]
