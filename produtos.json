@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4187629583-kit-trilho-1m-4-spots-10w-pretobranco-6500k-4000k-3000k-_jm",
+    "titulo": "ILUMINA AQUELE CANTINHO DA SALA",
+    "loja": "Mercado Livre",
+    "preco": 38,
+    "precoAntigo": 139,
+    "cupom": "SUPERDESCONTO",
+    "link": "https://meli.la/2poZA1X",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4187629583-kit-trilho-1m-4-spots-10w-pretobranco-6500k-4000k-3000k-_jm",
+    "imagem": "img/8f3a38e8ddd3c511.jpg",
+    "data": "2026-12-13T18:11:11.845Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/copo-termico-400ml-para-cafe-temperatura-em-display-digital/up/mlbu4117446353",
+    "titulo": "COPO TÉRMICO COM MOSTRADOR DE TEMPERATURA",
+    "loja": "Mercado Livre",
+    "preco": 38.7,
+    "precoAntigo": 57,
+    "cupom": "",
+    "link": "https://meli.la/1QQsT13",
+    "produto": "https://www.mercadolivre.com.br/copo-termico-400ml-para-cafe-temperatura-em-display-digital/up/mlbu4117446353",
+    "imagem": "img/52b33d5e354d3f1b.jpg",
+    "data": "2026-12-13T18:01:40.719Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/sanduicheira-grill-2-em-1-kian-preta-eletrica-750w-cor-pretoseu-mixto-quente-ultra-rapido-e-outros-petiscos/p/mlb35276826",
     "titulo": "O MISTO QUENTE SALVA A NOITE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-6112254092-smart-tv-hisense-hi-qled-4k-65-polegadas-com-dolby-atmos-dolby-gaming-e-alexa-65q6qv-_jm",
     "imagem": "img/2e9b3affec9f70fe.jpg",
     "data": "2026-12-12T17:59:17.087Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/triturador-de-alimentos-500ml-mini-processador-manual-3-laminas-aco-inox-alho-tomate-cebola-emporio-web/p/mlb58127100",
-    "titulo": "ISSO AQUI É UMA MÃO NA RODA TÃO GRANDE",
-    "loja": "Mercado Livre",
-    "preco": 18,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1T2ecoB",
-    "produto": "https://www.mercadolivre.com.br/triturador-de-alimentos-500ml-mini-processador-manual-3-laminas-aco-inox-alho-tomate-cebola-emporio-web/p/mlb58127100",
-    "imagem": "img/c11e174a8540d278.jpg",
-    "data": "2026-12-12T17:54:03.002Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-asad-lataffa-100ml-eau-de-parfum-original-edp/up/mlbu5707548095",
-    "titulo": "PRECINHO NO CLÁSSICO ÁRABE MAIS VENDIDO",
-    "loja": "Mercado Livre",
-    "preco": 175,
-    "precoAntigo": 289,
-    "cupom": "",
-    "link": "https://meli.la/1ZvqkGZ",
-    "produto": "https://www.mercadolivre.com.br/perfume-asad-lataffa-100ml-eau-de-parfum-original-edp/up/mlbu5707548095",
-    "imagem": "img/9409d35594a27b41.jpg",
-    "data": "2026-12-12T17:53:39.465Z"
   }
 ]
