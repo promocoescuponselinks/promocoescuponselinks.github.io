@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hcrcq1f3",
+    "titulo": "65 POLEGADAS NA SALA DE CASA",
+    "loja": "Amazon",
+    "preco": 2959,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HCRCQ1F3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hcrcq1f3",
+    "imagem": "img/1bb555b091c7ce30.jpg",
+    "data": "2026-12-13T17:08:12.728Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/relogio-de-pulso-technos-militar-com-corria-de-aco-inoxidavel-cor-prateado-fondo-verde-musgo/p/mlb65839693",
     "titulo": "FUNDO VERDE PRA COMBINAR COM TUDO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-s10-fe-wifi-cinza-128gb-8gb-tela-131-90hz-s-pen-e-capa-inclusas/p/mlb48942697",
     "imagem": "img/e9b77d4d0be62e82.jpg",
     "data": "2026-12-12T17:14:17.593Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/colonia-club-6-fever-95ml-eudora/p/mlb38429728",
-    "titulo": "ABSURDO DA EUDORA",
-    "loja": "Mercado Livre",
-    "preco": 79,
-    "precoAntigo": 199,
-    "cupom": "GAMESELLER12",
-    "link": "https://meli.la/1JMXLn9",
-    "produto": "https://www.mercadolivre.com.br/colonia-club-6-fever-95ml-eudora/p/mlb38429728",
-    "imagem": "img/f95634f38b2cc041.jpg",
-    "data": "2026-12-12T17:09:02.757Z"
   }
 ]
