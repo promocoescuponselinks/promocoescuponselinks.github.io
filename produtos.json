@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-casual-feminino-karmen-l-bdp-com-cano-baixo-puma/up/mlbu1115379392",
+    "titulo": "IMPOSSIVEL ERRAR COM ESSE NO PÉ",
+    "loja": "Mercado Livre",
+    "preco": 154.35,
+    "precoAntigo": null,
+    "cupom": "JRMELI",
+    "link": "https://meli.la/2ztYei7",
+    "produto": "https://www.mercadolivre.com.br/tenis-casual-feminino-karmen-l-bdp-com-cano-baixo-puma/up/mlbu1115379392",
+    "imagem": "img/9f836e649f7b55a0.jpg",
+    "data": "2026-12-13T16:10:26.169Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0f24pgrym",
+    "titulo": "ABRAÇA ESSA CAPIVARA E DORME",
+    "loja": "Amazon",
+    "preco": 70,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F24PGRYM?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f24pgrym",
+    "imagem": "img/126e065d81972dcc.jpg",
+    "data": "2026-12-13T16:09:42.318Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/cafeteira-espresso-lov-automatica-vermelha-3-coracoes-vermelho/p/mlb18572540",
+    "titulo": "ESPRESSO DE CAFETERIA EM CASA",
+    "loja": "Mercado Livre",
+    "preco": 369,
+    "precoAntigo": 630,
+    "cupom": "",
+    "link": "https://meli.la/1afX1d5",
+    "produto": "https://www.mercadolivre.com.br/cafeteira-espresso-lov-automatica-vermelha-3-coracoes-vermelho/p/mlb18572540",
+    "imagem": "img/f63246b2edeae7e9.jpg",
+    "data": "2026-12-13T16:01:41.122Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/colchao-inflavel-queen-com-c-bomba-bivolt-usb2-travesseiro-caqui/p/mlb83512949",
     "titulo": "VISITA CHEGANDO, ONDE ELA DORME?",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/ar-condicionado-split-samsung-windfree-ai-pro-12000-btus-frio/p/mlb76156293",
     "imagem": "img/d9a9e8487488eba9.jpg",
     "data": "2026-12-12T16:53:39.695Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-yves-saint-laurent-myslf-edp-masculino-100ml/p/mlb79396769",
-    "titulo": "MYSLF É ABSURDO, no shopping custa 1k+",
-    "loja": "Mercado Livre",
-    "preco": 609,
-    "precoAntigo": 959,
-    "cupom": "GAMESELLER12",
-    "link": "https://meli.la/1CT28aW",
-    "produto": "https://www.mercadolivre.com.br/perfume-yves-saint-laurent-myslf-edp-masculino-100ml/p/mlb79396769",
-    "imagem": "img/7fa16564f4d1cb71.jpg",
-    "data": "2026-12-12T16:45:03.417Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/vestido-midi-farm-bordado-alca-bicolor/up/mlbu4143581041",
-    "titulo": "OUTRO VESTIDO DA FARM NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 165,
-    "precoAntigo": 349,
-    "cupom": "",
-    "link": "https://meli.la/197dKro",
-    "produto": "https://www.mercadolivre.com.br/vestido-midi-farm-bordado-alca-bicolor/up/mlbu4143581041",
-    "imagem": "img/982fac0b4859f0fa.jpg",
-    "data": "2026-12-12T16:41:17.648Z"
-  },
-  {
-    "id": "ae:1005006863847501",
-    "titulo": "Suporte de Anel MagSafe para Celular, Compatível com Ímãs MagSafe, Acessórios para iPhone ",
-    "loja": "AliExpress",
-    "preco": 45.49,
-    "precoAntigo": 94.76,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3FyEG89",
-    "produto": "ae:1005006863847501",
-    "imagem": "img/c36c78da9833e42e.jpg",
-    "data": "2026-12-12T16:39:36.115Z"
   }
 ]
