@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08c7vx6q6",
+    "titulo": "AQUELE WHISKY PRA OCASIÃO ESPECIAL",
+    "loja": "Amazon",
+    "preco": 62.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08C7VX6Q6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08c7vx6q6",
+    "imagem": "img/4de339dea6e10ac5.jpg",
+    "data": "2026-12-13T18:48:41.944Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camiseta-audi-f1-team-gabriel-bortoleto-estampa-ii-adidas/up/mlbu4171697329",
+    "titulo": "TEM FÃ DE F1 NO XET?",
+    "loja": "Mercado Livre",
+    "preco": 79,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://meli.la/1WjFaev",
+    "produto": "https://www.mercadolivre.com.br/camiseta-audi-f1-team-gabriel-bortoleto-estampa-ii-adidas/up/mlbu4171697329",
+    "imagem": "img/33bb4424749f5df4.jpg",
+    "data": "2026-12-13T18:43:26.436Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b082hzxhzw",
     "titulo": "ATENÇÃO MULHERES CHEIROSAS",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/relogio-casio-prata-vintage-digital-original-prova-dagua/up/mlbu1408006920",
     "imagem": "img/3ffca9bbedabc9c2.jpg",
     "data": "2026-12-12T18:39:39.936Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-wella-invigo-nutri-enrich-sh-cd-1l-pump/up/mlbu5427995317",
-    "titulo": "CORRE, PREÇÃO NO KIT WELLA",
-    "loja": "Mercado Livre",
-    "preco": 207,
-    "precoAntigo": 446,
-    "cupom": "GAMESELLER12",
-    "link": "https://meli.la/33BZokE",
-    "produto": "https://www.mercadolivre.com.br/kit-wella-invigo-nutri-enrich-sh-cd-1l-pump/up/mlbu5427995317",
-    "imagem": "img/65aaf359d58f2402.jpg",
-    "data": "2026-12-12T18:36:03.216Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/air-fryer-dako-5-litros-inox-digital-1700w-painel-touch-8-funcoes-e-cesto-antiaderente/p/mlb37950056",
-    "titulo": "AIR FRYER INOX DE 5L COM 65% OFF! 🍟🔥",
-    "loja": "Mercado Livre",
-    "preco": 204.7,
-    "precoAntigo": 599,
-    "cupom": "OFERTAHOJE",
-    "link": "https://meli.la/1uYjonC",
-    "produto": "https://www.mercadolivre.com.br/air-fryer-dako-5-litros-inox-digital-1700w-painel-touch-8-funcoes-e-cesto-antiaderente/p/mlb37950056",
-    "imagem": "img/aea878c0cbec9429.jpg",
-    "data": "2026-12-12T18:33:38.819Z"
   }
 ]
