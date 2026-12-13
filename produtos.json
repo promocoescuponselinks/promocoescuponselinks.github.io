@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/par-alto-falante-pioneer-6-polegadas-100w-triaxial-ts1760br/p/mlb28723580",
+    "titulo": "SEU SOM DE CARRO TÁ CHIADO?",
+    "loja": "Mercado Livre",
+    "preco": 126,
+    "precoAntigo": 229,
+    "cupom": "MELI21",
+    "link": "https://meli.la/2EKhdF6",
+    "produto": "https://www.mercadolivre.com.br/par-alto-falante-pioneer-6-polegadas-100w-triaxial-ts1760br/p/mlb28723580",
+    "imagem": "img/18cf2d0d24e4806b.jpg",
+    "data": "2026-12-13T22:49:28.281Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/one-million-200ml-edt-paco-rabanne-original-selo-adipec-12x-sem-juros/up/mlbu1093721976",
+    "titulo": "CHEGA NO ROLÊ E O CHEIRO ENTRA PRIMEIRO",
+    "loja": "Mercado Livre",
+    "preco": 465,
+    "precoAntigo": 1029,
+    "cupom": "RNMELI",
+    "link": "https://meli.la/1GgVhMb",
+    "produto": "https://www.mercadolivre.com.br/one-million-200ml-edt-paco-rabanne-original-selo-adipec-12x-sem-juros/up/mlbu1093721976",
+    "imagem": "img/f188b041390126c3.jpg",
+    "data": "2026-12-13T22:44:12.875Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/maquina-de-lavar-branca-consul-12kg-com-dosagem-economica-e-cor-branco-110v/p/mlb59322248",
     "titulo": "PREÇÃO NA MÁQUINA DE LAVAR DE 12KG",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-toilette-azzaro-azzaro-pour-homme-50-ml/p/mlb6093921",
     "imagem": "img/f6a1362df5bc376b.jpg",
     "data": "2026-12-12T21:05:40.254Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5223814662-kit-2-top-academia-puma-treino-fitness-esportivo-algodo-_jm",
-    "titulo": "NOVO UNIFORME PRAS RATINHAS DO URUBU",
-    "loja": "Mercado Livre",
-    "preco": 74.09,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1LnNifV",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5223814662-kit-2-top-academia-puma-treino-fitness-esportivo-algodo-_jm",
-    "imagem": "img/d3a8fa240dbce755.jpg",
-    "data": "2026-12-12T21:00:47.883Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/aparelho-de-jantar-30-pecas-july-biona-donna-24/p/mlb54150689",
-    "titulo": "ALEGRIA DE ADULTO É ISSO AQUI",
-    "loja": "Mercado Livre",
-    "preco": 200,
-    "precoAntigo": 463,
-    "cupom": "",
-    "link": "https://meli.la/2ahFBhw",
-    "produto": "https://www.mercadolivre.com.br/aparelho-de-jantar-30-pecas-july-biona-donna-24/p/mlb54150689",
-    "imagem": "img/6ff00298d8fafd49.jpg",
-    "data": "2026-12-12T21:00:03.389Z"
   }
 ]
