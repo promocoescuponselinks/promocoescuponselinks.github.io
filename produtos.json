@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005010706574985",
+    "titulo": "Baseus Bass EP10 NC -43dB com cancelamento de ruído ANC True Wireless Fones de ouvido Blue",
+    "loja": "AliExpress",
+    "preco": 78.29,
+    "precoAntigo": 163.96,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4X4gdCZ",
+    "produto": "ae:1005010706574985",
+    "imagem": "img/0bd3b16b74c8e17e.jpg",
+    "data": "2026-12-13T10:51:40.894Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1759816797/58271259826",
     "titulo": "ACABOU O EMPRÉSTIMO COM A VIZINHA",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-feminino-lancome-la-vie-est-belle-lelixir-eau-de-parfum-100ml/p/mlb42081528",
     "imagem": "img/d0beb4d8da7c33c7.jpg",
     "data": "2026-12-12T13:23:17.085Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0c4cflzpb",
-    "titulo": "PREÇÃO NESSA BATEDEIRA",
-    "loja": "Amazon",
-    "preco": 339,
-    "precoAntigo": 545,
-    "cupom": "ELETROPORT10",
-    "link": "https://www.amazon.com.br/dp/B0C4CFLZPB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0c4cflzpb",
-    "imagem": "img/20e554c9401c8366.jpg",
-    "data": "2026-12-12T13:21:40.482Z"
   }
 ]
