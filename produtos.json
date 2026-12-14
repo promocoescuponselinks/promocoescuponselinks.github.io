@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005009947504416",
+    "titulo": "Para samsung galaxy watch 7/6/6 clássico/5/5 pro/4/4 carregadores clássicos USB-C carregad",
+    "loja": "AliExpress",
+    "preco": 16.49,
+    "precoAntigo": 35.08,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3xhny2t",
+    "produto": "ae:1005009947504416",
+    "imagem": "img/46e82f505cfa469f.jpg",
+    "data": "2026-12-14T04:51:41.123Z"
+  },
+  {
     "id": "ae:1005009926833649",
     "titulo": "Baseus bc1 clipe de orelha fones de ouvido aberto sem fio bluetooth 6.0 clipe em fones de ",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/colchao-inflavel-casal-queen-bomba-eletrica-210x160x46cm-outlander-preto/p/mlb76456818",
     "imagem": "img/9778e5ed5c71c802.jpg",
     "data": "2026-12-12T22:19:39.659Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cmqw497d",
-    "titulo": "ESSE WHEY É GOSTOSO D+",
-    "loja": "Amazon",
-    "preco": 129,
-    "precoAntigo": 183,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CMQW497D?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cmqw497d",
-    "imagem": "img/9f9c3acd5f2e4afd.jpg",
-    "data": "2026-12-12T22:19:33.869Z"
   }
 ]
