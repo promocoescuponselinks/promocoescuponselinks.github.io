@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08yzjzf3s",
+    "titulo": "PREÇÃO NESSE HIDRATANTE FACIAL",
+    "loja": "Amazon",
+    "preco": 27,
+    "precoAntigo": 48,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08YZJZF3S?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08yzjzf3s",
+    "imagem": "img/c992e86bd8ef547c.jpg",
+    "data": "2026-12-14T11:21:02.705Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1896345030/58266072558",
     "titulo": "CAT SHROOMS: GATINHOS E COGUMELOS NA CAMISETA! 🍄🐱",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/smart-tv-semp-43-full-hd-roku-tv-s42r/p/mlb77018845",
     "imagem": "img/4662c92fa7af3bb2.jpg",
     "data": "2026-12-12T23:31:39.312Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fritadeira-sem-oleo-airfryer-arno-dual-52l31l-afd2/p/mlb42113779",
-    "titulo": "CARNE DE UM LADO, BATATA DO OUTRO PRA JANTAR FICAR TOP",
-    "loja": "Mercado Livre",
-    "preco": 626,
-    "precoAntigo": 1204,
-    "cupom": "CCMELI",
-    "link": "https://meli.la/1ZvrfkG",
-    "produto": "https://www.mercadolivre.com.br/fritadeira-sem-oleo-airfryer-arno-dual-52l31l-afd2/p/mlb42113779",
-    "imagem": "img/a4ce66f4319a4b10.jpg",
-    "data": "2026-12-12T23:29:39.339Z"
   }
 ]
