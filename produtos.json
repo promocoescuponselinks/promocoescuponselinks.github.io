@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/860748832/23498094336",
+    "titulo": "PEGA ESSE",
+    "loja": "Shopee",
+    "preco": 15.99,
+    "precoAntigo": 99.94,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/860748832/23498094336?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/860748832/23498094336",
+    "imagem": "img/cc71cf647231b9a0.jpg",
+    "data": "2026-12-14T23:29:52.973Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/blusa-moletom-canguru-liso-basico-premium-varias-cores/up/mlbu1411771236",
     "titulo": "UM GELO DESSE E VC SEM SE AGASALHAR",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-2-chinelos-antiderrapantes-polo-wear-original/up/mlbu3787539967",
     "imagem": "img/cb3ffc05ec4a4c96.jpg",
     "data": "2026-12-13T19:19:26.474Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-chave-canhao-soquete-sextavada-longa-12-8-24mm-cr-mo-resistente-10pcs/p/mlb67436490",
-    "titulo": "PRA QUEM VIVE APERTANDO PARAFUSO",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 60,
-    "cupom": "",
-    "link": "https://meli.la/12EMpWK",
-    "produto": "https://www.mercadolivre.com.br/jogo-chave-canhao-soquete-sextavada-longa-12-8-24mm-cr-mo-resistente-10pcs/p/mlb67436490",
-    "imagem": "img/cfc51b958b6e9dfa.jpg",
-    "data": "2026-12-13T19:17:56.567Z"
   }
 ]
