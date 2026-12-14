@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4320637847-kit-2-camisetas-bolso-cb-pica-pau-xadrez-reserva-_jm",
+    "titulo": "DUAS RESERVA COM BOLSINHO DE PICA-PAU",
+    "loja": "Mercado Livre",
+    "preco": 73,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://meli.la/2m93rw3",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4320637847-kit-2-camisetas-bolso-cb-pica-pau-xadrez-reserva-_jm",
+    "imagem": "img/b52c637048a98d51.jpg",
+    "data": "2026-12-14T01:24:43.533Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-banderas-the-golden-secret-eau-de-toilette-200-ml/p/mlb1036460316",
     "titulo": "PRECINHO DEMAIS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-2752159036-edredom-casal-dupla-face-estampas-variadas-1-peca-cobertor-_jm",
     "imagem": "img/ee92ed7285f597e1.jpg",
     "data": "2026-12-12T22:00:48.328Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/robo-aspirador-com-mapeamento-wap-robot-w1000-alexa-google/p/mlb40340788",
-    "titulo": "WAP W1000 MAPEIA A CASA E ACABA COM A SUJEIRA SOZINHO",
-    "loja": "Mercado Livre",
-    "preco": 999,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2eCSR5A",
-    "produto": "https://www.mercadolivre.com.br/robo-aspirador-com-mapeamento-wap-robot-w1000-alexa-google/p/mlb40340788",
-    "imagem": "img/2b9c05b434a49dd6.jpg",
-    "data": "2026-12-12T21:55:40.524Z"
   }
 ]
