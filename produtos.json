@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dux-nutrition-energy-kick-laranja/dp/b07m797nxn",
+    "titulo": "MAIS ENERGIA E DISPOSIÇÃO PRA VC",
+    "loja": "Amazon",
+    "preco": 108,
+    "precoAntigo": 160,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07M797NXN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dux-nutrition-energy-kick-laranja/dp/b07m797nxn",
+    "imagem": "img/e5c3dcaec73959bf.jpg",
+    "data": "2026-12-14T18:11:19.433Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/cafeteira-el%c3%a9trica-dolce-arome-mondial/dp/b0955bgr9t",
+    "titulo": "UM CAFÉZINHO AGORA TE PEGA?",
+    "loja": "Amazon",
+    "preco": 85,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0955BGR9T?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/cafeteira-el%c3%a9trica-dolce-arome-mondial/dp/b0955bgr9t",
+    "imagem": "img/1c9f11b17add147d.jpg",
+    "data": "2026-12-14T18:11:17.047Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-3-blusas-feminina-ribana-canelado-basica-casual/up/mlbu5443179322",
+    "titulo": "BLUSINHA NOVA PRA ELAS",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 88,
+    "cupom": "",
+    "link": "https://meli.la/1hx3Sfr",
+    "produto": "https://www.mercadolivre.com.br/kit-3-blusas-feminina-ribana-canelado-basica-casual/up/mlbu5443179322",
+    "imagem": "img/af4af00f0a9ad737.jpg",
+    "data": "2026-12-14T18:06:02.094Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/panic-pre-treino-300g-adaptogen-limonada/p/mlb55341230",
+    "titulo": "ESSE PRÉ TREINO VEIO NERVOSO",
+    "loja": "Mercado Livre",
+    "preco": 52,
+    "precoAntigo": 89,
+    "cupom": "OPAECONOMIZEI",
+    "link": "https://meli.la/1tjrRMd",
+    "produto": "https://www.mercadolivre.com.br/panic-pre-treino-300g-adaptogen-limonada/p/mlb55341230",
+    "imagem": "img/78ee96ffd4e41bf0.jpg",
+    "data": "2026-12-14T18:05:16.564Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/thaty-desodorante-colonia-100ml-o-boticario/p/mlb19558426",
     "titulo": "CUPOM MERCADO LIVRE",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/bancada-penteadeira-infantil-3-em-1-maleta-21-peca-maxi-toys/p/mlb57001597",
     "imagem": "img/9c02f00285b94d39.jpg",
     "data": "2026-12-13T15:03:40.946Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5806603044-calca-jeans-feminina-wide-leg-cintura-alta-cargo-pantalona-_jm",
-    "titulo": "CUPOM NO MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 40,
-    "precoAntigo": null,
-    "cupom": "JRMELI",
-    "link": "https://meli.la/2JNZPL4",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5806603044-calca-jeans-feminina-wide-leg-cintura-alta-cargo-pantalona-_jm",
-    "imagem": "img/dc2040f7de97431c.jpg",
-    "data": "2026-12-13T15:00:41.049Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5242634804-kit-2-camisetas-dry-wolf-alpha-_jm",
-    "titulo": "SEU NOVO UNIFORME DE TREINO",
-    "loja": "Mercado Livre",
-    "preco": 59.01,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2gii41f",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5242634804-kit-2-camisetas-dry-wolf-alpha-_jm",
-    "imagem": "img/a253282083512030.jpg",
-    "data": "2026-12-13T14:56:10.835Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/gel-de-limpeza-facial-darrow-actine-oil-control-pele-mista-oleosa-400g/p/mlb29886328",
-    "titulo": "PRA QUEM ACORDA COM A CARA OLEOSA",
-    "loja": "Mercado Livre",
-    "preco": 45,
-    "precoAntigo": 97,
-    "cupom": "DARROW20",
-    "link": "https://meli.la/1Lqf2Jf",
-    "produto": "https://www.mercadolivre.com.br/gel-de-limpeza-facial-darrow-actine-oil-control-pele-mista-oleosa-400g/p/mlb29886328",
-    "imagem": "img/bac01d3c157ec81a.jpg",
-    "data": "2026-12-13T14:55:26.152Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camera-de-seguranca-wifi-1080p-ptz-355-ip66-audio-yoosee/up/mlbu5073793941",
-    "titulo": "GIRA 355° E NÃO PERDE NADA",
-    "loja": "Mercado Livre",
-    "preco": 79,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/1rBNRsE",
-    "produto": "https://www.mercadolivre.com.br/camera-de-seguranca-wifi-1080p-ptz-355-ip66-audio-yoosee/up/mlbu5073793941",
-    "imagem": "img/00fd0b5e67a5cffa.jpg",
-    "data": "2026-12-13T14:53:12.184Z"
   }
 ]
