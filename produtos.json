@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/kit-kat-creme-crocante-kitkat/dp/b0fmlbq136",
+    "titulo": "AQUI ACABOU MEU PROJETINHO",
+    "loja": "Amazon",
+    "preco": 18.74,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FMLBQ136?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/kit-kat-creme-crocante-kitkat/dp/b0fmlbq136",
+    "imagem": "img/a322169d83ad8111.jpg",
+    "data": "2026-12-14T21:54:03.902Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/blister-triplo-pokemon-tcg-reinado-delta-spritzee/p/mlb81506699",
+    "titulo": "CARTINHA DE POKEMON NUNCA É DEMAIS",
+    "loja": "Mercado Livre",
+    "preco": 28.9,
+    "precoAntigo": 42.99,
+    "cupom": "",
+    "link": "https://meli.la/1j2kn87",
+    "produto": "https://www.mercadolivre.com.br/blister-triplo-pokemon-tcg-reinado-delta-spritzee/p/mlb81506699",
+    "imagem": "img/1b1b5b028eac8d63.jpg",
+    "data": "2026-12-14T21:53:41.858Z"
+  },
+  {
     "id": "https://www.amazon.com.br/sab%c3%a3o-l%c3%adquido-ariel-gentil-concentrado/dp/b08fd2rsft",
     "titulo": "ANDAR COM ROUPA FEDENDO NÃO DA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0cbcrp3bs",
     "imagem": "img/106e1228d15c52ab.jpg",
     "data": "2026-12-13T18:26:13.642Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4033721319-kit-10-spot-luminaria-7w-qd-rd-frio-6500k-quente-3000k-_jm",
-    "titulo": "CARA NOVA PRO SEU QUINTAL",
-    "loja": "Mercado Livre",
-    "preco": 66,
-    "precoAntigo": null,
-    "cupom": "PAGUEMENOS",
-    "link": "https://meli.la/2FLMWxn",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4033721319-kit-10-spot-luminaria-7w-qd-rd-frio-6500k-quente-3000k-_jm",
-    "imagem": "img/949983f2918a3133.jpg",
-    "data": "2026-12-13T18:22:26.356Z"
-  },
-  {
-    "id": "ae:1005012909637685",
-    "titulo": "Mouse Gamer Ergonômico Sem Fio com Luz RGB, Compatível com USB, Recarregável, Silencioso, ",
-    "loja": "AliExpress",
-    "preco": 21.08,
-    "precoAntigo": 50.11,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c2uPu1Dj",
-    "produto": "ae:1005012909637685",
-    "imagem": "img/d3fe2c5530f927c3.jpg",
-    "data": "2026-12-13T18:21:41.334Z"
   }
 ]
