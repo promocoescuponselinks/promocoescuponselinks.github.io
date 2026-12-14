@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dmt41dsl",
+    "titulo": "ASSIM FICA FÁCIL FAZER DIETA",
+    "loja": "Amazon",
+    "preco": 59,
+    "precoAntigo": 105,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DMT41DSL?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dmt41dsl",
+    "imagem": "img/0c94dab8495c492d.jpg",
+    "data": "2026-12-14T21:27:47.352Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3973727467-tnis-nike-grandstand-ii-premium-masculino-_jm",
+    "titulo": "NIKE BONITÃO PRA DAR ROLÊ",
+    "loja": "Mercado Livre",
+    "preco": 347.36,
+    "precoAntigo": 649.99,
+    "cupom": "",
+    "link": "https://meli.la/1hZH9sa",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3973727467-tnis-nike-grandstand-ii-premium-masculino-_jm",
+    "imagem": "img/f9c29b2b9ca89b79.jpg",
+    "data": "2026-12-14T21:23:41.874Z"
+  },
+  {
+    "id": "ae:1005006861003121",
+    "titulo": "Carregador de Parede Rápido 67W 6A com Cabo USB Tipo C para Xiaomi 13T 12 Lite 11 10 Redmi",
+    "loja": "AliExpress",
+    "preco": 37.5,
+    "precoAntigo": 78.14,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3zKTW5F",
+    "produto": "ae:1005006861003121",
+    "imagem": "img/f66e705ec1732653.jpg",
+    "data": "2026-12-14T21:21:40.650Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-3-bermuda-masculina-tactel-com-elastano-academia-treino/up/mlbu3421266597",
     "titulo": "BERMA TOP PRO TREINO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/smartwatch-aurafit-g12-gps-resistencia-agua-3atm-preto/up/mlbu4199778997",
     "imagem": "img/b82cb28aa124295c.jpg",
     "data": "2026-12-13T17:51:41.062Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/valvula-redutora-de-pressao-14-purificador-para-electrolux/p/mlb2139607600",
-    "titulo": "CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "COMPRINHASML",
-    "link": "https://meli.la/28pLPMN",
-    "produto": "https://www.mercadolivre.com.br/valvula-redutora-de-pressao-14-purificador-para-electrolux/p/mlb2139607600",
-    "imagem": "img/c996139a5cbc3ccb.jpg",
-    "data": "2026-12-13T17:45:41.296Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-02-travesseiro-antialergico-pluma-de-ganso-70cm-x-50cm-cor-branco/p/mlb67515886",
-    "titulo": "2 TRAVESSEIROS PLUMA DE GANSO PRA RONCAR A NOITE TODA",
-    "loja": "Mercado Livre",
-    "preco": 15,
-    "precoAntigo": 58.9,
-    "cupom": "",
-    "link": "https://meli.la/1Atqt9p",
-    "produto": "https://www.mercadolivre.com.br/kit-02-travesseiro-antialergico-pluma-de-ganso-70cm-x-50cm-cor-branco/p/mlb67515886",
-    "imagem": "img/a78286a9814653b3.jpg",
-    "data": "2026-12-13T17:43:40.678Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/ketchup-mostarda-maionese-heinz-promo/dp/b07y3wxdtn",
-    "titulo": "PRA SALVAR AQUELE LANCHE SECO",
-    "loja": "Amazon",
-    "preco": 23.57,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07Y3WXDTN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/ketchup-mostarda-maionese-heinz-promo/dp/b07y3wxdtn",
-    "imagem": "img/ae3c211f529ca0ae.jpg",
-    "data": "2026-12-13T17:41:57.116Z"
   }
 ]
