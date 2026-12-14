@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fnghwmzt",
+    "titulo": "ATENÇÃO MENINAS, despencou esse sérum",
+    "loja": "Amazon",
+    "preco": 22,
+    "precoAntigo": 45,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FNGHWMZT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fnghwmzt",
+    "imagem": "img/960ef8b52bc94acc.jpg",
+    "data": "2026-12-14T13:08:16.079Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b082dnlq42",
+    "titulo": "MONDIAL Panela Elétrica de Arroz, Preto, 700W, 110V - PE-44-10X",
+    "loja": "Amazon",
+    "preco": 99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B082DNLQ42?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b082dnlq42",
+    "imagem": "img/938cc789139b6b39.jpg",
+    "data": "2026-12-14T13:05:16.116Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0g5zwqr36",
+    "titulo": "WAP Air Fryer Oven Multi Comb Digital 16L WAFC16 127V",
+    "loja": "Amazon",
+    "preco": 93,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0G5ZWQR36?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0g5zwqr36",
+    "imagem": "img/5cbad61847afa03d.jpg",
+    "data": "2026-12-14T13:03:01.542Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0hs4vkrdk",
     "titulo": "Notebook Positivo Vision P15M AMD Ryzen 3 3200U 8GB RAM 128GB SSD Wi-Fi 6 Windows - Tela 15,6\" Full HD IPS Antirreflexo - Minitela - Permite",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/carregador-turbo-tipo-c-30w-para-iphone-15-16-17-pro-max/up/mlbu3492683965",
     "imagem": "img/9b44d49f0ba02395.jpg",
     "data": "2026-12-13T00:49:39.539Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/daily-whey-protein-800g-growth-supplements/up/mlbu3881957731",
-    "titulo": "SEU SHAKE MERECE ESSE MORANGUINHO",
-    "loja": "Mercado Livre",
-    "preco": 92,
-    "precoAntigo": 259.9,
-    "cupom": "CORREAGORA",
-    "link": "https://meli.la/1N9GFNV",
-    "produto": "https://www.mercadolivre.com.br/daily-whey-protein-800g-growth-supplements/up/mlbu3881957731",
-    "imagem": "img/61a1741078903656.jpg",
-    "data": "2026-12-13T00:47:39.657Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/adaptador-nohara-carplay-e-android-auto-sem-fio-p-usb-e-usb-c/p/mlb79139734",
-    "titulo": "CHEGA DE FICAR ENROLANDO CABO NO CARRO",
-    "loja": "Mercado Livre",
-    "preco": 70,
-    "precoAntigo": 139.9,
-    "cupom": "VEMPROMELI25",
-    "link": "https://meli.la/2KvFuaL",
-    "produto": "https://www.mercadolivre.com.br/adaptador-nohara-carplay-e-android-auto-sem-fio-p-usb-e-usb-c/p/mlb79139734",
-    "imagem": "img/74603a40269bba23.jpg",
-    "data": "2026-12-13T00:45:40.813Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kaiak-sonar-masculino-100-ml-natura/up/mlbu3292955663",
-    "titulo": "ESSE KAIAK É NOVIDADE",
-    "loja": "Mercado Livre",
-    "preco": 87,
-    "precoAntigo": 199,
-    "cupom": "CORREAGORA",
-    "link": "https://meli.la/1fZhKqS",
-    "produto": "https://www.mercadolivre.com.br/kaiak-sonar-masculino-100-ml-natura/up/mlbu3292955663",
-    "imagem": "img/e6cb00feee6b8b17.jpg",
-    "data": "2026-12-13T00:43:33.698Z"
   }
 ]
