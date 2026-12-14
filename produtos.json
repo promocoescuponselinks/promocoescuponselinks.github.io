@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0873sk1r6",
+    "titulo": "CINCO PANELAS TRAMONTINA PRA ESTREAR A COZINHA NOVA",
+    "loja": "Amazon",
+    "preco": 474,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0873SK1R6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0873sk1r6",
+    "imagem": "img/68ac1b567b59bab2.jpg",
+    "data": "2026-12-14T14:47:41.656Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b008x6tb08",
+    "titulo": "SEGUNDA JÁ É QUASE SEXTA",
+    "loja": "Amazon",
+    "preco": 161,
+    "precoAntigo": 251,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B008X6TB08?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b008x6tb08",
+    "imagem": "img/1a2bc502929f8031.jpg",
+    "data": "2026-12-14T14:47:18.352Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4307047663-short-saia-academia-feminino-cintura-alta-legging-fitness-_jm",
+    "titulo": "SHORTS SAIA POR MENOS DE 30 REAIS",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://meli.la/2Wv7nAU",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4307047663-short-saia-academia-feminino-cintura-alta-legging-fitness-_jm",
+    "imagem": "img/fa40c225cd0f5d34.jpg",
+    "data": "2026-12-14T14:47:16.083Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-3-poste-luminaria-globo-g-braco-curvo-baixo-preto-300cm/up/mlbu6284157217",
     "titulo": "Oferta",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005007308396145",
     "imagem": "img/9efba8c197acd202.jpg",
     "data": "2026-12-13T04:39:36.994Z"
-  },
-  {
-    "id": "ae:1005007791905416",
-    "titulo": "Fone de Ouvido Sem Fio Bluetooth com Clip, Headset de Condução Óssea de Alta Qualidade TWS",
-    "loja": "AliExpress",
-    "preco": 12.99,
-    "precoAntigo": 27.2,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3P9deEp",
-    "produto": "ae:1005007791905416",
-    "imagem": "img/414f3762f5083085.jpg",
-    "data": "2026-12-13T03:09:37.314Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bicicleta-infantil-verden-paty-aro-12-com-cesta-e-rodinhas/p/mlb24226378",
-    "titulo": "TIRA A CRIANÇADA DA FRENTE DA TELA",
-    "loja": "Mercado Livre",
-    "preco": 230,
-    "precoAntigo": 256.66,
-    "cupom": "",
-    "link": "https://meli.la/1G21Kf2",
-    "produto": "https://www.mercadolivre.com.br/bicicleta-infantil-verden-paty-aro-12-com-cesta-e-rodinhas/p/mlb24226378",
-    "imagem": "img/c7d1f0b27630da78.jpg",
-    "data": "2026-12-13T01:59:39.746Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/porteiro-residencial-ipr-8010-pretobranco-intelbras/p/mlb38112373",
-    "titulo": "QUEM TÁ BATENDO NA SUA PORTA?",
-    "loja": "Mercado Livre",
-    "preco": 142.42,
-    "precoAntigo": 317.9,
-    "cupom": "",
-    "link": "https://meli.la/1guWHwb",
-    "produto": "https://www.mercadolivre.com.br/porteiro-residencial-ipr-8010-pretobranco-intelbras/p/mlb38112373",
-    "imagem": "img/697f9e277b3a1831.jpg",
-    "data": "2026-12-13T01:57:39.939Z"
   }
 ]
