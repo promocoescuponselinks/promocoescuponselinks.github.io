@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/vitamina-b12-metilcobalamina-formula-com-maxima-pureza-e-concentracao-30-doses/p/mlb53926315",
+    "titulo": "PRA VOCÊ QUE ANDA DESANIMADO",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 79,
+    "cupom": "TOPACHADO",
+    "link": "https://meli.la/1JooFC9",
+    "produto": "https://www.mercadolivre.com.br/vitamina-b12-metilcobalamina-formula-com-maxima-pureza-e-concentracao-30-doses/p/mlb53926315",
+    "imagem": "img/7ef0d7d453adad23.jpg",
+    "data": "2026-12-14T11:36:00.776Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5277588776-kit-6-pares-meias-lupo-cano-medio-sport-academia-original-_jm",
+    "titulo": "LUPO TEM MUITA QUALIDADE",
+    "loja": "Mercado Livre",
+    "preco": 43,
+    "precoAntigo": 140,
+    "cupom": "",
+    "link": "https://meli.la/1yGyVRb",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5277588776-kit-6-pares-meias-lupo-cano-medio-sport-academia-original-_jm",
+    "imagem": "img/6027e003b62a171c.jpg",
+    "data": "2026-12-14T11:33:45.586Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/conjunto-calca-e-blusa-de-moletom-liso-masculino-unissex/up/mlbu3063801851",
     "titulo": "FRIO CHEGANDO E O MOLETOM AQUI",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/394192376/22896044285",
     "imagem": "img/d24c59bbab5fb8bf.jpg",
     "data": "2026-12-12T23:33:42.281Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/midea-ma512w145gk-05-energia-eletrica-titanio/p/mlb75884908",
-    "titulo": "14,5KG PRA LAVAR ATÉ COBERTOR",
-    "loja": "Mercado Livre",
-    "preco": 1439,
-    "precoAntigo": 2089,
-    "cupom": "CORREAGORA",
-    "link": "https://meli.la/1FqJjcW",
-    "produto": "https://www.mercadolivre.com.br/midea-ma512w145gk-05-energia-eletrica-titanio/p/mlb75884908",
-    "imagem": "img/0729176636f09fd5.jpg",
-    "data": "2026-12-12T23:33:03.988Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/391712221/19497760495",
-    "titulo": "AGASALHA ESSE NOTE ANTES DE SAIR",
-    "loja": "Shopee",
-    "preco": 12,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/391712221/19497760495?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/391712221/19497760495",
-    "imagem": "img/f126494fa5b6cbb1.jpg",
-    "data": "2026-12-12T23:31:44.220Z"
   }
 ]
