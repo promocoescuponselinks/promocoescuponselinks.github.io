@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-7006107748-conjunto-feminino-linho-calca-pantalona-e-blusa-regata-_jm",
+    "titulo": "LINHO PRA ELAS PASSAR O REVEILON",
+    "loja": "Mercado Livre",
+    "preco": 57,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://meli.la/1VhQoyN",
+    "produto": "https://produto.mercadolivre.com.br/mlb-7006107748-conjunto-feminino-linho-calca-pantalona-e-blusa-regata-_jm",
+    "imagem": "img/491e853a756e83b1.jpg",
+    "data": "2026-12-14T23:49:36.079Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/repelente-el%c3%a9trico-l%c3%adquido-noites-aparelho/dp/b07vljcjsw",
+    "titulo": "CHEGA DE LEVAR PICADA A NOITE TODA",
+    "loja": "Amazon",
+    "preco": 13,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07VLJCJSW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/repelente-el%c3%a9trico-l%c3%adquido-noites-aparelho/dp/b07vljcjsw",
+    "imagem": "img/3f7b88f15a75e9c4.jpg",
+    "data": "2026-12-14T23:49:34.291Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4484670427-kit-5-shorts-masculino-sport-academia-futebol-cores-sortidas-_jm",
+    "titulo": "5 SHORTINHO PROS CARAS",
+    "loja": "Mercado Livre",
+    "preco": 53.25,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/1UetCy3",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4484670427-kit-5-shorts-masculino-sport-academia-futebol-cores-sortidas-_jm",
+    "imagem": "img/47647cd4593327bf.jpg",
+    "data": "2026-12-14T23:41:41.719Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/oculos-de-sol-hexagonal-masculino-premium-uv400-flexivel/up/mlbu3718874543",
     "titulo": "ÓCULOS PRA CURTIR O VERÃO NA PRAIA, chega antes do natal!",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/smart-tv-hq-qled-uhd-75-hq-qled75sm/up/mlbu5629340809",
     "imagem": "img/f0f9a542aa043e7d.jpg",
     "data": "2026-12-13T19:54:41.599Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09zhd2yxp",
-    "titulo": "ESPRESSO COM GRÃO MOÍDO NA HORA",
-    "loja": "Amazon",
-    "preco": 1805,
-    "precoAntigo": 3999,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09ZHD2YXP?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09zhd2yxp",
-    "imagem": "img/f1beab4c4ff71a8d.jpg",
-    "data": "2026-12-13T19:52:27.842Z"
-  },
-  {
-    "id": "ae:1005008498427863",
-    "titulo": "Cabo de teclado enrolado tipo c para USB-A cabo de teclado mecânico destacável metal aviad",
-    "loja": "AliExpress",
-    "preco": 37.51,
-    "precoAntigo": 78.54,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4TQTLBn",
-    "produto": "ae:1005008498427863",
-    "imagem": "img/bbe04f352dc7d264.jpg",
-    "data": "2026-12-13T19:51:40.746Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/909400500/21597675448",
-    "titulo": "ACHADO DO DIA",
-    "loja": "Shopee",
-    "preco": 66.8,
-    "precoAntigo": 150,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/909400500/21597675448?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/909400500/21597675448",
-    "imagem": "img/9260bcfdecf3bd6b.jpg",
-    "data": "2026-12-13T19:45:43.568Z"
   }
 ]
