@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-toilette-ralph-lauren-polo-green-125-ml/p/mlb36197827",
+    "titulo": "CHEIRO DE VELHO DA LANCHA",
+    "loja": "Mercado Livre",
+    "preco": 594,
+    "precoAntigo": 829,
+    "cupom": "",
+    "link": "https://meli.la/1uWQA4d",
+    "produto": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-toilette-ralph-lauren-polo-green-125-ml/p/mlb36197827",
+    "imagem": "img/b1f45cec67105927.jpg",
+    "data": "2026-12-14T01:01:28.738Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-le-male-eau-de-parfum-intense-75-ml-masculino/p/mlb17512827",
+    "titulo": "TEM HOMEM CHEIROSO NO XET?",
+    "loja": "Mercado Livre",
+    "preco": 468,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2pf2jiz",
+    "produto": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-le-male-eau-de-parfum-intense-75-ml-masculino/p/mlb17512827",
+    "imagem": "img/9ead9f60896bfb1a.jpg",
+    "data": "2026-12-14T00:53:13.524Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-masculino-e-feminino-jump-hook-adidas/up/mlbu3950168816",
     "titulo": "3 LISTRAS CLÁSSICO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b079vxjk79",
     "imagem": "img/b517bacc9af4f64d.jpg",
     "data": "2026-12-12T21:55:34.487Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4913920770-kit-2-banquetas-altas-banco-balco-bistr-cozinha-_jm",
-    "titulo": "KIT DE BANQUETAS PRA USAR NO BALCÃO",
-    "loja": "Mercado Livre",
-    "preco": 280,
-    "precoAntigo": 329,
-    "cupom": "",
-    "link": "https://meli.la/1RVH6yt",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4913920770-kit-2-banquetas-altas-banco-balco-bistr-cozinha-_jm",
-    "imagem": "img/bfe16d8d6acfd663.jpg",
-    "data": "2026-12-12T21:53:40.236Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07g7kbwbw",
-    "titulo": "PREÇÃO NAS BARRINHAS DA INTEGRAL",
-    "loja": "Amazon",
-    "preco": 66,
-    "precoAntigo": 125,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07G7KBWBW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07g7kbwbw",
-    "imagem": "img/b946e1eb0e576ecb.jpg",
-    "data": "2026-12-12T21:48:48.806Z"
   }
 ]
