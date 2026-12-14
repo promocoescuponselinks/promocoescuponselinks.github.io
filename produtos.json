@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/zaad-eau-de-parfum-95ml-o-boticario/up/mlbu5745765931",
+    "titulo": "PRECINHO NO ZAAD TRADICIONAL",
+    "loja": "Mercado Livre",
+    "preco": 267,
+    "precoAntigo": 349,
+    "cupom": "A9MELI",
+    "link": "https://meli.la/2CYaJU6",
+    "produto": "https://www.mercadolivre.com.br/zaad-eau-de-parfum-95ml-o-boticario/up/mlbu5745765931",
+    "imagem": "img/5483c2da2d4059b8.jpg",
+    "data": "2026-12-14T15:09:00.991Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3658739204-mesa-portatil-dobravel-p-notebook-home-office-cama-refeico-_jm",
+    "titulo": "PRECINHO NA MESINHA PORTÁTIL PRO NOTEBOOK",
+    "loja": "Mercado Livre",
+    "preco": 48,
+    "precoAntigo": 79.9,
+    "cupom": "",
+    "link": "https://meli.la/2tTBbsj",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3658739204-mesa-portatil-dobravel-p-notebook-home-office-cama-refeico-_jm",
+    "imagem": "img/50f0315221c2875e.jpg",
+    "data": "2026-12-14T15:03:43.429Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-2-travesseiros-70x50-antialergico-lavavel-fibra-siliconada-toque-de-pluma-de-ganso-oaktex-cor-branco/p/mlb43954645",
+    "titulo": "2 TRAVESSEIROS SUPORTE MÉDIO POR 35 CONTO",
+    "loja": "Mercado Livre",
+    "preco": 35,
+    "precoAntigo": 63.2,
+    "cupom": "",
+    "link": "https://meli.la/1erqAuX",
+    "produto": "https://www.mercadolivre.com.br/kit-2-travesseiros-70x50-antialergico-lavavel-fibra-siliconada-toque-de-pluma-de-ganso-oaktex-cor-branco/p/mlb43954645",
+    "imagem": "img/39977550bb5b8eca.jpg",
+    "data": "2026-12-14T15:03:41.804Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1398191070/29028867072",
     "titulo": "PEGA ESSE",
     "loja": "Shopee",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-tripack-meias-fila-cano-alto-fbox-masculina-preta-3-meia/up/mlbu4381532874",
     "imagem": "img/ae93ef0e6cd03948.jpg",
     "data": "2026-12-13T11:17:11.160Z"
-  },
-  {
-    "id": "ae:1005010706574985",
-    "titulo": "Baseus Bass EP10 NC -43dB com cancelamento de ruído ANC True Wireless Fones de ouvido Blue",
-    "loja": "AliExpress",
-    "preco": 78.29,
-    "precoAntigo": 163.96,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4X4gdCZ",
-    "produto": "ae:1005010706574985",
-    "imagem": "img/0bd3b16b74c8e17e.jpg",
-    "data": "2026-12-13T10:51:40.894Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1759816797/58271259826",
-    "titulo": "ACABOU O EMPRÉSTIMO COM A VIZINHA",
-    "loja": "Shopee",
-    "preco": 22.8,
-    "precoAntigo": 69.09,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1759816797/58271259826?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1759816797/58271259826",
-    "imagem": "img/b738ae7e472de6da.jpg",
-    "data": "2026-12-13T09:55:50.521Z"
-  },
-  {
-    "id": "ae:1005006994544782",
-    "titulo": "Kit de escova para limpeza de para-brisas de carro com cabo longo, ferramenta para lavar v",
-    "loja": "AliExpress",
-    "preco": 19.25,
-    "precoAntigo": 39.09,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c2JF2Ks9",
-    "produto": "ae:1005006994544782",
-    "imagem": "img/4a7bb9628746f83d.jpg",
-    "data": "2026-12-13T09:09:36.836Z"
   }
 ]
