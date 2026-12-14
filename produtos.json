@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/heinz-pack-maionese-tradicional-400g/dp/b0ftgdtnzm",
+    "titulo": "SEM ISSO AQUI MEU X TUDO NÃO TEM GRAÇA",
+    "loja": "Amazon",
+    "preco": 17,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FTGDTNZM?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/heinz-pack-maionese-tradicional-400g/dp/b0ftgdtnzm",
+    "imagem": "img/8fdeac9b52b47642.jpg",
+    "data": "2026-12-14T19:50:17.095Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/6-pares-meias-puma-cano-medio-alto-atoalhada-academia-sport/up/mlbu4061093641",
     "titulo": "CANO MÉDIO NO PRECINHO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-copo-termico-12l600ml-inox-garrafa-com-tampa-e-canudo/up/mlbu5491742606",
     "imagem": "img/941e1a4b20a4bd7c.jpg",
     "data": "2026-12-13T16:17:11.359Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bbjpcmqm",
-    "titulo": "MALETA DO BOB CONSTRUTOR",
-    "loja": "Amazon",
-    "preco": 68,
-    "precoAntigo": 165,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BBJPCMQM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bbjpcmqm",
-    "imagem": "img/061b85953c89056f.jpg",
-    "data": "2026-12-13T16:14:57.445Z"
   }
 ]
