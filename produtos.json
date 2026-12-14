@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1242044379/22392993399",
+    "titulo": "PREÇO DE HOJE",
+    "loja": "Shopee",
+    "preco": 78.9,
+    "precoAntigo": 161.02,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1242044379/22392993399?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1242044379/22392993399",
+    "imagem": "img/12f4aea9d8db5ceb.jpg",
+    "data": "2026-12-14T10:41:43.771Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-fitness-feminino-calca-legging-top-shorts-cos-alto/up/mlbu5385441725",
     "titulo": "2 LOOKS NUM KIT SÓ: LEGGING, SHORTS E TOP PRA VC TREINAR",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/notebook-samsung-galaxy-book4-intel-u300-120-ghz-ate-44ghz-8-mb-l3-cache-windows-11-home-8gb-256gb-ssd-uhd-graphics-156-full-hd-led-155kg/p/mlb40347107",
     "imagem": "img/3a91a61d93924a4a.jpg",
     "data": "2026-12-12T22:45:39.946Z"
-  },
-  {
-    "id": "ae:1005012723748147",
-    "titulo": "Ventilador Turbo Jet 160000RPM, Soprador Elétrico Potente, Aspirador de Poeira Portátil, V",
-    "loja": "AliExpress",
-    "preco": 79.69,
-    "precoAntigo": 172.13,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3K8ffy1",
-    "produto": "ae:1005012723748147",
-    "imagem": "img/441ea6a93144fb05.jpg",
-    "data": "2026-12-12T22:39:37.370Z"
   }
 ]
