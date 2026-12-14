@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d8cswfj8",
+    "titulo": "MUNIÇÃO PRA SUA NESPRESSO",
+    "loja": "Amazon",
+    "preco": 9,
+    "precoAntigo": 23,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D8CSWFJ8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d8cswfj8",
+    "imagem": "img/8d4e7b075f652e6f.jpg",
+    "data": "2026-12-14T12:08:15.743Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0d8gfpzcg",
+    "titulo": "5 CONTO CADA CHOCOBISCUIT",
+    "loja": "Amazon",
+    "preco": 20,
+    "precoAntigo": 32,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D8GFPZCG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d8gfpzcg",
+    "imagem": "img/45af2d07578077ac.jpg",
+    "data": "2026-12-14T12:07:30.627Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/chocolate-cacau-dois-frades-nestl%c3%a9/dp/b0bg31s1xt",
+    "titulo": "O MELHOR CHOCOLATE EM PÓ QUE EXISTE",
+    "loja": "Amazon",
+    "preco": 51,
+    "precoAntigo": 74,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BG31S1XT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/chocolate-cacau-dois-frades-nestl%c3%a9/dp/b0bg31s1xt",
+    "imagem": "img/cb56b34dbd727947.jpg",
+    "data": "2026-12-14T12:03:47.521Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/conjunto-blusa-moletom-unissex-canguru-com-capuz-calca/up/mlbu5908869579",
+    "titulo": "NOVOS CUPONS MERCADO LIVRE!",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2yzENQi",
+    "produto": "https://www.mercadolivre.com.br/conjunto-blusa-moletom-unissex-canguru-com-capuz-calca/up/mlbu5908869579",
+    "imagem": "img/5cc37eccc8023e29.jpg",
+    "data": "2026-12-14T12:03:40.995Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1896345030/58216051997",
+    "titulo": "ELEVO OS MEUS OLHOS PARA OS MONTES! ⛰️🙏",
+    "loja": "Shopee",
+    "preco": 39.9,
+    "precoAntigo": 69.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1896345030/58216051997?__mobile__=1&exp_group=rollout&lang=pt-BR&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1896345030/58216051997",
+    "imagem": "img/49232bc0fbc3de71.jpg",
+    "data": "2026-12-14T12:01:43.425Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/caixa-de-espera-passagem-split-branca-ar-condicionado-28-x-11-x-75/p/mlb2125736174",
     "titulo": "CUPOM MERCADO LIVRE",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3880685037-pisca-pisca-natal-100-leds-10m-prova-dagua-8-funcoes-cores-_jm",
     "imagem": "img/f9428c40724947c5.jpg",
     "data": "2026-12-12T23:55:39.235Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/301867018/14031122986",
-    "titulo": "PASSEIO SEM BRAÇO PUXADO DE NOVO",
-    "loja": "Shopee",
-    "preco": 18,
-    "precoAntigo": 44.82,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/301867018/14031122986?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/301867018/14031122986",
-    "imagem": "img/22dfcdba82b392d6.jpg",
-    "data": "2026-12-12T23:53:41.384Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-6-pares-meias-puma-algodao-cano-medio-alto-atoalhado/up/mlbu1725944293",
-    "titulo": "ACABOU A TRETA DO PAR SUMIDO",
-    "loja": "Mercado Livre",
-    "preco": 58.99,
-    "precoAntigo": 198.99,
-    "cupom": "",
-    "link": "https://meli.la/33FKxMi",
-    "produto": "https://www.mercadolivre.com.br/kit-6-pares-meias-puma-algodao-cano-medio-alto-atoalhado/up/mlbu1725944293",
-    "imagem": "img/dc47d4c3932dd670.jpg",
-    "data": "2026-12-12T23:51:40.207Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-suporte-lateral-para-capacete-gopro-sjcam-eken-osmo/up/mlbu1966268415",
-    "titulo": "GRAVA TEUS ROLÊS DE MOTO ESTILO RENATO GARCIA",
-    "loja": "Mercado Livre",
-    "preco": 42.75,
-    "precoAntigo": 45,
-    "cupom": "",
-    "link": "https://meli.la/2AP8gzq",
-    "produto": "https://www.mercadolivre.com.br/kit-suporte-lateral-para-capacete-gopro-sjcam-eken-osmo/up/mlbu1966268415",
-    "imagem": "img/3bd4d5b54ceadc0f.jpg",
-    "data": "2026-12-12T23:47:39.619Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-casual-aramis-daily-slip-confortavel-moderno/up/mlbu4398969007",
-    "titulo": "CASUAL DA ARAMIS NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 121,
-    "precoAntigo": 339,
-    "cupom": "CORREAGORA",
-    "link": "https://meli.la/2Z8FAVu",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-casual-aramis-daily-slip-confortavel-moderno/up/mlbu4398969007",
-    "imagem": "img/0deb2426822095fa.jpg",
-    "data": "2026-12-12T23:45:48.480Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/chave-de-impacto-brushless-500nm-com-2-baterias-48v/up/mlbu3803111237",
-    "titulo": "TROCAR PNEU SEM SUAR A CAMISA",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": 325,
-    "cupom": "DATADUPLAMELI",
-    "link": "https://meli.la/28VBQmT",
-    "produto": "https://www.mercadolivre.com.br/chave-de-impacto-brushless-500nm-com-2-baterias-48v/up/mlbu3803111237",
-    "imagem": "img/c415b497e350acce.jpg",
-    "data": "2026-12-12T23:45:39.531Z"
   }
 ]
