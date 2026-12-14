@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08v2ttyrq",
+    "titulo": "VINHO DE QUALIDADE NO PRECINHO, vai acabar rápido",
+    "loja": "Amazon",
+    "preco": 30,
+    "precoAntigo": 57,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08V2TTYRQ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08v2ttyrq",
+    "imagem": "img/b016e2a7d52678da.jpg",
+    "data": "2026-12-14T12:39:01.076Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jogo-de-lencol-800-fios-4-pcs-casal-conforto-macio-linhas/up/mlbu5608169537",
+    "titulo": "LENÇOL COM 800 FIOS PRA DORMIR A NOITE TODA",
+    "loja": "Mercado Livre",
+    "preco": 75.2,
+    "precoAntigo": 160,
+    "cupom": "",
+    "link": "https://meli.la/2we3GaW",
+    "produto": "https://www.mercadolivre.com.br/jogo-de-lencol-800-fios-4-pcs-casal-conforto-macio-linhas/up/mlbu5608169537",
+    "imagem": "img/7a2f6f7fbd7ccbac.jpg",
+    "data": "2026-12-14T12:37:42.358Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/geladeira-consul-cycle-defrost-332-litros-duplex-crd37mb/p/mlb65069504",
+    "titulo": "PERFEITA PRA VC ENCHER DE ÁGUA E OVO",
+    "loja": "Mercado Livre",
+    "preco": 1757,
+    "precoAntigo": null,
+    "cupom": "CORREAQUI",
+    "link": "https://meli.la/2SYdf9U",
+    "produto": "https://www.mercadolivre.com.br/geladeira-consul-cycle-defrost-332-litros-duplex-crd37mb/p/mlb65069504",
+    "imagem": "img/02a1a573dc09d426.jpg",
+    "data": "2026-12-14T12:37:30.407Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-sem-fio-tws-philips-tat1109wt00-na-cor-branca-com-bluetooth-microfone-tecnologia-ipx4/p/mlb46051336",
+    "titulo": "FONEZINHO MUITO CxB",
+    "loja": "Mercado Livre",
+    "preco": 99,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://meli.la/1CMRcaR",
+    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-sem-fio-tws-philips-tat1109wt00-na-cor-branca-com-bluetooth-microfone-tecnologia-ipx4/p/mlb46051336",
+    "imagem": "img/ad7839c320d26e74.jpg",
+    "data": "2026-12-14T12:34:31.811Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/micro-ondas-electrolux-31l-com-painel-integrado-em-aco-inox-espelhado-220v-mi41s/p/mlb18363111",
     "titulo": "MICRO-ONDAS GIGANTE DA ELECTROLUX",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/protetor-solar-corporal-neutrogena-sun-fresh-fps-90-200ml/p/mlb16314064",
     "imagem": "img/ad2c31e0c2adb81e.jpg",
     "data": "2026-12-13T00:25:39.429Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/353023029/8673050255",
-    "titulo": "ADEUS TÁBUA DE PASSAR, VC NÃO FAZ FALTA",
-    "loja": "Shopee",
-    "preco": 134.99,
-    "precoAntigo": 201.48,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/353023029/8673050255?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/353023029/8673050255",
-    "imagem": "img/c62b0f8fbe942601.jpg",
-    "data": "2026-12-13T00:23:42.638Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smartwatch-huawei-band-10-caixa-de-polimeros-duraveis-analise-do-sono-em-nivel-profissional-assistente-de-bem-estar-emocional-relogio-smartwatch-compativel-com-android-e-ios-preto/p/mlb46202402",
-    "titulo": "PRA ACOMPANHAR SEU TREINO",
-    "loja": "Mercado Livre",
-    "preco": 173,
-    "precoAntigo": 359,
-    "cupom": "CORREAGORA",
-    "link": "https://meli.la/1mfGPA9",
-    "produto": "https://www.mercadolivre.com.br/smartwatch-huawei-band-10-caixa-de-polimeros-duraveis-analise-do-sono-em-nivel-profissional-assistente-de-bem-estar-emocional-relogio-smartwatch-compativel-com-android-e-ios-preto/p/mlb46202402",
-    "imagem": "img/0aa279e4658b6b13.jpg",
-    "data": "2026-12-13T00:21:49.010Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta/p/mlb75625924",
-    "titulo": "MOCHILA EXECUTIVA JIESEPOTE: SUA PARCEIRA NA PRÓXIMA VIAGEM",
-    "loja": "Mercado Livre",
-    "preco": 59.9,
-    "precoAntigo": 216,
-    "cupom": "",
-    "link": "https://meli.la/2YsdZw9",
-    "produto": "https://www.mercadolivre.com.br/mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta/p/mlb75625924",
-    "imagem": "img/33e68182bfd81fb4.jpg",
-    "data": "2026-12-13T00:19:39.038Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bicicleta-eletrica-scooter-500w-bateria-removivel-48v-15ah-cor-preto-bikelete-smart-mt2/p/mlb47712045",
-    "titulo": "BICICLETA ELÉTRICA PRA CHEGAR NO TRABALHO SEM DEPENDER DO BUSÃO",
-    "loja": "Mercado Livre",
-    "preco": 2709,
-    "precoAntigo": 5199,
-    "cupom": "CCMELI",
-    "link": "https://meli.la/1jnDahw",
-    "produto": "https://www.mercadolivre.com.br/bicicleta-eletrica-scooter-500w-bateria-removivel-48v-15ah-cor-preto-bikelete-smart-mt2/p/mlb47712045",
-    "imagem": "img/af5c4ee8afb8eea4.jpg",
-    "data": "2026-12-13T00:15:41.111Z"
   }
 ]
