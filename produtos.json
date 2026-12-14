@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/herm%c3%a9ticos-marmitas-conserva%c3%a7%c3%a3o-alimentos-refrat%c3%a1rio/dp/b0gsh6dccj",
+    "titulo": "POTE DE VIDRO NUNCA É DEMAIS",
+    "loja": "Amazon",
+    "preco": 83,
+    "precoAntigo": 189,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GSH6DCCJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/herm%c3%a9ticos-marmitas-conserva%c3%a7%c3%a3o-alimentos-refrat%c3%a1rio/dp/b0gsh6dccj",
+    "imagem": "img/63f197f199f16772.jpg",
+    "data": "2026-12-14T21:02:17.171Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/illegal-pump-sabor-uva-pre-treino-extra-forte-formula-para-a-performance-atraves-da-vasodilatacao-avancada/p/mlb57362486",
     "titulo": "CANSEI DE SER CERTINHO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/relogio-condor-masculino-copc32gf4p/up/mlbu4130475361",
     "imagem": "img/0a456ff2d4a99bb1.jpg",
     "data": "2026-12-13T17:34:26.447Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ssd-winmemory-1tb-interno-m2-2280-pcie-nvme-swg001t-preto/p/mlb26953156",
-    "titulo": "SSD NVMe DE 1TB PRA O PC LIGAR E ABRIR TUDO RAPIDÃO",
-    "loja": "Mercado Livre",
-    "preco": 768.2,
-    "precoAntigo": 835,
-    "cupom": "VANTAGEMHOJE",
-    "link": "https://meli.la/2C4FhRw",
-    "produto": "https://www.mercadolivre.com.br/ssd-winmemory-1tb-interno-m2-2280-pcie-nvme-swg001t-preto/p/mlb26953156",
-    "imagem": "img/9610d48ca9f6f415.jpg",
-    "data": "2026-12-13T17:33:40.886Z"
   }
 ]
