@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/pasta-de-amendoim-dr-peanut-leite-em-po-com-whey-250g-sem-gluten/p/mlb22476361",
+    "titulo": "POTINHO DO DR NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 21,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1YRuNzK",
+    "produto": "https://www.mercadolivre.com.br/pasta-de-amendoim-dr-peanut-leite-em-po-com-whey-250g-sem-gluten/p/mlb22476361",
+    "imagem": "img/9990899874a26acd.jpg",
+    "data": "2026-12-14T20:29:16.834Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07y1t5yz2",
+    "titulo": "CORRE MENINAS, ÓLEO DA WELLA MUITO BARATO",
+    "loja": "Amazon",
+    "preco": 80,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07Y1T5YZ2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07y1t5yz2",
+    "imagem": "img/8046ca81f99e7997.jpg",
+    "data": "2026-12-14T20:25:33.225Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/omo-sab%c3%a3o-l%c3%adquido-omo-multia%c3%a7%c3%a3o/dp/b07dyhdxx8",
+    "titulo": "5 LITROS DE OMO É MUITA COISA",
+    "loja": "Amazon",
+    "preco": 50,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DYHDXX8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/omo-sab%c3%a3o-l%c3%adquido-omo-multia%c3%a7%c3%a3o/dp/b07dyhdxx8",
+    "imagem": "img/14520810d4d0d865.jpg",
+    "data": "2026-12-14T20:23:18.734Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/chaleira-eletrica-inox-18l-1000w-aquecimento-rapido-automatica/p/mlb57350160",
     "titulo": "AQUI ESQUENTA COM FORÇA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/prohibido-pre-treino-360g-sabor-strawberry-margarita-morango-a-combinacao-perfeita-de-8-ingredientes-que-proporcionam-energia-do-inicio-ao-fim-do-seu-treino/p/mlb21362449",
     "imagem": "img/08106ab4ad750fc9.jpg",
     "data": "2026-12-13T17:23:56.375Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/serra-sabre-eletrica-1200w-real-profissional-22mm-2800spm-corte-madeira-aco-com-punho-giratorio-e-2pcs-laminas-desoon/p/mlb65304873",
-    "titulo": "CORTA MADEIRA E AÇO SEM CHORAR",
-    "loja": "Mercado Livre",
-    "preco": 217,
-    "precoAntigo": 320,
-    "cupom": "CONSTRUPROMO",
-    "link": "https://meli.la/1cv122z",
-    "produto": "https://www.mercadolivre.com.br/serra-sabre-eletrica-1200w-real-profissional-22mm-2800spm-corte-madeira-aco-com-punho-giratorio-e-2pcs-laminas-desoon/p/mlb65304873",
-    "imagem": "img/3573a6019ed07336.jpg",
-    "data": "2026-12-13T17:17:11.401Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4002919471-capa-protetora-colcho-box-casal-padro-matelado-impermeavel-_jm",
-    "titulo": "SEU COLCHÃO PROTEGIDO DE SUOR E CAFÉ DERRAMADO!",
-    "loja": "Mercado Livre",
-    "preco": 32.69,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/2CZeE81",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4002919471-capa-protetora-colcho-box-casal-padro-matelado-impermeavel-_jm",
-    "imagem": "img/fff9efa6bb3e8421.jpg",
-    "data": "2026-12-13T17:15:41.193Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-growth-daily-whey-protein-morango-800g-creatina-monohidratada-250g/up/mlbu4047745140",
-    "titulo": "WHEY E CREATINA NO MESMO CARRINHO",
-    "loja": "Mercado Livre",
-    "preco": 122,
-    "precoAntigo": null,
-    "cupom": "EQUILIBRIOML",
-    "link": "https://meli.la/2SjQRkX",
-    "produto": "https://www.mercadolivre.com.br/kit-growth-daily-whey-protein-morango-800g-creatina-monohidratada-250g/up/mlbu4047745140",
-    "imagem": "img/b24c605c70d23b82.jpg",
-    "data": "2026-12-13T17:11:56.488Z"
   }
 ]
