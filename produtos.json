@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/rabanne-1-million-lucky-edt-100ml-para-masculino/p/mlb14674854",
+    "titulo": "ONE MILLION DIFERENCIADO",
+    "loja": "Mercado Livre",
+    "preco": 447,
+    "precoAntigo": 769,
+    "cupom": "A9MELI",
+    "link": "https://meli.la/2VNYGvv",
+    "produto": "https://www.mercadolivre.com.br/rabanne-1-million-lucky-edt-100ml-para-masculino/p/mlb14674854",
+    "imagem": "img/fdd65c58902aa789.jpg",
+    "data": "2026-12-14T16:01:31.292Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5454959278-blusa-de-frio-masculina-trico-sueter-l-gola-careca-xadrez-_jm",
+    "titulo": "COM ESSE VOCÊ FICA ELEGANTE",
+    "loja": "Mercado Livre",
+    "preco": 74,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://meli.la/268Hjbs",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5454959278-blusa-de-frio-masculina-trico-sueter-l-gola-careca-xadrez-_jm",
+    "imagem": "img/a229377b84ca2fa3.jpg",
+    "data": "2026-12-14T15:59:16.015Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/regua-extensao-eletrica-6-tomadas-filtro-linha-10a-cabo-2-metros/p/mlb48482467",
+    "titulo": "PRECINHO NA EXTENSÃO ELÉTRICA DE 2 METROS COM 6 TOMADAS",
+    "loja": "Mercado Livre",
+    "preco": 28,
+    "precoAntigo": 44,
+    "cupom": "",
+    "link": "https://meli.la/1QPyX32",
+    "produto": "https://www.mercadolivre.com.br/regua-extensao-eletrica-6-tomadas-filtro-linha-10a-cabo-2-metros/p/mlb48482467",
+    "imagem": "img/ed637df6e943a448.jpg",
+    "data": "2026-12-14T15:55:41.884Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07m6khqkt",
+    "titulo": "CUIDE DO SEU MELHOR AMIGO",
+    "loja": "Amazon",
+    "preco": 126.25,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07M6KHQKT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07m6khqkt",
+    "imagem": "img/d6b42d00c970fbda.jpg",
+    "data": "2026-12-14T15:53:17.411Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-le-beau-paradise-garden-eau-de-parfum-75-ml-masculino/p/mlb34379269",
     "titulo": "PRECINHO HONESTO NESSE JEAN PAUL",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0cvxt2k1s",
     "imagem": "img/23b22fe7456461d0.jpg",
     "data": "2026-12-13T12:27:43.475Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/boneca-reborn-bebe-realista-vinil-siliconado-recem-nascida/p/mlb73212051",
-    "titulo": "CUPOM NO MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 50,
-    "precoAntigo": null,
-    "cupom": "PARABABYS",
-    "link": "https://meli.la/1behGjq",
-    "produto": "https://www.mercadolivre.com.br/boneca-reborn-bebe-realista-vinil-siliconado-recem-nascida/p/mlb73212051",
-    "imagem": "img/4d76d3ab83ddf5c4.jpg",
-    "data": "2026-12-13T12:27:40.588Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-estampada-camo-tres-barras-adidas/up/mlbu4061277914",
-    "titulo": "3 LISTRAS CAMUFLADA",
-    "loja": "Mercado Livre",
-    "preco": 89,
-    "precoAntigo": 149,
-    "cupom": "W9MELI",
-    "link": "https://meli.la/1NotDge",
-    "produto": "https://www.mercadolivre.com.br/camiseta-estampada-camo-tres-barras-adidas/up/mlbu4061277914",
-    "imagem": "img/6eac15ad9a423170.jpg",
-    "data": "2026-12-13T12:26:10.534Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/maquina-inversora-de-solda-eletrica-portatil-120a-mi150-oz/p/mlb36761812",
-    "titulo": "PRA VOCÊ FAZER TUAS GAMBIARRAS EM PAZ",
-    "loja": "Mercado Livre",
-    "preco": 153,
-    "precoAntigo": 498,
-    "cupom": "",
-    "link": "https://meli.la/33uZ9sB",
-    "produto": "https://www.mercadolivre.com.br/maquina-inversora-de-solda-eletrica-portatil-120a-mi150-oz/p/mlb36761812",
-    "imagem": "img/09198ad26832fa23.jpg",
-    "data": "2026-12-13T12:24:40.732Z"
-  },
-  {
-    "id": "ae:1005012650227040",
-    "titulo": "Carregador USB rápido 120W para Xiaomi 11 12 13 14 Redmi Note 11T 12 12T 13 14 Pro POCO F4",
-    "loja": "AliExpress",
-    "preco": 29.09,
-    "precoAntigo": 60.92,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4XdBLXX",
-    "produto": "ae:1005012650227040",
-    "imagem": "img/190d7422425ec780.jpg",
-    "data": "2026-12-13T12:21:42.673Z"
   }
 ]
