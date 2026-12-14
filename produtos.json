@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/perfume-masculino-bottled-parfum-amadeirado/dp/b0ft5xqvrc",
+    "titulo": "PRESENTAÇO DO MANO HUGO",
+    "loja": "Amazon",
+    "preco": 580,
+    "precoAntigo": 699,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FT5XQVRC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/perfume-masculino-bottled-parfum-amadeirado/dp/b0ft5xqvrc",
+    "imagem": "img/64ab01fee581c135.jpg",
+    "data": "2026-12-14T14:27:46.269Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4929160994-tinta-acrilica-anti-mofo-parede-unilar-escolha-a-sua-cor-_jm",
     "titulo": "TINTA ANTI MOFO PRA PAREDE NOVA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-yara-feminino-lattafa-eau-de-parfum-100ml/p/mlb22398662",
     "imagem": "img/0e745177022ada05.jpg",
     "data": "2026-12-13T01:35:40.131Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1542172029/46218998985",
-    "titulo": "LARGA ESSE TOUCHPAD E VEM PRO CLIQUE",
-    "loja": "Shopee",
-    "preco": 19.74,
-    "precoAntigo": 35.25,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1542172029/46218998985?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1542172029/46218998985",
-    "imagem": "img/d1f4fd770dcc6e39.jpg",
-    "data": "2026-12-13T01:33:50.962Z"
   }
 ]
