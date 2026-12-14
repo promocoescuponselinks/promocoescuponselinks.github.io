@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/caixa-de-espera-passagem-split-branca-ar-condicionado-28-x-11-x-75/p/mlb2125736174",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 199,
+    "precoAntigo": null,
+    "cupom": "CORREAQUI",
+    "link": "https://meli.la/2p9MSd2",
+    "produto": "https://www.mercadolivre.com.br/caixa-de-espera-passagem-split-branca-ar-condicionado-28-x-11-x-75/p/mlb2125736174",
+    "imagem": "img/053938dd25c40d73.jpg",
+    "data": "2026-12-14T12:00:47.973Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/alpino-achocolatado-em-p%c3%b3-1kg/dp/b07xtft7g1",
+    "titulo": "BAIXOU O ALPINO, É SURREAL DE BOM",
+    "loja": "Amazon",
+    "preco": 18,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07XTFT7G1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/alpino-achocolatado-em-p%c3%b3-1kg/dp/b07xtft7g1",
+    "imagem": "img/29a30b9bee1ea1bf.jpg",
+    "data": "2026-12-14T12:00:00.783Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/cesto-de-roupa-bambu-retangular-de-72l-com-tampa-e-forro-de-linho/p/mlb66267207",
+    "titulo": "55 CONTO NO CESTO DE ROUPA BAMBU 72L",
+    "loja": "Mercado Livre",
+    "preco": 55,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2Tyb7rW",
+    "produto": "https://www.mercadolivre.com.br/cesto-de-roupa-bambu-retangular-de-72l-com-tampa-e-forro-de-linho/p/mlb66267207",
+    "imagem": "img/421fa86ff7df3080.jpg",
+    "data": "2026-12-14T11:51:41.420Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/vitamina-b12-metilcobalamina-formula-com-maxima-pureza-e-concentracao-30-doses/p/mlb53926315",
     "titulo": "PRA VOCÊ QUE ANDA DESANIMADO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/chave-de-impacto-brushless-500nm-com-2-baterias-48v/up/mlbu3803111237",
     "imagem": "img/c415b497e350acce.jpg",
     "data": "2026-12-12T23:45:39.531Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mochila-cut-logo-letter-fila/p/mlb63352849",
-    "titulo": "OUTDOOR DA FILA",
-    "loja": "Mercado Livre",
-    "preco": 74,
-    "precoAntigo": 169,
-    "cupom": "CORREAGORA",
-    "link": "https://meli.la/25qPn6J",
-    "produto": "https://www.mercadolivre.com.br/mochila-cut-logo-letter-fila/p/mlb63352849",
-    "imagem": "img/b5dc484d3bb4cfcd.jpg",
-    "data": "2026-12-12T23:39:48.607Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ar-condicionado-lg-ai-smart-inverter-voice-12000-btus-frio/up/mlbu3163648002",
-    "titulo": "SEU VERÃO AGRADECE ESSA AQUI",
-    "loja": "Mercado Livre",
-    "preco": 2099,
-    "precoAntigo": 2709,
-    "cupom": "OFERTAHOJE",
-    "link": "https://meli.la/1mhqghh",
-    "produto": "https://www.mercadolivre.com.br/ar-condicionado-lg-ai-smart-inverter-voice-12000-btus-frio/up/mlbu3163648002",
-    "imagem": "img/7f228dc604864c6f.jpg",
-    "data": "2026-12-12T23:35:40.229Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/394192376/22896044285",
-    "titulo": "SUA FAROFA TÁ PEDINDO ISSO AQUI",
-    "loja": "Shopee",
-    "preco": 19,
-    "precoAntigo": 27.99,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/394192376/22896044285?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/394192376/22896044285",
-    "imagem": "img/d24c59bbab5fb8bf.jpg",
-    "data": "2026-12-12T23:33:42.281Z"
   }
 ]
