@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-banderas-the-golden-secret-eau-de-toilette-200-ml/p/mlb1036460316",
+    "titulo": "PRECINHO DEMAIS",
+    "loja": "Mercado Livre",
+    "preco": 170,
+    "precoAntigo": 329,
+    "cupom": "",
+    "link": "https://meli.la/1oioztz",
+    "produto": "https://www.mercadolivre.com.br/perfume-banderas-the-golden-secret-eau-de-toilette-200-ml/p/mlb1036460316",
+    "imagem": "img/121346a5217af7d8.jpg",
+    "data": "2026-12-14T01:02:58.672Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-toilette-ralph-lauren-polo-green-125-ml/p/mlb36197827",
     "titulo": "CHEIRO DE VELHO DA LANCHA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/robo-aspirador-com-mapeamento-wap-robot-w1000-alexa-google/p/mlb40340788",
     "imagem": "img/2b9c05b434a49dd6.jpg",
     "data": "2026-12-12T21:55:40.524Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b079vxjk79",
-    "titulo": "TÁ DADO O POTÃO DE CETAPHIL",
-    "loja": "Amazon",
-    "preco": 61,
-    "precoAntigo": 134,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B079VXJK79?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b079vxjk79",
-    "imagem": "img/b517bacc9af4f64d.jpg",
-    "data": "2026-12-12T21:55:34.487Z"
   }
 ]
