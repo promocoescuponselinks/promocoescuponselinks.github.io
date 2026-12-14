@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/geladeira-samsung-duplex-rt42-inox-bivolt-415l/p/mlb80099248",
+    "titulo": "RT42 PARCELADINHA, tá valendo muito",
+    "loja": "Mercado Livre",
+    "preco": 3061,
+    "precoAntigo": null,
+    "cupom": "CORREAQUI",
+    "link": "https://meli.la/1GRRFkn",
+    "produto": "https://www.mercadolivre.com.br/geladeira-samsung-duplex-rt42-inox-bivolt-415l/p/mlb80099248",
+    "imagem": "img/2468844a62fdf319.jpg",
+    "data": "2026-12-14T17:19:31.438Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/caixa-de-som-britania-bluetooth-350w-rms-bcx4601/p/mlb42868543",
+    "titulo": "PRA ANIMAR SUA FESTA",
+    "loja": "Mercado Livre",
+    "preco": 302,
+    "precoAntigo": 599,
+    "cupom": "CORREAQUI",
+    "link": "https://meli.la/2Cq2Sf9",
+    "produto": "https://www.mercadolivre.com.br/caixa-de-som-britania-bluetooth-350w-rms-bcx4601/p/mlb42868543",
+    "imagem": "img/6e73ec05c7baaef9.jpg",
+    "data": "2026-12-14T17:15:46.038Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3967639677-calca-masculina-social-bolso-faca-embutido-lycra-sarja-slim-_jm",
     "titulo": "ALFAIATARIA TA NA MODA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/lava-roupas-liquido-omo-lavanderia-profissional-lavagem-7-l/p/mlb17001072",
     "imagem": "img/1efa8bd7ccb55df3.jpg",
     "data": "2026-12-13T13:51:41.109Z"
-  },
-  {
-    "id": "ae:1005007412668346",
-    "titulo": "Organizador de Fios para Cozinha, Suporte Fixo de Cabos Elétricos Sem Marcas para Uso Domé",
-    "loja": "AliExpress",
-    "preco": 13.02,
-    "precoAntigo": 37.39,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3FpsNhb",
-    "produto": "ae:1005007412668346",
-    "imagem": "img/56a2f124f0606288.jpg",
-    "data": "2026-12-13T13:51:40.710Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5186402308-kit-com-4-cuecas-boxer-microfibra-mash-box-sem-costura-_jm",
-    "titulo": "CUEQUINHAS DE QUALIDADE MASH",
-    "loja": "Mercado Livre",
-    "preco": 50,
-    "precoAntigo": 149,
-    "cupom": "VESTIDOSMELI",
-    "link": "https://meli.la/2b4GpUs",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5186402308-kit-com-4-cuecas-boxer-microfibra-mash-box-sem-costura-_jm",
-    "imagem": "img/e7c52d70ca87f027.jpg",
-    "data": "2026-12-13T13:46:25.735Z"
   }
 ]
