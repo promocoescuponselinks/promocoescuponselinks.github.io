@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/m/envio-rapido",
+    "titulo": "CUPONS SHOPEE",
+    "loja": "Shopee",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/envio-rapido?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/envio-rapido",
+    "imagem": "img/df20fdf8b0c21aa8.jpg",
+    "data": "2026-12-14T03:01:32.787Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/colageno-tipo-2-com-45mg-formula-exclusiva-com-maxima-concentracao-e-biodisponibilidade-60-capsulas/p/mlb43057072",
     "titulo": "PRA QUEM JÁ SENTE O JOELHO FALAR",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/malbec-desodorante-colonia-100ml-o-boticario/up/mlbu5796642034",
     "imagem": "img/4461329b28b623f8.jpg",
     "data": "2026-12-12T22:15:03.667Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/principia-kit-c-2-protetor-solar-facial-ps-01-fps-40/p/mlb60434833",
-    "titulo": "KIT 2 PROTETORES PRINCIPIA: VERÃO INTEIRO COM A PELE PROTEGIDA",
-    "loja": "Mercado Livre",
-    "preco": 67.76,
-    "precoAntigo": 88,
-    "cupom": "",
-    "link": "https://meli.la/1AjC3mc",
-    "produto": "https://www.mercadolivre.com.br/principia-kit-c-2-protetor-solar-facial-ps-01-fps-40/p/mlb60434833",
-    "imagem": "img/5db2a6dd28b53b56.jpg",
-    "data": "2026-12-12T22:11:39.874Z"
   }
 ]
