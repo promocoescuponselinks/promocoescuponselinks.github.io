@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-rabanne-million-gold-elixir-parfum-intense-200-ml-masculino/p/mlb51857019",
+    "titulo": "PREÇÃO NO INTENSE DE 200ML",
+    "loja": "Mercado Livre",
+    "preco": 655,
+    "precoAntigo": 1248,
+    "cupom": "A9MELI",
+    "link": "https://meli.la/2tvwTAr",
+    "produto": "https://www.mercadolivre.com.br/perfume-rabanne-million-gold-elixir-parfum-intense-200-ml-masculino/p/mlb51857019",
+    "imagem": "img/3c8eb03a8d7fcb64.jpg",
+    "data": "2026-12-14T16:06:01.134Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4347478841-tnis-feminino-para-academia-leve-confortavel-original-o2x-_jm",
+    "titulo": "MENOS DE 60 CONTO NO TÊNIS O2X PRO SEU TREINO",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://meli.la/1Lv2bZ2",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4347478841-tnis-feminino-para-academia-leve-confortavel-original-o2x-_jm",
+    "imagem": "img/464b6fbd52cf175c.jpg",
+    "data": "2026-12-14T16:05:42.019Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/rabanne-1-million-lucky-edt-100ml-para-masculino/p/mlb14674854",
     "titulo": "ONE MILLION DIFERENCIADO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/men-only-desodorante-colonia-100ml/p/mlb20710836",
     "imagem": "img/c2860c90f3fa9691.jpg",
     "data": "2026-12-13T12:35:10.577Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0g448l8s1",
-    "titulo": "CABE A FEIRA DO MÊS INTEIRA",
-    "loja": "Amazon",
-    "preco": 1781,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0G448L8S1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0g448l8s1",
-    "imagem": "img/ea7899ec60649fac.jpg",
-    "data": "2026-12-13T12:29:11.665Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cvxt2k1s",
-    "titulo": "ESSE FAZ MILAGRE NO CABELO",
-    "loja": "Amazon",
-    "preco": 23,
-    "precoAntigo": 38,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CVXT2K1S?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cvxt2k1s",
-    "imagem": "img/23b22fe7456461d0.jpg",
-    "data": "2026-12-13T12:27:43.475Z"
   }
 ]
