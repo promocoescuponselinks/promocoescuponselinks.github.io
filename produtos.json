@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1917801565/49166251649",
+    "titulo": "VALE CADA CENTAVO",
+    "loja": "Shopee",
+    "preco": 53.44,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1917801565/49166251649?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1917801565/49166251649",
+    "imagem": "img/d9d8bb711ee779f0.jpg",
+    "data": "2026-12-14T08:03:51.743Z"
+  },
+  {
     "id": "ae:1005010572721500",
     "titulo": "Pixel design led night light tipo-c recarregável controle remoto rgb luzes da sala de jogo",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/auxiliar-de-partida-automotivo-wpe-variedades-com-compressor-de-ar-digital-portatil-e-calibrador-de-pneus-para-carros-motos-e-bicicletas/p/mlb84482106",
     "imagem": "img/b7b6f19963921c7c.jpg",
     "data": "2026-12-12T22:32:18.561Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-kappa-treviso-original-unissex-confortavel-academia/up/mlbu3682455715",
-    "titulo": "PRECINHO NO KAPPA TREVISO",
-    "loja": "Mercado Livre",
-    "preco": 89,
-    "precoAntigo": 177,
-    "cupom": "CORREAGORA",
-    "link": "https://meli.la/1x7ufqs",
-    "produto": "https://www.mercadolivre.com.br/tenis-kappa-treviso-original-unissex-confortavel-academia/up/mlbu3682455715",
-    "imagem": "img/f553182145999342.jpg",
-    "data": "2026-12-12T22:27:03.692Z"
   }
 ]
