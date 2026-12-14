@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/410632302/22493088317",
+    "titulo": "ESSE TÁ VALENDO",
+    "loja": "Shopee",
+    "preco": 29.9,
+    "precoAntigo": 39.87,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/410632302/22493088317?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/410632302/22493088317",
+    "imagem": "img/97d56533c9fdca73.jpg",
+    "data": "2026-12-14T09:19:43.213Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1917801565/49166251649",
     "titulo": "VALE CADA CENTAVO",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3906352859-kit-chuveiro-ducha-slim-20x20-quadrada-inox-cano-40-cm-cores-_jm",
     "imagem": "img/7a7b7d358b738a4e.jpg",
     "data": "2026-12-12T22:33:39.126Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/auxiliar-de-partida-automotivo-wpe-variedades-com-compressor-de-ar-digital-portatil-e-calibrador-de-pneus-para-carros-motos-e-bicicletas/p/mlb84482106",
-    "titulo": "ESSE É O FAMOSO FAZ TUDO",
-    "loja": "Mercado Livre",
-    "preco": 122,
-    "precoAntigo": 259,
-    "cupom": "CORREAGORA",
-    "link": "https://meli.la/194nAUA",
-    "produto": "https://www.mercadolivre.com.br/auxiliar-de-partida-automotivo-wpe-variedades-com-compressor-de-ar-digital-portatil-e-calibrador-de-pneus-para-carros-motos-e-bicicletas/p/mlb84482106",
-    "imagem": "img/b7b6f19963921c7c.jpg",
-    "data": "2026-12-12T22:32:18.561Z"
   }
 ]
