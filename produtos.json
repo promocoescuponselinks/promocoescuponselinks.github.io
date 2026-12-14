@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/blusa-moletom-canguru-liso-basico-premium-varias-cores/up/mlbu1411771236",
+    "titulo": "UM GELO DESSE E VC SEM SE AGASALHAR",
+    "loja": "Mercado Livre",
+    "preco": 30.09,
+    "precoAntigo": null,
+    "cupom": "OPAECONOMIZEI",
+    "link": "https://meli.la/2ytJ36J",
+    "produto": "https://www.mercadolivre.com.br/blusa-moletom-canguru-liso-basico-premium-varias-cores/up/mlbu1411771236",
+    "imagem": "img/72c83e04ca055781.jpg",
+    "data": "2026-12-14T23:12:03.807Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b08bg687l9",
     "titulo": "BATER O WHEY NA COLHER DE PAU NUNCA MAIS",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/jogo-chave-canhao-soquete-sextavada-longa-12-8-24mm-cr-mo-resistente-10pcs/p/mlb67436490",
     "imagem": "img/cfc51b958b6e9dfa.jpg",
     "data": "2026-12-13T19:17:56.567Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/escorredor-de-louca-grande-cozinha-prato-copo-talheres/p/mlb63930365",
-    "titulo": "ESCORREDOR DE LOUÇA QUE NÃO ACUMULA ÁGUA",
-    "loja": "Mercado Livre",
-    "preco": 78.99,
-    "precoAntigo": 189,
-    "cupom": "",
-    "link": "https://meli.la/2FdH9BN",
-    "produto": "https://www.mercadolivre.com.br/escorredor-de-louca-grande-cozinha-prato-copo-talheres/p/mlb63930365",
-    "imagem": "img/f15fe50e4e4dcccc.jpg",
-    "data": "2026-12-13T19:17:40.855Z"
   }
 ]
