@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/408653169/22816294190",
+    "titulo": "BAIXOU DE VERDADE",
+    "loja": "Shopee",
+    "preco": 39.99,
+    "precoAntigo": 69.84,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/408653169/22816294190?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/408653169/22816294190",
+    "imagem": "img/985eb9b911a09b30.jpg",
+    "data": "2026-12-14T16:39:43.299Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/cadeira-escritorio-ergonomica-ergos-presidente-nr-17-preta-rishon-tela-mesh-respiravel-encosto-reclinavel-em-ate-145-apoio-para-os-pes-lombar-ajustavel-em-4-niveis-apoio-de-cabeca-regulavel/p/mlb81569690",
+    "titulo": "CADEIRA ERGONÔMICA PRA VC TRABALHAR OU ESTUDAR CONFORTÁVEL",
+    "loja": "Mercado Livre",
+    "preco": 645,
+    "precoAntigo": 1799,
+    "cupom": "",
+    "link": "https://meli.la/22v8oYZ",
+    "produto": "https://www.mercadolivre.com.br/cadeira-escritorio-ergonomica-ergos-presidente-nr-17-preta-rishon-tela-mesh-respiravel-encosto-reclinavel-em-ate-145-apoio-para-os-pes-lombar-ajustavel-em-4-niveis-apoio-de-cabeca-regulavel/p/mlb81569690",
+    "imagem": "img/405937cff27c7e00.jpg",
+    "data": "2026-12-14T16:37:41.313Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/travesseiro-de-corpo-gigante-ortopedico-100-fibra-siliconada-gestante-gravida-quiropraxia-super-macio-alivia-dor-na-coluna-ziphome/p/mlb77745160",
     "titulo": "NOITE DE SONO MUITO MAIS CONFORTÁVEL",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/relogio-champion-feminino-analogico-prata-com-kit-colar-e-brincos/p/mlb48808745",
     "imagem": "img/f9c1f4a559000220.jpg",
     "data": "2026-12-13T13:02:11.992Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/furadeira-parafusadeira-profissional-21v-sem-fio-2-baterias/up/mlbu1455997053",
-    "titulo": "VEM MONTAR AQUELE ARMÁRIO PARADO",
-    "loja": "Mercado Livre",
-    "preco": 79,
-    "precoAntigo": 199,
-    "cupom": "MIMOTOP",
-    "link": "https://meli.la/2Q4R1m7",
-    "produto": "https://www.mercadolivre.com.br/furadeira-parafusadeira-profissional-21v-sem-fio-2-baterias/up/mlbu1455997053",
-    "imagem": "img/4acb21e64468ec4e.jpg",
-    "data": "2026-12-13T12:58:25.666Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-3-camisetas-masculina-logo-grafitti-oakley/up/mlbu3492037389",
-    "titulo": "KITZÃO DA OAKLEY",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 149,
-    "cupom": "W9MELI",
-    "link": "https://meli.la/1czXTSy",
-    "produto": "https://www.mercadolivre.com.br/kit-3-camisetas-masculina-logo-grafitti-oakley/up/mlbu3492037389",
-    "imagem": "img/b1c93ea3e92296fc.jpg",
-    "data": "2026-12-13T12:53:55.646Z"
   }
 ]
