@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hs4vkrdk",
+    "titulo": "Notebook Positivo Vision P15M AMD Ryzen 3 3200U 8GB RAM 128GB SSD Wi-Fi 6 Windows - Tela 15,6\" Full HD IPS Antirreflexo - Minitela - Permite",
+    "loja": "Amazon",
+    "preco": 28,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HS4VKRDK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hs4vkrdk",
+    "imagem": "img/07c71d5a7d2173e9.jpg",
+    "data": "2026-12-14T13:01:30.412Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-5-camisetas-basicas-masculina-dry-fit-lisa-tradicional/up/mlbu3668108771",
+    "titulo": "5 CAMISETAS PRA VC TREINAR",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://www.mercadolivre.com.br/kit-5-camisetas-basicas-masculina-dry-fit-lisa-tradicional/up/MLBU3668108771?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://www.mercadolivre.com.br/kit-5-camisetas-basicas-masculina-dry-fit-lisa-tradicional/up/mlbu3668108771",
+    "imagem": "img/bc275cc4469091bd.jpg",
+    "data": "2026-12-14T12:53:15.215Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/geladeira-panasonic-446l-black-inox-look-inverter-no-frost/p/mlb65119803",
+    "titulo": "IMAGINA TER UMA DESSA NA COZINHA...",
+    "loja": "Mercado Livre",
+    "preco": 3199,
+    "precoAntigo": null,
+    "cupom": "CORREAQUI",
+    "link": "https://meli.la/16u2bGq",
+    "produto": "https://www.mercadolivre.com.br/geladeira-panasonic-446l-black-inox-look-inverter-no-frost/p/mlb65119803",
+    "imagem": "img/4cbda9a1ff0ab5f8.jpg",
+    "data": "2026-12-14T12:52:30.687Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-7972496688-micro-ondas-electrolux-31l-com-painel-integrado-em-aco-inox-espelhado-220v-mi41s-_jm",
     "titulo": "MICRO-ONDAS DE 31L CABE UMAS 3 MARMITAS DE BOA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kaiak-sonar-masculino-100-ml-natura/up/mlbu3292955663",
     "imagem": "img/e6cb00feee6b8b17.jpg",
     "data": "2026-12-13T00:43:33.698Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1331022593/58214278583",
-    "titulo": "CHEIRINHO BOM O DIA INTEIRO, VC MERECE",
-    "loja": "Shopee",
-    "preco": 39.89,
-    "precoAntigo": 79.9,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1331022593/58214278583?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1331022593/58214278583",
-    "imagem": "img/2dc9577c568185e9.jpg",
-    "data": "2026-12-13T00:41:42.189Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5356285602-jaqueta-feminina-courinho-com-ziper-gola-polo-_jm",
-    "titulo": "JAQUETA DE COURINHO PRA FICAR ESTILOSA NO ROLÊ",
-    "loja": "Mercado Livre",
-    "preco": 50.79,
-    "precoAntigo": 62,
-    "cupom": "",
-    "link": "https://meli.la/16DHuF5",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5356285602-jaqueta-feminina-courinho-com-ziper-gola-polo-_jm",
-    "imagem": "img/041741a61338d24a.jpg",
-    "data": "2026-12-13T00:39:40.628Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/dead-space-ps5-midia-fisica-edicao-padrao-playstation-5-fisico/p/mlb21095843",
-    "titulo": "APAGA A LUZ E BOTA NO PS5",
-    "loja": "Mercado Livre",
-    "preco": 146,
-    "precoAntigo": 189.99,
-    "cupom": "MELIRC",
-    "link": "https://meli.la/2tCR4g1",
-    "produto": "https://www.mercadolivre.com.br/dead-space-ps5-midia-fisica-edicao-padrao-playstation-5-fisico/p/mlb21095843",
-    "imagem": "img/760e7aa6818e1d1b.jpg",
-    "data": "2026-12-13T00:39:39.237Z"
   }
 ]
