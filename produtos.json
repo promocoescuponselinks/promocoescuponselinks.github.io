@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1268034115/56809487169",
+    "titulo": "VALE CADA CENTAVO",
+    "loja": "Shopee",
+    "preco": 34.99,
+    "precoAntigo": 64.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1268034115/56809487169?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1268034115/56809487169",
+    "imagem": "img/a5085e7f071e86a3.jpg",
+    "data": "2026-12-15T07:47:52.496Z"
+  },
+  {
     "id": "ae:1005009278114794",
     "titulo": "Mouse Gamer Sem Fio Inphic A9 Explorer V2 com Display de Nível de Bateria de 500mA, Ergonô",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/relogio-masculino-arabe-preto-fosco-obsidian-quartzo/up/mlbu5769738959",
     "imagem": "img/4505046133c90432.jpg",
     "data": "2026-12-13T22:08:12.982Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/antena-starlink-mini-internet-via-satelite-spacex-kit-compacto-e-portatil/p/mlb79489248",
-    "titulo": "PRA TER INTERNET NO MEIO DO MATO",
-    "loja": "Mercado Livre",
-    "preco": 372,
-    "precoAntigo": null,
-    "cupom": "CONFEREAPROMO",
-    "link": "https://meli.la/1QNoK95",
-    "produto": "https://www.mercadolivre.com.br/antena-starlink-mini-internet-via-satelite-spacex-kit-compacto-e-portatil/p/mlb79489248",
-    "imagem": "img/01fe6c970dd66992.jpg",
-    "data": "2026-12-13T21:47:13.541Z"
   }
 ]
