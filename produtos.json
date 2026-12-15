@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/379048743/22194707826",
+    "titulo": "SUA FILHA VAI ACORDAR CEDO ANIMADA",
+    "loja": "Shopee",
+    "preco": 52,
+    "precoAntigo": 139.99,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/379048743/22194707826?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/379048743/22194707826",
+    "imagem": "img/94beed1b394fb679.jpg",
+    "data": "2026-12-15T21:59:52.490Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/campainha-sem-fio-com-bateria-cib-101s-branca/p/mlb64911296",
+    "titulo": "CHEGA DE GRITARIA NA CALÇADA",
+    "loja": "Mercado Livre",
+    "preco": 44,
+    "precoAntigo": 102,
+    "cupom": "",
+    "link": "https://meli.la/2mAxSyA",
+    "produto": "https://www.mercadolivre.com.br/campainha-sem-fio-com-bateria-cib-101s-branca/p/mlb64911296",
+    "imagem": "img/b087774f09bfa8c7.jpg",
+    "data": "2026-12-15T21:54:08.852Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07gg1fbcx",
+    "titulo": "MELHOR QUE ÓLEO DE COZINHA 👍",
+    "loja": "Amazon",
+    "preco": 18,
+    "precoAntigo": 38,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07GG1FBCX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07gg1fbcx",
+    "imagem": "img/cd9617c11b00be78.jpg",
+    "data": "2026-12-15T21:52:39.737Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/ck-one-essence-parfum-intense-unissex-50ml/up/mlbu3145891626",
+    "titulo": "CK ONE FRESQUINHO E INTENSO PRA ELE E PRA ELA",
+    "loja": "Mercado Livre",
+    "preco": 202.98,
+    "precoAntigo": 499,
+    "cupom": "10OFFPERFUMES",
+    "link": "https://meli.la/12ghvcC",
+    "produto": "https://www.mercadolivre.com.br/ck-one-essence-parfum-intense-unissex-50ml/up/mlbu3145891626",
+    "imagem": "img/bc7e19cd2b26b78a.jpg",
+    "data": "2026-12-15T21:51:42.239Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0fr6n4wwh",
     "titulo": "SWITCH OLED PRA VC PARCELAR 🙏",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/camiseta-masculina-manga-longa-polo-wear/up/mlbu4550501627",
     "imagem": "img/1d5c06da1b6f655e.jpg",
     "data": "2026-12-14T17:38:17.436Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-50-4k-samsung-un50m75hagxzd-mini-led-vision/up/mlbu6073434653",
-    "titulo": "SMART TV MINI LED 4K PRA MARATONAR SÉRIE NAS FÉRIAS",
-    "loja": "Mercado Livre",
-    "preco": 2255,
-    "precoAntigo": 2499,
-    "cupom": "CORREAQUI",
-    "link": "https://meli.la/1sPe3xS",
-    "produto": "https://www.mercadolivre.com.br/smart-tv-50-4k-samsung-un50m75hagxzd-mini-led-vision/up/mlbu6073434653",
-    "imagem": "img/e49e4c8f05a0e0cd.jpg",
-    "data": "2026-12-14T17:37:41.397Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07fgyqckm",
-    "titulo": "SUA LOUÇA LIMPINHA E BRILHANDO 👍",
-    "loja": "Amazon",
-    "preco": 26.72,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07FGYQCKM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07fgyqckm",
-    "imagem": "img/8d38b3319b1c66b4.jpg",
-    "data": "2026-12-14T17:36:02.570Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5977869056-kit-jogo-lencol-queen-400-fios-3-pecas-toque-aveludado-macio-_jm",
-    "titulo": "SUA CAMA QUEEN COM CARINHA DE HOTEL 5 ESTRELAS",
-    "loja": "Mercado Livre",
-    "preco": 33.69,
-    "precoAntigo": 49.9,
-    "cupom": "",
-    "link": "https://meli.la/2kyd2Wn",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5977869056-kit-jogo-lencol-queen-400-fios-3-pecas-toque-aveludado-macio-_jm",
-    "imagem": "img/7fa18ce59f9ab48c.jpg",
-    "data": "2026-12-14T17:35:41.048Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4700283122-esmerilhadeira-lixadeira-angular-880w-115mm-11000rpm-_jm",
-    "titulo": "CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "OPAECONOMIZEI",
-    "link": "https://meli.la/1zCVC2d",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4700283122-esmerilhadeira-lixadeira-angular-880w-115mm-11000rpm-_jm",
-    "imagem": "img/f7b6bb628edbe704.jpg",
-    "data": "2026-12-14T17:34:31.487Z"
   }
 ]
