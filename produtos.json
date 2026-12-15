@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0h31gblmt",
+    "titulo": "FAZER AQUELE ARROZ SOLTINHO 🤌",
+    "loja": "Amazon",
+    "preco": 129,
+    "precoAntigo": 209,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H31GBLMT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h31gblmt",
+    "imagem": "img/f02f4ad80ed817fb.jpg",
+    "data": "2026-12-15T21:05:24.656Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/bone-corrida-aba-curta-ultra-leve-airtech-pro-performance/up/mlbu4596238526",
     "titulo": "BONÉZIN ESTILOSO PRA CORRIDA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mega-3-epa-dha-120-caps-dark-lab/p/mlb60940040",
     "imagem": "img/624588a7daa99bc6.jpg",
     "data": "2026-12-14T16:51:43.482Z"
-  },
-  {
-    "id": "ae:1005007793958038",
-    "titulo": "Relógio de Luxo NIBOSI para Homem à Prova D'água com Data, Dia da Semana, Luminoso, em Aço",
-    "loja": "AliExpress",
-    "preco": 53.49,
-    "precoAntigo": 111.44,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4cguk9L",
-    "produto": "ae:1005007793958038",
-    "imagem": "img/58464c6131c55c23.jpg",
-    "data": "2026-12-14T16:51:41.571Z"
   }
 ]
