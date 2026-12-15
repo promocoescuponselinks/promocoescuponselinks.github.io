@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/sabonete-barra-dove-branco-90g/dp/b07lffgz93",
+    "titulo": "ESSE SABONETE DA DOVE É BOM D+",
+    "loja": "Amazon",
+    "preco": 19,
+    "precoAntigo": 37,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07LFFGZ93?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/sabonete-barra-dove-branco-90g/dp/b07lffgz93",
+    "imagem": "img/d3e5404e8ea037bb.jpg",
+    "data": "2026-12-15T21:13:39.534Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0h31gblmt",
     "titulo": "FAZER AQUELE ARROZ SOLTINHO 🤌",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3855973921-kit-4-tops-alcinha-sem-bojo-academia-fitness-roupas-feminina-_jm",
     "imagem": "img/bcfa6391428b8841.jpg",
     "data": "2026-12-14T16:57:42.928Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mega-3-epa-dha-120-caps-dark-lab/p/mlb60940040",
-    "titulo": "60 CONTO NO ÔMEGA 3 DARK LAB",
-    "loja": "Mercado Livre",
-    "preco": 64,
-    "precoAntigo": 139,
-    "cupom": "",
-    "link": "https://meli.la/1Y4nFYT",
-    "produto": "https://www.mercadolivre.com.br/mega-3-epa-dha-120-caps-dark-lab/p/mlb60940040",
-    "imagem": "img/624588a7daa99bc6.jpg",
-    "data": "2026-12-14T16:51:43.482Z"
   }
 ]
