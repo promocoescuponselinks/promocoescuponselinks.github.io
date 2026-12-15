@@ -1,5 +1,15 @@
 [
   {
+    "codigo": "AVANT20OFF",
+    "desconto": "20% OFF",
+    "info": [
+      "Compra mín.: R$59 | Desconto máx.: R$147"
+    ],
+    "link": "https://meli.la/1vAwE42",
+    "loja": "Mercado Livre",
+    "data": "2026-12-15T20:11:41.008Z"
+  },
+  {
     "codigo": "CUPOMRELAMPAGO",
     "desconto": "30% OFF",
     "info": [
@@ -841,16 +851,6 @@
       "Compra mín.: R$199 | Desconto máx: R$150"
     ],
     "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-04T13:01:59.820Z"
-  },
-  {
-    "codigo": "ECONOMIZEI22",
-    "desconto": "22% OFF",
-    "info": [
-      "Compra mín.: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/1BscroF",
     "loja": "Mercado Livre",
     "data": "2026-12-04T13:01:59.820Z"
   }
