@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d6nlhv8n",
+    "titulo": "HEADSET GAMER DA JBL",
+    "loja": "Amazon",
+    "preco": 148,
+    "precoAntigo": 219,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D6NLHV8N?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d6nlhv8n",
+    "imagem": "img/6325edceb2d289f3.jpg",
+    "data": "2026-12-15T02:07:34.952Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/varal-de-chao-epsilon-3-andares-dobravel-com-rodas/p/mlb60723376",
+    "titulo": "OBRIGATÓRIO PRA QUEM MORA ME AP",
+    "loja": "Mercado Livre",
+    "preco": 65,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/2nqQ81C",
+    "produto": "https://www.mercadolivre.com.br/varal-de-chao-epsilon-3-andares-dobravel-com-rodas/p/mlb60723376",
+    "imagem": "img/1d6ec2465868d2c7.jpg",
+    "data": "2026-12-15T02:03:04.568Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/camiseta-masculina-ess-logo-tee-puma/up/mlbu3319159780",
     "titulo": "PRA QUEM GOSTA MUITO DA PUMA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-7-camisetas-basica-lisa-algodao-premium-masculina/up/mlbu3884832530",
     "imagem": "img/f49b19fdce0dd088.jpg",
     "data": "2026-12-13T21:38:13.111Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3547023142-kit-3-pares-meias-puma-cano-alto-longo-academia-original-_jm",
-    "titulo": "MEIA DA PUMA É MÍDIA D+",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2GZeHKn",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3547023142-kit-3-pares-meias-puma-cano-alto-longo-academia-original-_jm",
-    "imagem": "img/f1f53a2957c80f03.jpg",
-    "data": "2026-12-13T21:36:43.127Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/combo-cuide-se-bem-suspiros-de-amor-7-itens/p/mlb2128269081",
-    "titulo": "NATAL CHEGANDO, JÁ PENSOU NO PRESENTE?",
-    "loja": "Mercado Livre",
-    "preco": 376,
-    "precoAntigo": 472,
-    "cupom": "",
-    "link": "https://meli.la/1xWmWF8",
-    "produto": "https://www.mercadolivre.com.br/combo-cuide-se-bem-suspiros-de-amor-7-itens/p/mlb2128269081",
-    "imagem": "img/c2a03d5fd754cc34.jpg",
-    "data": "2026-12-13T21:23:57.096Z"
   }
 ]
