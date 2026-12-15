@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4104507061-kit-10-pares-meias-zhamaro-algodo-sapatilha-invisivel-_jm",
+    "titulo": "TROQUE SUAS MEIAS FURADAS",
+    "loja": "Mercado Livre",
+    "preco": 58,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://produto.mercadolivre.com.br/MLB-4104507061-kit-10-pares-meias-zhamaro-algodo-sapatilha-invisivel-_JM?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4104507061-kit-10-pares-meias-zhamaro-algodo-sapatilha-invisivel-_jm",
+    "imagem": "img/a0631d0c9bc85e87.jpg",
+    "data": "2026-12-15T13:45:52.224Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5470868995-shorts-vlei-polo-wear-logo-em-silk-masculino-_jm",
+    "titulo": "SHORTINHO DA POLO WEAR",
+    "loja": "Mercado Livre",
+    "preco": 55,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/2d4wPGy",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5470868995-shorts-vlei-polo-wear-logo-em-silk-masculino-_jm",
+    "imagem": "img/f1e6c9020103600d.jpg",
+    "data": "2026-12-15T13:44:22.484Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4689565015-calca-jogger-tactel-masculina-slim-academia-treino-esporte-_jm",
+    "titulo": "CALÇA SLIM DE TACTEL PRA TREINAR CONFORTÁVEL",
+    "loja": "Mercado Livre",
+    "preco": 33.89,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://meli.la/1miksMe",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4689565015-calca-jogger-tactel-masculina-slim-academia-treino-esporte-_jm",
+    "imagem": "img/4b9ffd350a545de4.jpg",
+    "data": "2026-12-15T13:43:42.984Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0gqchrkp2",
     "titulo": "PRECINHO NESSE GLOSS",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b08yzjzf3s",
     "imagem": "img/c992e86bd8ef547c.jpg",
     "data": "2026-12-14T11:21:02.705Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1896345030/58266072558",
-    "titulo": "CAT SHROOMS: GATINHOS E COGUMELOS NA CAMISETA! 🍄🐱",
-    "loja": "Shopee",
-    "preco": 39.9,
-    "precoAntigo": 69.9,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1896345030/58266072558?__mobile__=1&exp_group=rollout&lang=pt-BR&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1896345030/58266072558",
-    "imagem": "img/568daa526673118a.jpg",
-    "data": "2026-12-14T11:10:26.207Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-utensilios-em-silicone-cabo-de-madeira-facas-em-inox/up/mlbu6005516292",
-    "titulo": "KIT DE UTENSÍLIOS EM SILICONE COMPLETO PRA COZINHA",
-    "loja": "Mercado Livre",
-    "preco": 62.77,
-    "precoAntigo": 77.5,
-    "cupom": "",
-    "link": "https://meli.la/2ML6GjL",
-    "produto": "https://www.mercadolivre.com.br/kit-utensilios-em-silicone-cabo-de-madeira-facas-em-inox/up/mlbu6005516292",
-    "imagem": "img/2485aff6dddffdbf.jpg",
-    "data": "2026-12-14T11:05:41.728Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fprgyfcl",
-    "titulo": "HOJE EU VOU ENCHER A CARA",
-    "loja": "Amazon",
-    "preco": 31,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FPRGYFCL?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fprgyfcl",
-    "imagem": "img/16ca7308ad7f163d.jpg",
-    "data": "2026-12-14T11:05:15.892Z"
   }
 ]
