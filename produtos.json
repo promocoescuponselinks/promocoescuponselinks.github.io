@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/licor-amarula-fruit-cream-750ml/dp/b008v6pvbs",
+    "titulo": "ESSA DERRUBA ATÉ ELEFANTE",
+    "loja": "Amazon",
+    "preco": 94.06,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B008V6PVBS?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/licor-amarula-fruit-cream-750ml/dp/b008v6pvbs",
+    "imagem": "img/a71723ed8ee97826.jpg",
+    "data": "2026-12-15T22:28:39.843Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5048420616-camiseta-basica-masculina-slim-koenig-100-algodo-atacado-_jm",
+    "titulo": "24 CONTO NA PEITA PRO DIA A DIA",
+    "loja": "Mercado Livre",
+    "preco": 24,
+    "precoAntigo": 49,
+    "cupom": "GARIMPEI",
+    "link": "https://meli.la/1uRNCVh",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5048420616-camiseta-basica-masculina-slim-koenig-100-algodo-atacado-_jm",
+    "imagem": "img/701faed70267713f.jpg",
+    "data": "2026-12-15T22:26:26.497Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/pipoqueira-eletrica-zero-gordura-1200w-cor-vermelho/p/mlb36454734",
+    "titulo": "CHEGA DE PAGAR 50 REAIS EM UM BALDE",
+    "loja": "Mercado Livre",
+    "preco": 74.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1pADB8L",
+    "produto": "https://www.mercadolivre.com.br/pipoqueira-eletrica-zero-gordura-1200w-cor-vermelho/p/mlb36454734",
+    "imagem": "img/dc176128042b3d4b.jpg",
+    "data": "2026-12-15T22:22:39.128Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0dc74428b",
     "titulo": "ESSE ÓLEO É MUITO BOM MENINAS",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/vitamina-b12-growth-supplements-vitaminas-vit-b12-em-capsula-sem-sabor-x-100g-de-120-un/p/mlb43780745",
     "imagem": "img/86994fac5f78a0c6.jpg",
     "data": "2026-12-14T17:51:41.249Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/uomini-spirit-desodorante-colonia-100ml/p/mlb40336256",
-    "titulo": "PRECINHO NO UOMINI SPIRIT MARCANTE PRO TEU DIA A DIA",
-    "loja": "Mercado Livre",
-    "preco": 91,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/2XNoqUh",
-    "produto": "https://www.mercadolivre.com.br/uomini-spirit-desodorante-colonia-100ml/p/mlb40336256",
-    "imagem": "img/1f41e650d0d82c20.jpg",
-    "data": "2026-12-14T17:49:41.749Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gj7g5qnc",
-    "titulo": "SOBREMESA DO ALMOÇO PRA VOCÊS",
-    "loja": "Amazon",
-    "preco": 57,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GJ7G5QNC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gj7g5qnc",
-    "imagem": "img/7b79164e880523ff.jpg",
-    "data": "2026-12-14T17:48:05.024Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/beta-alanina-250g-growth-supplements-sem-sabor-em-po/p/mlb20302850",
-    "titulo": "BETA ALANINA DA GROWTH NO PREÇÃO",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/1XhLWoK",
-    "produto": "https://www.mercadolivre.com.br/beta-alanina-250g-growth-supplements-sem-sabor-em-po/p/mlb20302850",
-    "imagem": "img/5c3857a3a2092b59.jpg",
-    "data": "2026-12-14T17:48:02.059Z"
   }
 ]
