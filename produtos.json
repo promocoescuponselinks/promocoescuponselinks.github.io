@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hlmmd7j3",
+    "titulo": "NOVO SABOR DO DOWNY",
+    "loja": "Amazon",
+    "preco": 24,
+    "precoAntigo": 32,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HLMMD7J3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hlmmd7j3",
+    "imagem": "img/dc936b8e1d2d6430.jpg",
+    "data": "2026-12-15T11:47:22.807Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07y1ntk1z",
+    "titulo": "ÓLEO WELLA LIGHT NO PREÇÃO",
+    "loja": "Amazon",
+    "preco": 96,
+    "precoAntigo": 209,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07Y1NTK1Z?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07y1ntk1z",
+    "imagem": "img/ab9cd184948e14eb.jpg",
+    "data": "2026-12-15T11:42:54.364Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/suplemento-po-darkness-nutricionalesportivo-pre-treino-beta-alanina-vasculor-muscle-pump-volumizer-300g-maca-verde/p/mlb45860759",
     "titulo": "PRA TREINAR COM SANGUE NOS OLHOS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/one-million-200ml-edt-paco-rabanne-original-selo-adipec-12x-sem-juros/up/mlbu1093721976",
     "imagem": "img/f188b041390126c3.jpg",
     "data": "2026-12-13T22:44:12.875Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/maquina-de-lavar-branca-consul-12kg-com-dosagem-economica-e-cor-branco-110v/p/mlb59322248",
-    "titulo": "PREÇÃO NA MÁQUINA DE LAVAR DE 12KG",
-    "loja": "Mercado Livre",
-    "preco": 1291,
-    "precoAntigo": null,
-    "cupom": "NKMELI",
-    "link": "https://meli.la/2Lit4Fg",
-    "produto": "https://www.mercadolivre.com.br/maquina-de-lavar-branca-consul-12kg-com-dosagem-economica-e-cor-branco-110v/p/mlb59322248",
-    "imagem": "img/ea4ba0e4e717ee27.jpg",
-    "data": "2026-12-13T22:41:12.990Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3751983147-palmilha-de-altissimo-conforto-4d-tnis-sapatos-ortopedica-_jm",
-    "titulo": "PALMILHA ORTOPÉDICA PRA TU ANDAR COM CONFORTO",
-    "loja": "Mercado Livre",
-    "preco": 24,
-    "precoAntigo": 58.9,
-    "cupom": "",
-    "link": "https://meli.la/1frtFVJ",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3751983147-palmilha-de-altissimo-conforto-4d-tnis-sapatos-ortopedica-_jm",
-    "imagem": "img/fb91a226168a4080.jpg",
-    "data": "2026-12-13T22:39:40.672Z"
   }
 ]
