@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4100922067-meia-calca-fio-80-opaca-preta-peluciada-cintura-alta-termica-_jm",
+    "titulo": "VOLTOU A MEIA CALÇA FAMOSINHA",
+    "loja": "Mercado Livre",
+    "preco": 20,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/1XSnBmL",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4100922067-meia-calca-fio-80-opaca-preta-peluciada-cintura-alta-termica-_jm",
+    "imagem": "img/d760b8c5878d2693.jpg",
+    "data": "2026-12-15T23:29:24.361Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mochila-esportiva-defender-adidas/up/mlbu3938350639",
     "titulo": "MOCHILINHA DA 3 LISTRAS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/balanca-digital-corporal-bioimpedancia-aplicativo-bluetooth-relaxmedic/p/mlb21814751",
     "imagem": "img/56b3b080eb29ae0c.jpg",
     "data": "2026-12-14T18:24:47.604Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1791860951/23899854166",
-    "titulo": "PREÇO BOM DEMAIS",
-    "loja": "Shopee",
-    "preco": 68,
-    "precoAntigo": 156.55,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1791860951/23899854166?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1791860951/23899854166",
-    "imagem": "img/e3bb889dae476639.jpg",
-    "data": "2026-12-14T18:21:52.044Z"
   }
 ]
