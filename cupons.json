@@ -1,5 +1,27 @@
 [
   {
+    "codigo": "VEMAGORA",
+    "desconto": "8% OFF",
+    "info": [
+      "Eletrodómesticos",
+      "Compra mínima: R$199 | Desconto máx: R$100"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-15T13:01:40.513Z"
+  },
+  {
+    "codigo": "VALEPROMOS",
+    "desconto": "8% OFF",
+    "info": [
+      "Tech",
+      "Compra mínima: R$199 | Desconto máx: R$100"
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-15T13:01:40.513Z"
+  },
+  {
     "codigo": "OFERTAEXCLUSIVAML25",
     "desconto": "25% OFF",
     "info": [
@@ -829,27 +851,5 @@
     "link": "https://meli.la/2vTBQBB",
     "loja": "Mercado Livre",
     "data": "2026-12-03T13:31:13.126Z"
-  },
-  {
-    "codigo": "SOECONOMIA25",
-    "desconto": "25% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500",
-      "Válido até 21.01, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://meli.la/1EcY96U",
-    "loja": "Mercado Livre",
-    "data": "2026-12-03T13:31:13.126Z"
-  },
-  {
-    "codigo": "CASAMELI",
-    "desconto": "10% OFF",
-    "info": [
-      "Eletrodomésticos",
-      "Compra mínima: R$199 | Desconto máx: R$150"
-    ],
-    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-03T13:05:11.257Z"
   }
 ]
