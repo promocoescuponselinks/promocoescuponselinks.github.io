@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b09k5gkhsk",
+    "titulo": "SEU QUARTO IGUAL A VIA LACTEA, cuidado intolerantes a lactose",
+    "loja": "Amazon",
+    "preco": 34,
+    "precoAntigo": 59,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09K5GKHSK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09k5gkhsk",
+    "imagem": "img/c71dc3875eb51b5d.jpg",
+    "data": "2026-12-15T14:15:53.441Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/nivea-locao-deo-hidratante-corporal-milk-400ml-72h-de-hidratacao-cuidado-intensivo/p/mlb18391232",
     "titulo": "HIDRATANTE NIVEA NO PREÇÃO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/caixa-de-espera-passagem-split-branca-ar-condicionado-28-x-11-x-75/p/mlb2125736174",
     "imagem": "img/053938dd25c40d73.jpg",
     "data": "2026-12-14T12:00:47.973Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/alpino-achocolatado-em-p%c3%b3-1kg/dp/b07xtft7g1",
-    "titulo": "BAIXOU O ALPINO, É SURREAL DE BOM",
-    "loja": "Amazon",
-    "preco": 18,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07XTFT7G1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/alpino-achocolatado-em-p%c3%b3-1kg/dp/b07xtft7g1",
-    "imagem": "img/29a30b9bee1ea1bf.jpg",
-    "data": "2026-12-14T12:00:00.783Z"
   }
 ]
