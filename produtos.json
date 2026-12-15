@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/553989679/23592617071",
+    "titulo": "OLHA O PREÇO DISSO",
+    "loja": "Shopee",
+    "preco": 71,
+    "precoAntigo": 84.12,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/553989679/23592617071?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/553989679/23592617071",
+    "imagem": "img/9ed5b2608b370004.jpg",
+    "data": "2026-12-15T15:27:54.265Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/el%c3%a9trico-port%c3%a1til-cooktop-elgin-double/dp/b0dcm31sdg",
+    "titulo": "FOGÃO ELÉTRICO PORTÁTIL NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 64,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DCM31SDG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/el%c3%a9trico-port%c3%a1til-cooktop-elgin-double/dp/b0dcm31sdg",
+    "imagem": "img/f42503cb15b325a3.jpg",
+    "data": "2026-12-15T15:25:42.714Z"
+  },
+  {
+    "id": "ae:1005010724623265",
+    "titulo": "Fones de Ouvido Sem Fio Baseus Bowie MC2 AIR Clip-on TWS, Fones de Ouvido Bluetooth 6.0, F",
+    "loja": "AliExpress",
+    "preco": 209.46,
+    "precoAntigo": 343.9,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3wBHAYv",
+    "produto": "ae:1005010724623265",
+    "imagem": "img/8b8c073d71c5e327.jpg",
+    "data": "2026-12-15T15:21:40.985Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-fila-maxxi-lite-masculino-esportivo-corrida-treino/up/mlbu4022805575",
     "titulo": "FILA MAXXI LITE PRA CORRER E TREINAR",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-nike-downshifter-14-masculino/up/mlbu3801552147",
     "imagem": "img/cafb1ac99bff040c.jpg",
     "data": "2026-12-14T12:26:16.556Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cesto-roupas-grid-49l-tampa-bambu-cg455bgf-ou-cor-bege/p/mlb26835625",
-    "titulo": "CESTO DE ROUPA QUE ESCONDE A BAGUNÇA",
-    "loja": "Mercado Livre",
-    "preco": 68.15,
-    "precoAntigo": 175.99,
-    "cupom": "",
-    "link": "https://meli.la/2HaZrKd",
-    "produto": "https://www.mercadolivre.com.br/cesto-roupas-grid-49l-tampa-bambu-cg455bgf-ou-cor-bege/p/mlb26835625",
-    "imagem": "img/ef2ebe141d1aa30b.jpg",
-    "data": "2026-12-14T12:25:41.923Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lava-loucas-brastemp-8-servicos-inox-blf08bs/p/mlb19628776",
-    "titulo": "O MAIOR FACILITADOR DA VIDA",
-    "loja": "Mercado Livre",
-    "preco": 1571,
-    "precoAntigo": null,
-    "cupom": "CORREAQUI",
-    "link": "https://meli.la/1aTxRit",
-    "produto": "https://www.mercadolivre.com.br/lava-loucas-brastemp-8-servicos-inox-blf08bs/p/mlb19628776",
-    "imagem": "img/4f47188163b32a11.jpg",
-    "data": "2026-12-14T12:25:30.710Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-banderas-blue-seduction-eau-de-toilette-200-ml-masculino/p/mlb36512204",
-    "titulo": "FRESCOR ABSURDO",
-    "loja": "Mercado Livre",
-    "preco": 170,
-    "precoAntigo": 319,
-    "cupom": "",
-    "link": "https://meli.la/2pdTCJM",
-    "produto": "https://www.mercadolivre.com.br/perfume-banderas-blue-seduction-eau-de-toilette-200-ml-masculino/p/mlb36512204",
-    "imagem": "img/c053046023c1093d.jpg",
-    "data": "2026-12-14T12:23:16.106Z"
   }
 ]
