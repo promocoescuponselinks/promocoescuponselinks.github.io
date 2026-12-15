@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/mochila-esportiva-defender-adidas/up/mlbu3938350639",
+    "titulo": "MOCHILINHA DA 3 LISTRAS",
+    "loja": "Mercado Livre",
+    "preco": 130,
+    "precoAntigo": 349,
+    "cupom": "",
+    "link": "https://meli.la/2R753pz",
+    "produto": "https://www.mercadolivre.com.br/mochila-esportiva-defender-adidas/up/mlbu3938350639",
+    "imagem": "img/897ad32182ceca16.jpg",
+    "data": "2026-12-15T23:05:29.799Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/whey-protein-concentrado-450g-growth-supplements/up/mlbu3933342996",
+    "titulo": "ATENÇÃO FANBOYS DA GROWTH",
+    "loja": "Mercado Livre",
+    "preco": 69.1,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2sZLwZV",
+    "produto": "https://www.mercadolivre.com.br/whey-protein-concentrado-450g-growth-supplements/up/mlbu3933342996",
+    "imagem": "img/48aa49009e110421.jpg",
+    "data": "2026-12-15T23:05:27.423Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/pillow-toque-plumas-casa-dona/dp/b0d98rfqty",
+    "titulo": "SIM, EU CONTEI E TEM MESMO 400 FIOS",
+    "loja": "Amazon",
+    "preco": 132.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D98RFQTY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/pillow-toque-plumas-casa-dona/dp/b0d98rfqty",
+    "imagem": "img/40e4d53da54fd79e.jpg",
+    "data": "2026-12-15T23:05:25.235Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/fone-de-ouvido-on-ear-jbl-tune-530bt-jbl-pure-bass-drivers-de-33-mm-bluetooth-60-multiponto-2-microfones-beamforming-carga-rapida-ate-76h-de-bateria-e-app-jbl-headphones-azul/p/mlb72269165",
     "titulo": "JBL PRA QUEM GOSTA DE SONZÃO, mas sem compartilhar com o resto do ônibus",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/1791860951/23899854166",
     "imagem": "img/e3bb889dae476639.jpg",
     "data": "2026-12-14T18:21:52.044Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1931982151-kit-com-10-cuecas-boxer-algodo-cotton-masculina-adulto-mash-_jm",
-    "titulo": "PREÇÃO NAS CUECAS DA MASH",
-    "loja": "Mercado Livre",
-    "preco": 128,
-    "precoAntigo": 339,
-    "cupom": "MELICY",
-    "link": "https://meli.la/1zV3aY3",
-    "produto": "https://produto.mercadolivre.com.br/mlb-1931982151-kit-com-10-cuecas-boxer-algodo-cotton-masculina-adulto-mash-_jm",
-    "imagem": "img/278183a8b95a470a.jpg",
-    "data": "2026-12-14T18:21:49.979Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/astronauta-para-teto-galaxia-com-caixa-de-som-bluetooth-e-luz-noturna-led/p/mlb26806376",
-    "titulo": "CÉU ESTRELADO E SOM DE CHUVA",
-    "loja": "Mercado Livre",
-    "preco": 47,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1NpaVZn",
-    "produto": "https://www.mercadolivre.com.br/astronauta-para-teto-galaxia-com-caixa-de-som-bluetooth-e-luz-noturna-led/p/mlb26806376",
-    "imagem": "img/f7a339ff25afe438.jpg",
-    "data": "2026-12-14T18:21:47.331Z"
-  },
-  {
-    "id": "ae:1005006678037591",
-    "titulo": "Lenovo-Fones de Ouvido Esportivos Sem Fio com Microfone, Controle de Botão, Display LED Po",
-    "loja": "AliExpress",
-    "preco": 58.29,
-    "precoAntigo": 121.44,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3OwuqfJ",
-    "produto": "ae:1005006678037591",
-    "imagem": "img/9ba9812a7e9ee1a2.jpg",
-    "data": "2026-12-14T18:21:41.738Z"
   }
 ]
