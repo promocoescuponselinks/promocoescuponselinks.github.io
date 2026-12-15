@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/432634661/58251418366",
+    "titulo": "PEGA ESSE",
+    "loja": "Shopee",
+    "preco": 24.66,
+    "precoAntigo": 24.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/432634661/58251418366?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/432634661/58251418366",
+    "imagem": "img/bf23d03926ba1e4d.jpg",
+    "data": "2026-12-15T08:09:43.491Z"
+  },
+  {
     "id": "ae:1005012985017979",
     "titulo": "Brinquedo Fidget Clicker com Interruptor Mecânico, Keycap Iluminado DIY Impresso em 3D, In",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/frigideira-ichef-home-saute-petit-20cm-shark-series-cor-azul/p/mlb36436899",
     "imagem": "img/b808123f42370352.jpg",
     "data": "2026-12-13T22:17:41.122Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/carro-modelo-lego-technic-ferrari-fxx-k-brinquedo-42212/p/mlb49991298",
-    "titulo": "MONTAR FERRARI NA MESA DA SALA",
-    "loja": "Mercado Livre",
-    "preco": 334,
-    "precoAntigo": 559,
-    "cupom": "RNMELI",
-    "link": "https://meli.la/2YW7W4m",
-    "produto": "https://www.mercadolivre.com.br/carro-modelo-lego-technic-ferrari-fxx-k-brinquedo-42212/p/mlb49991298",
-    "imagem": "img/3cc902b543b830ae.jpg",
-    "data": "2026-12-13T22:12:43.467Z"
   }
 ]
