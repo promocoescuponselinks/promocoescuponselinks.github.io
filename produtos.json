@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/bone-corrida-aba-curta-ultra-leve-airtech-pro-performance/up/mlbu4596238526",
+    "titulo": "BONÉZIN ESTILOSO PRA CORRIDA",
+    "loja": "Mercado Livre",
+    "preco": 48,
+    "precoAntigo": 109,
+    "cupom": "",
+    "link": "https://meli.la/2RYn7rv",
+    "produto": "https://www.mercadolivre.com.br/bone-corrida-aba-curta-ultra-leve-airtech-pro-performance/up/mlbu4596238526",
+    "imagem": "img/c47c65582d27d161.jpg",
+    "data": "2026-12-15T20:54:09.250Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/jagermeister-aperitivo-700-ml/dp/b07x6hw8nh",
+    "titulo": "ESSE AÍ QUE FAZ O URUBU PERDER O RUMO",
+    "loja": "Amazon",
+    "preco": 106,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07X6HW8NH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/jagermeister-aperitivo-700-ml/dp/b07x6hw8nh",
+    "imagem": "img/f4ab484b86c3d92b.jpg",
+    "data": "2026-12-15T20:51:54.328Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4043167233-sapato-tnis-redley-casual-originals-presente-exclusivo-_jm",
     "titulo": "O FAMOSO VANS DO BAIXA RENDA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005007793958038",
     "imagem": "img/58464c6131c55c23.jpg",
     "data": "2026-12-14T16:51:41.571Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-dark-lab-premium-pure-em-po-sem-sabor-x-500g/p/mlb26796581",
-    "titulo": "49 CONTO NA CREATINA PURA DARK LAB",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/2bxv1Yg",
-    "produto": "https://www.mercadolivre.com.br/creatina-dark-lab-premium-pure-em-po-sem-sabor-x-500g/p/mlb26796581",
-    "imagem": "img/c9dcdaf8cc926b10.jpg",
-    "data": "2026-12-14T16:47:42.883Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/teclado-mecanico-redragon-fizz-rgb-qwerty-blue-k617-preto-portugues-brasil/p/mlb19487640",
-    "titulo": "TECLADO MECÂNICO COM RGB E PREÇO EM CONTA",
-    "loja": "Mercado Livre",
-    "preco": 165,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/31YB8xU",
-    "produto": "https://www.mercadolivre.com.br/teclado-mecanico-redragon-fizz-rgb-qwerty-blue-k617-preto-portugues-brasil/p/mlb19487640",
-    "imagem": "img/e96c8989c2474f22.jpg",
-    "data": "2026-12-14T16:45:41.223Z"
   }
 ]
