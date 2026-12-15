@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4043167233-sapato-tnis-redley-casual-originals-presente-exclusivo-_jm",
+    "titulo": "O FAMOSO VANS DO BAIXA RENDA",
+    "loja": "Mercado Livre",
+    "preco": 138,
+    "precoAntigo": 259,
+    "cupom": "",
+    "link": "https://meli.la/1DvFJDm",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4043167233-sapato-tnis-redley-casual-originals-presente-exclusivo-_jm",
+    "imagem": "img/033a1c5215da28e3.jpg",
+    "data": "2026-12-15T20:34:39.100Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b01erttv5o",
     "titulo": "SEU FINAL DE ANO MERECE",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/teclado-mecanico-redragon-fizz-rgb-qwerty-blue-k617-preto-portugues-brasil/p/mlb19487640",
     "imagem": "img/e96c8989c2474f22.jpg",
     "data": "2026-12-14T16:45:41.223Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cdj5dq7m",
-    "titulo": "PÃOZINHO NA CHAPA É A ELITE",
-    "loja": "Amazon",
-    "preco": 62.98,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CDJ5DQ7M?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cdj5dq7m",
-    "imagem": "img/755103fa3748463d.jpg",
-    "data": "2026-12-14T16:43:31.628Z"
   }
 ]
