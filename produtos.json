@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005012985017979",
+    "titulo": "Brinquedo Fidget Clicker com Interruptor Mecânico, Keycap Iluminado DIY Impresso em 3D, In",
+    "loja": "AliExpress",
+    "preco": 12.48,
+    "precoAntigo": 26.57,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3dVaXjL",
+    "produto": "ae:1005012985017979",
+    "imagem": "img/b49842e4c32643ab.jpg",
+    "data": "2026-12-15T07:51:40.980Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1268034115/56809487169",
     "titulo": "VALE CADA CENTAVO",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/carro-modelo-lego-technic-ferrari-fxx-k-brinquedo-42212/p/mlb49991298",
     "imagem": "img/3cc902b543b830ae.jpg",
     "data": "2026-12-13T22:12:43.467Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-masculino-arabe-preto-fosco-obsidian-quartzo/up/mlbu5769738959",
-    "titulo": "SABE VER HORAS EM ÁRABE?",
-    "loja": "Mercado Livre",
-    "preco": 43,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1ytZ9oo",
-    "produto": "https://www.mercadolivre.com.br/relogio-masculino-arabe-preto-fosco-obsidian-quartzo/up/mlbu5769738959",
-    "imagem": "img/4505046133c90432.jpg",
-    "data": "2026-12-13T22:08:12.982Z"
   }
 ]
