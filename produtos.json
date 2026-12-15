@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5552267034-camiseta-basica-masculina-100-algodo-lisa-_jm",
+    "titulo": "BÁSICA PRO DIA A DIA",
+    "loja": "Mercado Livre",
+    "preco": 23,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://meli.la/1aTYyZn",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5552267034-camiseta-basica-masculina-100-algodo-lisa-_jm",
+    "imagem": "img/abcb040888139d89.jpg",
+    "data": "2026-12-15T15:37:38.205Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/conjunto-masculino-linho-camisa-shorts-mauricinho-com-bolso/up/mlbu5330314947",
+    "titulo": "CONJUNTO PRA PASSAR A VIRADA NA PRAIA",
+    "loja": "Mercado Livre",
+    "preco": 79,
+    "precoAntigo": 189,
+    "cupom": "",
+    "link": "https://meli.la/2LXjobz",
+    "produto": "https://www.mercadolivre.com.br/conjunto-masculino-linho-camisa-shorts-mauricinho-com-bolso/up/mlbu5330314947",
+    "imagem": "img/b4a1755319163472.jpg",
+    "data": "2026-12-15T15:34:38.149Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/553989679/23592617071",
     "titulo": "OLHA O PREÇO DISSO",
     "loja": "Shopee",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/micro-ondas-electrolux-31l-com-painel-integrado-em-aco-inox-espelhado-220v-mi41s/p/mlb18363111",
     "imagem": "img/15cf2ffa04091c0c.jpg",
     "data": "2026-12-14T12:31:34.078Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-a-bateria-21v-38-bivolt-1400-rpm-com-acessorios-e-maleta-tb-21pzw-the-black-tools/p/mlb60012839",
-    "titulo": "FURA, PARAFUSA E AINDA VEM COM MALETA PRA GUARDAR TUDO",
-    "loja": "Mercado Livre",
-    "preco": 106.2,
-    "precoAntigo": 259.9,
-    "cupom": "0HMELI",
-    "link": "https://meli.la/2fioWcx",
-    "produto": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-a-bateria-21v-38-bivolt-1400-rpm-com-acessorios-e-maleta-tb-21pzw-the-black-tools/p/mlb60012839",
-    "imagem": "img/bd688d38bdcdda64.jpg",
-    "data": "2026-12-14T12:27:41.316Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-nike-downshifter-14-masculino/up/mlbu3801552147",
-    "titulo": "DOWNSHIFTER 14 PRA CORRER",
-    "loja": "Mercado Livre",
-    "preco": 349,
-    "precoAntigo": 449,
-    "cupom": "",
-    "link": "https://meli.la/2qKZZfX",
-    "produto": "https://www.mercadolivre.com.br/tenis-nike-downshifter-14-masculino/up/mlbu3801552147",
-    "imagem": "img/cafb1ac99bff040c.jpg",
-    "data": "2026-12-14T12:26:16.556Z"
   }
 ]
