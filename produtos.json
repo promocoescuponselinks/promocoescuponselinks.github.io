@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07fn1mzbh",
+    "titulo": "TEM DUELO DE DUALSHOCK NO XET?",
+    "loja": "Amazon",
+    "preco": 199,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07FN1MZBH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07fn1mzbh",
+    "imagem": "img/d193de2139b32a80.jpg",
+    "data": "2026-12-15T01:41:20.480Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/whey-protein-soldiers-nutrition-em-po-sabor-morango-x-900g/p/mlb74125007",
     "titulo": "WHEY DE MUIANGO (ler com a voz do Pica-Pau)",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-4-cuecas-boxer-sem-costura-algodao-zorba/up/mlbu3451451010",
     "imagem": "img/31ff2fda87c32d09.jpg",
     "data": "2026-12-13T20:49:26.727Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08126bhf2",
-    "titulo": "CADÊ OS COLECIONADORES DE RELÓGIO?",
-    "loja": "Amazon",
-    "preco": 43,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08126BHF2?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08126bhf2",
-    "imagem": "img/c0dcdcbcd0713c22.jpg",
-    "data": "2026-12-13T20:46:28.618Z"
   }
 ]
