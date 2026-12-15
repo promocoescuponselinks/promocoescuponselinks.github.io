@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/pacotes-especial-chapada-classico-capara%c3%b3/dp/b0f1w51rzs",
+    "titulo": "SEM CAFÉ NÃO DAR PRA VIVER",
+    "loja": "Amazon",
+    "preco": 102.79,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F1W51RZS?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/pacotes-especial-chapada-classico-capara%c3%b3/dp/b0f1w51rzs",
+    "imagem": "img/8484fb324f4fe104.jpg",
+    "data": "2026-12-15T23:38:24.861Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4318346457-camiseta-masculina-manga-curta-xadrez-tric-leve-elegante-_jm",
+    "titulo": "CAMISA DE TRICÔ É ELITE",
+    "loja": "Mercado Livre",
+    "preco": 68,
+    "precoAntigo": 98,
+    "cupom": "",
+    "link": "https://meli.la/14EuG1k",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4318346457-camiseta-masculina-manga-curta-xadrez-tric-leve-elegante-_jm",
+    "imagem": "img/6a04427ae6faa47d.jpg",
+    "data": "2026-12-15T23:33:54.642Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4100922067-meia-calca-fio-80-opaca-preta-peluciada-cintura-alta-termica-_jm",
     "titulo": "VOLTOU A MEIA CALÇA FAMOSINHA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/lavadora-de-alta-pressao-vap-portatil-sem-fio-bateria-lava-jato-eletrica-recarregavel-p-lavar-carro-moto-quintal-c-2-baterias-quicko-bico-mangueira-dispenser-de-sabao-lavadora-alta-pressao-portatil/p/mlb77843005",
     "imagem": "img/d12d7c828c6d2d89.jpg",
     "data": "2026-12-14T18:43:31.767Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/siage-nutri-acidcomplex-sh-cd-oleo-em-creme-30ml/p/mlb2112696259",
-    "titulo": "PRA FICAR COM CABELO DE COMERCIAL",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/1ESVWvN",
-    "produto": "https://www.mercadolivre.com.br/siage-nutri-acidcomplex-sh-cd-oleo-em-creme-30ml/p/mlb2112696259",
-    "imagem": "img/e8937fc7fa150714.jpg",
-    "data": "2026-12-14T18:42:46.826Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/balanca-digital-corporal-bioimpedancia-aplicativo-bluetooth-relaxmedic/p/mlb21814751",
-    "titulo": "BALANÇA C/ BIOIMPEDÂNCIA",
-    "loja": "Mercado Livre",
-    "preco": 85,
-    "precoAntigo": 279,
-    "cupom": "MELICY",
-    "link": "https://meli.la/2A8Pmyy",
-    "produto": "https://www.mercadolivre.com.br/balanca-digital-corporal-bioimpedancia-aplicativo-bluetooth-relaxmedic/p/mlb21814751",
-    "imagem": "img/56b3b080eb29ae0c.jpg",
-    "data": "2026-12-14T18:24:47.604Z"
   }
 ]
