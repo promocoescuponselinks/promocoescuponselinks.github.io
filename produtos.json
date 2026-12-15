@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/forno-fryer-oster-13l-1800w-digital-pro-8-em-1-tela-touch/p/mlb75545052",
+    "titulo": "FORNO + AIR FRYER GIGANTE",
+    "loja": "Mercado Livre",
+    "preco": 413,
+    "precoAntigo": 699,
+    "cupom": "MELI8R",
+    "link": "https://meli.la/1nuXHUD",
+    "produto": "https://www.mercadolivre.com.br/forno-fryer-oster-13l-1800w-digital-pro-8-em-1-tela-touch/p/mlb75545052",
+    "imagem": "img/b5e1dfdc22cbaeb4.jpg",
+    "data": "2026-12-15T12:21:07.575Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/monitor-gamer-238-acer-nitro-com-tela-full-hd-240hz-ips-resposta-de-1ms-gtog-amd-freesync-premium-contraste-30001-design-zeroframe-entradas-hdmi-e-displayport-kg240y-w3biip/p/mlb66056941",
+    "titulo": "240HZ POR MENOS DE 650 PRA TU VIRAR O FALLEN NO CS! 🎯🖥️",
+    "loja": "Mercado Livre",
+    "preco": 641,
+    "precoAntigo": 1099,
+    "cupom": "VALEPROMOS",
+    "link": "https://meli.la/1gaspFE",
+    "produto": "https://www.mercadolivre.com.br/monitor-gamer-238-acer-nitro-com-tela-full-hd-240hz-ips-resposta-de-1ms-gtog-amd-freesync-premium-contraste-30001-design-zeroframe-entradas-hdmi-e-displayport-kg240y-w3biip/p/mlb66056941",
+    "imagem": "img/68a13a958165730b.jpg",
+    "data": "2026-12-15T12:19:41.466Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/cetaphil-optimal-hydration-water-gel-hidratante-facial-para-todos-os-tipos-de-pele-48g-hidratacao-prolongada-72h-refrescante/p/mlb23039283",
+    "titulo": "HIDRATANTE FACIAL CETAPHIL",
+    "loja": "Mercado Livre",
+    "preco": 92,
+    "precoAntigo": 155,
+    "cupom": "NATALCETAPHIL",
+    "link": "https://meli.la/1SmaCjL",
+    "produto": "https://www.mercadolivre.com.br/cetaphil-optimal-hydration-water-gel-hidratante-facial-para-todos-os-tipos-de-pele-48g-hidratacao-prolongada-72h-refrescante/p/mlb23039283",
+    "imagem": "img/d3615ff402c957bb.jpg",
+    "data": "2026-12-15T12:12:07.927Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07mbxdb51",
     "titulo": "32 REAIS CADA DOWNY, esse é pra estocar",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/quebra-sol-para-brisa-carro-protetor-solar-quebra-sol-eletro/up/mlbu4280359406",
     "imagem": "img/fd32c06eb2fdb4d4.jpg",
     "data": "2026-12-14T00:00:43.564Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-presente-avon-ana-castela-boiadeira-gloss-labial-a-boiadeira-sacola-especial-p/up/mlbu5732921415",
-    "titulo": "PRESENTE PRA FÃ DA BOIADEIRA",
-    "loja": "Mercado Livre",
-    "preco": 35,
-    "precoAntigo": 56,
-    "cupom": "",
-    "link": "https://meli.la/2nUUBsW",
-    "produto": "https://www.mercadolivre.com.br/kit-presente-avon-ana-castela-boiadeira-gloss-labial-a-boiadeira-sacola-especial-p/up/mlbu5732921415",
-    "imagem": "img/0c64769432f31901.jpg",
-    "data": "2026-12-13T23:53:58.273Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5304338446-kit-6-pares-meia-puma-colors-heart-cano-medio-feminino-_jm",
-    "titulo": "SEIS PARES, ADEUS MEIA SOLTEIRA",
-    "loja": "Mercado Livre",
-    "preco": 167,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1fC2pzL",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5304338446-kit-6-pares-meia-puma-colors-heart-cano-medio-feminino-_jm",
-    "imagem": "img/e6f496a8f98c8aea.jpg",
-    "data": "2026-12-13T23:52:28.639Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0g1tvjwrr",
-    "titulo": "PREÇÃO NO COMBO DA SAMSUNG",
-    "loja": "Amazon",
-    "preco": 1324,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0G1TVJWRR?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0g1tvjwrr",
-    "imagem": "img/9d6ff712d74022a2.jpg",
-    "data": "2026-12-13T23:43:29.606Z"
   }
 ]
