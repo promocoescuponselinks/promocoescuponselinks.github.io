@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/whey-protein-soldiers-nutrition-em-po-sabor-morango-x-900g/p/mlb74125007",
+    "titulo": "WHEY DE MUIANGO (ler com a voz do Pica-Pau)",
+    "loja": "Mercado Livre",
+    "preco": 72.9,
+    "precoAntigo": 110.9,
+    "cupom": "",
+    "link": "https://meli.la/32WQUmN",
+    "produto": "https://www.mercadolivre.com.br/whey-protein-soldiers-nutrition-em-po-sabor-morango-x-900g/p/mlb74125007",
+    "imagem": "img/23abea799709d1fa.jpg",
+    "data": "2026-12-15T00:55:42.471Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5579293332-kit-com-3-conjuntos-academia-masculino-dry-fit-shortscamisa-_jm",
     "titulo": "CHEGA DE TREINAR COM A CAMISA DE TIME DO SEU BAIRRO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b08126bhf2",
     "imagem": "img/c0dcdcbcd0713c22.jpg",
     "data": "2026-12-13T20:46:28.618Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1600988094/23694486645",
-    "titulo": "TÁ DADO",
-    "loja": "Shopee",
-    "preco": 42,
-    "precoAntigo": 130,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1600988094/23694486645?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1600988094/23694486645",
-    "imagem": "img/13316fa87410fafa.jpg",
-    "data": "2026-12-13T20:39:42.651Z"
   }
 ]
