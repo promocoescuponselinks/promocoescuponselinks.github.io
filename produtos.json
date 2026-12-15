@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5579293332-kit-com-3-conjuntos-academia-masculino-dry-fit-shortscamisa-_jm",
+    "titulo": "CHEGA DE TREINAR COM A CAMISA DE TIME DO SEU BAIRRO",
+    "loja": "Mercado Livre",
+    "preco": 115.79,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1pntfKB",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5579293332-kit-com-3-conjuntos-academia-masculino-dry-fit-shortscamisa-_jm",
+    "imagem": "img/4754ae04e63b7e65.jpg",
+    "data": "2026-12-15T00:43:33.934Z"
+  },
+  {
     "id": "https://www.amazon.com.br/gp/aw/d/b0f9ng1h8k",
     "titulo": "ESSE É PAU PRA TODA OBRA",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/1600988094/23694486645",
     "imagem": "img/13316fa87410fafa.jpg",
     "data": "2026-12-13T20:39:42.651Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/soundcore-alto-falante-imperme%c3%a1vel-equalizador-personalizado/dp/b0cq6wnxkf",
-    "titulo": "SE TORNE O PESADELO DA SUA VIZINHANÇA",
-    "loja": "Amazon",
-    "preco": 768.53,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CQ6WNXKF?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/soundcore-alto-falante-imperme%c3%a1vel-equalizador-personalizado/dp/b0cq6wnxkf",
-    "imagem": "img/7cad6435637d828a.jpg",
-    "data": "2026-12-13T20:38:57.175Z"
   }
 ]
