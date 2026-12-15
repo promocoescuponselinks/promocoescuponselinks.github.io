@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dc74428b",
+    "titulo": "ESSE ÓLEO É MUITO BOM MENINAS",
+    "loja": "Amazon",
+    "preco": 24,
+    "precoAntigo": 42,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DC74428B?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dc74428b",
+    "imagem": "img/50d49eab136a1f01.jpg",
+    "data": "2026-12-15T22:09:09.734Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/chaleira-eletrica-18l-1200w-unitermi/p/mlb13409957",
+    "titulo": "AQUI É CAFÉ QUENTINHO O DIA INTEIRO",
+    "loja": "Mercado Livre",
+    "preco": 39.1,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2QqhzLH",
+    "produto": "https://www.mercadolivre.com.br/chaleira-eletrica-18l-1200w-unitermi/p/mlb13409957",
+    "imagem": "img/7f9a56ed002f7794.jpg",
+    "data": "2026-12-15T22:06:09.355Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b088tvhp1f",
+    "titulo": "UM DOS MELHORES HEADSETS NESSA FAIXA DE PREÇO",
+    "loja": "Amazon",
+    "preco": 121.73,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B088TVHP1F?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b088tvhp1f",
+    "imagem": "img/595a82f67e214616.jpg",
+    "data": "2026-12-15T22:04:39.742Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4268160593-tnis-adidas-duramo-rc2-caminhada-treino-academia-_jm",
+    "titulo": "COM ESSE ADIDAS TU CHEGA MAIS LONGE",
+    "loja": "Mercado Livre",
+    "preco": 219.99,
+    "precoAntigo": 709.76,
+    "cupom": "",
+    "link": "https://meli.la/2Zk6gN7",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4268160593-tnis-adidas-duramo-rc2-caminhada-treino-academia-_jm",
+    "imagem": "img/2a7e5b9a7be1bff2.jpg",
+    "data": "2026-12-15T22:01:47.614Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/379048743/22194707826",
     "titulo": "SUA FILHA VAI ACORDAR CEDO ANIMADA",
     "loja": "Shopee",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/beta-alanina-250g-growth-supplements-sem-sabor-em-po/p/mlb20302850",
     "imagem": "img/5c3857a3a2092b59.jpg",
     "data": "2026-12-14T17:48:02.059Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tablet-positivo-vision-tab-11-8gb-ram-128gb-de-armazenamento-capa-com-teclado-e-caneta-wi-fi-e-4g-tela-11-full-hd-ips-preto/p/mlb68351038",
-    "titulo": "PROS UNIVERSITÁRIOS DE PLANTÃO",
-    "loja": "Mercado Livre",
-    "preco": 1273,
-    "precoAntigo": 2099,
-    "cupom": "CORREAQUI",
-    "link": "https://meli.la/2MvZLn3",
-    "produto": "https://www.mercadolivre.com.br/tablet-positivo-vision-tab-11-8gb-ram-128gb-de-armazenamento-capa-com-teclado-e-caneta-wi-fi-e-4g-tela-11-full-hd-ips-preto/p/mlb68351038",
-    "imagem": "img/ca1e8390d18dd8d9.jpg",
-    "data": "2026-12-14T17:42:01.159Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b072mk7bn2",
-    "titulo": "47 CONTO NA CICAPLAST, tá valendo demais",
-    "loja": "Amazon",
-    "preco": 47,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B072MK7BN2?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b072mk7bn2",
-    "imagem": "img/7d335335e5296dbc.jpg",
-    "data": "2026-12-14T17:41:16.659Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-5-potes-hermeticos-com-tampas-de-vedacao-para-frezzer-e-micro-ondas-quadrado-aero-home/p/mlb60837005",
-    "titulo": "5 POTES HERMETICOS POR 7 PILA CADA UM",
-    "loja": "Mercado Livre",
-    "preco": 7.4,
-    "precoAntigo": 36.99,
-    "cupom": "",
-    "link": "https://meli.la/1JgkZJn",
-    "produto": "https://www.mercadolivre.com.br/kit-5-potes-hermeticos-com-tampas-de-vedacao-para-frezzer-e-micro-ondas-quadrado-aero-home/p/mlb60837005",
-    "imagem": "img/cc069c4c6664bf9e.jpg",
-    "data": "2026-12-14T17:39:41.295Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-masculina-manga-longa-polo-wear/up/mlbu4550501627",
-    "titulo": "POLO WEAR É QUALIDADE",
-    "loja": "Mercado Livre",
-    "preco": 71,
-    "precoAntigo": 139,
-    "cupom": "",
-    "link": "https://meli.la/1z8WdKb",
-    "produto": "https://www.mercadolivre.com.br/camiseta-masculina-manga-longa-polo-wear/up/mlbu4550501627",
-    "imagem": "img/1d5c06da1b6f655e.jpg",
-    "data": "2026-12-14T17:38:17.436Z"
   }
 ]
