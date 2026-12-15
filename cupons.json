@@ -1,5 +1,27 @@
 [
   {
+    "codigo": "CUPOMRELAMPAGO",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 01.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/1UXjTDu",
+    "loja": "Mercado Livre",
+    "data": "2026-12-15T17:01:41.347Z"
+  },
+  {
+    "codigo": "OFERTANACOMPRA",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 11.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/2YjrQas",
+    "loja": "Mercado Livre",
+    "data": "2026-12-15T17:01:41.347Z"
+  },
+  {
     "codigo": "CUPOMESPECIAL",
     "desconto": "25% OFF",
     "info": [
@@ -677,27 +699,6 @@
       "Compra mínima: R$1 | Desconto máx: R$500"
     ],
     "link": "https://meli.la/2zFf8Le",
-    "loja": "Mercado Livre",
-    "data": "2026-12-07T15:02:02.803Z"
-  },
-  {
-    "codigo": "CUPOMRELAMPAGO",
-    "desconto": "30% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/1rDcSDp",
-    "loja": "Mercado Livre",
-    "data": "2026-12-07T15:02:02.803Z"
-  },
-  {
-    "codigo": "OFERTANACOMPRA",
-    "desconto": "30% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500",
-      "Válido até 11.01, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://meli.la/28NdLxw",
     "loja": "Mercado Livre",
     "data": "2026-12-07T15:02:02.803Z"
   },
