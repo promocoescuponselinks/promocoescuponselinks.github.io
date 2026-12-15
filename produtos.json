@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/creatina-integralmedica-hardcore-em-capsula-sem-sabor-x-105g-de-120-un/p/mlb19540092",
+    "titulo": "MENOR PREÇO NA CREATINA EM CÁPSULAS",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 63,
+    "cupom": "",
+    "link": "https://meli.la/18J6d5T",
+    "produto": "https://www.mercadolivre.com.br/creatina-integralmedica-hardcore-em-capsula-sem-sabor-x-105g-de-120-un/p/mlb19540092",
+    "imagem": "img/b3fabf194b23311b.jpg",
+    "data": "2026-12-15T14:45:41.496Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dj19r8h7",
+    "titulo": "LEGO DO MINECRAFT PRO SEU CATARRENTO",
+    "loja": "Amazon",
+    "preco": 48,
+    "precoAntigo": 89,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DJ19R8H7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dj19r8h7",
+    "imagem": "img/a6c6ad1324114086.jpg",
+    "data": "2026-12-15T14:43:38.595Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5798409384-camiseta-oversized-lupus-_jm",
+    "titulo": "ESTILO OVERSIZED DA ALPHA",
+    "loja": "Mercado Livre",
+    "preco": 84,
+    "precoAntigo": 153,
+    "cupom": "",
+    "link": "https://meli.la/1KBA1ES",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5798409384-camiseta-oversized-lupus-_jm",
+    "imagem": "img/2dc8f5a561a2c5d4.jpg",
+    "data": "2026-12-15T14:42:07.793Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-6-potes-hermeticos-electrolux-empilhaveis-modular-cinza/p/mlb66584479",
     "titulo": "POTES DIFERENCIADOS DA ELECTROLUX",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07zd8rr5c",
     "imagem": "img/7381f24f6ca94a84.jpg",
     "data": "2026-12-14T12:13:32.480Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smartphone-samsung-galaxy-a27-5g-128gb-6gb-super-amoled-67-camera-tripla-50mp-selfie-12mp-5000-mah-ip67-nfc-dual-sim-recursos-ia-azul/p/mlb75638608",
-    "titulo": "CELULAR PRA USAR O ZAPZAP",
-    "loja": "Mercado Livre",
-    "preco": 1191,
-    "precoAntigo": 2399,
-    "cupom": "CORREAQUI",
-    "link": "https://meli.la/196nCAW",
-    "produto": "https://www.mercadolivre.com.br/smartphone-samsung-galaxy-a27-5g-128gb-6gb-super-amoled-67-camera-tripla-50mp-selfie-12mp-5000-mah-ip67-nfc-dual-sim-recursos-ia-azul/p/mlb75638608",
-    "imagem": "img/63b284eb9fad2535.jpg",
-    "data": "2026-12-14T12:13:30.440Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0d8cswfj8",
-    "titulo": "MUNIÇÃO PRA SUA NESPRESSO",
-    "loja": "Amazon",
-    "preco": 9,
-    "precoAntigo": 23,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0D8CSWFJ8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0d8cswfj8",
-    "imagem": "img/8d4e7b075f652e6f.jpg",
-    "data": "2026-12-14T12:08:15.743Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0d8gfpzcg",
-    "titulo": "5 CONTO CADA CHOCOBISCUIT",
-    "loja": "Amazon",
-    "preco": 20,
-    "precoAntigo": 32,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0D8GFPZCG?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0d8gfpzcg",
-    "imagem": "img/45af2d07578077ac.jpg",
-    "data": "2026-12-14T12:07:30.627Z"
   }
 ]
