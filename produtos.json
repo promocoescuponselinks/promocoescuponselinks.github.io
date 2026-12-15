@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/aw/d/b0f9ng1h8k",
+    "titulo": "ESSE É PAU PRA TODA OBRA",
+    "loja": "Amazon",
+    "preco": 175,
+    "precoAntigo": 295,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F9NG1H8K?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/aw/d/b0f9ng1h8k",
+    "imagem": "img/540ab87b150bcf8c.jpg",
+    "data": "2026-12-15T00:36:04.525Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camiseta-colcci-masculino-off-shell-350112371/up/mlbu4174452214",
+    "titulo": "CAMISETA COLCCI ORIGINAL 25% OFF",
+    "loja": "Mercado Livre",
+    "preco": 99.99,
+    "precoAntigo": 134,
+    "cupom": "",
+    "link": "https://meli.la/2qCBkSg",
+    "produto": "https://www.mercadolivre.com.br/camiseta-colcci-masculino-off-shell-350112371/up/mlbu4174452214",
+    "imagem": "img/576abbb01661488f.jpg",
+    "data": "2026-12-15T00:35:41.744Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hm497b2q",
+    "titulo": "MENOR PREÇO NESSA GELADEIRA GIGANTESCA",
+    "loja": "Amazon",
+    "preco": 6103,
+    "precoAntigo": 7199,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HM497B2Q?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hm497b2q",
+    "imagem": "img/9b7b3794d86a6ff6.jpg",
+    "data": "2026-12-15T00:35:19.201Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-brae-essential-serum-e-oleo-para-cabelos-danificados-com-acido-hialuronico/p/mlb28003734",
+    "titulo": "KIT BRAÉ ESSENTIAL PRA ARRASAR NAS MADEIXAS",
+    "loja": "Mercado Livre",
+    "preco": 104.69,
+    "precoAntigo": 290.73,
+    "cupom": "",
+    "link": "https://meli.la/1wPLrAH",
+    "produto": "https://www.mercadolivre.com.br/kit-brae-essential-serum-e-oleo-para-cabelos-danificados-com-acido-hialuronico/p/mlb28003734",
+    "imagem": "img/0aa000d1f2213a98.jpg",
+    "data": "2026-12-15T00:31:41.686Z"
+  },
+  {
     "id": "ae:1005011624799021",
     "titulo": "Picador de carne manual portátil, com manivela, para picar alimentos, como carne, vegetais",
     "loja": "AliExpress",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.amazon.com.br/soundcore-alto-falante-imperme%c3%a1vel-equalizador-personalizado/dp/b0cq6wnxkf",
     "imagem": "img/7cad6435637d828a.jpg",
     "data": "2026-12-13T20:38:57.175Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camesa-colcha-king-evolution-patchwork-jogo-3pcs-260x280cm/p/mlb67486225",
-    "titulo": "COLCHA PRA SUA CAMA KING FICAR BONITA E CONFORTÁVEL",
-    "loja": "Mercado Livre",
-    "preco": 71.17,
-    "precoAntigo": 153.3,
-    "cupom": "",
-    "link": "https://meli.la/2GP3z14",
-    "produto": "https://www.mercadolivre.com.br/camesa-colcha-king-evolution-patchwork-jogo-3pcs-260x280cm/p/mlb67486225",
-    "imagem": "img/64366daafb1ce10b.jpg",
-    "data": "2026-12-13T20:31:40.657Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5144922448-bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-_jm",
-    "titulo": "BERMUDA DE SARJA COM LYCRA PRA FICAR BONITO NO NATAL",
-    "loja": "Mercado Livre",
-    "preco": 45,
-    "precoAntigo": 69,
-    "cupom": "MELISUPERCLUB",
-    "link": "https://meli.la/18kdeG8",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5144922448-bermuda-masculina-colorida-na-sarja-com-bolso-faca-e-lycra-_jm",
-    "imagem": "img/79e87668dd71235a.jpg",
-    "data": "2026-12-13T20:29:42.066Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/regua-extensao-eletrica-6-tomadas-filtro-linha-10a-cabo-1-metro/p/mlb48564616",
-    "titulo": "6 TOMADAS NUMA RÉGUA SÓ PRA ACABAR COM A BRIGA PELO CARREGADOR",
-    "loja": "Mercado Livre",
-    "preco": 21,
-    "precoAntigo": 32,
-    "cupom": "",
-    "link": "https://meli.la/2W53rDf",
-    "produto": "https://www.mercadolivre.com.br/regua-extensao-eletrica-6-tomadas-filtro-linha-10a-cabo-1-metro/p/mlb48564616",
-    "imagem": "img/fc4a90478c87ef93.jpg",
-    "data": "2026-12-13T20:29:40.562Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0grn4wk5z",
-    "titulo": "PRA SAIR DE CASA CHEIROSA",
-    "loja": "Amazon",
-    "preco": 591,
-    "precoAntigo": 1196,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GRN4WK5Z?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0grn4wk5z",
-    "imagem": "img/53e7ae62e7ac3b8c.jpg",
-    "data": "2026-12-13T20:24:43.328Z"
   }
 ]
