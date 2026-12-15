@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/406264731/17189971176",
+    "titulo": "OLHA O PREÇO DISSO",
+    "loja": "Shopee",
+    "preco": 65,
+    "precoAntigo": 98,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/406264731/17189971176?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/406264731/17189971176",
+    "imagem": "img/05101e0f89ccda7c.jpg",
+    "data": "2026-12-15T10:31:43.985Z"
+  },
+  {
     "id": "ae:1005009648930864",
     "titulo": "Kerui ao ar livre à prova dwaterproof água 6mp 4g sim wifi câmera solar lente dupla painel",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores/up/mlbu1160704522",
     "imagem": "img/ab6b7b947af14731.jpg",
     "data": "2026-12-13T22:19:41.220Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-supremacy-collectors-edition-100ml-edp-erian/p/mlb81085173",
-    "titulo": "TEM HOMEM CHEIROSO NO XET?",
-    "loja": "Mercado Livre",
-    "preco": 352,
-    "precoAntigo": 649,
-    "cupom": "RNMELI",
-    "link": "https://meli.la/2L8wXnC",
-    "produto": "https://www.mercadolivre.com.br/perfume-supremacy-collectors-edition-100ml-edp-erian/p/mlb81085173",
-    "imagem": "img/82198ed2a60f61e9.jpg",
-    "data": "2026-12-13T22:18:43.411Z"
   }
 ]
