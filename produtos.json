@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b01erttv5o",
+    "titulo": "SEU FINAL DE ANO MERECE",
+    "loja": "Amazon",
+    "preco": 64,
+    "precoAntigo": 105,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B01ERTTV5O?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b01erttv5o",
+    "imagem": "img/3bf7af11c01c1ff0.jpg",
+    "data": "2026-12-15T20:27:54.412Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-4-cuecas-boxer-sem-costura-algodao-zorba/up/mlbu3451446810",
+    "titulo": "ESSA ABRAÇA O BONECO",
+    "loja": "Mercado Livre",
+    "preco": 52,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://meli.la/1P5Vjxv",
+    "produto": "https://www.mercadolivre.com.br/kit-4-cuecas-boxer-sem-costura-algodao-zorba/up/mlbu3451446810",
+    "imagem": "img/a7895c1085b9abb5.jpg",
+    "data": "2026-12-15T20:24:08.970Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1232299933/50952944620",
     "titulo": "TODO MUNDO TEM UMA GAVETA DE BAGUNÇA, ORGANIZA",
     "loja": "Shopee",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0cdj5dq7m",
     "imagem": "img/755103fa3748463d.jpg",
     "data": "2026-12-14T16:43:31.628Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/408653169/22816294190",
-    "titulo": "BAIXOU DE VERDADE",
-    "loja": "Shopee",
-    "preco": 39.99,
-    "precoAntigo": 69.84,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/408653169/22816294190?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/408653169/22816294190",
-    "imagem": "img/985eb9b911a09b30.jpg",
-    "data": "2026-12-14T16:39:43.299Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cadeira-escritorio-ergonomica-ergos-presidente-nr-17-preta-rishon-tela-mesh-respiravel-encosto-reclinavel-em-ate-145-apoio-para-os-pes-lombar-ajustavel-em-4-niveis-apoio-de-cabeca-regulavel/p/mlb81569690",
-    "titulo": "CADEIRA ERGONÔMICA PRA VC TRABALHAR OU ESTUDAR CONFORTÁVEL",
-    "loja": "Mercado Livre",
-    "preco": 645,
-    "precoAntigo": 1799,
-    "cupom": "",
-    "link": "https://meli.la/22v8oYZ",
-    "produto": "https://www.mercadolivre.com.br/cadeira-escritorio-ergonomica-ergos-presidente-nr-17-preta-rishon-tela-mesh-respiravel-encosto-reclinavel-em-ate-145-apoio-para-os-pes-lombar-ajustavel-em-4-niveis-apoio-de-cabeca-regulavel/p/mlb81569690",
-    "imagem": "img/405937cff27c7e00.jpg",
-    "data": "2026-12-14T16:37:41.313Z"
   }
 ]
