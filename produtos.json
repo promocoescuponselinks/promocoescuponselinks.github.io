@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005012011141446",
+    "titulo": "Caixa de armazenamento portátil para o porta-malas do carro, bolsa para guardar acessórios",
+    "loja": "AliExpress",
+    "preco": 16.72,
+    "precoAntigo": 36.74,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3nTrvJj",
+    "produto": "ae:1005012011141446",
+    "imagem": "img/e6458903dbb74412.jpg",
+    "data": "2026-12-15T10:51:41.500Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cetaphil-locao-hidratante-corporal-e-facial-para-pele-sensivel-normal-a-seca-1l-hidratacao-48h/p/mlb55232692",
     "titulo": "1 LITRO É PRA FAMÍLIA INTEIRA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-b-200w-bt-30h-ip66-usb/up/mlbu2647940189",
     "imagem": "img/5edf9230abc965e6.jpg",
     "data": "2026-12-13T22:28:27.949Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-50-philco-ptv50va4regb-roku-tv-led-dolby-audio/p/mlb44408782",
-    "titulo": "SMART TV DE 50\" PRA TU ASSISTIR O SHOW DA VIRADA KKKK",
-    "loja": "Mercado Livre",
-    "preco": 1679,
-    "precoAntigo": 2299,
-    "cupom": "NKMELI",
-    "link": "https://meli.la/2S2qTro",
-    "produto": "https://www.mercadolivre.com.br/smart-tv-50-philco-ptv50va4regb-roku-tv-led-dolby-audio/p/mlb44408782",
-    "imagem": "img/2cd2a2c1d7844b17.jpg",
-    "data": "2026-12-13T22:27:40.939Z"
   }
 ]
