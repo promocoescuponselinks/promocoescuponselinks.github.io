@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gtrltk16",
+    "titulo": "IMPOSSIVEL COMER SÓ UM",
+    "loja": "Amazon",
+    "preco": 23.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GTRLTK16?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gtrltk16",
+    "imagem": "img/1fde8fd4dd98d997.jpg",
+    "data": "2026-12-15T18:39:53.643Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0h27558k5",
+    "titulo": "GIGANTE DA MIDEA NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 449,
+    "precoAntigo": 699,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H27558K5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h27558k5",
+    "imagem": "img/84a3798b82b00bce.jpg",
+    "data": "2026-12-15T18:33:42.510Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/espelho-organico-70x30cm-moldura-de-couro-preto-decorativos-sala-premium-luxo-closet-corpo-inteiro-para-quarto-sala-camarim-hall-moderno-reforcado-prime-vmex/p/mlb68590006",
     "titulo": "SUA SALA PEDINDO UM ESPELHO DESSE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005011531394929",
     "imagem": "img/313e1e0210f2d860.jpg",
     "data": "2026-12-14T15:21:40.366Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/12-pares-de-meias-masculinas-cano-alto-grossa-algodao-oferta/up/mlbu3898325167",
-    "titulo": "12 PARES DE MEIAS CANO LONGO POR 38 CONTO",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 89,
-    "cupom": "",
-    "link": "https://meli.la/2H12VYb",
-    "produto": "https://www.mercadolivre.com.br/12-pares-de-meias-masculinas-cano-alto-grossa-algodao-oferta/up/mlbu3898325167",
-    "imagem": "img/03d77a51dacfc19a.jpg",
-    "data": "2026-12-14T15:19:41.116Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/zaad-eau-de-parfum-95ml-o-boticario/up/mlbu5745765931",
-    "titulo": "PRECINHO NO ZAAD TRADICIONAL",
-    "loja": "Mercado Livre",
-    "preco": 267,
-    "precoAntigo": 349,
-    "cupom": "A9MELI",
-    "link": "https://meli.la/2CYaJU6",
-    "produto": "https://www.mercadolivre.com.br/zaad-eau-de-parfum-95ml-o-boticario/up/mlbu5745765931",
-    "imagem": "img/5483c2da2d4059b8.jpg",
-    "data": "2026-12-14T15:09:00.991Z"
   }
 ]
