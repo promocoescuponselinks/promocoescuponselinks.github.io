@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/sucrilhos-cereal-matinal/dp/b09crhzv85",
+    "titulo": "CAFÉ DA MANHÃ DE CABRA MACHO",
+    "loja": "Amazon",
+    "preco": 22.59,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09CRHZV85?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/sucrilhos-cereal-matinal/dp/b09crhzv85",
+    "imagem": "img/54b280c231b9e59c.jpg",
+    "data": "2026-12-15T00:14:19.310Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/melatonina-em-gomas-fini-morango-dr-good/p/mlb19764739",
     "titulo": "VOCÊ MERECE UM SONINHO DE BELEZA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/ducha-chuveiro-aquecedor-solar-gas-flatt-redondo-articulado-acabamento-cromado-cor-cromado/p/mlb22241666",
     "imagem": "img/212abd5f67401968.jpg",
     "data": "2026-12-13T20:19:26.846Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/armario-de-cozinha-compacta-xangai-multimoveis-vm2840-brancolacca-fume/p/mlb27679774",
-    "titulo": "COZINHA NOVA SEM REFORMA",
-    "loja": "Mercado Livre",
-    "preco": 392,
-    "precoAntigo": 1075,
-    "cupom": "",
-    "link": "https://meli.la/1cPNj2x",
-    "produto": "https://www.mercadolivre.com.br/armario-de-cozinha-compacta-xangai-multimoveis-vm2840-brancolacca-fume/p/mlb27679774",
-    "imagem": "img/833fc8e9f9798ef3.jpg",
-    "data": "2026-12-13T20:17:11.784Z"
   }
 ]
