@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gqchrkp2",
+    "titulo": "PRECINHO NESSE GLOSS",
+    "loja": "Amazon",
+    "preco": 18,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GQCHRKP2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gqchrkp2",
+    "imagem": "img/2dda85b43239b8b6.jpg",
+    "data": "2026-12-15T13:39:53.125Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/pneu-aro-16-20555r16-goodyear-91/up/mlbu4967899282",
+    "titulo": "PNEU GOODYEAR PRA PEGAR A ESTRADA NAS FÉRIAS",
+    "loja": "Mercado Livre",
+    "preco": 377,
+    "precoAntigo": 439,
+    "cupom": "MELI8R",
+    "link": "https://www.mercadolivre.com.br/pneu-aro-16-20555r16-goodyear-91/up/MLBU4967899282?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://www.mercadolivre.com.br/pneu-aro-16-20555r16-goodyear-91/up/mlbu4967899282",
+    "imagem": "img/cd8c4f477c1829a7.jpg",
+    "data": "2026-12-15T13:37:41.522Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4182307705-regata-americana-masculina-canelada-alta-qualidade-_jm",
+    "titulo": "REGATINHA PRA METER AQUELE TREINÃO",
+    "loja": "Mercado Livre",
+    "preco": 19,
+    "precoAntigo": 42,
+    "cupom": "",
+    "link": "https://meli.la/2BiLn4k",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4182307705-regata-americana-masculina-canelada-alta-qualidade-_jm",
+    "imagem": "img/33a8023fd400c443.jpg",
+    "data": "2026-12-15T13:37:37.837Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/top-selene-com-bojo-removivel-fitness-sem-costura-alca-fina/up/mlbu3834110420",
+    "titulo": "TOP DA SELENE TEM QUALIDADE",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/1ZiZeHj",
+    "produto": "https://www.mercadolivre.com.br/top-selene-com-bojo-removivel-fitness-sem-costura-alca-fina/up/mlbu3834110420",
+    "imagem": "img/19ad6ab0b181bb9b.jpg",
+    "data": "2026-12-15T13:34:37.586Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/ventilador-de-teto-ventisol-fenix-inverter-controle-bivolt-96-cm-branco-3/p/mlb87437000",
+    "titulo": "VENTILADOR DE TETO COM CONTROLE PRA ESFRIAR SEM LEVANTAR DA CAMA",
+    "loja": "Mercado Livre",
+    "preco": 247,
+    "precoAntigo": 339,
+    "cupom": "VEMAGORA",
+    "link": "https://meli.la/2Z9MScL",
+    "produto": "https://www.mercadolivre.com.br/ventilador-de-teto-ventisol-fenix-inverter-controle-bivolt-96-cm-branco-3/p/mlb87437000",
+    "imagem": "img/12e0e11ab47de8b0.jpg",
+    "data": "2026-12-15T13:33:43.199Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/apple-earpods-fone-de-ouvido-usb-c-branco-distribuidor-autorizado-distribuidor-autorizado/p/mlb1031455940",
     "titulo": "FONE DA APPLE COM FIO PRA PERFORMAR",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0fprgyfcl",
     "imagem": "img/16ca7308ad7f163d.jpg",
     "data": "2026-12-14T11:05:15.892Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-4-travesseiros50x70-toque-de-pluma-medio-antialergico/p/mlb44160351",
-    "titulo": "KIT COM 4 TRAVESSEIROS SUPORTE MÉDIO",
-    "loja": "Mercado Livre",
-    "preco": 84,
-    "precoAntigo": 175.4,
-    "cupom": "",
-    "link": "https://meli.la/2RQHh9B",
-    "produto": "https://www.mercadolivre.com.br/kit-4-travesseiros50x70-toque-de-pluma-medio-antialergico/p/mlb44160351",
-    "imagem": "img/7314d95963dc81ea.jpg",
-    "data": "2026-12-14T10:55:41.784Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cadeira-escritorio-ergonomica-giratoria-oficial-begonia-mesh/up/mlbu4322516317",
-    "titulo": "CADEIRA ERGONÔMICA PRO TEU HOME OFFICE",
-    "loja": "Mercado Livre",
-    "preco": 100.99,
-    "precoAntigo": 299.9,
-    "cupom": "",
-    "link": "https://meli.la/2DQGn78",
-    "produto": "https://www.mercadolivre.com.br/cadeira-escritorio-ergonomica-giratoria-oficial-begonia-mesh/up/mlbu4322516317",
-    "imagem": "img/78f892f1d64b0479.jpg",
-    "data": "2026-12-14T10:53:41.248Z"
-  },
-  {
-    "id": "ae:1005009695894354",
-    "titulo": "Interruptor outemu à prova de poeira teclado mecânico linear tátil clicky interruptores si",
-    "loja": "AliExpress",
-    "preco": 12.69,
-    "precoAntigo": 26.44,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3kkU3WV",
-    "produto": "ae:1005009695894354",
-    "imagem": "img/0c0d484169945371.jpg",
-    "data": "2026-12-14T10:51:40.224Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1242044379/22392993399",
-    "titulo": "PREÇO DE HOJE",
-    "loja": "Shopee",
-    "preco": 78.9,
-    "precoAntigo": 161.02,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1242044379/22392993399?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1242044379/22392993399",
-    "imagem": "img/12f4aea9d8db5ceb.jpg",
-    "data": "2026-12-14T10:41:43.771Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-fitness-feminino-calca-legging-top-shorts-cos-alto/up/mlbu5385441725",
-    "titulo": "2 LOOKS NUM KIT SÓ: LEGGING, SHORTS E TOP PRA VC TREINAR",
-    "loja": "Mercado Livre",
-    "preco": 68.99,
-    "precoAntigo": 139.9,
-    "cupom": "",
-    "link": "https://meli.la/2tSDq2Q",
-    "produto": "https://www.mercadolivre.com.br/kit-fitness-feminino-calca-legging-top-shorts-cos-alto/up/mlbu5385441725",
-    "imagem": "img/9caceb2b946d6635.jpg",
-    "data": "2026-12-14T10:15:41.845Z"
   }
 ]
