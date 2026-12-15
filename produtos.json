@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-sem-fio-inova-branco-com-despertador-radio-fm-relogio-led-luz-rgb/p/mlb77579125",
+    "titulo": "ACORDA COM SOM BOM NO QUARTO",
+    "loja": "Mercado Livre",
+    "preco": 63,
+    "precoAntigo": 125,
+    "cupom": "",
+    "link": "https://meli.la/2i93S5Q",
+    "produto": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-sem-fio-inova-branco-com-despertador-radio-fm-relogio-led-luz-rgb/p/mlb77579125",
+    "imagem": "img/d548fcf3dec1d365.jpg",
+    "data": "2026-12-15T11:02:20.804Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07pnk7tzk",
+    "titulo": "DIGA ADEUS PRA AQUELA MANCHA DE MOSTARDA",
+    "loja": "Amazon",
+    "preco": 26.91,
+    "precoAntigo": 31.41,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07PNK7TZK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07pnk7tzk",
+    "imagem": "img/4698ed06f60a6047.jpg",
+    "data": "2026-12-15T11:01:38.030Z"
+  },
+  {
     "id": "ae:1005012011141446",
     "titulo": "Caixa de armazenamento portátil para o porta-malas do carro, bolsa para guardar acessórios",
     "loja": "AliExpress",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/supremacy-collectors-edition-afnan-perfume-arabe-eau-de-parfum-100ml-masculino/p/mlb44623193",
     "imagem": "img/4065956ee5a56a65.jpg",
     "data": "2026-12-13T22:34:27.938Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/proteina-adaptogen-science-tasty-whey-gourmet-em-po-sabor-doce-de-leite-x-900g/p/mlb19592776",
-    "titulo": "UM DOS MELHORES QUE JÁ TOMEI",
-    "loja": "Mercado Livre",
-    "preco": 174,
-    "precoAntigo": 369,
-    "cupom": "MELI21",
-    "link": "https://meli.la/1MveHS2",
-    "produto": "https://www.mercadolivre.com.br/proteina-adaptogen-science-tasty-whey-gourmet-em-po-sabor-doce-de-leite-x-900g/p/mlb19592776",
-    "imagem": "img/cbe4b2627e94d160.jpg",
-    "data": "2026-12-13T22:32:13.112Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-b-200w-bt-30h-ip66-usb/up/mlbu2647940189",
-    "titulo": "BOOMBOX NO OMBRO, VIZINHO NO RITMO",
-    "loja": "Mercado Livre",
-    "preco": 1034,
-    "precoAntigo": null,
-    "cupom": "NKMELI",
-    "link": "https://meli.la/1UP66jo",
-    "produto": "https://www.mercadolivre.com.br/caixa-de-som-boombox-plus-aiwa-bbs-01-b-200w-bt-30h-ip66-usb/up/mlbu2647940189",
-    "imagem": "img/5edf9230abc965e6.jpg",
-    "data": "2026-12-13T22:28:27.949Z"
   }
 ]
