@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/regata-insider-cropped-in-form-seamless-feminino/up/mlbu5290714370",
+    "titulo": "REGATA CROPPED DA INSIDER SEM COSTURA QUE VESTE COMO SEGUNDA PELE",
+    "loja": "Mercado Livre",
+    "preco": 69,
+    "precoAntigo": 179,
+    "cupom": "",
+    "link": "https://meli.la/2A5btph",
+    "produto": "https://www.mercadolivre.com.br/regata-insider-cropped-in-form-seamless-feminino/up/mlbu5290714370",
+    "imagem": "img/4a79f113db0dd963.jpg",
+    "data": "2026-12-16T13:17:44.601Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-6210912402-conjunto-academia-kit-top-legging-short-feminino-3-pecas-_jm",
+    "titulo": "TOP, LEGGING E SHORT EM 9 CORES PRA MONTAR O LOOK DE TREINO PERFEITO",
+    "loja": "Mercado Livre",
+    "preco": 129,
+    "precoAntigo": 249.9,
+    "cupom": "OFERTACOMDESCONTO30",
+    "link": "https://meli.la/1NrK7yJ",
+    "produto": "https://produto.mercadolivre.com.br/mlb-6210912402-conjunto-academia-kit-top-legging-short-feminino-3-pecas-_jm",
+    "imagem": "img/22b75cb817ef98c6.jpg",
+    "data": "2026-12-16T13:13:43.762Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-masculino-emporio-armani-stronger-with-you-edt-100ml/p/mlb17460955",
     "titulo": "Perfume Armani Beauty Stronger With You EDT 100mI",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/serum-corporal-dove-niacinamida-uniformizador-hidrat-regenerativa-380ml/p/mlb39321766",
     "imagem": "img/84f55f6e98f3cd00.jpg",
     "data": "2026-12-15T11:23:23.311Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-sem-fio-inova-branco-com-despertador-radio-fm-relogio-led-luz-rgb/p/mlb77579125",
-    "titulo": "ACORDA COM SOM BOM NO QUARTO",
-    "loja": "Mercado Livre",
-    "preco": 63,
-    "precoAntigo": 125,
-    "cupom": "",
-    "link": "https://meli.la/2i93S5Q",
-    "produto": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-sem-fio-inova-branco-com-despertador-radio-fm-relogio-led-luz-rgb/p/mlb77579125",
-    "imagem": "img/d548fcf3dec1d365.jpg",
-    "data": "2026-12-15T11:02:20.804Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07pnk7tzk",
-    "titulo": "DIGA ADEUS PRA AQUELA MANCHA DE MOSTARDA",
-    "loja": "Amazon",
-    "preco": 26.91,
-    "precoAntigo": 31.41,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07PNK7TZK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07pnk7tzk",
-    "imagem": "img/4698ed06f60a6047.jpg",
-    "data": "2026-12-15T11:01:38.030Z"
   }
 ]
