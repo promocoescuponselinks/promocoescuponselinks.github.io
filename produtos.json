@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/antirrugas-specialist-antienvelhecimento-tecnologia-co-bonding/dp/b0fg8c35n8",
+    "titulo": "FINALMENTE VÃO ACREDITAR NA SUA IDADE",
+    "loja": "Amazon",
+    "preco": 190.96,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FG8C35N8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/antirrugas-specialist-antienvelhecimento-tecnologia-co-bonding/dp/b0fg8c35n8",
+    "imagem": "img/b1ae2759247ce85d.jpg",
+    "data": "2026-12-16T11:51:11.633Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/5-luminarias-emergencia-lampada-30-leds-recarregavel-bivolt/up/mlbu765204049",
+    "titulo": "LUMINÁRIA DE EMERGÊNCIA PRA NÃO FICAR NO ESCURO NA HORA DO APAGÃO",
+    "loja": "Mercado Livre",
+    "preco": 42.99,
+    "precoAntigo": 95,
+    "cupom": "",
+    "link": "https://meli.la/2RQvBJ1",
+    "produto": "https://www.mercadolivre.com.br/5-luminarias-emergencia-lampada-30-leds-recarregavel-bivolt/up/mlbu765204049",
+    "imagem": "img/9364ab2130eaf7c8.jpg",
+    "data": "2026-12-16T11:47:45.983Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/vittak-cesto-de-roupa-bambu-72-litros-liso-dobravel-retangular-com-tampa-e-forro/p/mlb53429974",
+    "titulo": "CESTO DE ROUPA GRANDÃO 72L NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 57,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/12zPACt",
+    "produto": "https://www.mercadolivre.com.br/vittak-cesto-de-roupa-bambu-72-litros-liso-dobravel-retangular-com-tampa-e-forro/p/mlb53429974",
+    "imagem": "img/0980b7567a033629.jpg",
+    "data": "2026-12-16T11:47:44.268Z"
+  },
+  {
     "id": "https://www.amazon.com.br/grill-el%c3%a9trico-multiuso-inox-oster/dp/b0dp3h66my",
     "titulo": "A NOITE DO HAMBÚRGUER TÁ GARANTIDA",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4484670427-kit-5-shorts-masculino-sport-academia-futebol-cores-sortidas-_jm",
     "imagem": "img/47647cd4593327bf.jpg",
     "data": "2026-12-14T23:41:41.719Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/oculos-de-sol-hexagonal-masculino-premium-uv400-flexivel/up/mlbu3718874543",
-    "titulo": "ÓCULOS PRA CURTIR O VERÃO NA PRAIA, chega antes do natal!",
-    "loja": "Mercado Livre",
-    "preco": 63,
-    "precoAntigo": 139,
-    "cupom": "FORTUNATAL",
-    "link": "https://meli.la/2FmQFB1",
-    "produto": "https://www.mercadolivre.com.br/oculos-de-sol-hexagonal-masculino-premium-uv400-flexivel/up/mlbu3718874543",
-    "imagem": "img/6f7ad8fdbd1e8690.jpg",
-    "data": "2026-12-14T23:33:05.857Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b078p2v57d",
-    "titulo": "XET SALVANDO SEU DIA NA PRAIA",
-    "loja": "Amazon",
-    "preco": 56,
-    "precoAntigo": 91,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B078P2V57D?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b078p2v57d",
-    "imagem": "img/a7443aa67ce39589.jpg",
-    "data": "2026-12-14T23:33:04.093Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/refil-locao-hidratante-corporal-3-ceramidas-120h-cerave-237ml/p/mlb35505202",
-    "titulo": "REFIL PRA ENCHER SEU POTÃO",
-    "loja": "Mercado Livre",
-    "preco": 51,
-    "precoAntigo": 84,
-    "cupom": "",
-    "link": "https://meli.la/2ZoQzRT",
-    "produto": "https://www.mercadolivre.com.br/refil-locao-hidratante-corporal-3-ceramidas-120h-cerave-237ml/p/mlb35505202",
-    "imagem": "img/6de0833aec0c1a32.jpg",
-    "data": "2026-12-14T23:32:18.882Z"
   }
 ]
