@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hmdjb39f",
+    "titulo": "POKÉMON 30 ANOS NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 98,
+    "precoAntigo": 132,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HMDJB39F?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hmdjb39f",
+    "imagem": "img/0b7e8eb7df2958a4.jpg",
+    "data": "2026-12-16T11:57:56.835Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hfnywb9h",
+    "titulo": "PRO SEU CABELO NÃO VIRAR UMA PALHA",
+    "loja": "Amazon",
+    "preco": 21.79,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HFNYWB9H?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hfnywb9h",
+    "imagem": "img/6edbece2cd7e569a.jpg",
+    "data": "2026-12-16T11:57:11.971Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b076x788kk",
+    "titulo": "BANHO SÓ 1 VEZ POR SEMANA NÃO DA",
+    "loja": "Amazon",
+    "preco": 66.95,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B076X788KK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b076x788kk",
+    "imagem": "img/360aa10729df433c.jpg",
+    "data": "2026-12-16T11:54:56.685Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/lanc%c3%b4me-fragr%c3%a2ncia-inebriante-felicidade-feminilidade/dp/b008sbktz4",
+    "titulo": "PREÇÃO NO QUERIDINHO DELAS",
+    "loja": "Amazon",
+    "preco": 286,
+    "precoAntigo": 529,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B008SBKTZ4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/lanc%c3%b4me-fragr%c3%a2ncia-inebriante-felicidade-feminilidade/dp/b008sbktz4",
+    "imagem": "img/05c3b98be254fd4a.jpg",
+    "data": "2026-12-16T11:54:11.679Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0d8rhx3c6",
+    "titulo": "PRA DEIXAR SUA PELE LISINHA",
+    "loja": "Amazon",
+    "preco": 28,
+    "precoAntigo": 47,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D8RHX3C6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d8rhx3c6",
+    "imagem": "img/9dd45e0bcf2a1c26.jpg",
+    "data": "2026-12-16T11:52:41.893Z"
+  },
+  {
     "id": "https://www.amazon.com.br/antirrugas-specialist-antienvelhecimento-tecnologia-co-bonding/dp/b0fg8c35n8",
     "titulo": "FINALMENTE VÃO ACREDITAR NA SUA IDADE",
     "loja": "Amazon",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/jogo-de-chave-boca-e-estrela-combinada-12-pcs-aco-6-22-mm-cromada-profissional-tkch12-the-black-tools/p/mlb65763694",
     "imagem": "img/cdab6563a9471766.jpg",
     "data": "2026-12-15T00:03:05.741Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-5-bermudas-moletom-masculina-sortidas-academia-full-lote/up/mlbu3367056950",
-    "titulo": "SÓ FICA SEM QUEM QUER",
-    "loja": "Mercado Livre",
-    "preco": 72.22,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1iSCcF3",
-    "produto": "https://www.mercadolivre.com.br/kit-5-bermudas-moletom-masculina-sortidas-academia-full-lote/up/mlbu3367056950",
-    "imagem": "img/3cd084010607312f.jpg",
-    "data": "2026-12-15T00:03:03.755Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/carregador-turbo-para-iphone-modelos-compativeis-6-7-8-x-xr-11-12-13-14-cabo-reforcado-alta-qualidade-personalized-view/p/mlb70295753",
-    "titulo": "CHEGA DE FICAR ESPERANDO HORAS PRA CARREGAR",
-    "loja": "Mercado Livre",
-    "preco": 19,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://meli.la/1U8PfXp",
-    "produto": "https://www.mercadolivre.com.br/carregador-turbo-para-iphone-modelos-compativeis-6-7-8-x-xr-11-12-13-14-cabo-reforcado-alta-qualidade-personalized-view/p/mlb70295753",
-    "imagem": "img/fb74424fc7a68842.jpg",
-    "data": "2026-12-15T00:01:33.922Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-7006107748-conjunto-feminino-linho-calca-pantalona-e-blusa-regata-_jm",
-    "titulo": "LINHO PRA ELAS PASSAR O REVEILON",
-    "loja": "Mercado Livre",
-    "preco": 57,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://meli.la/1VhQoyN",
-    "produto": "https://produto.mercadolivre.com.br/mlb-7006107748-conjunto-feminino-linho-calca-pantalona-e-blusa-regata-_jm",
-    "imagem": "img/491e853a756e83b1.jpg",
-    "data": "2026-12-14T23:49:36.079Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/repelente-el%c3%a9trico-l%c3%adquido-noites-aparelho/dp/b07vljcjsw",
-    "titulo": "CHEGA DE LEVAR PICADA A NOITE TODA",
-    "loja": "Amazon",
-    "preco": 13,
-    "precoAntigo": 39,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07VLJCJSW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/repelente-el%c3%a9trico-l%c3%adquido-noites-aparelho/dp/b07vljcjsw",
-    "imagem": "img/3f7b88f15a75e9c4.jpg",
-    "data": "2026-12-14T23:49:34.291Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4484670427-kit-5-shorts-masculino-sport-academia-futebol-cores-sortidas-_jm",
-    "titulo": "5 SHORTINHO PROS CARAS",
-    "loja": "Mercado Livre",
-    "preco": 53.25,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/1UetCy3",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4484670427-kit-5-shorts-masculino-sport-academia-futebol-cores-sortidas-_jm",
-    "imagem": "img/47647cd4593327bf.jpg",
-    "data": "2026-12-14T23:41:41.719Z"
   }
 ]
