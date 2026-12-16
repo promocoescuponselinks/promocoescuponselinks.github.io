@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/micro-ondas-brastemp-32l-cinza-espelhado-900w-menu-gourmet-bms46ar/p/mlb19119110",
+    "titulo": "A ELITE DOS MICROONDAS",
+    "loja": "Mercado Livre",
+    "preco": 539.11,
+    "precoAntigo": null,
+    "cupom": "MELIMAISTECH",
+    "link": "https://meli.la/1fALZoc",
+    "produto": "https://www.mercadolivre.com.br/micro-ondas-brastemp-32l-cinza-espelhado-900w-menu-gourmet-bms46ar/p/mlb19119110",
+    "imagem": "img/0097d6fddaed0bcf.jpg",
+    "data": "2026-12-16T23:19:03.163Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/batedeira-planetaria-bowl-inox-iii-obat641-oster-cor-preto-frequencia-1/p/mlb23406093",
+    "titulo": "AGORA EU APRENDO A FAZER UM BOLINHO",
+    "loja": "Mercado Livre",
+    "preco": 333.36,
+    "precoAntigo": null,
+    "cupom": "MELIMAISTECH",
+    "link": "https://meli.la/1gz4E8h",
+    "produto": "https://www.mercadolivre.com.br/batedeira-planetaria-bowl-inox-iii-obat641-oster-cor-preto-frequencia-1/p/mlb23406093",
+    "imagem": "img/0f6c1edf5350b4b3.jpg",
+    "data": "2026-12-16T23:12:18.295Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-1230533155-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo-_jm",
     "titulo": "A LUPO SABE FAZER MEIAS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/luminaria-refletor-solar-3-modos-foco-sensor-de-presenca/p/mlb51233110",
     "imagem": "img/9e87a4665c759259.jpg",
     "data": "2026-12-15T23:50:24.499Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/pacotes-especial-chapada-classico-capara%c3%b3/dp/b0f1w51rzs",
-    "titulo": "SEM CAFÉ NÃO DAR PRA VIVER",
-    "loja": "Amazon",
-    "preco": 102.79,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F1W51RZS?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/pacotes-especial-chapada-classico-capara%c3%b3/dp/b0f1w51rzs",
-    "imagem": "img/8484fb324f4fe104.jpg",
-    "data": "2026-12-15T23:38:24.861Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4318346457-camiseta-masculina-manga-curta-xadrez-tric-leve-elegante-_jm",
-    "titulo": "CAMISA DE TRICÔ É ELITE",
-    "loja": "Mercado Livre",
-    "preco": 68,
-    "precoAntigo": 98,
-    "cupom": "",
-    "link": "https://meli.la/14EuG1k",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4318346457-camiseta-masculina-manga-curta-xadrez-tric-leve-elegante-_jm",
-    "imagem": "img/6a04427ae6faa47d.jpg",
-    "data": "2026-12-15T23:33:54.642Z"
   }
 ]
