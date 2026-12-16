@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/nivea-creme-hidratante-lata-145g-hidratacao-profunda-24h-corporal-multibeneficios-todas-as-peles/p/mlb19055489",
+    "titulo": "LATINHA NÍVEA CLÁSSICA PRA HIDRATAÇÃO",
+    "loja": "Mercado Livre",
+    "preco": 26.96,
+    "precoAntigo": 50.39,
+    "cupom": "",
+    "link": "https://meli.la/2hLeQN1",
+    "produto": "https://www.mercadolivre.com.br/nivea-creme-hidratante-lata-145g-hidratacao-profunda-24h-corporal-multibeneficios-todas-as-peles/p/mlb19055489",
+    "imagem": "img/0272a1423d41fcee.jpg",
+    "data": "2026-12-16T02:11:42.533Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-masculino-grand-court-base-30-adidas/up/mlbu3938373919",
     "titulo": "ADIDAS CASUAL PRA ARRASAR NAS FESTAS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/kit-kat-creme-crocante-kitkat/dp/b0fmlbq136",
     "imagem": "img/a322169d83ad8111.jpg",
     "data": "2026-12-14T21:54:03.902Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/blister-triplo-pokemon-tcg-reinado-delta-spritzee/p/mlb81506699",
-    "titulo": "CARTINHA DE POKEMON NUNCA É DEMAIS",
-    "loja": "Mercado Livre",
-    "preco": 28.9,
-    "precoAntigo": 42.99,
-    "cupom": "",
-    "link": "https://meli.la/1j2kn87",
-    "produto": "https://www.mercadolivre.com.br/blister-triplo-pokemon-tcg-reinado-delta-spritzee/p/mlb81506699",
-    "imagem": "img/1b1b5b028eac8d63.jpg",
-    "data": "2026-12-14T21:53:41.858Z"
   }
 ]
