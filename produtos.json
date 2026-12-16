@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fjscvhsk",
+    "titulo": "ESSE AQUI DEIXA O BAIRRO TODO PERFUMADO",
+    "loja": "Amazon",
+    "preco": 7,
+    "precoAntigo": 19,
+    "cupom": "LIMPA15",
+    "link": "https://www.amazon.com.br/dp/B0FJSCVHSK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fjscvhsk",
+    "imagem": "img/e52e945f5f87d309.jpg",
+    "data": "2026-12-16T16:30:12.591Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-halteres-barra-e-anilhas-musculacao-kettlebell-ajustaveis-peso-academia-15kg/p/mlb62279009",
+    "titulo": "KIT DE HALTERES E ANILHAS PRA MONTAR A ACADEMIA EM CASA",
+    "loja": "Mercado Livre",
+    "preco": 289,
+    "precoAntigo": 397.58,
+    "cupom": "",
+    "link": "https://meli.la/2uRcdoA",
+    "produto": "https://www.mercadolivre.com.br/kit-halteres-barra-e-anilhas-musculacao-kettlebell-ajustaveis-peso-academia-15kg/p/mlb62279009",
+    "imagem": "img/d9fe260cf04bace5.jpg",
+    "data": "2026-12-16T16:27:45.448Z"
+  },
+  {
     "id": "https://www.amazon.com.br/higienizante-classic-500ml-giovanna-baby/dp/b07dtnp5gx",
     "titulo": "DESPENCOU O PREÇO, álcool em gel cheiroso demais",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0gjg36mcz",
     "imagem": "img/b07b233f2fc54b45.jpg",
     "data": "2026-12-15T16:18:53.581Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mesa-portatil-dobravel-camping-e-piquenique-preta-aco-carbono-tampo-resistentebcom-estrutura-em-x-reforcada-e-bolsa-para-transporte-winda/p/mlb76520456",
-    "titulo": "A MESA QUE VAI EM QUALQUER ROLÊ",
-    "loja": "Mercado Livre",
-    "preco": 68,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://meli.la/2zNAvpr",
-    "produto": "https://www.mercadolivre.com.br/mesa-portatil-dobravel-camping-e-piquenique-preta-aco-carbono-tampo-resistentebcom-estrutura-em-x-reforcada-e-bolsa-para-transporte-winda/p/mlb76520456",
-    "imagem": "img/53f7d7dc986a78c0.jpg",
-    "data": "2026-12-15T16:16:38.069Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0ddcwx1nx",
-    "titulo": "PRA QUEM É DO TIME DOS FONES COM FIO",
-    "loja": "Amazon",
-    "preco": 146.31,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DDCWX1NX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0ddcwx1nx",
-    "imagem": "img/d3acb7e9cdf6d3d0.jpg",
-    "data": "2026-12-15T16:15:09.790Z"
   }
 ]
