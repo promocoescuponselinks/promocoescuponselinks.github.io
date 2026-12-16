@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07xlml2ys",
+    "titulo": "PRA VER SEU GATO DESTRUINDO SUA CASA",
+    "loja": "Amazon",
+    "preco": 134,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07XLML2YS?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07xlml2ys",
+    "imagem": "img/b37cdf3f4788edfa.jpg",
+    "data": "2026-12-16T01:10:40.368Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0djcfvz3h",
+    "titulo": "CADEIRA POR 400 CONTO PARCELADA EM 11X",
+    "loja": "Amazon",
+    "preco": 419,
+    "precoAntigo": 705,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DJCFVZ3H?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0djcfvz3h",
+    "imagem": "img/be11224c3885c2e7.jpg",
+    "data": "2026-12-16T01:09:10.417Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-nautica-midnight-voyage-eau-de-toilette-feminino-50-ml/up/mlbu4518776122",
+    "titulo": "NAUTICA MIDNIGHT VOYAGE ESSENCIAL PRA ESSE VERÃO",
+    "loja": "Mercado Livre",
+    "preco": 89.66,
+    "precoAntigo": 149.99,
+    "cupom": "",
+    "link": "https://meli.la/1Sfx9JF",
+    "produto": "https://www.mercadolivre.com.br/perfume-nautica-midnight-voyage-eau-de-toilette-feminino-50-ml/up/mlbu4518776122",
+    "imagem": "img/aa1529ebf781dd45.jpg",
+    "data": "2026-12-16T01:07:42.593Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5028947878-mala-de-bordo-compacta-10-kg-deslocamento-suave-extensor-_jm",
     "titulo": "MALA DE BORDO 10KG PRONTA PRA VIAGEM DE FIM DE ANO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4220550365-meia-34-puma-alta-compresso-original-cano-longo-_jm",
     "imagem": "img/c5e01dd308795adc.jpg",
     "data": "2026-12-14T20:14:16.794Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/limpador-multiuso-veja-line-original/dp/b09fckttl2",
-    "titulo": "5L DE VEJA PRA LIMPAR A CASA TODA",
-    "loja": "Amazon",
-    "preco": 25,
-    "precoAntigo": 64,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09FCKTTL2?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/limpador-multiuso-veja-line-original/dp/b09fckttl2",
-    "imagem": "img/5ae634cb5142af2b.jpg",
-    "data": "2026-12-14T20:12:47.274Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-conjuntos-fitness-feminino-academia-zero-transparencia/up/mlbu4159649730",
-    "titulo": "2 CONJUNTINHOS ARM PRA TREINAR LINDAAA",
-    "loja": "Mercado Livre",
-    "preco": 108,
-    "precoAntigo": 319.9,
-    "cupom": "CUPOMESPECIAL30",
-    "link": "https://meli.la/2nT6zEn",
-    "produto": "https://www.mercadolivre.com.br/kit-2-conjuntos-fitness-feminino-academia-zero-transparencia/up/mlbu4159649730",
-    "imagem": "img/00b588ba2f342b0a.jpg",
-    "data": "2026-12-14T20:09:41.392Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/eps-5062-organizador-com-ziper-9-prateleiras-sapateira-estante-cor-preto/p/mlb81894697",
-    "titulo": "DÊ UMA CASA PROS SEUS TÊNIS",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://meli.la/22FxM7u",
-    "produto": "https://www.mercadolivre.com.br/eps-5062-organizador-com-ziper-9-prateleiras-sapateira-estante-cor-preto/p/mlb81894697",
-    "imagem": "img/0ad9c3984d37063b.jpg",
-    "data": "2026-12-14T20:00:46.605Z"
   }
 ]
