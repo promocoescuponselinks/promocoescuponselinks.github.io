@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/jaqueta-para-homem-rowers-inverno-manga-longa/up/mlbu2368250861",
+    "titulo": "JAQUETA CLÁSSICA QUE NÃO FALHA",
+    "loja": "Mercado Livre",
+    "preco": 82,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://meli.la/2JHcU2L",
+    "produto": "https://www.mercadolivre.com.br/jaqueta-para-homem-rowers-inverno-manga-longa/up/mlbu2368250861",
+    "imagem": "img/2745449b57c03304.jpg",
+    "data": "2026-12-16T19:34:46.840Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hb62p7cr",
+    "titulo": "AIR FRYER TECNOLOGICA COM PAINEL DIGITAL, corre q vai acabar rápido",
+    "loja": "Amazon",
+    "preco": 322,
+    "precoAntigo": 599,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HB62P7CR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hb62p7cr",
+    "imagem": "img/df977ddb537afb4d.jpg",
+    "data": "2026-12-16T19:34:45.106Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1704223386/58263751179",
+    "titulo": "VALE CADA CENTAVO",
+    "loja": "Shopee",
+    "preco": 49.8,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1704223386/58263751179?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1704223386/58263751179",
+    "imagem": "img/8d6956638829778c.jpg",
+    "data": "2026-12-16T19:31:47.260Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/oculos-de-sol-escuro-masculino-unissex-tendencia-premium/up/mlbu1436019621",
     "titulo": "IMPOSSÍVEL FICAR FEIO COM ESSE",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-3-cestos-organizadores-de-bambu-retangulares-com-forro-para-casa-e-banheiro/p/mlb80568601",
     "imagem": "img/04df4c4b19964e81.jpg",
     "data": "2026-12-15T20:15:54.125Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-5-pares-sortido-de-meias-divertidas-personagens-e-series/up/mlbu4435778346",
-    "titulo": "MEIAS PRA FESTA DO PIJAMA EU JÁ TENHO",
-    "loja": "Mercado Livre",
-    "preco": 47,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/2XZYtNm",
-    "produto": "https://www.mercadolivre.com.br/kit-5-pares-sortido-de-meias-divertidas-personagens-e-series/up/mlbu4435778346",
-    "imagem": "img/b954f1db8895d13d.jpg",
-    "data": "2026-12-15T20:06:54.675Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b07lffgz93",
-    "titulo": "ACABOU A DISPUTA PELO SABONETE",
-    "loja": "Amazon",
-    "preco": 19.85,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07LFFGZ93?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b07lffgz93",
-    "imagem": "img/e4923cee430d67ab.jpg",
-    "data": "2026-12-15T20:04:39.414Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fms95qcv",
-    "titulo": "EU SOU A VELOCIDADE KATCHAUUUU ⚡️",
-    "loja": "Amazon",
-    "preco": 169,
-    "precoAntigo": 249,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FMS95QCV?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fms95qcv",
-    "imagem": "img/4d6bfbf39916016d.jpg",
-    "data": "2026-12-15T20:03:54.574Z"
   }
 ]
