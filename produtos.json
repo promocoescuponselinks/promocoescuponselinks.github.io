@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07gmcx5s4",
+    "titulo": "16 CARGAS DO MACH3 SENSITIVE NO PREÇÃO",
+    "loja": "Amazon",
+    "preco": 79,
+    "precoAntigo": 130,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07GMCX5S4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07gmcx5s4",
+    "imagem": "img/9a64238e17ebdab2.jpg",
+    "data": "2026-12-16T02:24:10.550Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/nivea-creme-hidratante-lata-145g-hidratacao-profunda-24h-corporal-multibeneficios-todas-as-peles/p/mlb19055489",
     "titulo": "LATINHA NÍVEA CLÁSSICA PRA HIDRATAÇÃO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4233034959-2-meias-corrida-lupo-dry-fit-cano-medio-anti-bolha-poliamida-_jm",
     "imagem": "img/1f8cba6dc3ee8cf3.jpg",
     "data": "2026-12-14T22:08:18.635Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/kit-kat-creme-crocante-kitkat/dp/b0fmlbq136",
-    "titulo": "AQUI ACABOU MEU PROJETINHO",
-    "loja": "Amazon",
-    "preco": 18.74,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FMLBQ136?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/kit-kat-creme-crocante-kitkat/dp/b0fmlbq136",
-    "imagem": "img/a322169d83ad8111.jpg",
-    "data": "2026-12-14T21:54:03.902Z"
   }
 ]
