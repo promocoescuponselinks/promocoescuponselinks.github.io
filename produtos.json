@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/proteina-growth-supplements-basic-whey-em-po-sabor-morango-x-1kg/p/mlb72652758",
+    "titulo": "WHEY BÁSICO DA GROWTH",
+    "loja": "Mercado Livre",
+    "preco": 69,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2JtwgaM",
+    "produto": "https://www.mercadolivre.com.br/proteina-growth-supplements-basic-whey-em-po-sabor-morango-x-1kg/p/mlb72652758",
+    "imagem": "img/1c82a97062517f5a.jpg",
+    "data": "2026-12-16T20:55:45.185Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4182420507-calca-legging-leg-flare-zero-transparncia-grossa-academia-_jm",
     "titulo": "LEGGING FLARE NO PRECINHO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/wap-airfryer-ovenwaod4-fritadeira-receitas/dp/b0h911dzfl",
     "imagem": "img/e78c14ec343ecbc0.jpg",
     "data": "2026-12-15T21:35:24.448Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/liz-kit-presente-natal-o-boticario/p/mlb2110290253",
-    "titulo": "PARCELADINHO EU CONSIGO PRESENTEAR",
-    "loja": "Mercado Livre",
-    "preco": 186,
-    "precoAntigo": 274,
-    "cupom": "KITSDEPRESENTE",
-    "link": "https://meli.la/1qQ1b2U",
-    "produto": "https://www.mercadolivre.com.br/liz-kit-presente-natal-o-boticario/p/mlb2110290253",
-    "imagem": "img/6b44034b53aef328.jpg",
-    "data": "2026-12-15T21:28:39.108Z"
   }
 ]
