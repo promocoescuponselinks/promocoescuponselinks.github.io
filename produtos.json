@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/basic-whey-1kg-growth-supplements/p/mlb79160251",
+    "titulo": "ESSE ANO O SHAPE VEM",
+    "loja": "Mercado Livre",
+    "preco": 69.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2Lfaqq3",
+    "produto": "https://www.mercadolivre.com.br/basic-whey-1kg-growth-supplements/p/mlb79160251",
+    "imagem": "img/d10e0c3856b95a0d.jpg",
+    "data": "2026-12-16T20:22:44.835Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-super-adidas/up/mlbu3938412687",
+    "titulo": "ADIDAS COM UM SUPER DESCONTO",
+    "loja": "Mercado Livre",
+    "preco": 372,
+    "precoAntigo": 599,
+    "cupom": "",
+    "link": "https://meli.la/17jai8z",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-super-adidas/up/mlbu3938412687",
+    "imagem": "img/3a01ec74a1d55c07.jpg",
+    "data": "2026-12-16T20:22:00.464Z"
+  },
+  {
     "id": "https://www.amazon.com.br/maleta-ferramentas-sparta-kit-13564/dp/b076n2s8fv",
     "titulo": "KIT DE FERRAMENTA MUITO BARATO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005006997185394",
     "imagem": "img/19e405701eb1787c.jpg",
     "data": "2026-12-15T21:21:40.715Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/sabonete-barra-dove-branco-90g/dp/b07lffgz93",
-    "titulo": "ESSE SABONETE DA DOVE É BOM D+",
-    "loja": "Amazon",
-    "preco": 19,
-    "precoAntigo": 37,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07LFFGZ93?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/sabonete-barra-dove-branco-90g/dp/b07lffgz93",
-    "imagem": "img/d3e5404e8ea037bb.jpg",
-    "data": "2026-12-15T21:13:39.534Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0h31gblmt",
-    "titulo": "FAZER AQUELE ARROZ SOLTINHO 🤌",
-    "loja": "Amazon",
-    "preco": 129,
-    "precoAntigo": 209,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H31GBLMT?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0h31gblmt",
-    "imagem": "img/f02f4ad80ed817fb.jpg",
-    "data": "2026-12-15T21:05:24.656Z"
   }
 ]
