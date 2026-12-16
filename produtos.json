@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/nvsp-30-b2-ventilador-super-power-mondial/dp/b0f8c4swkl",
+    "titulo": "AR CONDICIONADO DO CLT",
+    "loja": "Amazon",
+    "preco": 89.91,
+    "precoAntigo": null,
+    "cupom": "VENTILAR10",
+    "link": "https://www.amazon.com.br/dp/B0F8C4SWKL?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/nvsp-30-b2-ventilador-super-power-mondial/dp/b0f8c4swkl",
+    "imagem": "img/2ab7071788734beb.jpg",
+    "data": "2026-12-16T11:08:34.610Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0dlxx54kt",
     "titulo": "AGORA VC FAZ O OVO PERFEITO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/testo-essencial-formula-exclusiva-com-feno-grego-boro-arginina-zma-vitamina-b6-60-capsulas/p/mlb58582424",
     "imagem": "img/2e01e4ae10297f03.jpg",
     "data": "2026-12-14T23:06:49.070Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-presente-masculino-natura-essencial-3-em-1-carteira/up/mlbu5328977297",
-    "titulo": "PRESENTE PRÁTICO PRO AMIGO SECRETO",
-    "loja": "Mercado Livre",
-    "preco": 46,
-    "precoAntigo": 78.99,
-    "cupom": "",
-    "link": "https://meli.la/1V59LFb",
-    "produto": "https://www.mercadolivre.com.br/kit-presente-masculino-natura-essencial-3-em-1-carteira/up/mlbu5328977297",
-    "imagem": "img/b4001500c9131366.jpg",
-    "data": "2026-12-14T22:53:44.391Z"
   }
 ]
