@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dd8jkm7t",
+    "titulo": "SEU SINAL PRA COMER MACARRONADA HOJE",
+    "loja": "Amazon",
+    "preco": 11.69,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DD8JKM7T?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dd8jkm7t",
+    "imagem": "img/2145cfa28957deaf.jpg",
+    "data": "2026-12-16T21:11:30.498Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/console-nintendo-switch-neon-mario-wonder-3-meses-online-preto/p/mlb62829408",
+    "titulo": "BORA COM ESSE SWITCH PRA PRESENTEAR?",
+    "loja": "Mercado Livre",
+    "preco": 1614,
+    "precoAntigo": 2299,
+    "cupom": "",
+    "link": "https://meli.la/13bozv3",
+    "produto": "https://www.mercadolivre.com.br/console-nintendo-switch-neon-mario-wonder-3-meses-online-preto/p/mlb62829408",
+    "imagem": "img/b49d4232816495ed.jpg",
+    "data": "2026-12-16T21:03:45.935Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/proteina-growth-supplements-basic-whey-em-po-sabor-morango-x-1kg/p/mlb72652758",
     "titulo": "WHEY BÁSICO DA GROWTH",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-combo-eudora-sige-pro-cronology-shampoo-250ml-condicionador-200/p/mlb43753027",
     "imagem": "img/5a614848fbd74efb.jpg",
     "data": "2026-12-15T21:41:42.294Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/growth-pre-treino-300g-haze-mais-energia-no-treino-sabor-uva/p/mlb54353527",
-    "titulo": "PRÉ TREINO DA GROWTH NO PRECIN",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 114,
-    "cupom": "",
-    "link": "https://meli.la/2wvg9eY",
-    "produto": "https://www.mercadolivre.com.br/growth-pre-treino-300g-haze-mais-energia-no-treino-sabor-uva/p/mlb54353527",
-    "imagem": "img/466459891d5cf8a0.jpg",
-    "data": "2026-12-15T21:41:24.136Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/wap-airfryer-ovenwaod4-fritadeira-receitas/dp/b0h911dzfl",
-    "titulo": "11 LITROS PRA ENCHER DA BATATINHA QUE SORRI",
-    "loja": "Amazon",
-    "preco": 284.22,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H911DZFL?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/wap-airfryer-ovenwaod4-fritadeira-receitas/dp/b0h911dzfl",
-    "imagem": "img/e78c14ec343ecbc0.jpg",
-    "data": "2026-12-15T21:35:24.448Z"
   }
 ]

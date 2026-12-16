@@ -1,5 +1,15 @@
 [
   {
+    "codigo": "BOASFESTAS",
+    "desconto": "10% OFF",
+    "info": [
+      "Compra mín.: R$10 | Desconto máx.: R$300"
+    ],
+    "link": "https://www.mercadolivre.com.br/loja/azzaro?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-16T21:01:44.421Z"
+  },
+  {
     "codigo": "MELIGARANTE35",
     "desconto": "35% OFF",
     "info": [
@@ -838,17 +848,6 @@
     "info": [
       "Eletrodoméstico",
       "Compra mínima: R$199 | Desconto máx: R$150"
-    ],
-    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-07T13:15:58.801Z"
-  },
-  {
-    "codigo": "PROMOMELI",
-    "desconto": "8% OFF",
-    "info": [
-      "Tech",
-      "Compra mínima: R$199 | Desconto máx: R$100"
     ],
     "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
