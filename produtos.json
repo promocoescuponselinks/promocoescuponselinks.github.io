@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/m/materiais-de-construcao",
+    "titulo": "NOVO CUPOM SHOPEE",
+    "loja": "Shopee",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/materiais-de-construcao?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/materiais-de-construcao",
+    "imagem": "img/eadac8287d83356d.jpg",
+    "data": "2026-12-16T03:06:20.214Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07gmcx5s4",
     "titulo": "16 CARGAS DO MACH3 SENSITIVE NO PREÇÃO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/boss-bottled-beyond-eau-de-parfum-for-him-50ml/p/mlb54151163",
     "imagem": "img/575de6c810d2e52b.jpg",
     "data": "2026-12-14T22:09:41.147Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4233034959-2-meias-corrida-lupo-dry-fit-cano-medio-anti-bolha-poliamida-_jm",
-    "titulo": "VOU SALVAR SEU PÉZINHO",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/2apTiHR",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4233034959-2-meias-corrida-lupo-dry-fit-cano-medio-anti-bolha-poliamida-_jm",
-    "imagem": "img/1f8cba6dc3ee8cf3.jpg",
-    "data": "2026-12-14T22:08:18.635Z"
   }
 ]
