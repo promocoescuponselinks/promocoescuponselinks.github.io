@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1009975506/48568273832",
+    "titulo": "PRA DAR AQUELE TRATO NO POSANTE",
+    "loja": "Shopee",
+    "preco": 63,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1009975506/48568273832?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1009975506/48568273832",
+    "imagem": "img/6d288f0fd0e141a1.jpg",
+    "data": "2026-12-16T21:43:55.542Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-20-itens-esportivos-para-treino-em-casa-academia-fitness-funcional-com-elasticos-extensor-puxadores-massageador-faixas-elasticas-mini-band-p-exercicios-ginastica-fisioterapia-topsand-activewear/p/mlb63281934",
     "titulo": "AGORA VC ENTRA NO SHAPE",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/pipoqueira-eletrica-zero-gordura-1200w-cor-vermelho/p/mlb36454734",
     "imagem": "img/dc176128042b3d4b.jpg",
     "data": "2026-12-15T22:22:39.128Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dc74428b",
-    "titulo": "ESSE ÓLEO É MUITO BOM MENINAS",
-    "loja": "Amazon",
-    "preco": 24,
-    "precoAntigo": 42,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DC74428B?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dc74428b",
-    "imagem": "img/50d49eab136a1f01.jpg",
-    "data": "2026-12-15T22:09:09.734Z"
   }
 ]
