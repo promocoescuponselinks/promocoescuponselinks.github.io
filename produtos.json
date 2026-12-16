@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hcrdwf9c",
+    "titulo": "50 POLEGADAS NO PREÇÃO",
+    "loja": "Amazon",
+    "preco": 1842,
+    "precoAntigo": 2299,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HCRDWF9C?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hcrdwf9c",
+    "imagem": "img/89ee37f586fae637.jpg",
+    "data": "2026-12-16T22:01:52.387Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/sandalia-feminina-plataforma-moleca-papete-moderna-dia-a-dia/up/mlbu4507029280",
     "titulo": "PRÓXIMO CUPOM 20% OFF MERCADO LIVRE",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0c7dlxv6q",
     "imagem": "img/3fff391f034135c5.jpg",
     "data": "2026-12-15T22:32:24.645Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/licor-amarula-fruit-cream-750ml/dp/b008v6pvbs",
-    "titulo": "ESSA DERRUBA ATÉ ELEFANTE",
-    "loja": "Amazon",
-    "preco": 94.06,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B008V6PVBS?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/licor-amarula-fruit-cream-750ml/dp/b008v6pvbs",
-    "imagem": "img/a71723ed8ee97826.jpg",
-    "data": "2026-12-15T22:28:39.843Z"
   }
 ]
