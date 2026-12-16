@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cyvjytdl",
+    "titulo": "PRA SUA PELE FICAR LISINHA",
+    "loja": "Amazon",
+    "preco": 43.19,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CYVJYTDL?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cyvjytdl",
+    "imagem": "img/f60859b0439049f8.jpg",
+    "data": "2026-12-16T01:38:25.234Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mixer-de-mao-200w-compacto-leve-e-ergonomico-mix1001-elgin/p/mlb18425328",
+    "titulo": "PREÇÃO NESSE MIXER",
+    "loja": "Mercado Livre",
+    "preco": 52,
+    "precoAntigo": 100,
+    "cupom": "",
+    "link": "https://meli.la/1W4Gxfd",
+    "produto": "https://www.mercadolivre.com.br/mixer-de-mao-200w-compacto-leve-e-ergonomico-mix1001-elgin/p/mlb18425328",
+    "imagem": "img/226e09d260fe0d81.jpg",
+    "data": "2026-12-16T01:34:39.881Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cb716llz",
+    "titulo": "REFIL DO MELHOR HIDRATANTE FACIAL",
+    "loja": "Amazon",
+    "preco": 41,
+    "precoAntigo": 72,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CB716LLZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cb716llz",
+    "imagem": "img/b158bb03f1319221.jpg",
+    "data": "2026-12-16T01:33:10.356Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0fh5mq6l5",
+    "titulo": "MONITOR 120HZ POR MENOS DE 380 CONTO",
+    "loja": "Amazon",
+    "preco": 379,
+    "precoAntigo": 819,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FH5MQ6L5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fh5mq6l5",
+    "imagem": "img/b1aeb0e79ea90932.jpg",
+    "data": "2026-12-16T01:32:25.254Z"
+  },
+  {
     "id": "https://www.amazon.com.br/cafeteira-oster-inox-compacta-ocaf300-127/dp/b093hbxb54",
     "titulo": "FICAR SEM UM CAFÉZINHO DE MANHÃ NÃO DA",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-on-running-cloud-unissex-confortavel-caminhada-degrade/up/mlbu4697742702",
     "imagem": "img/e1c6eff9bf62b902.jpg",
     "data": "2026-12-14T21:33:41.813Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/casaco-feminino-new-balance-felpa-essentials-basic/up/mlbu3962015341",
-    "titulo": "CASACO DA NB COM CAPUZ",
-    "loja": "Mercado Livre",
-    "preco": 128,
-    "precoAntigo": 369,
-    "cupom": "",
-    "link": "https://meli.la/2x2UHfR",
-    "produto": "https://www.mercadolivre.com.br/casaco-feminino-new-balance-felpa-essentials-basic/up/mlbu3962015341",
-    "imagem": "img/bcc626f2b356dd5a.jpg",
-    "data": "2026-12-14T21:32:17.010Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dmt41dsl",
-    "titulo": "ASSIM FICA FÁCIL FAZER DIETA",
-    "loja": "Amazon",
-    "preco": 59,
-    "precoAntigo": 105,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DMT41DSL?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dmt41dsl",
-    "imagem": "img/0c94dab8495c492d.jpg",
-    "data": "2026-12-14T21:27:47.352Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3973727467-tnis-nike-grandstand-ii-premium-masculino-_jm",
-    "titulo": "NIKE BONITÃO PRA DAR ROLÊ",
-    "loja": "Mercado Livre",
-    "preco": 347.36,
-    "precoAntigo": 649.99,
-    "cupom": "",
-    "link": "https://meli.la/1hZH9sa",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3973727467-tnis-nike-grandstand-ii-premium-masculino-_jm",
-    "imagem": "img/f9c29b2b9ca89b79.jpg",
-    "data": "2026-12-14T21:23:41.874Z"
-  },
-  {
-    "id": "ae:1005006861003121",
-    "titulo": "Carregador de Parede Rápido 67W 6A com Cabo USB Tipo C para Xiaomi 13T 12 Lite 11 10 Redmi",
-    "loja": "AliExpress",
-    "preco": 37.5,
-    "precoAntigo": 78.14,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3zKTW5F",
-    "produto": "ae:1005006861003121",
-    "imagem": "img/f66e705ec1732653.jpg",
-    "data": "2026-12-14T21:21:40.650Z"
   }
 ]
