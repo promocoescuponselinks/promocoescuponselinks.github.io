@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-benetton-we-are-tribe-edt-90ml/p/mlb1022112696",
+    "titulo": "PRECINHO NO PERFUME DE MOLETOM",
+    "loja": "Mercado Livre",
+    "preco": 119,
+    "precoAntigo": 259,
+    "cupom": "",
+    "link": "https://meli.la/1VJHHmc",
+    "produto": "https://www.mercadolivre.com.br/perfume-benetton-we-are-tribe-edt-90ml/p/mlb1022112696",
+    "imagem": "img/4f0c719540fcad7e.jpg",
+    "data": "2026-12-16T21:14:29.979Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0h1j4hs4z",
+    "titulo": "SALGADO SECO NÃO DESCE",
+    "loja": "Amazon",
+    "preco": 16.49,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H1J4HS4Z?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h1j4hs4z",
+    "imagem": "img/791d562635727a54.jpg",
+    "data": "2026-12-16T21:12:15.272Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0dd8jkm7t",
     "titulo": "SEU SINAL PRA COMER MACARRONADA HOJE",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/ck-one-essence-parfum-intense-unissex-50ml/up/mlbu3145891626",
     "imagem": "img/bc7e19cd2b26b78a.jpg",
     "data": "2026-12-15T21:51:42.239Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fr6n4wwh",
-    "titulo": "SWITCH OLED PRA VC PARCELAR 🙏",
-    "loja": "Amazon",
-    "preco": 1599,
-    "precoAntigo": 2299,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FR6N4WWH?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fr6n4wwh",
-    "imagem": "img/b7931c332f358091.jpg",
-    "data": "2026-12-15T21:49:42.799Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-combo-eudora-sige-pro-cronology-shampoo-250ml-condicionador-200/p/mlb43753027",
-    "titulo": "SERÁ QUE A RAPUNZEL USA ESSE KIT SIÀGE?",
-    "loja": "Mercado Livre",
-    "preco": 52.8,
-    "precoAntigo": 79.9,
-    "cupom": "",
-    "link": "https://meli.la/2XjEA78",
-    "produto": "https://www.mercadolivre.com.br/kit-combo-eudora-sige-pro-cronology-shampoo-250ml-condicionador-200/p/mlb43753027",
-    "imagem": "img/5a614848fbd74efb.jpg",
-    "data": "2026-12-15T21:41:42.294Z"
   }
 ]
