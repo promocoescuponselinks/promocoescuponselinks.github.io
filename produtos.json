@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1655406395/58253052292",
+    "titulo": "CHEGA DE PARAR PRA VER O MAPA",
+    "loja": "Shopee",
+    "preco": 284,
+    "precoAntigo": 789.16,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1655406395/58253052292?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1655406395/58253052292",
+    "imagem": "img/48d22ba667879713.jpg",
+    "data": "2026-12-16T22:49:47.305Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/air-fryer-fritadeira-eletrica-electrolux-eaf40-1400w-sem-oleo-rita-lobo-56l-8-receitas-pre-sugeridas-timer-60-minutos-desligamento-automatico-cesto-removivel-dupla-camada-antiaderente-cinza/p/mlb46101113",
+    "titulo": "IMAGINA ISSO CHEIO DE PÃO DE QUEIJO",
+    "loja": "Mercado Livre",
+    "preco": 259.46,
+    "precoAntigo": null,
+    "cupom": "MELIMAISTECH",
+    "link": "https://meli.la/1tr2XhK",
+    "produto": "https://www.mercadolivre.com.br/air-fryer-fritadeira-eletrica-electrolux-eaf40-1400w-sem-oleo-rita-lobo-56l-8-receitas-pre-sugeridas-timer-60-minutos-desligamento-automatico-cesto-removivel-dupla-camada-antiaderente-cinza/p/mlb46101113",
+    "imagem": "img/62c634aa30be0420.jpg",
+    "data": "2026-12-16T22:45:18.141Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4169989601-manguito-lupo-proteco-solar-uv50-vlei-ciclismo-motoqueiro-_jm",
     "titulo": "BRAÇOS PROTEGIDOS DO SOLÃO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005007170841697",
     "imagem": "img/4a6b7d2d376fcc59.jpg",
     "data": "2026-12-15T22:51:41.778Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/principia-lh-02-locao-corporal-hidratante-500ml/up/mlbu4153737248",
-    "titulo": "SUA PELE CASCUDA TA PRECISANDO",
-    "loja": "Mercado Livre",
-    "preco": 47.04,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2K2ZFvS",
-    "produto": "https://www.mercadolivre.com.br/principia-lh-02-locao-corporal-hidratante-500ml/up/mlbu4153737248",
-    "imagem": "img/0d9cc67b8d1a3b8d.jpg",
-    "data": "2026-12-15T22:49:39.134Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/cafe-caseiro-inso-10caps-6x90g/dp/b0brjsy2xf",
-    "titulo": "EU NÃO FICO SEM CAFÉ",
-    "loja": "Amazon",
-    "preco": 16,
-    "precoAntigo": 21,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BRJSY2XF?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/cafe-caseiro-inso-10caps-6x90g/dp/b0brjsy2xf",
-    "imagem": "img/d718f000dac51093.jpg",
-    "data": "2026-12-15T22:45:09.746Z"
   }
 ]
