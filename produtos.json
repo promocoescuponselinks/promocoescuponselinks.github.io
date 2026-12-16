@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/eudora-rouge-kit-2-produtos/up/mlbu3675020200",
+    "titulo": "BOA IDEIA DE PRESENTE...",
+    "loja": "Mercado Livre",
+    "preco": 98.94,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2NvbgHK",
+    "produto": "https://www.mercadolivre.com.br/eudora-rouge-kit-2-produtos/up/mlbu3675020200",
+    "imagem": "img/c9f1c7c8494a4321.jpg",
+    "data": "2026-12-16T01:20:25.105Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hlmqw6zk",
+    "titulo": "TV 75 POLEGADAS QLED",
+    "loja": "Amazon",
+    "preco": 3704,
+    "precoAntigo": 5699,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HLMQW6ZK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hlmqw6zk",
+    "imagem": "img/cacdf239d79708e3.jpg",
+    "data": "2026-12-16T01:18:55.000Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/reposi%c3%a7%c3%a3o-originais-inoxid%c3%a1vel-qp630-51/dp/b0c2j8xtyy",
+    "titulo": "LÂMINAS + PENTES PRO ONEBLADE, tá valendo muito vai acabar rápido",
+    "loja": "Amazon",
+    "preco": 116,
+    "precoAntigo": 239,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C2J8XTYY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/reposi%c3%a7%c3%a3o-originais-inoxid%c3%a1vel-qp630-51/dp/b0c2j8xtyy",
+    "imagem": "img/f22583d5ab1567a3.jpg",
+    "data": "2026-12-16T01:15:10.168Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/cerave-hidratante-corporal-textura-hialur%c3%b4nico/dp/b0cyvjytdl",
+    "titulo": "43 REAIS NO REFIL DO CERAVE",
+    "loja": "Amazon",
+    "preco": 43,
+    "precoAntigo": 84,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CYVJYTDL?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/cerave-hidratante-corporal-textura-hialur%c3%b4nico/dp/b0cyvjytdl",
+    "imagem": "img/c8f17262217e2486.jpg",
+    "data": "2026-12-16T01:12:55.055Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07xlml2ys",
     "titulo": "PRA VER SEU GATO DESTRUINDO SUA CASA",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07y1t5yz2",
     "imagem": "img/8046ca81f99e7997.jpg",
     "data": "2026-12-14T20:25:33.225Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/omo-sab%c3%a3o-l%c3%adquido-omo-multia%c3%a7%c3%a3o/dp/b07dyhdxx8",
-    "titulo": "5 LITROS DE OMO É MUITA COISA",
-    "loja": "Amazon",
-    "preco": 50,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07DYHDXX8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/omo-sab%c3%a3o-l%c3%adquido-omo-multia%c3%a7%c3%a3o/dp/b07dyhdxx8",
-    "imagem": "img/14520810d4d0d865.jpg",
-    "data": "2026-12-14T20:23:18.734Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/chaleira-eletrica-inox-18l-1000w-aquecimento-rapido-automatica/p/mlb57350160",
-    "titulo": "AQUI ESQUENTA COM FORÇA",
-    "loja": "Mercado Livre",
-    "preco": 32.19,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2eqdde7",
-    "produto": "https://www.mercadolivre.com.br/chaleira-eletrica-inox-18l-1000w-aquecimento-rapido-automatica/p/mlb57350160",
-    "imagem": "img/5d614d8695adac22.jpg",
-    "data": "2026-12-14T20:21:01.940Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-ecko-dallas-unissex-chumbo-caramelo/up/mlbu5577113683",
-    "titulo": "TÊNIS DO RINOCERONTE PRA PISAR FIRME",
-    "loja": "Mercado Livre",
-    "preco": 194.96,
-    "precoAntigo": 279.99,
-    "cupom": "",
-    "link": "https://meli.la/1tFmpNw",
-    "produto": "https://www.mercadolivre.com.br/tenis-ecko-dallas-unissex-chumbo-caramelo/up/mlbu5577113683",
-    "imagem": "img/f608f364e4ea9cc2.jpg",
-    "data": "2026-12-14T20:15:42.047Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4220550365-meia-34-puma-alta-compresso-original-cano-longo-_jm",
-    "titulo": "ATENÇÃO CORREDORES",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/1Fdb42m",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4220550365-meia-34-puma-alta-compresso-original-cano-longo-_jm",
-    "imagem": "img/c5e01dd308795adc.jpg",
-    "data": "2026-12-14T20:14:16.794Z"
   }
 ]
