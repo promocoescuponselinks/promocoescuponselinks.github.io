@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/creme-de-pentear-lola-cosmetics/dp/b074lvyzdj",
+    "titulo": "ATENÇÃO CACHEADAS DO URUBU",
+    "loja": "Amazon",
+    "preco": 29.5,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B074LVYZDJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/creme-de-pentear-lola-cosmetics/dp/b074lvyzdj",
+    "imagem": "img/53e5410d018c1ebc.jpg",
+    "data": "2026-12-16T00:37:40.054Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3718380393-kit-10-pares-meias-mash-invisivel-esportiva-algodo-original-_jm",
+    "titulo": "Kit 10 Pares Meias Mash Invisível Esportiva Algodão Original",
+    "loja": "Mercado Livre",
+    "preco": 121.83,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1yvPMRp",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3718380393-kit-10-pares-meias-mash-invisivel-esportiva-algodo-original-_jm",
+    "imagem": "img/b38ae5d376a73e29.jpg",
+    "data": "2026-12-16T00:33:41.815Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/geladeira-consul-frost-free-455-litros-duplex-branca-crm53mb/p/mlb54479261",
     "titulo": "VOLTOU A CONSUL 455L NO PRECINHO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005010332420382",
     "imagem": "img/a3039dc73805a726.jpg",
     "data": "2026-12-14T19:51:41.657Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/heinz-pack-maionese-tradicional-400g/dp/b0ftgdtnzm",
-    "titulo": "SEM ISSO AQUI MEU X TUDO NÃO TEM GRAÇA",
-    "loja": "Amazon",
-    "preco": 17,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FTGDTNZM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/heinz-pack-maionese-tradicional-400g/dp/b0ftgdtnzm",
-    "imagem": "img/8fdeac9b52b47642.jpg",
-    "data": "2026-12-14T19:50:17.095Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/6-pares-meias-puma-cano-medio-alto-atoalhada-academia-sport/up/mlbu4061093641",
-    "titulo": "CANO MÉDIO NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 48,
-    "precoAntigo": 170,
-    "cupom": "GARIMPEI",
-    "link": "https://meli.la/2XidbeK",
-    "produto": "https://www.mercadolivre.com.br/6-pares-meias-puma-cano-medio-alto-atoalhada-academia-sport/up/mlbu4061093641",
-    "imagem": "img/0cfb1710fa6b28c3.jpg",
-    "data": "2026-12-14T19:26:18.648Z"
   }
 ]
