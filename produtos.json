@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4182420507-calca-legging-leg-flare-zero-transparncia-grossa-academia-_jm",
+    "titulo": "LEGGING FLARE NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 26,
+    "precoAntigo": null,
+    "cupom": "VOLTAAQUI",
+    "link": "https://meli.la/14WJk7j",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4182420507-calca-legging-leg-flare-zero-transparncia-grossa-academia-_jm",
+    "imagem": "img/611eee9ed6046b0e.jpg",
+    "data": "2026-12-16T20:49:44.689Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-philco-extreme-pfo09p-over-ear-com-anc-50h-de-bateria-e-ipx4-preto/p/mlb68930584",
+    "titulo": "SEM FONEZIN A VIDA NÃO ANDA",
+    "loja": "Mercado Livre",
+    "preco": 104.91,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1fw4DEF",
+    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-philco-extreme-pfo09p-over-ear-com-anc-50h-de-bateria-e-ipx4-preto/p/mlb68930584",
+    "imagem": "img/0e232ac336639f1a.jpg",
+    "data": "2026-12-16T20:45:15.205Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3443829616-kit-3-bermudas-lisas-amarraco-shorts-academia-treino-praia-_jm",
     "titulo": "BERMA PRO DIA A DIA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/liz-kit-presente-natal-o-boticario/p/mlb2110290253",
     "imagem": "img/6b44034b53aef328.jpg",
     "data": "2026-12-15T21:28:39.108Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2205807412-suti-lupo-original-sem-costura-alca-fina-macia-confortavel-_jm",
-    "titulo": "CONFORTO NÍVEL MÁXIMO",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/1zhCK5X",
-    "produto": "https://produto.mercadolivre.com.br/mlb-2205807412-suti-lupo-original-sem-costura-alca-fina-macia-confortavel-_jm",
-    "imagem": "img/4d3792f3575bd548.jpg",
-    "data": "2026-12-15T21:27:54.001Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lava-roupas-liquido-brilhante-limpeza-total-5-l-tira-manchas/p/mlb64254812",
-    "titulo": "5L DE SABÃO PRA LAVAR AS BRUSINHAS DA CASA",
-    "loja": "Mercado Livre",
-    "preco": 37.28,
-    "precoAntigo": 48.05,
-    "cupom": "",
-    "link": "https://meli.la/1nW92jr",
-    "produto": "https://www.mercadolivre.com.br/lava-roupas-liquido-brilhante-limpeza-total-5-l-tira-manchas/p/mlb64254812",
-    "imagem": "img/b2ff51c53f7ec17a.jpg",
-    "data": "2026-12-15T21:23:42.153Z"
   }
 ]
