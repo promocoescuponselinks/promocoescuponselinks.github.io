@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/filtro-refil-original-purificador-electrolux/dp/b0f256hpzj",
+    "titulo": "FILTRO REFIL PRO SEU PURIFICADOR",
+    "loja": "Amazon",
+    "preco": 54,
+    "precoAntigo": 80,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F256HPZJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/filtro-refil-original-purificador-electrolux/dp/b0f256hpzj",
+    "imagem": "img/1757284e67587290.jpg",
+    "data": "2026-12-16T01:51:10.227Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/pulseira-inteligente-xiaomi-smart-band-9-active-tela-147-preta/p/mlb43438189",
+    "titulo": "XIAOMI SMART BAND 9 ACTIVE PRA FICAR DE OLHO EM VC",
+    "loja": "Mercado Livre",
+    "preco": 179.24,
+    "precoAntigo": 188.67,
+    "cupom": "",
+    "link": "https://meli.la/2bQMCRC",
+    "produto": "https://www.mercadolivre.com.br/pulseira-inteligente-xiaomi-smart-band-9-active-tela-147-preta/p/mlb43438189",
+    "imagem": "img/2f35c0718104eb6f.jpg",
+    "data": "2026-12-16T01:49:42.610Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0fnqdrd7h",
+    "titulo": "ROUPA FEDIDA NUNCA MAIS",
+    "loja": "Amazon",
+    "preco": 37.62,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FNQDRD7H?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fnqdrd7h",
+    "imagem": "img/2cf74490e4fdab12.jpg",
+    "data": "2026-12-16T01:46:40.131Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0cyvjytdl",
     "titulo": "PRA SUA PELE FICAR LISINHA",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-2-shorts-2-em-1-masculino-dry-fit-academia-corrida-trein/up/mlbu3835549778",
     "imagem": "img/fc94700277629fdd.jpg",
     "data": "2026-12-14T21:38:18.337Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4232914111-camiseta-tech-light-insider-masculino-_jm",
-    "titulo": "INSIDER É ESPECIAL, NÉ",
-    "loja": "Mercado Livre",
-    "preco": 65.76,
-    "precoAntigo": 189,
-    "cupom": "",
-    "link": "https://meli.la/1vDi9jn",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4232914111-camiseta-tech-light-insider-masculino-_jm",
-    "imagem": "img/3dc423dbcccab6c4.jpg",
-    "data": "2026-12-14T21:37:41.379Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/limpeza-facial-actine-pele-acneica/dp/b0d2rv7z3z",
-    "titulo": "KIT DA DARROW NO PREÇÃO, corre q vai acabar rápido",
-    "loja": "Amazon",
-    "preco": 39,
-    "precoAntigo": 49,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0D2RV7Z3Z?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/limpeza-facial-actine-pele-acneica/dp/b0d2rv7z3z",
-    "imagem": "img/52f90b6227edde32.jpg",
-    "data": "2026-12-14T21:36:04.184Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-on-running-cloud-unissex-confortavel-caminhada-degrade/up/mlbu4697742702",
-    "titulo": "SENSAÇÃO DE PISAR NAS NUVENS",
-    "loja": "Mercado Livre",
-    "preco": 187.5,
-    "precoAntigo": 750,
-    "cupom": "",
-    "link": "https://meli.la/2APXorV",
-    "produto": "https://www.mercadolivre.com.br/tenis-on-running-cloud-unissex-confortavel-caminhada-degrade/up/mlbu4697742702",
-    "imagem": "img/e1c6eff9bf62b902.jpg",
-    "data": "2026-12-14T21:33:41.813Z"
   }
 ]
