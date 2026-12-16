@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5219595450-camisetas-raglan-proteco-uv-termica-camisas-dry-fit-_jm",
+    "titulo": "CAMISA DRY FIT UV PRA TREINAR SEM QUEIMAR NO SOL",
+    "loja": "Mercado Livre",
+    "preco": 32.9,
+    "precoAntigo": 59.9,
+    "cupom": "",
+    "link": "https://meli.la/18AVnGL",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5219595450-camisetas-raglan-proteco-uv-termica-camisas-dry-fit-_jm",
+    "imagem": "img/18b14b7529cc6052.jpg",
+    "data": "2026-12-16T11:19:44.270Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/o-boticario-egeo-choc-mini-kit-presente-2-itens/up/mlbu6147958636",
+    "titulo": "PRESENTINHO PRA SUA AMADA",
+    "loja": "Mercado Livre",
+    "preco": 135.91,
+    "precoAntigo": null,
+    "cupom": "KITSDEPRESENTE",
+    "link": "https://meli.la/2trpHbT",
+    "produto": "https://www.mercadolivre.com.br/o-boticario-egeo-choc-mini-kit-presente-2-itens/up/mlbu6147958636",
+    "imagem": "img/abbefb415d335672.jpg",
+    "data": "2026-12-16T11:18:11.838Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/sanduicheira-el%c3%a9trica-cadence-click-220v/dp/b0cdj5dq7m",
+    "titulo": "PREÇÃO NA SANDUICHEIRA CADENCE CLICK",
+    "loja": "Amazon",
+    "preco": 62,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CDJ5DQ7M?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/sanduicheira-el%c3%a9trica-cadence-click-220v/dp/b0cdj5dq7m",
+    "imagem": "img/7560bee0ce68eb80.jpg",
+    "data": "2026-12-16T11:13:46.546Z"
+  },
+  {
     "id": "https://www.amazon.com.br/nvsp-30-b2-ventilador-super-power-mondial/dp/b0f8c4swkl",
     "titulo": "AR CONDICIONADO DO CLT",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/860748832/23498094336",
     "imagem": "img/cc71cf647231b9a0.jpg",
     "data": "2026-12-14T23:29:52.973Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/blusa-moletom-canguru-liso-basico-premium-varias-cores/up/mlbu1411771236",
-    "titulo": "UM GELO DESSE E VC SEM SE AGASALHAR",
-    "loja": "Mercado Livre",
-    "preco": 30.09,
-    "precoAntigo": null,
-    "cupom": "OPAECONOMIZEI",
-    "link": "https://meli.la/2ytJ36J",
-    "produto": "https://www.mercadolivre.com.br/blusa-moletom-canguru-liso-basico-premium-varias-cores/up/mlbu1411771236",
-    "imagem": "img/72c83e04ca055781.jpg",
-    "data": "2026-12-14T23:12:03.807Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08bg687l9",
-    "titulo": "BATER O WHEY NA COLHER DE PAU NUNCA MAIS",
-    "loja": "Amazon",
-    "preco": 41.96,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08BG687L9?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08bg687l9",
-    "imagem": "img/9b2e94c143948004.jpg",
-    "data": "2026-12-14T23:09:49.188Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/testo-essencial-formula-exclusiva-com-feno-grego-boro-arginina-zma-vitamina-b6-60-capsulas/p/mlb58582424",
-    "titulo": "AGORA EU VOU CRESCER",
-    "loja": "Mercado Livre",
-    "preco": 36,
-    "precoAntigo": null,
-    "cupom": "SUPERPROMO35",
-    "link": "https://meli.la/1cQQQaR",
-    "produto": "https://www.mercadolivre.com.br/testo-essencial-formula-exclusiva-com-feno-grego-boro-arginina-zma-vitamina-b6-60-capsulas/p/mlb58582424",
-    "imagem": "img/2e01e4ae10297f03.jpg",
-    "data": "2026-12-14T23:06:49.070Z"
   }
 ]
