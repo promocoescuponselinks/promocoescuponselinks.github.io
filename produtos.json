@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/deo-colonia-natura-luna-divina-75-ml/p/mlb53050883",
+    "titulo": "LUNA DIVINA PRA DEIXAR UM RASTRO DOCE POR ONDE PASSA",
+    "loja": "Mercado Livre",
+    "preco": 98.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/16Kv7bm",
+    "produto": "https://www.mercadolivre.com.br/deo-colonia-natura-luna-divina-75-ml/p/mlb53050883",
+    "imagem": "img/be4a3d83e75c51c6.jpg",
+    "data": "2026-12-16T18:39:44.793Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/fritadeira-brit%c3%a2nia-painel-digital-baf95a/dp/b0hb62p7cr",
+    "titulo": "COMO ASSIM VC AINDA USA ÓLEO?",
+    "loja": "Amazon",
+    "preco": 322.05,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HB62P7CR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/fritadeira-brit%c3%a2nia-painel-digital-baf95a/dp/b0hb62p7cr",
+    "imagem": "img/ac5729ade86e8412.jpg",
+    "data": "2026-12-16T18:36:14.921Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-2-refletores-led-mini-holofote-800w-bivolt-ip67-cor-da-luz-branco-quente-3500k-carcaca-preta-alta-potencia/p/mlb67407077",
+    "titulo": "51 CONTO CADA REFLETOR 800W",
+    "loja": "Mercado Livre",
+    "preco": 103,
+    "precoAntigo": 219,
+    "cupom": "",
+    "link": "https://meli.la/2hZVVR6",
+    "produto": "https://www.mercadolivre.com.br/kit-2-refletores-led-mini-holofote-800w-bivolt-ip67-cor-da-luz-branco-quente-3500k-carcaca-preta-alta-potencia/p/mlb67407077",
+    "imagem": "img/d623ac0b3b79682b.jpg",
+    "data": "2026-12-16T18:33:14.995Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jogo-6-copos-diamond-300ml-vidro-grosso-diamante-luxo-moderno-resistente-buffet-casual-baixos-transparente-vyrox/p/mlb64610768",
     "titulo": "COPO DE VIDRO NUNCA É DEMAIS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3918286261-calca-mom-jeans-feminina-cos-alto-com-pregas-levanta-bumbum-_jm",
     "imagem": "img/84e4fe5a52ff7089.jpg",
     "data": "2026-12-15T18:49:38.518Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b079vqjzjr",
-    "titulo": "USE PROTETOR SOLAR 🫵",
-    "loja": "Amazon",
-    "preco": 40,
-    "precoAntigo": 66,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B079VQJZJR?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b079vqjzjr",
-    "imagem": "img/af2c99ad085debea.jpg",
-    "data": "2026-12-15T18:48:53.867Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dpgkd1tb",
-    "titulo": "Smart TV Philco Roku 4K UHD Dolby Audio 50” PTV50VA4REGB",
-    "loja": "Amazon",
-    "preco": 69,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DPGKD1TB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dpgkd1tb",
-    "imagem": "img/6b97ad218248b4be.jpg",
-    "data": "2026-12-15T18:45:53.756Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/811034337/23693392051",
-    "titulo": "ALINHA ESSA BARBA ANTES DO ENCONTRO",
-    "loja": "Shopee",
-    "preco": 79,
-    "precoAntigo": 190.24,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/811034337/23693392051?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/811034337/23693392051",
-    "imagem": "img/379ca28dd99e6ebc.jpg",
-    "data": "2026-12-15T18:43:53.181Z"
   }
 ]
