@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/kit-sabonete-phebo-amarelo-720g/dp/b00n6aknqw",
+    "titulo": "CHEIRO DE BINGO E JOGO DO BICHO",
+    "loja": "Amazon",
+    "preco": 34.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00N6AKNQW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/kit-sabonete-phebo-amarelo-720g/dp/b00n6aknqw",
+    "imagem": "img/1ed88756448a0f32.jpg",
+    "data": "2026-12-16T23:46:50.622Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hd2dr2yp",
+    "titulo": "TU NÃO É O CASCÃO PRA ANDAR DE ROUPA SUJA",
+    "loja": "Amazon",
+    "preco": 23.65,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HD2DR2YP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hd2dr2yp",
+    "imagem": "img/aedc338f2ead2f31.jpg",
+    "data": "2026-12-16T23:46:48.609Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-fila-diffusion-corrida-caminhada-confortavel/up/mlbu4699412716",
     "titulo": "PRA QUEM TEM PÉ TAM. 41",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5712562689-relogio-de-pulso-masculino-minimalista-old-money-fortuna-prata-e-azul-couro-preto-_jm",
     "imagem": "img/0aa82431b1faeca8.jpg",
     "data": "2026-12-16T00:05:24.795Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gsbw1wv7",
-    "titulo": "ROUPA SUJA NUNCA MAIS",
-    "loja": "Amazon",
-    "preco": 20.89,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GSBW1WV7?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gsbw1wv7",
-    "imagem": "img/00f3a5a5d5d03bcf.jpg",
-    "data": "2026-12-16T00:03:09.981Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-12-utensilios-de-cozinha-em-silicone-premium-com-cabo-de-madeira-marca-aristus-resistentes-ao-calor-ate-220c-antiaderentes-duraveis-e-modernos-cor-preto/p/mlb57714103",
-    "titulo": "CHEGA DE ARRANHAR PANELA",
-    "loja": "Mercado Livre",
-    "preco": 38.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2fNBMca",
-    "produto": "https://www.mercadolivre.com.br/kit-12-utensilios-de-cozinha-em-silicone-premium-com-cabo-de-madeira-marca-aristus-resistentes-ao-calor-ate-220c-antiaderentes-duraveis-e-modernos-cor-preto/p/mlb57714103",
-    "imagem": "img/8b6c5dfedc47070c.jpg",
-    "data": "2026-12-15T23:58:39.745Z"
   }
 ]
