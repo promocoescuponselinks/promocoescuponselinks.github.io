@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1679382899/58256700938",
+    "titulo": "NINGUÉM SAI DE MÃOS VAZIAS DO SEU EVENTO",
+    "loja": "Shopee",
+    "preco": 20.38,
+    "precoAntigo": 39.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1679382899/58256700938?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1679382899/58256700938",
+    "imagem": "img/8a85e31a9b857971.jpg",
+    "data": "2026-12-16T08:53:52.190Z"
+  },
+  {
     "id": "ae:1005011624864015",
     "titulo": "1/2PCS Relógio de Quartzo Masculino com Calendário e Mostrador Roma, Pulseira de Couro, Re",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/lampada-ventlador-teto-vt02-led-e27-luz-frio-quente-bivolt/p/mlb62326288",
     "imagem": "img/9b0b603a1aee7057.jpg",
     "data": "2026-12-14T22:44:18.502Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/samsung-smart-tv-55-miniled-4k-samsung-smart-tv-43-qled/up/mlbu4651041075",
-    "titulo": "COMBASSO DA SAMSUNG NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 3954,
-    "precoAntigo": 5030,
-    "cupom": "",
-    "link": "https://meli.la/1p3MDXq",
-    "produto": "https://www.mercadolivre.com.br/samsung-smart-tv-55-miniled-4k-samsung-smart-tv-43-qled/up/mlbu4651041075",
-    "imagem": "img/0e0a0d79cb7a1ba9.jpg",
-    "data": "2026-12-14T22:40:33.614Z"
   }
 ]
