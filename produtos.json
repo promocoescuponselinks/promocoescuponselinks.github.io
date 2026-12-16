@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/geladeira-consul-frost-free-455-litros-duplex-branca-crm53mb/p/mlb54479261",
+    "titulo": "VOLTOU A CONSUL 455L NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 2733,
+    "precoAntigo": 3030,
+    "cupom": "",
+    "link": "https://meli.la/2o1mbQr",
+    "produto": "https://www.mercadolivre.com.br/geladeira-consul-frost-free-455-litros-duplex-branca-crm53mb/p/mlb54479261",
+    "imagem": "img/b497131a42ab8c40.jpg",
+    "data": "2026-12-16T00:29:24.634Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5547139754-tnis-softride-exo-puma-_jm",
+    "titulo": "LINDO ESSE EXO DA PUMA",
+    "loja": "Mercado Livre",
+    "preco": 299.99,
+    "precoAntigo": 399.99,
+    "cupom": "",
+    "link": "https://meli.la/1V4GwDt",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5547139754-tnis-softride-exo-puma-_jm",
+    "imagem": "img/64d86b0ec9af86a9.jpg",
+    "data": "2026-12-16T00:27:42.103Z"
+  },
+  {
+    "id": "ae:1005009383963960",
+    "titulo": "Cabo USB-A para Type-C de carregamento rápido cabo extensor Micro USB para Android para Xi",
+    "loja": "AliExpress",
+    "preco": 10.1,
+    "precoAntigo": 22.21,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3lbi79f",
+    "produto": "ae:1005009383963960",
+    "imagem": "img/636b67eeae9ec55f.jpg",
+    "data": "2026-12-16T00:21:41.377Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mascara-capilar-combate-o-frizz-siage-eudora-250g/p/mlb19972126",
     "titulo": "FIOS SEM FRIZZ COM ESSA MÁSCARA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/6-pares-meias-puma-cano-medio-alto-atoalhada-academia-sport/up/mlbu4061093641",
     "imagem": "img/0cfb1710fa6b28c3.jpg",
     "data": "2026-12-14T19:26:18.648Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07f3dk2ck",
-    "titulo": "PRECINHO PRO CUIDADO DAS PARTES ÍNTIMAS...",
-    "loja": "Amazon",
-    "preco": 13.12,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07F3DK2CK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07f3dk2ck",
-    "imagem": "img/443eafedaab29aac.jpg",
-    "data": "2026-12-14T19:26:17.039Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/forno-e-fryer-13l-oster-digital-pro-8-em-1/p/mlb75543528",
-    "titulo": "FORNO + AIR FRYER É VIDA",
-    "loja": "Mercado Livre",
-    "preco": 413,
-    "precoAntigo": 699,
-    "cupom": "CORREAQUI",
-    "link": "https://meli.la/284uLoa",
-    "produto": "https://www.mercadolivre.com.br/forno-e-fryer-13l-oster-digital-pro-8-em-1/p/mlb75543528",
-    "imagem": "img/bcb97575cf50bb88.jpg",
-    "data": "2026-12-14T19:18:46.409Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b000gkueve",
-    "titulo": "PRESENTE PERFEITO PRA CRIANÇADA",
-    "loja": "Amazon",
-    "preco": 54,
-    "precoAntigo": 84,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B000GKUEVE?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b000gkueve",
-    "imagem": "img/5f438c0ef1d3ea8b.jpg",
-    "data": "2026-12-14T19:17:42.436Z"
   }
 ]
