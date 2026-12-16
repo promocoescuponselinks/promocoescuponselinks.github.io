@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5453920876-bicicleta-eletrica-scooter-bikelete-mt2-500w-bateria-48v-_jm",
+    "titulo": "PRA CHEGAR FARMANDO AURA NA BALADA",
+    "loja": "Mercado Livre",
+    "preco": 2819,
+    "precoAntigo": 5199,
+    "cupom": "",
+    "link": "https://meli.la/19MPLMm",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5453920876-bicicleta-eletrica-scooter-bikelete-mt2-500w-bateria-48v-_jm",
+    "imagem": "img/194bfeacf7330269.jpg",
+    "data": "2026-12-16T13:58:41.820Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4936358966-kit-3-conjunto-top-shorts-feminino-los-angeles-fitness-_jm",
+    "titulo": "ATENÇÃO RATINHAS DE ACADEMIA",
+    "loja": "Mercado Livre",
+    "preco": 62,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/2RMKAds",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4936358966-kit-3-conjunto-top-shorts-feminino-los-angeles-fitness-_jm",
+    "imagem": "img/90b94eef959189bf.jpg",
+    "data": "2026-12-16T13:51:56.529Z"
+  },
+  {
+    "id": "ae:1005007345613255",
+    "titulo": "Bluetooth LED Lights Strip 5050, Smart App, Controle remoto, Lâmpada de diodo flexível, Fi",
+    "loja": "AliExpress",
+    "preco": 16.5,
+    "precoAntigo": 37.77,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4rGFd5P",
+    "produto": "ae:1005007345613255",
+    "imagem": "img/c43511b01c84e04f.jpg",
+    "data": "2026-12-16T13:51:40.945Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/natura-homem-essence-deo-parfum-perfume-colonia-masculino-100ml/up/mlbu1987535449",
     "titulo": "UM DOS MAIS ELOGIADOS DA NATURA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cetaphil-optimal-hydration-water-gel-hidratante-facial-para-todos-os-tipos-de-pele-48g-hidratacao-prolongada-72h-refrescante/p/mlb23039283",
     "imagem": "img/d3615ff402c957bb.jpg",
     "data": "2026-12-15T12:12:07.927Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07mbxdb51",
-    "titulo": "32 REAIS CADA DOWNY, esse é pra estocar",
-    "loja": "Amazon",
-    "preco": 32,
-    "precoAntigo": 73,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07MBXDB51?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07mbxdb51",
-    "imagem": "img/072fbce7715a8170.jpg",
-    "data": "2026-12-15T12:11:23.035Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/327228576/45506326566",
-    "titulo": "VALE CADA CENTAVO",
-    "loja": "Shopee",
-    "preco": 45.9,
-    "precoAntigo": 139.09,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/327228576/45506326566?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/327228576/45506326566",
-    "imagem": "img/0b2fcd3d9d5f1616.jpg",
-    "data": "2026-12-15T12:09:43.778Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07xzgq82l",
-    "titulo": "CHEGA DE PULGAS NO SEU DOGUINHO",
-    "loja": "Amazon",
-    "preco": 49.86,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07XZGQ82L?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07xzgq82l",
-    "imagem": "img/378d38174e4a2e6c.jpg",
-    "data": "2026-12-15T12:09:08.771Z"
   }
 ]
