@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/carregador-portatil-power-bank-i2go-10000mah-2-saidas-usb-preto-i2go-plus-preto/p/mlb21030521",
+    "titulo": "SEM BATERIA VOCÊ NÃO FICA MAIS",
+    "loja": "Mercado Livre",
+    "preco": 69,
+    "precoAntigo": 139,
+    "cupom": "",
+    "link": "https://meli.la/2Ld2ehN",
+    "produto": "https://www.mercadolivre.com.br/carregador-portatil-power-bank-i2go-10000mah-2-saidas-usb-preto-i2go-plus-preto/p/mlb21030521",
+    "imagem": "img/e1d24d998f98abf5.jpg",
+    "data": "2026-12-16T22:25:03.275Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-floratta-rose-bouquet-o-boticario-desodorante-colonia-75ml/p/mlb60264858",
     "titulo": "DELICADEZA DE ROSAS NA PELE COM ESSE FLORATTA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4411313115-tnis-social-lifestyle-rsv-antiderrapante-reforcado-reserva-_jm",
     "imagem": "img/bc00bdf6c5d6c099.jpg",
     "data": "2026-12-15T22:39:42.553Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/whiskey-wild-turkey-kentuchy-single/dp/b00cc7k4ri",
-    "titulo": "WHISKY DO GLUGLUGLU",
-    "loja": "Amazon",
-    "preco": 439,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00CC7K4RI?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/whiskey-wild-turkey-kentuchy-single/dp/b00cc7k4ri",
-    "imagem": "img/b02839e29b545828.jpg",
-    "data": "2026-12-15T22:36:54.582Z"
   }
 ]
