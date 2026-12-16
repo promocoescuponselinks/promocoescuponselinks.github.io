@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-6198134734-conjunto-fitness-bicolor-feminino-academia-suplex-premium-_jm",
+    "titulo": "CONJUNTO BICOLOR DE SUPLEX EM 9 CORES PRA TREINAR COM ESTILO",
+    "loja": "Mercado Livre",
+    "preco": 64,
+    "precoAntigo": 149.99,
+    "cupom": "",
+    "link": "https://meli.la/1mQyDBE",
+    "produto": "https://produto.mercadolivre.com.br/mlb-6198134734-conjunto-fitness-bicolor-feminino-academia-suplex-premium-_jm",
+    "imagem": "img/53f88611d5c90ace.jpg",
+    "data": "2026-12-16T12:49:43.540Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dhj8qxlb",
+    "titulo": "PROTETOR É OBRIGATÓRIO PASSAR TODOS OS DIAS",
+    "loja": "Amazon",
+    "preco": 48.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DHJ8QXLB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dhj8qxlb",
+    "imagem": "img/a2e3cd8ecb78eabf.jpg",
+    "data": "2026-12-16T12:49:41.733Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-masculino-touti-vip-52/p/mlb27155469",
+    "titulo": "PERFUME TOUTI VIP 52 POR MENOS DE 44",
+    "loja": "Mercado Livre",
+    "preco": 43.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2gncKbd",
+    "produto": "https://www.mercadolivre.com.br/perfume-masculino-touti-vip-52/p/mlb27155469",
+    "imagem": "img/071e05ea491dd58a.jpg",
+    "data": "2026-12-16T12:47:43.631Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/barra-de-proteina-protein-crisp-bar-integralmedica-kit-12-unidades-sabor-cookies-and-cream/p/mlb24000217",
     "titulo": "PRA TE AJUDAR A BATER A META DIÁRIA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/1268034115/56809487169",
     "imagem": "img/a5085e7f071e86a3.jpg",
     "data": "2026-12-15T07:47:52.496Z"
-  },
-  {
-    "id": "ae:1005009278114794",
-    "titulo": "Mouse Gamer Sem Fio Inphic A9 Explorer V2 com Display de Nível de Bateria de 500mA, Ergonô",
-    "loja": "AliExpress",
-    "preco": 82.39,
-    "precoAntigo": 164.78,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c2vwA53T",
-    "produto": "ae:1005009278114794",
-    "imagem": "img/6dcc1b8611e4f32d.jpg",
-    "data": "2026-12-15T06:21:41.520Z"
-  },
-  {
-    "id": "ae:1005008111730772",
-    "titulo": "Teclado sem fio bluetooth universal, teclado e mouse para celular, mini teclado bluetooth,",
-    "loja": "AliExpress",
-    "preco": 50.49,
-    "precoAntigo": 105.35,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3eCy5c5",
-    "produto": "ae:1005008111730772",
-    "imagem": "img/6b5cb5094288c4c6.jpg",
-    "data": "2026-12-15T04:51:41.623Z"
-  },
-  {
-    "id": "ae:1005009582350684",
-    "titulo": "Luz rgb led monitor barra de luz tela do computador luzes penduradas atmosfera candeeiro m",
-    "loja": "AliExpress",
-    "preco": 30.89,
-    "precoAntigo": 69.94,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4Sr2nT3",
-    "produto": "ae:1005009582350684",
-    "imagem": "img/4bf496d8d53c27d6.jpg",
-    "data": "2026-12-15T03:21:41.569Z"
   }
 ]
