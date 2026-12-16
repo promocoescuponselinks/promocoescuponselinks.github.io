@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fchv533p",
+    "titulo": "NÃO QUERO NINGUÉM FEDIDO NO GRUPO",
+    "loja": "Amazon",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FCHV533P?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fchv533p",
+    "imagem": "img/3540b8d6d3a7f2a8.jpg",
+    "data": "2026-12-16T13:37:01.026Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-hoops-classic-j-adidas/up/mlbu3978237101",
+    "titulo": "TÊNIS ADIDAS BRANCO PRA PASSAR AURA DE RESPONSÁVEL",
+    "loja": "Mercado Livre",
+    "preco": 239.99,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://meli.la/2SwKjEy",
+    "produto": "https://www.mercadolivre.com.br/tenis-hoops-classic-j-adidas/up/mlbu3978237101",
+    "imagem": "img/375c93ecb724cfb8.jpg",
+    "data": "2026-12-16T13:35:43.484Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3485046513-tnis-nike-air-max-excee-masculino-_jm",
+    "titulo": "O PRIMO DO AIR MAX 90",
+    "loja": "Mercado Livre",
+    "preco": 432.62,
+    "precoAntigo": null,
+    "cupom": "SHJDMEL17",
+    "link": "https://meli.la/2yE4Yx2",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3485046513-tnis-nike-air-max-excee-masculino-_jm",
+    "imagem": "img/88635a7866ef94e0.jpg",
+    "data": "2026-12-16T13:32:26.586Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/suplemento-em-po-max-titanium-dr-peanut-whey-protein-concentrado-wpc-pote-900g-sabor-bombom-italiano/p/mlb46446309",
     "titulo": "CUPOM RELÂMPAGO NO WHEY SABOR BOMBOM ITALIANO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0flzpjyyr",
     "imagem": "img/595c8b7086825d27.jpg",
     "data": "2026-12-15T11:54:52.781Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/fritadeira-fryer-oven-digital-midea/dp/b0h27558k5",
-    "titulo": "GIGANTE DA MIDEA NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 449,
-    "precoAntigo": 699,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H27558K5?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/fritadeira-fryer-oven-digital-midea/dp/b0h27558k5",
-    "imagem": "img/35d3511ace3925d8.jpg",
-    "data": "2026-12-15T11:52:37.996Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hlmmd7j3",
-    "titulo": "NOVO SABOR DO DOWNY",
-    "loja": "Amazon",
-    "preco": 24,
-    "precoAntigo": 32,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HLMMD7J3?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hlmmd7j3",
-    "imagem": "img/dc936b8e1d2d6430.jpg",
-    "data": "2026-12-15T11:47:22.807Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07y1ntk1z",
-    "titulo": "ÓLEO WELLA LIGHT NO PREÇÃO",
-    "loja": "Amazon",
-    "preco": 96,
-    "precoAntigo": 209,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07Y1NTK1Z?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07y1ntk1z",
-    "imagem": "img/ab9cd184948e14eb.jpg",
-    "data": "2026-12-15T11:42:54.364Z"
   }
 ]
