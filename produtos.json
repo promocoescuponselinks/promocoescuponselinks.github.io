@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005007168889184",
+    "titulo": "AJAZZ AK820 / AK820 Pro Teclado Mecânico",
+    "loja": "AliExpress",
+    "preco": 178.59,
+    "precoAntigo": 396.82,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4FARYyp",
+    "produto": "ae:1005007168889184",
+    "imagem": "img/1a04d876bffe731e.jpg",
+    "data": "2026-12-16T03:21:42.235Z"
+  },
+  {
     "id": "https://shopee.com.br/m/materiais-de-construcao",
     "titulo": "NOVO CUPOM SHOPEE",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/samsung-smart-tv-70-crystal-uhd-4k-u8000h-262027/p/mlb75057217",
     "imagem": "img/2284d634bfb32aab.jpg",
     "data": "2026-12-14T22:17:41.433Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/boss-bottled-beyond-eau-de-parfum-for-him-50ml/p/mlb54151163",
-    "titulo": "OUTRO PERFUME DE CHEFÃO PROS CABRA",
-    "loja": "Mercado Livre",
-    "preco": 378,
-    "precoAntigo": 719,
-    "cupom": "",
-    "link": "https://meli.la/2YQPdFT",
-    "produto": "https://www.mercadolivre.com.br/boss-bottled-beyond-eau-de-parfum-for-him-50ml/p/mlb54151163",
-    "imagem": "img/575de6c810d2e52b.jpg",
-    "data": "2026-12-14T22:09:41.147Z"
   }
 ]
