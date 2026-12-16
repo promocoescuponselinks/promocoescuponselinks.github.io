@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b075qrwryp",
+    "titulo": "OUTRA OPÇÃO DE PRESENTE PRA SUA CRIA",
+    "loja": "Amazon",
+    "preco": 92,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B075QRWRYP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b075qrwryp",
+    "imagem": "img/187db69f925a8d32.jpg",
+    "data": "2026-12-16T16:00:57.690Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/luminaria-bola-de-cristal-3d-led-luz-quente-abajur-de-mesa/up/mlbu3437694248",
     "titulo": "JÁ VAI VISUALIZANDO O SISTEMA SOLAR DECORANDO TEU QUARTO AÍ",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/desodorante-colonia-star-wars-luke-skywalker-45ml-jequiti/p/mlb61758180",
     "imagem": "img/39ae94bb189d9a55.jpg",
     "data": "2026-12-15T15:41:42.264Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5552267034-camiseta-basica-masculina-100-algodo-lisa-_jm",
-    "titulo": "BÁSICA PRO DIA A DIA",
-    "loja": "Mercado Livre",
-    "preco": 23,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/1aTYyZn",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5552267034-camiseta-basica-masculina-100-algodo-lisa-_jm",
-    "imagem": "img/abcb040888139d89.jpg",
-    "data": "2026-12-15T15:37:38.205Z"
   }
 ]
