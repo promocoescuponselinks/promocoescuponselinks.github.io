@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/grill-el%c3%a9trico-multiuso-inox-oster/dp/b0dp3h66my",
+    "titulo": "A NOITE DO HAMBÚRGUER TÁ GARANTIDA",
+    "loja": "Amazon",
+    "preco": 202.42,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DP3H66MY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/grill-el%c3%a9trico-multiuso-inox-oster/dp/b0dp3h66my",
+    "imagem": "img/34dec52a0f966a7c.jpg",
+    "data": "2026-12-16T11:40:41.577Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5219595450-camisetas-raglan-proteco-uv-termica-camisas-dry-fit-_jm",
     "titulo": "CAMISA DRY FIT UV PRA TREINAR SEM QUEIMAR NO SOL",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/refil-locao-hidratante-corporal-3-ceramidas-120h-cerave-237ml/p/mlb35505202",
     "imagem": "img/6de0833aec0c1a32.jpg",
     "data": "2026-12-14T23:32:18.882Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/860748832/23498094336",
-    "titulo": "PEGA ESSE",
-    "loja": "Shopee",
-    "preco": 15.99,
-    "precoAntigo": 99.94,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/860748832/23498094336?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/860748832/23498094336",
-    "imagem": "img/cc71cf647231b9a0.jpg",
-    "data": "2026-12-14T23:29:52.973Z"
   }
 ]
