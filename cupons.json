@@ -1,5 +1,25 @@
 [
   {
+    "codigo": "MELIGARANTE35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/26gLdNp",
+    "loja": "Mercado Livre",
+    "data": "2026-12-16T17:55:44.599Z"
+  },
+  {
+    "codigo": "MAISOFERTAS35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2ddSMcP",
+    "loja": "Mercado Livre",
+    "data": "2026-12-16T17:55:44.599Z"
+  },
+  {
     "codigo": "MELIMAISTECH",
     "desconto": "10% OFF",
     "info": [
@@ -241,26 +261,6 @@
       "Válido somente hoje, enquanto durarem os estoques, em produtos elegíveis."
     ],
     "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-12T19:01:39.055Z"
-  },
-  {
-    "codigo": "MELIGARANTE35",
-    "desconto": "35% OFF",
-    "info": [
-      "Compra mín.: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2bfXbPk",
-    "loja": "Mercado Livre",
-    "data": "2026-12-12T19:01:39.055Z"
-  },
-  {
-    "codigo": "MAISOFERTAS35",
-    "desconto": "35% OFF",
-    "info": [
-      "Compra mín.: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2k8jYis",
     "loja": "Mercado Livre",
     "data": "2026-12-12T19:01:39.055Z"
   },
