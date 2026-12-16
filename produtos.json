@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/apple-iphone-16-128-gb/dp/b0djftj6lx",
+    "titulo": "MAÇÃ 16 VOLTOU NA PROMO",
+    "loja": "Amazon",
+    "preco": 4776,
+    "precoAntigo": 9299,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DJFTJ6LX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/apple-iphone-16-128-gb/dp/b0djftj6lx",
+    "imagem": "img/6a1ae8d93464f557.jpg",
+    "data": "2026-12-16T20:10:02.544Z"
+  },
+  {
     "id": "https://www.amazon.com.br/salgadinho-batata-pringles-tripack-futebol/dp/b0gtrltk16",
     "titulo": "IMPOSSIVEL COMER SÓ UM",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/bone-corrida-aba-curta-ultra-leve-airtech-pro-performance/up/mlbu4596238526",
     "imagem": "img/c47c65582d27d161.jpg",
     "data": "2026-12-15T20:54:09.250Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/jagermeister-aperitivo-700-ml/dp/b07x6hw8nh",
-    "titulo": "ESSE AÍ QUE FAZ O URUBU PERDER O RUMO",
-    "loja": "Amazon",
-    "preco": 106,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07X6HW8NH?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/jagermeister-aperitivo-700-ml/dp/b07x6hw8nh",
-    "imagem": "img/f4ab484b86c3d92b.jpg",
-    "data": "2026-12-15T20:51:54.328Z"
   }
 ]
