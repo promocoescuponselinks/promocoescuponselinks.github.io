@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1397772996/58200522026",
+    "titulo": "ESTOQUE DO SHAKER GARANTIDO, TROPA",
+    "loja": "Shopee",
+    "preco": 149.9,
+    "precoAntigo": 299.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1397772996/58200522026?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1397772996/58200522026",
+    "imagem": "img/b752c753bb02a99f.jpg",
+    "data": "2026-12-16T10:37:44.520Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0c9l4znz8",
+    "titulo": "INIMIGO NUMERO UM DO ENVELHECIMENTO",
+    "loja": "Amazon",
+    "preco": 40.83,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C9L4ZNZ8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0c9l4znz8",
+    "imagem": "img/7cf952f31e3cf880.jpg",
+    "data": "2026-12-16T10:31:41.819Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1127030290/22797730144",
     "titulo": "PARA DE PEDIR A FURADEIRA DO VIZINHO",
     "loja": "Shopee",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005010806637160",
     "imagem": "img/e84e39d31413cf66.jpg",
     "data": "2026-12-14T22:51:40.796Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/barra-de-proteina-cx-12-unid-growth-supplements-sabor-morango-com-chocolate/p/mlb20465069",
-    "titulo": "BARRINHA DA GROWTH POR 2 CONTO",
-    "loja": "Mercado Livre",
-    "preco": 28,
-    "precoAntigo": 76,
-    "cupom": "",
-    "link": "https://meli.la/26E6RFt",
-    "produto": "https://www.mercadolivre.com.br/barra-de-proteina-cx-12-unid-growth-supplements-sabor-morango-com-chocolate/p/mlb20465069",
-    "imagem": "img/5066e60cf956a39d.jpg",
-    "data": "2026-12-14T22:51:03.780Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-charged-skyline-5-under-armour/up/mlbu4044209080",
-    "titulo": "UNDER ARMOUR PRA CORRER MACIO",
-    "loja": "Mercado Livre",
-    "preco": 203.18,
-    "precoAntigo": 499.99,
-    "cupom": "",
-    "link": "https://meli.la/1QsZzpG",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-charged-skyline-5-under-armour/up/mlbu4044209080",
-    "imagem": "img/2aaf62ec762e1cd9.jpg",
-    "data": "2026-12-14T22:49:41.982Z"
   }
 ]
