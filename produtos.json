@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/creatina-monohidratada-sabor-citrus-300g-3vs-nutrition/p/mlb23314191",
+    "titulo": "CREATINA SABOR CITRUS PRA TREINAR COM AQUELE APOIO",
+    "loja": "Mercado Livre",
+    "preco": 26.98,
+    "precoAntigo": 168.99,
+    "cupom": "VALEAGORA35",
+    "link": "https://meli.la/1quv4wk",
+    "produto": "https://www.mercadolivre.com.br/creatina-monohidratada-sabor-citrus-300g-3vs-nutrition/p/mlb23314191",
+    "imagem": "img/93c921fe3b2c1a7b.jpg",
+    "data": "2026-12-16T16:51:45.877Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4439932289-tnis-masculino-e-feminino-skyrocket-lite-2-puma-verde-liso-38-_jm",
+    "titulo": "PUMA SKYROCKET LITE 2 PRA CORRER LEVE E SEM PESO NO PÉ",
+    "loja": "Mercado Livre",
+    "preco": 129.98,
+    "precoAntigo": 349.99,
+    "cupom": "",
+    "link": "https://produto.mercadolivre.com.br/MLB-4439932289-tnis-masculino-e-feminino-skyrocket-lite-2-puma-verde-liso-38-_JM?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4439932289-tnis-masculino-e-feminino-skyrocket-lite-2-puma-verde-liso-38-_jm",
+    "imagem": "img/8074bfbbb2b35370.jpg",
+    "data": "2026-12-16T16:51:44.279Z"
+  },
+  {
+    "id": "ae:1005009794039912",
+    "titulo": "SMAILWOLF RS7 Bluetooth mouse para jogos sem fio PAW3311 macro driver laptop desktop compu",
+    "loja": "AliExpress",
+    "preco": 73.13,
+    "precoAntigo": 188.75,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3lZILUN",
+    "produto": "ae:1005009794039912",
+    "imagem": "img/97a7c612484d0578.jpg",
+    "data": "2026-12-16T16:51:41.495Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-masculino-midnight-blue-100ml-alta-fixacao-sedutor/up/mlbu3780282879",
     "titulo": "74 CONTO SÓ, NO PERFUMASSO MIDNIGHT BLUE (fixação mt boa)",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0f1c3mrmf",
     "imagem": "img/d63aabe1cdb2a1ff.jpg",
     "data": "2026-12-15T17:21:08.962Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/2-panetones-chocotone-pistache-gotas-chocolate-recheado-500g/p/mlb44258082",
-    "titulo": "TÁ VALENDO DEMAIS, um dos melhores",
-    "loja": "Mercado Livre",
-    "preco": 55,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/2QVQ2Pv",
-    "produto": "https://www.mercadolivre.com.br/2-panetones-chocotone-pistache-gotas-chocolate-recheado-500g/p/mlb44258082",
-    "imagem": "img/fdc89dd1a8560593.jpg",
-    "data": "2026-12-15T17:18:08.372Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mochila-masculina-35l-aco-notebook-17-grande-escolar-preta/p/mlb76541620",
-    "titulo": "MOCHILA DE 35L QUE CABE NOTEBOOK E TUDO QUE VOCÊ ESQUECE",
-    "loja": "Mercado Livre",
-    "preco": 48.99,
-    "precoAntigo": 89.98,
-    "cupom": "",
-    "link": "https://meli.la/2amcQW4",
-    "produto": "https://www.mercadolivre.com.br/mochila-masculina-35l-aco-notebook-17-grande-escolar-preta/p/mlb76541620",
-    "imagem": "img/d8b86dc43aba994f.jpg",
-    "data": "2026-12-15T17:15:42.084Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4252663468-sandalia-rasteirinha-feminina-brilho-conforto-original-_jm",
-    "titulo": "RASTEIRINHA PRA ELAS",
-    "loja": "Mercado Livre",
-    "preco": 37,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/1pj5kUj",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4252663468-sandalia-rasteirinha-feminina-brilho-conforto-original-_jm",
-    "imagem": "img/b4f92de877878573.jpg",
-    "data": "2026-12-15T17:13:38.272Z"
   }
 ]
