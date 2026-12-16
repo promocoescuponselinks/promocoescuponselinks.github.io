@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1127030290/22797730144",
+    "titulo": "PARA DE PEDIR A FURADEIRA DO VIZINHO",
+    "loja": "Shopee",
+    "preco": 22.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1127030290/22797730144?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1127030290/22797730144",
+    "imagem": "img/682bd9117eed1602.jpg",
+    "data": "2026-12-16T09:45:45.164Z"
+  },
+  {
     "id": "ae:1005007038638226",
     "titulo": "Fones de Ouvido Sem Fio Lenovo LP40 Pro Bluetooth 5.4 TWS com Controle por Toque, Headset ",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-masculino-charged-skyline-5-under-armour/up/mlbu4044209080",
     "imagem": "img/2aaf62ec762e1cd9.jpg",
     "data": "2026-12-14T22:49:41.982Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-monohidratada-nutrata-creatinup-pote-com-300-gramas/p/mlb19549523",
-    "titulo": "O SEGREDO NÃO É SÓ O TREINO",
-    "loja": "Mercado Livre",
-    "preco": 379,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2hiNGUL",
-    "produto": "https://www.mercadolivre.com.br/creatina-monohidratada-nutrata-creatinup-pote-com-300-gramas/p/mlb19549523",
-    "imagem": "img/530df9b940402c8a.jpg",
-    "data": "2026-12-14T22:48:48.640Z"
   }
 ]
