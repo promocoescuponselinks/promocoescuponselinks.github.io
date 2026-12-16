@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-floratta-rose-bouquet-o-boticario-desodorante-colonia-75ml/p/mlb60264858",
+    "titulo": "DELICADEZA DE ROSAS NA PELE COM ESSE FLORATTA",
+    "loja": "Mercado Livre",
+    "preco": 119,
+    "precoAntigo": 174.9,
+    "cupom": "MELIVO",
+    "link": "https://meli.la/141NK1L",
+    "produto": "https://www.mercadolivre.com.br/perfume-floratta-rose-bouquet-o-boticario-desodorante-colonia-75ml/p/mlb60264858",
+    "imagem": "img/5d9bc38f2238a806.jpg",
+    "data": "2026-12-16T22:19:45.477Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/go-energy-gel-sach%c3%aas-atlhetica/dp/b07g7jwll1",
+    "titulo": "JÁ LEVANTA PRONTO PRA CORRER 20KM",
+    "loja": "Amazon",
+    "preco": 21.31,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07G7JWLL1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/go-energy-gel-sach%c3%aas-atlhetica/dp/b07g7jwll1",
+    "imagem": "img/4453ca6dba216a52.jpg",
+    "data": "2026-12-16T22:12:18.925Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0hcrdwf9c",
     "titulo": "50 POLEGADAS NO PREÇÃO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/whiskey-wild-turkey-kentuchy-single/dp/b00cc7k4ri",
     "imagem": "img/b02839e29b545828.jpg",
     "data": "2026-12-15T22:36:54.582Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/touca-alive-tag-cinza/up/mlbu3550288864",
-    "titulo": "PROTEJA SUA CABEÇA NESSE FRIO",
-    "loja": "Mercado Livre",
-    "preco": 47.97,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2UM8CDy",
-    "produto": "https://www.mercadolivre.com.br/touca-alive-tag-cinza/up/mlbu3550288864",
-    "imagem": "img/5883b31e69797104.jpg",
-    "data": "2026-12-15T22:36:09.248Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0c7dlxv6q",
-    "titulo": "MIXER É MUITO AVANÇO DE VIDA",
-    "loja": "Amazon",
-    "preco": 10,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C7DLXV6Q?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0c7dlxv6q",
-    "imagem": "img/3fff391f034135c5.jpg",
-    "data": "2026-12-15T22:32:24.645Z"
   }
 ]
