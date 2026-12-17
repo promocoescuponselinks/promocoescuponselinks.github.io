@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/notebook-gamer-acer-nitro-v15-anv15-52-57mc-intel-core-i5-13420h-13-geracao-8gb-ddr5-expansivel-ate-32gb-512gb-ssd-nvme-nvidia-geforce-rtx-4050-6gb-tela-156-full-hd-ips-165hz-wi-fi-6-linux/p/mlb74251559",
+    "titulo": "ACER NITRO V15 RTX 4050 PRA JOGAR NO ULTRA",
+    "loja": "Mercado Livre",
+    "preco": 5599,
+    "precoAntigo": 7999,
+    "cupom": "MELIMAISTECH",
+    "link": "https://meli.la/1GUuxPb",
+    "produto": "https://www.mercadolivre.com.br/notebook-gamer-acer-nitro-v15-anv15-52-57mc-intel-core-i5-13420h-13-geracao-8gb-ddr5-expansivel-ate-32gb-512gb-ssd-nvme-nvidia-geforce-rtx-4050-6gb-tela-156-full-hd-ips-165hz-wi-fi-6-linux/p/mlb74251559",
+    "imagem": "img/72d97c7d70ef3689.jpg",
+    "data": "2026-12-17T01:17:45.338Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/oleo-capilar-oil-reflections-wella-100ml/p/mlb19314257",
+    "titulo": "SEU CABELO NECESSITA",
+    "loja": "Mercado Livre",
+    "preco": 62,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2PFbjcC",
+    "produto": "https://www.mercadolivre.com.br/oleo-capilar-oil-reflections-wella-100ml/p/mlb19314257",
+    "imagem": "img/bce000f1061e260d.jpg",
+    "data": "2026-12-17T01:16:51.395Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07ynfrh33",
+    "titulo": "NADA DE DORMIR DE MAKE",
+    "loja": "Amazon",
+    "preco": 14.56,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07YNFRH33?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07ynfrh33",
+    "imagem": "img/26c460548b2045fb.jpg",
+    "data": "2026-12-17T01:16:49.207Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/protetor-solar-fps-75-locao-toque-seco-200g-anasol/p/mlb29389601",
+    "titulo": "ANASOL FPS 75 PRA UMA PROTEÇÃO BEM FORTE",
+    "loja": "Mercado Livre",
+    "preco": 41.55,
+    "precoAntigo": 78.9,
+    "cupom": "",
+    "link": "https://meli.la/2VpqTLy",
+    "produto": "https://www.mercadolivre.com.br/protetor-solar-fps-75-locao-toque-seco-200g-anasol/p/mlb29389601",
+    "imagem": "img/dcc870de088c84a8.jpg",
+    "data": "2026-12-17T01:11:45.314Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07xpck5h5",
     "titulo": "1KG DE KETCHUP NO PRECINHO",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/eudora-rouge-kit-2-produtos/up/mlbu3675020200",
     "imagem": "img/c9f1c7c8494a4321.jpg",
     "data": "2026-12-16T01:20:25.105Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hlmqw6zk",
-    "titulo": "TV 75 POLEGADAS QLED",
-    "loja": "Amazon",
-    "preco": 3704,
-    "precoAntigo": 5699,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HLMQW6ZK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hlmqw6zk",
-    "imagem": "img/cacdf239d79708e3.jpg",
-    "data": "2026-12-16T01:18:55.000Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/reposi%c3%a7%c3%a3o-originais-inoxid%c3%a1vel-qp630-51/dp/b0c2j8xtyy",
-    "titulo": "LÂMINAS + PENTES PRO ONEBLADE, tá valendo muito vai acabar rápido",
-    "loja": "Amazon",
-    "preco": 116,
-    "precoAntigo": 239,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C2J8XTYY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/reposi%c3%a7%c3%a3o-originais-inoxid%c3%a1vel-qp630-51/dp/b0c2j8xtyy",
-    "imagem": "img/f22583d5ab1567a3.jpg",
-    "data": "2026-12-16T01:15:10.168Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/cerave-hidratante-corporal-textura-hialur%c3%b4nico/dp/b0cyvjytdl",
-    "titulo": "43 REAIS NO REFIL DO CERAVE",
-    "loja": "Amazon",
-    "preco": 43,
-    "precoAntigo": 84,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CYVJYTDL?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/cerave-hidratante-corporal-textura-hialur%c3%b4nico/dp/b0cyvjytdl",
-    "imagem": "img/c8f17262217e2486.jpg",
-    "data": "2026-12-16T01:12:55.055Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07xlml2ys",
-    "titulo": "PRA VER SEU GATO DESTRUINDO SUA CASA",
-    "loja": "Amazon",
-    "preco": 134,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07XLML2YS?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07xlml2ys",
-    "imagem": "img/b37cdf3f4788edfa.jpg",
-    "data": "2026-12-16T01:10:40.368Z"
   }
 ]
