@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0c3mz4k11",
+    "titulo": "ERA SÓ UM CAFÉ E UM MISTO QUENTE AGORA...",
+    "loja": "Amazon",
+    "preco": 107.93,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C3MZ4K11?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0c3mz4k11",
+    "imagem": "img/01ea9f5841fb57af.jpg",
+    "data": "2026-12-17T14:28:50.613Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0gp8qmw8x",
+    "titulo": "SIMPLESMENTE A BARRINHA DE CHARGE",
+    "loja": "Amazon",
+    "preco": 79,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GP8QMW8X?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gp8qmw8x",
+    "imagem": "img/517f87b025d7ce4f.jpg",
+    "data": "2026-12-17T14:27:21.492Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-6512920592-kit-3-shorts-alfaiataria-feminino-moda-luxo-com-cinto-brinde-_jm",
+    "titulo": "TRÊS SHORTS DE ALFAIATARIA PRA ELAS FICAREM MAIS CHIQUE AINDA",
+    "loja": "Mercado Livre",
+    "preco": 79,
+    "precoAntigo": 102,
+    "cupom": "",
+    "link": "https://meli.la/166hrFt",
+    "produto": "https://produto.mercadolivre.com.br/mlb-6512920592-kit-3-shorts-alfaiataria-feminino-moda-luxo-com-cinto-brinde-_jm",
+    "imagem": "img/04d290246aecd01b.jpg",
+    "data": "2026-12-17T14:25:49.032Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0ck3q4rth",
+    "titulo": "MEU PRESENTE DE AMIGO SECRETO 👆",
+    "loja": "Amazon",
+    "preco": 11,
+    "precoAntigo": 18,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CK3Q4RTH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0ck3q4rth",
+    "imagem": "img/21626734bb44fe56.jpg",
+    "data": "2026-12-17T14:22:51.053Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/vittak-sapateira-7-andares-organizador-calcados-multiuso-vertical-prateleiras-21-pares/p/mlb63114868",
+    "titulo": "SAPATEIRA ORGANIZADORA VITTAK 7 ANDARES NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 48,
+    "precoAntigo": 72.9,
+    "cupom": "",
+    "link": "https://meli.la/2fwKRwZ",
+    "produto": "https://www.mercadolivre.com.br/vittak-sapateira-7-andares-organizador-calcados-multiuso-vertical-prateleiras-21-pares/p/mlb63114868",
+    "imagem": "img/b68f2600c5e5a4fe.jpg",
+    "data": "2026-12-17T14:21:47.413Z"
+  },
+  {
     "id": "https://www.amazon.com.br/amazon-echo-dot-gera%c3%a7%c3%a3o-mais-recente-smart-speaker-compacto-com-som-espetacular-e-casa-inteligente-o-melhor-echo-dot-ideal-para-quartos-home-office-desenvolvido-para-alexa-cor-grafite/dp/b0gmkbr3qh",
     "titulo": "ALEXA ECHO DOT DA ÚLTIMA GERAÇÃO",
     "loja": "Amazon",
@@ -3538,65 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5453920876-bicicleta-eletrica-scooter-bikelete-mt2-500w-bateria-48v-_jm",
     "imagem": "img/194bfeacf7330269.jpg",
     "data": "2026-12-16T13:58:41.820Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4936358966-kit-3-conjunto-top-shorts-feminino-los-angeles-fitness-_jm",
-    "titulo": "ATENÇÃO RATINHAS DE ACADEMIA",
-    "loja": "Mercado Livre",
-    "preco": 62,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/2RMKAds",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4936358966-kit-3-conjunto-top-shorts-feminino-los-angeles-fitness-_jm",
-    "imagem": "img/90b94eef959189bf.jpg",
-    "data": "2026-12-16T13:51:56.529Z"
-  },
-  {
-    "id": "ae:1005007345613255",
-    "titulo": "Bluetooth LED Lights Strip 5050, Smart App, Controle remoto, Lâmpada de diodo flexível, Fi",
-    "loja": "AliExpress",
-    "preco": 16.5,
-    "precoAntigo": 37.77,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4rGFd5P",
-    "produto": "ae:1005007345613255",
-    "imagem": "img/c43511b01c84e04f.jpg",
-    "data": "2026-12-16T13:51:40.945Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/natura-homem-essence-deo-parfum-perfume-colonia-masculino-100ml/up/mlbu1987535449",
-    "titulo": "UM DOS MAIS ELOGIADOS DA NATURA",
-    "loja": "Mercado Livre",
-    "preco": 143,
-    "precoAntigo": 212,
-    "cupom": "",
-    "link": "https://meli.la/2pHNkHo",
-    "produto": "https://www.mercadolivre.com.br/natura-homem-essence-deo-parfum-perfume-colonia-masculino-100ml/up/mlbu1987535449",
-    "imagem": "img/3f4357bb6b2da794.jpg",
-    "data": "2026-12-16T13:50:26.748Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/carolina-herrera-bad-boy-cobalt-elixir-eau-de-parfum-150ml/p/mlb37239730",
-    "titulo": "COBALT ELIXIR NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 569,
-    "precoAntigo": 1249,
-    "cupom": "",
-    "link": "https://meli.la/1t85A27",
-    "produto": "https://www.mercadolivre.com.br/carolina-herrera-bad-boy-cobalt-elixir-eau-de-parfum-150ml/p/mlb37239730",
-    "imagem": "img/fdb0d2f736b8b338.jpg",
-    "data": "2026-12-16T13:48:11.716Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1576235630/58259848364",
-    "titulo": "SUA SALA MERECE UM ABRAÇO NOVO",
-    "loja": "Shopee",
-    "preco": 68.99,
-    "precoAntigo": 197.11,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1576235630/58259848364?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1576235630/58259848364",
-    "imagem": "img/d56747e5578c56b4.jpg",
-    "data": "2026-12-16T13:47:45.831Z"
   }
 ]
