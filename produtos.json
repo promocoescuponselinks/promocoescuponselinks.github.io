@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fmyygfqf",
+    "titulo": "O MELHOR PRESENTE POSSÍVEL DE NATAL",
+    "loja": "Amazon",
+    "preco": 749,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FMYYGFQF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fmyygfqf",
+    "imagem": "img/05bdaf8580fd8f96.jpg",
+    "data": "2026-12-17T17:31:51.446Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0hr2yfsd8",
     "titulo": "BISCOFF É MUITO BOM, lançamento da lacta",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07zmqg8b6",
     "imagem": "img/95491c9e4ebce7ed.jpg",
     "data": "2026-12-16T15:40:44.542Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mixer-com-copo-agratto-mxv-02-vermelho-200w/p/mlb15198591",
-    "titulo": "MIXER COM COPO BARATINHO PRA AGREGAR NA TUA COZINHA",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 102,
-    "cupom": "",
-    "link": "https://meli.la/1cof8Js",
-    "produto": "https://www.mercadolivre.com.br/mixer-com-copo-agratto-mxv-02-vermelho-200w/p/mlb15198591",
-    "imagem": "img/381e323d90454eb1.jpg",
-    "data": "2026-12-16T15:39:46.238Z"
   }
 ]
