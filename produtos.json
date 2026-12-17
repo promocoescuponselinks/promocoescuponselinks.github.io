@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b09x9kdzbb",
+    "titulo": "SUA JUBA VAI TE AGRADECER",
+    "loja": "Amazon",
+    "preco": 80.29,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09X9KDZBB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09x9kdzbb",
+    "imagem": "img/f6710ce275a643cd.jpg",
+    "data": "2026-12-17T12:49:05.420Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/barra-proteina-crisp-integralmedica-12-un-45g-ovomaltine/p/mlb48937886",
+    "titulo": "7 REAIS CADA BARRINHA, a melhor que existe",
+    "loja": "Mercado Livre",
+    "preco": 84,
+    "precoAntigo": 109,
+    "cupom": "",
+    "link": "https://meli.la/26xHEUd",
+    "produto": "https://www.mercadolivre.com.br/barra-proteina-crisp-integralmedica-12-un-45g-ovomaltine/p/mlb48937886",
+    "imagem": "img/a2fd44ba8ebe9232.jpg",
+    "data": "2026-12-17T12:48:20.277Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-3-body-splash-masculino-vibration-blunn-infalivel-fero-by-primacial-body-man/p/mlb74085271",
+    "titulo": "TRÊS BODY SPLASH DOS MAIS HYPADOS POR MENOS DE 98",
+    "loja": "Mercado Livre",
+    "preco": 97.75,
+    "precoAntigo": 210,
+    "cupom": "",
+    "link": "https://meli.la/1AS9na7",
+    "produto": "https://www.mercadolivre.com.br/kit-3-body-splash-masculino-vibration-blunn-infalivel-fero-by-primacial-body-man/p/mlb74085271",
+    "imagem": "img/0593081e493e7c45.jpg",
+    "data": "2026-12-17T12:41:47.468Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0gwf83pl4",
     "titulo": "PRA FAZER UM MILKSHAKE LOGO CEDO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/heemli-torneira-cozinha-flexivel-parede-chuveirinho-trompete/up/mlbu3134582877",
     "imagem": "img/cb7f685912c9d154.jpg",
     "data": "2026-12-16T12:13:43.580Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0f6nn7sbx",
-    "titulo": "SEU CABELO VAI TE AGRADECER",
-    "loja": "Amazon",
-    "preco": 65.89,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F6NN7SBX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0f6nn7sbx",
-    "imagem": "img/c47fca7cdf2d05fc.jpg",
-    "data": "2026-12-16T12:10:42.016Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/controle-joystick-sem-fio-sony-playstation-5-midnight-black-preto/p/mlb18010993",
-    "titulo": "SÓ FALTA TER ALGUEM PRA JOGAR COM VC",
-    "loja": "Mercado Livre",
-    "preco": 323,
-    "precoAntigo": null,
-    "cupom": "M26ELI",
-    "link": "https://meli.la/1i1V9wp",
-    "produto": "https://www.mercadolivre.com.br/controle-joystick-sem-fio-sony-playstation-5-midnight-black-preto/p/mlb18010993",
-    "imagem": "img/1c40b2041073694c.jpg",
-    "data": "2026-12-16T12:08:26.173Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-sabah-al-ward-sugar-feminino-100ml/p/mlb80322864",
-    "titulo": "PERFUMAÇO MENINAS, o árabe mais vendido do momento",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": 289,
-    "cupom": "JMELIL18",
-    "link": "https://meli.la/1vmuNVQ",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-sabah-al-ward-sugar-feminino-100ml/p/mlb80322864",
-    "imagem": "img/e9c791f894e97a52.jpg",
-    "data": "2026-12-16T12:07:41.813Z"
   }
 ]
