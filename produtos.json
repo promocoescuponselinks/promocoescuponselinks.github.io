@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08drhbkpw",
+    "titulo": "PREÇÃO NO CHOCOWHEYFER",
+    "loja": "Amazon",
+    "preco": 40,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08DRHBKPW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08drhbkpw",
+    "imagem": "img/6a44c4a1e155a10c.jpg",
+    "data": "2026-12-17T19:45:47.266Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4109531316-oculos-de-sol-masculino-redondo-uv400-steampunk-_jm",
     "titulo": "DIFERENCIADO PRA FICAR NO ESTILO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://shopee.com.br/m/selecao-coreia",
     "imagem": "img/4f34a8ec8f0c2dc8.jpg",
     "data": "2026-12-16T17:07:08.097Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07xqr5lr6",
-    "titulo": "SEU MELHOR AMIGO NO VERÃO",
-    "loja": "Amazon",
-    "preco": 279,
-    "precoAntigo": 599,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07XQR5LR6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07xqr5lr6",
-    "imagem": "img/c19d019cd34421d8.jpg",
-    "data": "2026-12-16T17:01:42.666Z"
   }
 ]
