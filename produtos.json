@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-7770166304-polo-piquet-com-boto-polo-wear-_jm",
+    "titulo": "É A POLO DA POLO WEAR",
+    "loja": "Mercado Livre",
+    "preco": 81,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://meli.la/1bZ2SMD",
+    "produto": "https://produto.mercadolivre.com.br/mlb-7770166304-polo-piquet-com-boto-polo-wear-_jm",
+    "imagem": "img/ada4829e55271d5c.jpg",
+    "data": "2026-12-17T22:17:40.469Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/b",
+    "titulo": "Resgate após concluir as missões",
+    "loja": "Amazon",
+    "preco": 20,
+    "precoAntigo": 60,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/b?node=223186555011&btn_type=ss&btn_ref=srctok-3a1a83b4ea85d5d2&tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/b",
+    "imagem": "img/4066168f9e1e328c.jpg",
+    "data": "2026-12-17T22:17:38.603Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/rack-arcus-para-tv-ate-75-polegadas-com-led-180-cm-organico-cedro-e-off-white/p/mlb78825660",
+    "titulo": "VAI TRANSFORMA SUA SALA",
+    "loja": "Mercado Livre",
+    "preco": 679,
+    "precoAntigo": 1999,
+    "cupom": "",
+    "link": "https://meli.la/1P4TtCc",
+    "produto": "https://www.mercadolivre.com.br/rack-arcus-para-tv-ate-75-polegadas-com-led-180-cm-organico-cedro-e-off-white/p/mlb78825660",
+    "imagem": "img/1d8789e85b7fdd19.jpg",
+    "data": "2026-12-17T22:13:06.686Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/pasta-de-amendoim-sabor-doce-de-leite-600g-dr-peanut/p/mlb35968298",
     "titulo": "POTÃO SA - BOR DOCE DE LEITE PRA PASSAR O MÊS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/oculos-de-sol-escuro-masculino-unissex-tendencia-premium/up/mlbu1436019621",
     "imagem": "img/7f9670f47d4a156a.jpg",
     "data": "2026-12-16T19:30:59.972Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/principia-kit-rotina-essencial-olhos/p/mlb77139894",
-    "titulo": "OLHAR DESCANSADO TODO DIA",
-    "loja": "Mercado Livre",
-    "preco": 144.61,
-    "precoAntigo": 206,
-    "cupom": "MELIVO",
-    "link": "https://meli.la/1eCkv4o",
-    "produto": "https://www.mercadolivre.com.br/principia-kit-rotina-essencial-olhos/p/mlb77139894",
-    "imagem": "img/ef1deb68f68aedbd.jpg",
-    "data": "2026-12-16T19:29:45.009Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/chinelo-kenner-nk6-pro-antiatrito-leve-solado-tratorado/up/mlbu4684186657",
-    "titulo": "ESSE DURA PELO MENOS 10 ANOS",
-    "loja": "Mercado Livre",
-    "preco": 76,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/1WpDnQC",
-    "produto": "https://www.mercadolivre.com.br/chinelo-kenner-nk6-pro-antiatrito-leve-solado-tratorado/up/mlbu4684186657",
-    "imagem": "img/e6bc0ba5d1b79e24.jpg",
-    "data": "2026-12-16T19:28:00.187Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/oster-mixer-power-black-inox/dp/b0drppt5dk",
-    "titulo": "QUEBRA UM GALHO DANADO NA COZINHA",
-    "loja": "Amazon",
-    "preco": 193.5,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DRPPT5DK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/oster-mixer-power-black-inox/dp/b0drppt5dk",
-    "imagem": "img/796eff1e8ebf6c4b.jpg",
-    "data": "2026-12-16T19:26:30.187Z"
   }
 ]
