@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dxr1m87b",
+    "titulo": "O FAMOSO CHICLETE GAMER",
+    "loja": "Amazon",
+    "preco": 42,
+    "precoAntigo": 83,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DXR1M87B?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dxr1m87b",
+    "imagem": "img/34edd582dac5b5f0.jpg",
+    "data": "2026-12-17T11:45:20.582Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b00n6aknqw",
     "titulo": "SABONETE PHEBO NO PRECINHO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/nvsp-30-b2-ventilador-super-power-mondial/dp/b0f8c4swkl",
     "imagem": "img/2ab7071788734beb.jpg",
     "data": "2026-12-16T11:08:34.610Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dlxx54kt",
-    "titulo": "AGORA VC FAZ O OVO PERFEITO",
-    "loja": "Amazon",
-    "preco": 42.75,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DLXX54KT?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dlxx54kt",
-    "imagem": "img/151addd38793072a.jpg",
-    "data": "2026-12-16T10:57:11.699Z"
   }
 ]
