@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4134976789-sapato-mocassim-loafer-gugi-tratorado-conforto-premium-leve-_jm",
+    "titulo": "SOMENTE PARA OS ELEGANTES",
+    "loja": "Mercado Livre",
+    "preco": 71,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://meli.la/1d18zq9",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4134976789-sapato-mocassim-loafer-gugi-tratorado-conforto-premium-leve-_jm",
+    "imagem": "img/51a20a2c1a003621.jpg",
+    "data": "2026-12-17T13:22:50.095Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-presente-natal-26-rose-3-itens-eudora/up/mlbu5429864996",
+    "titulo": "KIT ROSÉ PRA PRESENTEAR QUEM MERECE UM NATAL CHEIROSO",
+    "loja": "Mercado Livre",
+    "preco": 166,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1QDfKkB",
+    "produto": "https://www.mercadolivre.com.br/kit-presente-natal-26-rose-3-itens-eudora/up/mlbu5429864996",
+    "imagem": "img/d89115811102be0f.jpg",
+    "data": "2026-12-17T13:21:46.380Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5272716428-mochila-tatica-militar-impermeavel-30-litros-super-reforcada-_jm",
     "titulo": "MENOS DE 60 NA MOCHILA TÁTICA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-masculino-touti-vip-52/p/mlb27155469",
     "imagem": "img/071e05ea491dd58a.jpg",
     "data": "2026-12-16T12:47:43.631Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/barra-de-proteina-protein-crisp-bar-integralmedica-kit-12-unidades-sabor-cookies-and-cream/p/mlb24000217",
-    "titulo": "PRA TE AJUDAR A BATER A META DIÁRIA",
-    "loja": "Mercado Livre",
-    "preco": 74.95,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2jPZ6UV",
-    "produto": "https://www.mercadolivre.com.br/barra-de-proteina-protein-crisp-bar-integralmedica-kit-12-unidades-sabor-cookies-and-cream/p/mlb24000217",
-    "imagem": "img/56d3edc79b96068e.jpg",
-    "data": "2026-12-16T12:36:56.574Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5885673464-guarda-chuva-automatico-abre-e-fecha-reforcado-contra-vento-_jm",
-    "titulo": "GUARDA-CHUVA AUTOMÁTICO BOM E BARATO",
-    "loja": "Mercado Livre",
-    "preco": 34,
-    "precoAntigo": 56,
-    "cupom": "",
-    "link": "https://meli.la/2B9fA4h",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5885673464-guarda-chuva-automatico-abre-e-fecha-reforcado-contra-vento-_jm",
-    "imagem": "img/db8c0c3212e8377c.jpg",
-    "data": "2026-12-16T12:33:43.500Z"
   }
 ]
