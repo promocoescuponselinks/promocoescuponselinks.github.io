@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1483524634/22498848966",
+    "titulo": "PAPAI E MAMÃE, ANOTA ESSA DICA",
+    "loja": "Shopee",
+    "preco": 27.07,
+    "precoAntigo": 39.81,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1483524634/22498848966?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1483524634/22498848966",
+    "imagem": "img/349417e485f4e25c.jpg",
+    "data": "2026-12-17T10:33:49.463Z"
+  },
+  {
     "id": "ae:1005007010635226",
     "titulo": "Luzes de tira led com 44 teclas controle remoto 1m 5m 10m 20m rgb fita led parede sala par",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005013393280872",
     "imagem": "img/b7710745b1241345.jpg",
     "data": "2026-12-16T06:21:42.743Z"
-  },
-  {
-    "id": "ae:1005009084550995",
-    "titulo": "Otoscópio Visual Sem Fio Ultrafino 4.2MM Câmera HD 1080P Endoscópio WiFi para iOS/Android ",
-    "loja": "AliExpress",
-    "preco": 36.19,
-    "precoAntigo": 75.37,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3vqyZGN",
-    "produto": "ae:1005009084550995",
-    "imagem": "img/28f57f7771ea3261.jpg",
-    "data": "2026-12-16T04:51:40.810Z"
   }
 ]
