@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005010653594094",
+    "titulo": "Sonda de aço inoxidável para medir a temperatura de alimentos, churrasqueiras, água, leite",
+    "loja": "AliExpress",
+    "preco": 14.33,
+    "precoAntigo": 30.16,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3hbcwdb",
+    "produto": "ae:1005010653594094",
+    "imagem": "img/39af20004751ebe4.jpg",
+    "data": "2026-12-17T07:51:40.570Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/987059980/21198282551",
     "titulo": "PAPEL ALUMÍNIO VAI FICAR NO PASSADO",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://shopee.com.br/m/materiais-de-construcao",
     "imagem": "img/eadac8287d83356d.jpg",
     "data": "2026-12-16T03:06:20.214Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07gmcx5s4",
-    "titulo": "16 CARGAS DO MACH3 SENSITIVE NO PREÇÃO",
-    "loja": "Amazon",
-    "preco": 79,
-    "precoAntigo": 130,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07GMCX5S4?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07gmcx5s4",
-    "imagem": "img/9a64238e17ebdab2.jpg",
-    "data": "2026-12-16T02:24:10.550Z"
   }
 ]
