@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07cv3sycn",
+    "titulo": "PRA FAZER AQUELE PAVÊ DE BOMBOM",
+    "loja": "Amazon",
+    "preco": 56,
+    "precoAntigo": 94,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07CV3SYCN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07cv3sycn",
+    "imagem": "img/6fbc8a5299f0ba57.jpg",
+    "data": "2026-12-17T17:01:09.879Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/eudora-promopack-shampoo-condicionador-intenso/dp/b0cbdgmhpd",
+    "titulo": "MENOR PREÇO NO KIT DA SIÀGE",
+    "loja": "Amazon",
+    "preco": 49,
+    "precoAntigo": 89,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CBDGMHPD?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/eudora-promopack-shampoo-condicionador-intenso/dp/b0cbdgmhpd",
+    "imagem": "img/e42b6eeaafa5475e.jpg",
+    "data": "2026-12-17T16:56:36.235Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-gloss-hidratante-labial-franboesa-gloss-labial-lip-bunny-triple-chocolate-fran-by-franciny-ehlke-cuidados-de-maria/p/mlb77363281",
+    "titulo": "2 PRESENTES PELO PREÇO DE 1",
+    "loja": "Mercado Livre",
+    "preco": 38,
+    "precoAntigo": 104,
+    "cupom": "",
+    "link": "https://meli.la/2MXc8LT",
+    "produto": "https://www.mercadolivre.com.br/kit-gloss-hidratante-labial-franboesa-gloss-labial-lip-bunny-triple-chocolate-fran-by-franciny-ehlke-cuidados-de-maria/p/mlb77363281",
+    "imagem": "img/e6db7de0949d891c.jpg",
+    "data": "2026-12-17T16:52:51.149Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/oculos-de-sol-quadrado-premium-cacife-brand-madrid-preto-fosco-com-protecao-uv400/p/mlb48945614",
+    "titulo": "VOU TE AJUDAR A FICAR ESTILOSO, tá dado esse óculos",
+    "loja": "Mercado Livre",
+    "preco": 63,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://meli.la/1GDHvL9",
+    "produto": "https://www.mercadolivre.com.br/oculos-de-sol-quadrado-premium-cacife-brand-madrid-preto-fosco-com-protecao-uv400/p/mlb48945614",
+    "imagem": "img/de874cc0956aad0e.jpg",
+    "data": "2026-12-17T16:52:05.901Z"
+  },
+  {
+    "id": "ae:1005009508920613",
+    "titulo": "Mochila de viagem feminina, de grande capacidade, leve, impermeável, feita de nylon, ideal",
+    "loja": "AliExpress",
+    "preco": 220.99,
+    "precoAntigo": 460.53,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c41vDlbj",
+    "produto": "ae:1005009508920613",
+    "imagem": "img/4d625f0382013a94.jpg",
+    "data": "2026-12-17T16:51:41.394Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/gel-de-limpeza-facial-para-pele-normal-a-oleosa-454g-cerave/up/mlbu1097931078",
     "titulo": "PELE OLEOSA AQUI NÃO, vai lavar esse rostinho",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/smart-tv-philco-60-p60crb-4k-uhd-led-roku-dolby-audio-wi-fi/p/mlb2114663311",
     "imagem": "img/6360ebae6db2e668.jpg",
     "data": "2026-12-16T14:58:42.160Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-gamer-bluetooth-it-blue-rgb-grave-potente-hd-le-2456-cor-preto/p/mlb52158418",
-    "titulo": "FONE GAMER BLUETOOTH PRA TU SAIR DO RANK BRITA",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/1bKJQB2",
-    "produto": "https://www.mercadolivre.com.br/fone-gamer-bluetooth-it-blue-rgb-grave-potente-hd-le-2456-cor-preto/p/mlb52158418",
-    "imagem": "img/aeac03452c147a75.jpg",
-    "data": "2026-12-16T14:57:45.032Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0g216dvcg",
-    "titulo": "NACIONAL PARCELADINHO",
-    "loja": "Amazon",
-    "preco": 203,
-    "precoAntigo": 359,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0G216DVCG?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0g216dvcg",
-    "imagem": "img/d878bec6e53dc666.jpg",
-    "data": "2026-12-16T14:56:29.442Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mini-adega-aramado-metaltru-para-20-garrafas-de-vinho/p/mlb26859687",
-    "titulo": "JÁ PODE MONTAR A ADEGA EM CASA",
-    "loja": "Mercado Livre",
-    "preco": 78.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/136peiA",
-    "produto": "https://www.mercadolivre.com.br/mini-adega-aramado-metaltru-para-20-garrafas-de-vinho/p/mlb26859687",
-    "imagem": "img/43590f9d2f28f804.jpg",
-    "data": "2026-12-16T14:56:27.339Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/secador-de-cabelos-philco-biv-2200w-psc2450-ions-tourmaline/p/mlb42184267",
-    "titulo": "2200W PRA SECAR ANTES DO CAFÉ",
-    "loja": "Mercado Livre",
-    "preco": 119,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/1csUAns",
-    "produto": "https://www.mercadolivre.com.br/secador-de-cabelos-philco-biv-2200w-psc2450-ions-tourmaline/p/mlb42184267",
-    "imagem": "img/8f4a66c64d65d922.jpg",
-    "data": "2026-12-16T14:54:11.944Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b089t37gdt",
-    "titulo": "ORFEU BOURBON É BOM DEMAIS",
-    "loja": "Amazon",
-    "preco": 31,
-    "precoAntigo": 45,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B089T37GDT?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b089t37gdt",
-    "imagem": "img/e39d71097d086fbd.jpg",
-    "data": "2026-12-16T14:49:42.094Z"
   }
 ]
