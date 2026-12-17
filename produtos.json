@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07bsrm75g",
+    "titulo": "SUAS LOUÇAS COM BRILHO PERFEITO",
+    "loja": "Amazon",
+    "preco": 35,
+    "precoAntigo": 48,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07BSRM75G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07bsrm75g",
+    "imagem": "img/56e165cd121674ae.jpg",
+    "data": "2026-12-17T15:56:36.107Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5715807752-biquini-3-pecas-conjunto-trikini-short-praia-tendncia-moda-_jm",
     "titulo": "EU VOU USAR ESSE NO VERÃO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5826786000-chinelo-sandalia-havaianas-masculino-top-max-comfort-_jm",
     "imagem": "img/cc3af29ddc0e310a.jpg",
     "data": "2026-12-16T14:36:12.142Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-feminino-yara-lattafa-eau-de-parfum-100-ml/up/mlbu3210555354",
-    "titulo": "O POISON GIRL DOS ÁRABES",
-    "loja": "Mercado Livre",
-    "preco": 177,
-    "precoAntigo": 483,
-    "cupom": "",
-    "link": "https://meli.la/24FfZ2T",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-feminino-yara-lattafa-eau-de-parfum-100-ml/up/mlbu3210555354",
-    "imagem": "img/16a80c0bdc62cb1c.jpg",
-    "data": "2026-12-16T14:35:27.558Z"
   }
 ]
