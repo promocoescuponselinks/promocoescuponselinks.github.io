@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/shampoo-anticaspa-cabelos-normais-oleosos/dp/b0cz4btryr",
+    "titulo": "SE ESSE NÃO RESOLVER, PODE RASPAR",
+    "loja": "Amazon",
+    "preco": 90,
+    "precoAntigo": 153,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CZ4BTRYR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/shampoo-anticaspa-cabelos-normais-oleosos/dp/b0cz4btryr",
+    "imagem": "img/921089d4b02ea439.jpg",
+    "data": "2026-12-17T20:18:21.510Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07m797nxn",
+    "titulo": "MAIS ENERGIA E DISPOSIÇÃO PRA VC",
+    "loja": "Amazon",
+    "preco": 108,
+    "precoAntigo": 160,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07M797NXN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07m797nxn",
+    "imagem": "img/fd81bf8262f56a41.jpg",
+    "data": "2026-12-17T20:15:47.687Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4119452891-kit-ferramentas-200-pecas-c-maleta-titanium-chaves-alicates-martelos-serra-aco-carbono-diy-oficina-casa-_jm",
     "titulo": "SÃO 200 FUCKING PEÇAS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mouse-gamer-redragon-m815-optico-ultraleve-com-fio-preto/p/mlb52156055",
     "imagem": "img/2136b076373b7e37.jpg",
     "data": "2026-12-16T17:56:27.978Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/extensao-eletrica-30-metros-cabo-pp-2x1mm-regua-3-tomadas/up/mlbu5414271807",
-    "titulo": "30 METROS DE EXTENSÃO PRA SUA CASA",
-    "loja": "Mercado Livre",
-    "preco": 42,
-    "precoAntigo": 48.9,
-    "cupom": "",
-    "link": "https://meli.la/2mLtWRg",
-    "produto": "https://www.mercadolivre.com.br/extensao-eletrica-30-metros-cabo-pp-2x1mm-regua-3-tomadas/up/mlbu5414271807",
-    "imagem": "img/42af448d48c9c366.jpg",
-    "data": "2026-12-16T17:49:45.068Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/armani-beauty-perfume-masculino-stronger-with-you-intensely-eau-de-parfum-100ml/p/mlb19312692",
-    "titulo": "PREÇÃO NESSE ABSURDO DA ARMANI",
-    "loja": "Mercado Livre",
-    "preco": 445,
-    "precoAntigo": 799,
-    "cupom": "BOASFESTAS",
-    "link": "https://meli.la/22k5MBm",
-    "produto": "https://www.mercadolivre.com.br/armani-beauty-perfume-masculino-stronger-with-you-intensely-eau-de-parfum-100ml/p/mlb19312692",
-    "imagem": "img/2a1d6fe2e069739e.jpg",
-    "data": "2026-12-16T17:46:43.236Z"
   }
 ]
