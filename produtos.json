@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/nescaf%c3%89-dolce-c%c3%a1psula-cappuccino-c%c3%a1psulas/dp/b08ksw92ks",
+    "titulo": "SEM CAFÉ O DIA NEM COMEÇA",
+    "loja": "Amazon",
+    "preco": 14.23,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08KSW92KS?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/nescaf%c3%89-dolce-c%c3%a1psula-cappuccino-c%c3%a1psulas/dp/b08ksw92ks",
+    "imagem": "img/f6cb0448c2b69a2c.jpg",
+    "data": "2026-12-17T00:49:04.015Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/674374329/58263591272",
     "titulo": "TROCA ESSA BOLSA VELHA AGORA",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-body-splash-masculino-barbarius-e-midtown-200ml-primacial-perfume-fresco-amadeirado/p/mlb61856977",
     "imagem": "img/0a45cf3506e79950.jpg",
     "data": "2026-12-16T00:48:54.733Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/creme-de-pentear-lola-cosmetics/dp/b074lvyzdj",
-    "titulo": "ATENÇÃO CACHEADAS DO URUBU",
-    "loja": "Amazon",
-    "preco": 29.5,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B074LVYZDJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/creme-de-pentear-lola-cosmetics/dp/b074lvyzdj",
-    "imagem": "img/53e5410d018c1ebc.jpg",
-    "data": "2026-12-16T00:37:40.054Z"
   }
 ]
