@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/bombom-amandita-200g-1-lacta/dp/b009uaa60u",
+    "titulo": "PRA ADOÇAR SUA VIDA AMARGA",
+    "loja": "Amazon",
+    "preco": 14.5,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B009UAA60U?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/bombom-amandita-200g-1-lacta/dp/b009uaa60u",
+    "imagem": "img/4fc3c748784b34e4.jpg",
+    "data": "2026-12-17T15:28:50.941Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/coffret-lancome-idole-cofrret-feminino-eau-de-parfum-100-ml-tradicional/up/mlbu5659859879",
+    "titulo": "OUTRO PRESENTAÇO, oferta exclusiva meli+",
+    "loja": "Mercado Livre",
+    "preco": 548,
+    "precoAntigo": 1209,
+    "cupom": "",
+    "link": "https://meli.la/2ma8R7g",
+    "produto": "https://www.mercadolivre.com.br/coffret-lancome-idole-cofrret-feminino-eau-de-parfum-100-ml-tradicional/up/mlbu5659859879",
+    "imagem": "img/5e40fcc08fbafd17.jpg",
+    "data": "2026-12-17T15:26:35.764Z"
+  },
+  {
+    "id": "ae:1005007618888957",
+    "titulo": "Câmera para cães de estimação Boykeep 2K com aplicativo de telefone, câmera de segurança i",
+    "loja": "AliExpress",
+    "preco": 152.99,
+    "precoAntigo": 339.98,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4VSyjzJ",
+    "produto": "ae:1005007618888957",
+    "imagem": "img/794dd9982e8eb29d.jpg",
+    "data": "2026-12-17T15:21:41.872Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/camisa-social-microfibra-com-elastano-premium-conforto/up/mlbu3860531900",
     "titulo": "CAMISA SOCIAL NO SHOPPING É 200 CONTO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-2-creatina-pote-300g-100-pura-soldiers-nutrition-treino-performance-fortalecimento/p/mlb52269773",
     "imagem": "img/389e70eed587e61d.jpg",
     "data": "2026-12-16T14:28:41.619Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/notuz-escorredor-de-louca-19-pratos-2-andares-com-porta-copos-talheres-e-bandeja/p/mlb47059782",
-    "titulo": "PRECINHO NO ESCORREDOR DE LOUÇA AÇO 2 ANDARES",
-    "loja": "Mercado Livre",
-    "preco": 63,
-    "precoAntigo": 99.9,
-    "cupom": "",
-    "link": "https://meli.la/1bNtw8G",
-    "produto": "https://www.mercadolivre.com.br/notuz-escorredor-de-louca-19-pratos-2-andares-com-porta-copos-talheres-e-bandeja/p/mlb47059782",
-    "imagem": "img/0d62ea8d6b3d0d3a.jpg",
-    "data": "2026-12-16T14:25:44.192Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gvq1rpk1",
-    "titulo": "DESPENCOU O PREÇO DESSE MONITOR OLED",
-    "loja": "Amazon",
-    "preco": 5034,
-    "precoAntigo": 6199,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GVQ1RPK1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gvq1rpk1",
-    "imagem": "img/a3cd2dfb0e5dcf69.jpg",
-    "data": "2026-12-16T14:25:42.021Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4367314557-camisa-gola-padre-masculina-manga-curta-social-vero-festa-_jm",
-    "titulo": "GOLA PADRE É ELEGANTE DEMAIS",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://meli.la/2goifXQ",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4367314557-camisa-gola-padre-masculina-manga-curta-social-vero-festa-_jm",
-    "imagem": "img/0b097a33ff8716ab.jpg",
-    "data": "2026-12-16T14:24:15.748Z"
   }
 ]
