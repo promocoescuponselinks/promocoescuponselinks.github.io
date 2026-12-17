@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/amazon-echo-dot-gera%c3%a7%c3%a3o-mais-recente-smart-speaker-compacto-com-som-espetacular-e-casa-inteligente-o-melhor-echo-dot-ideal-para-quartos-home-office-desenvolvido-para-alexa-cor-grafite/dp/b0gmkbr3qh",
+    "titulo": "ALEXA ECHO DOT DA ÚLTIMA GERAÇÃO",
+    "loja": "Amazon",
+    "preco": 549,
+    "precoAntigo": 819,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GMKBR3QH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/amazon-echo-dot-gera%c3%a7%c3%a3o-mais-recente-smart-speaker-compacto-com-som-espetacular-e-casa-inteligente-o-melhor-echo-dot-ideal-para-quartos-home-office-desenvolvido-para-alexa-cor-grafite/dp/b0gmkbr3qh",
+    "imagem": "img/51487c169b7751c9.jpg",
+    "data": "2026-12-17T14:10:50.960Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/samsung-galaxy-s25-5g-256gb-12gb-camera-tripla-prata/p/mlb45520367",
+    "titulo": "GALAXY S25 COM 256GB É O BRABO PRA DURAR ANOS",
+    "loja": "Mercado Livre",
+    "preco": 3499,
+    "precoAntigo": 5999,
+    "cupom": "",
+    "link": "https://meli.la/1wYw4mh",
+    "produto": "https://www.mercadolivre.com.br/samsung-galaxy-s25-5g-256gb-12gb-camera-tripla-prata/p/mlb45520367",
+    "imagem": "img/636f32e5f0aa50d3.jpg",
+    "data": "2026-12-17T14:05:48.794Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/lasanheira-marinex-37l-ctampa-decorada-retangular-nadir/up/mlbu778549889",
     "titulo": "VOU FAZER LASANHA NESSA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/1576235630/58259848364",
     "imagem": "img/d56747e5578c56b4.jpg",
     "data": "2026-12-16T13:47:45.831Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3872537325-kit-3-bermudas-dry-fit-de-seda-gelada-esportivas-premium-_jm",
-    "titulo": "BERMA COM ZÍPER É BOM D+",
-    "loja": "Mercado Livre",
-    "preco": 81,
-    "precoAntigo": 134,
-    "cupom": "",
-    "link": "https://meli.la/1Ejaii2",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3872537325-kit-3-bermudas-dry-fit-de-seda-gelada-esportivas-premium-_jm",
-    "imagem": "img/f0b278dcd2463afb.jpg",
-    "data": "2026-12-16T13:43:41.630Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fchv533p",
-    "titulo": "NÃO QUERO NINGUÉM FEDIDO NO GRUPO",
-    "loja": "Amazon",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FCHV533P?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fchv533p",
-    "imagem": "img/3540b8d6d3a7f2a8.jpg",
-    "data": "2026-12-16T13:37:01.026Z"
   }
 ]
