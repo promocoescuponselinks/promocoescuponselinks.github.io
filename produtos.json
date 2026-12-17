@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/product/b07lflrqxp",
+    "titulo": "NINGUEM MERECE BEIJAR UMA BOCA SECA",
+    "loja": "Amazon",
+    "preco": 9.91,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07LFLRQXP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b07lflrqxp",
+    "imagem": "img/ed86cea7abbfbd9a.jpg",
+    "data": "2026-12-17T01:41:36.250Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mala-de-10kg-blogueirinha-bordo-com-frasqueira-promocao/up/mlbu5809872927",
+    "titulo": "PRONTINHO PRA DESCER PRA ITU",
+    "loja": "Mercado Livre",
+    "preco": 149.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1GjJn3t",
+    "produto": "https://www.mercadolivre.com.br/mala-de-10kg-blogueirinha-bordo-com-frasqueira-promocao/up/mlbu5809872927",
+    "imagem": "img/a86394c22a20b019.jpg",
+    "data": "2026-12-17T01:41:33.527Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/top-whey-3w-mais-sabor-pote-900g-max-titanium-whey-protein-3w-sabor-brigadeiro/p/mlb19506705",
+    "titulo": "TRÊS PROTEÍNAS EM UM BRIGADEIRO",
+    "loja": "Mercado Livre",
+    "preco": 192.65,
+    "precoAntigo": 341.82,
+    "cupom": "",
+    "link": "https://meli.la/1L7yFBR",
+    "produto": "https://www.mercadolivre.com.br/top-whey-3w-mais-sabor-pote-900g-max-titanium-whey-protein-3w-sabor-brigadeiro/p/mlb19506705",
+    "imagem": "img/a35e9874cda0c460.jpg",
+    "data": "2026-12-17T01:37:45.589Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3966273439-4-short-tactel-masculino-bermuda-praia-casual-academia-bolso-_jm",
+    "titulo": "14 CONTO CADA SHORT",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 98,
+    "cupom": "",
+    "link": "https://meli.la/1pN6MgA",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3966273439-4-short-tactel-masculino-bermuda-praia-casual-academia-bolso-_jm",
+    "imagem": "img/42c7bf14efeb0c4c.jpg",
+    "data": "2026-12-17T01:36:18.320Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mini-rastreador-localizador-satelite-gps-mala-pet-smart-tag-com-cordao-chaveiro-cor-preto-compativel-com-iphone-apple-chrome-technology/p/mlb52900584",
+    "titulo": "AS VEZES VOCÊ JÁ TÁ USANDO E NEM TÁ SABENDO",
+    "loja": "Mercado Livre",
+    "preco": 19,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2yG7oKi",
+    "produto": "https://www.mercadolivre.com.br/mini-rastreador-localizador-satelite-gps-mala-pet-smart-tag-com-cordao-chaveiro-cor-preto-compativel-com-iphone-apple-chrome-technology/p/mlb52900584",
+    "imagem": "img/2e319efff18adc3d.jpg",
+    "data": "2026-12-17T01:33:18.801Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/creatina-growth-supplements-em-comprimidos-sem-sabor-de-120-un/p/mlb23930598",
     "titulo": "CREAPURE DA GROWTH",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.amazon.com.br/cafeteira-oster-inox-compacta-ocaf300-127/dp/b093hbxb54",
     "imagem": "img/2d63ceed10dad1a5.jpg",
     "data": "2026-12-16T01:29:25.199Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mini-processador-cadence-mini-crush-mpr530-preto-280ml-127v/up/mlbu5976741648",
-    "titulo": "PEQUENO, MAS TRABALHA MAIS QUE MUITA GENTE",
-    "loja": "Mercado Livre",
-    "preco": 69.65,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/28wvVjA",
-    "produto": "https://www.mercadolivre.com.br/mini-processador-cadence-mini-crush-mpr530-preto-280ml-127v/up/mlbu5976741648",
-    "imagem": "img/9c307507f1599c4d.jpg",
-    "data": "2026-12-16T01:27:09.610Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07h113tpq",
-    "titulo": "O FINALIZADOR MAIS VENDIDO",
-    "loja": "Amazon",
-    "preco": 30,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07H113TPQ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07h113tpq",
-    "imagem": "img/feb486d4b5c79c63.jpg",
-    "data": "2026-12-16T01:26:25.609Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07n4fx3tc",
-    "titulo": "5 LITRÃO DE LYSOFORM",
-    "loja": "Amazon",
-    "preco": 41,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07N4FX3TC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07n4fx3tc",
-    "imagem": "img/bf2dbf0684d8add1.jpg",
-    "data": "2026-12-16T01:24:55.223Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/lego-speed-champions-rel%c3%a2mpago-mcqueen/dp/b0fms95qcv",
-    "titulo": "ESSE DA ATÉ GOSTO DE MONTAR",
-    "loja": "Amazon",
-    "preco": 169.7,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FMS95QCV?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/lego-speed-champions-rel%c3%a2mpago-mcqueen/dp/b0fms95qcv",
-    "imagem": "img/1d76b57807552879.jpg",
-    "data": "2026-12-16T01:24:10.269Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/elgin-escbg-secadora-pretodourado/p/mlb74809161",
-    "titulo": "VAI FICAR COM CABELO LINDO PAGANDO POUCO",
-    "loja": "Mercado Livre",
-    "preco": 75.04,
-    "precoAntigo": 78.99,
-    "cupom": "",
-    "link": "https://meli.la/1ioTuJA",
-    "produto": "https://www.mercadolivre.com.br/elgin-escbg-secadora-pretodourado/p/mlb74809161",
-    "imagem": "img/2aab29a07e804f56.jpg",
-    "data": "2026-12-16T01:23:42.504Z"
   }
 ]
