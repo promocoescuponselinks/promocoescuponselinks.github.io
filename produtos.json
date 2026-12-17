@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b096zstrjc",
+    "titulo": "PRA TIRAR AQUELA MANCHA DE CAFÉ",
+    "loja": "Amazon",
+    "preco": 60,
+    "precoAntigo": 141,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B096ZSTRJC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b096zstrjc",
+    "imagem": "img/3b69820a9a609195.jpg",
+    "data": "2026-12-17T12:30:20.631Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07d7mc53g",
+    "titulo": "PRA QUEM GOSTA DE QUALIDADE",
+    "loja": "Amazon",
+    "preco": 162.19,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07D7MC53G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07d7mc53g",
+    "imagem": "img/d853612bf9b783b0.jpg",
+    "data": "2026-12-17T12:28:50.540Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camisa-polo-masculina-piquet-slim-manga-curta/up/mlbu5055651505",
+    "titulo": "TÁ VALENDO DEMAIS",
+    "loja": "Mercado Livre",
+    "preco": 36,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://meli.la/2vF81P6",
+    "produto": "https://www.mercadolivre.com.br/camisa-polo-masculina-piquet-slim-manga-curta/up/mlbu5055651505",
+    "imagem": "img/d445661d42f1bfb6.jpg",
+    "data": "2026-12-17T12:25:06.951Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/panela-eletrica-electrolux-vapor-arroz-capacidade-2l-6-xicaras-2-em-1-timer-panela-removivel-antiaderente-tampa-com-visor-transparente-erc10-inox-por-rita-lobo/p/mlb26232200",
+    "titulo": "DUVIDO TU ERRAR O PONTO DO ARROZ AGORA",
+    "loja": "Mercado Livre",
+    "preco": 174.8,
+    "precoAntigo": null,
+    "cupom": "MELIMAISTECH",
+    "link": "https://meli.la/1yHnj2H",
+    "produto": "https://www.mercadolivre.com.br/panela-eletrica-electrolux-vapor-arroz-capacidade-2l-6-xicaras-2-em-1-timer-panela-removivel-antiaderente-tampa-com-visor-transparente-erc10-inox-por-rita-lobo/p/mlb26232200",
+    "imagem": "img/3d6148a8a7c3d219.jpg",
+    "data": "2026-12-17T12:25:05.128Z"
+  },
+  {
+    "id": "ae:1005009916144912",
+    "titulo": "SMAILWOLF RS7 Bluetooth mouse para jogos sem fio PAW3311 macro driver laptop desktop compu",
+    "loja": "AliExpress",
+    "preco": 69.79,
+    "precoAntigo": 148.48,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3bAlto9",
+    "produto": "ae:1005009916144912",
+    "imagem": "img/c1480f3e690c7126.jpg",
+    "data": "2026-12-17T12:21:41.044Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/coffret-azzaro-the-most-wanted-edp-intense-masculino-eau-de-parfum-100-ml-hair-and-75ml-travel-size-10ml/p/mlb69620140",
     "titulo": "CUPOM MERCADO LIVRE",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0d8rhx3c6",
     "imagem": "img/9dd45e0bcf2a1c26.jpg",
     "data": "2026-12-16T11:52:41.893Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/antirrugas-specialist-antienvelhecimento-tecnologia-co-bonding/dp/b0fg8c35n8",
-    "titulo": "FINALMENTE VÃO ACREDITAR NA SUA IDADE",
-    "loja": "Amazon",
-    "preco": 190.96,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FG8C35N8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/antirrugas-specialist-antienvelhecimento-tecnologia-co-bonding/dp/b0fg8c35n8",
-    "imagem": "img/b1ae2759247ce85d.jpg",
-    "data": "2026-12-16T11:51:11.633Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/5-luminarias-emergencia-lampada-30-leds-recarregavel-bivolt/up/mlbu765204049",
-    "titulo": "LUMINÁRIA DE EMERGÊNCIA PRA NÃO FICAR NO ESCURO NA HORA DO APAGÃO",
-    "loja": "Mercado Livre",
-    "preco": 42.99,
-    "precoAntigo": 95,
-    "cupom": "",
-    "link": "https://meli.la/2RQvBJ1",
-    "produto": "https://www.mercadolivre.com.br/5-luminarias-emergencia-lampada-30-leds-recarregavel-bivolt/up/mlbu765204049",
-    "imagem": "img/9364ab2130eaf7c8.jpg",
-    "data": "2026-12-16T11:47:45.983Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/vittak-cesto-de-roupa-bambu-72-litros-liso-dobravel-retangular-com-tampa-e-forro/p/mlb53429974",
-    "titulo": "CESTO DE ROUPA GRANDÃO 72L NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 57,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/12zPACt",
-    "produto": "https://www.mercadolivre.com.br/vittak-cesto-de-roupa-bambu-72-litros-liso-dobravel-retangular-com-tampa-e-forro/p/mlb53429974",
-    "imagem": "img/0980b7567a033629.jpg",
-    "data": "2026-12-16T11:47:44.268Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/grill-el%c3%a9trico-multiuso-inox-oster/dp/b0dp3h66my",
-    "titulo": "A NOITE DO HAMBÚRGUER TÁ GARANTIDA",
-    "loja": "Amazon",
-    "preco": 202.42,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DP3H66MY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/grill-el%c3%a9trico-multiuso-inox-oster/dp/b0dp3h66my",
-    "imagem": "img/34dec52a0f966a7c.jpg",
-    "data": "2026-12-16T11:40:41.577Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5219595450-camisetas-raglan-proteco-uv-termica-camisas-dry-fit-_jm",
-    "titulo": "CAMISA DRY FIT UV PRA TREINAR SEM QUEIMAR NO SOL",
-    "loja": "Mercado Livre",
-    "preco": 32.9,
-    "precoAntigo": 59.9,
-    "cupom": "",
-    "link": "https://meli.la/18AVnGL",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5219595450-camisetas-raglan-proteco-uv-termica-camisas-dry-fit-_jm",
-    "imagem": "img/18b14b7529cc6052.jpg",
-    "data": "2026-12-16T11:19:44.270Z"
   }
 ]
