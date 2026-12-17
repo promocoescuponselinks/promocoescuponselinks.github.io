@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gh2c25xl",
+    "titulo": "67 CONTO NO VENTILADOR DE COLUNA",
+    "loja": "Amazon",
+    "preco": 67,
+    "precoAntigo": 109,
+    "cupom": "CC15",
+    "link": "https://www.amazon.com.br/dp/B0GH2C25XL?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gh2c25xl",
+    "imagem": "img/8a8454b81690867a.jpg",
+    "data": "2026-12-17T11:22:05.515Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0bz8wkg61",
     "titulo": "TA NA HORA DE PERDER O MEDO DE FAZER FEIJÃO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005010423580724",
     "imagem": "img/5ac606f8e1b98450.jpg",
     "data": "2026-12-16T10:51:41.972Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1397772996/58200522026",
-    "titulo": "ESTOQUE DO SHAKER GARANTIDO, TROPA",
-    "loja": "Shopee",
-    "preco": 149.9,
-    "precoAntigo": 299.9,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1397772996/58200522026?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1397772996/58200522026",
-    "imagem": "img/b752c753bb02a99f.jpg",
-    "data": "2026-12-16T10:37:44.520Z"
   }
 ]
