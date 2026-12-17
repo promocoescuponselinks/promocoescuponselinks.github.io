@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/notebook-dell-dc15-c3100-a20-156-fhd-core3-8gb-512gb-w11/p/mlb70040558",
+    "titulo": "NOTEBOOK DELL CORE 3 PRA AUMENTAR SUA PRODUTIVIDADE",
+    "loja": "Mercado Livre",
+    "preco": 3299,
+    "precoAntigo": 5699,
+    "cupom": "",
+    "link": "https://meli.la/1NXPxKt",
+    "produto": "https://www.mercadolivre.com.br/notebook-dell-dc15-c3100-a20-156-fhd-core3-8gb-512gb-w11/p/mlb70040558",
+    "imagem": "img/f483dabae5747741.jpg",
+    "data": "2026-12-17T01:45:45.448Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tonico-facial-creamy-skincare-com-acido-salicilico-2-e-90-ml-para-pele-oleosa/p/mlb22058685",
+    "titulo": "VAI AJUDAR HORRORES COM AS ESPINHAS",
+    "loja": "Mercado Livre",
+    "preco": 84.98,
+    "precoAntigo": 109.99,
+    "cupom": "",
+    "link": "https://meli.la/2pmniAK",
+    "produto": "https://www.mercadolivre.com.br/tonico-facial-creamy-skincare-com-acido-salicilico-2-e-90-ml-para-pele-oleosa/p/mlb22058685",
+    "imagem": "img/edd6530721745b28.jpg",
+    "data": "2026-12-17T01:43:46.355Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-casual-aramis-daily-slip-confortavel-moderno/up/mlbu4398969047",
+    "titulo": "O ARAMIS FAVORITO DO SITE EM PROMOÇÃO",
+    "loja": "Mercado Livre",
+    "preco": 169.99,
+    "precoAntigo": 339.99,
+    "cupom": "",
+    "link": "https://meli.la/2hvT4py",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-casual-aramis-daily-slip-confortavel-moderno/up/mlbu4398969047",
+    "imagem": "img/9bdc5d593ebbe077.jpg",
+    "data": "2026-12-17T01:41:45.341Z"
+  },
+  {
     "id": "https://www.amazon.com.br/gp/product/b07lflrqxp",
     "titulo": "NINGUEM MERECE BEIJAR UMA BOCA SECA",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mixer-de-mao-200w-compacto-leve-e-ergonomico-mix1001-elgin/p/mlb18425328",
     "imagem": "img/226e09d260fe0d81.jpg",
     "data": "2026-12-16T01:34:39.881Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cb716llz",
-    "titulo": "REFIL DO MELHOR HIDRATANTE FACIAL",
-    "loja": "Amazon",
-    "preco": 41,
-    "precoAntigo": 72,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CB716LLZ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cb716llz",
-    "imagem": "img/b158bb03f1319221.jpg",
-    "data": "2026-12-16T01:33:10.356Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fh5mq6l5",
-    "titulo": "MONITOR 120HZ POR MENOS DE 380 CONTO",
-    "loja": "Amazon",
-    "preco": 379,
-    "precoAntigo": 819,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FH5MQ6L5?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fh5mq6l5",
-    "imagem": "img/b1aeb0e79ea90932.jpg",
-    "data": "2026-12-16T01:32:25.254Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/cafeteira-oster-inox-compacta-ocaf300-127/dp/b093hbxb54",
-    "titulo": "FICAR SEM UM CAFÉZINHO DE MANHÃ NÃO DA",
-    "loja": "Amazon",
-    "preco": 94.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B093HBXB54?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/cafeteira-oster-inox-compacta-ocaf300-127/dp/b093hbxb54",
-    "imagem": "img/2d63ceed10dad1a5.jpg",
-    "data": "2026-12-16T01:29:25.199Z"
   }
 ]
