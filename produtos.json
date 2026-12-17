@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/m/super-ofertas-v224",
+    "titulo": "NOVOS CUPONS SHOPEE",
+    "loja": "Shopee",
+    "preco": 299,
+    "precoAntigo": 899,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/super-ofertas-v224?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/super-ofertas-v224",
+    "imagem": "img/c068bf1a4ef597ad.jpg",
+    "data": "2026-12-17T05:25:51.447Z"
+  },
+  {
     "id": "ae:1005011822691924",
     "titulo": "Carregador XIAOMI 45W 33W com carregamento turbo rápido, cabo USB-C e adaptador de viagem ",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-masculino-grand-court-base-30-adidas/up/mlbu3938373919",
     "imagem": "img/efc0bb855fc62303.jpg",
     "data": "2026-12-16T02:07:42.214Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-puma-club-ii-era/up/mlbu4421261356",
-    "titulo": "PUMA CLUB II ERA PRA UM VISUAL RETRÔ PRO DIA A DIA",
-    "loja": "Mercado Livre",
-    "preco": 219.99,
-    "precoAntigo": 449.9,
-    "cupom": "",
-    "link": "https://meli.la/1tRUpVa",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-puma-club-ii-era/up/mlbu4421261356",
-    "imagem": "img/22d7fda91626a38d.jpg",
-    "data": "2026-12-16T01:57:42.301Z"
   }
 ]
