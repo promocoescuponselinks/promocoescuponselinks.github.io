@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5725053318-escrivaninha-industrial-90cm-mesa-estudo-aparador-aco-mdf-_jm",
+    "titulo": "SEU NOVO CANTO DE ESTUDO/TRABALHO",
+    "loja": "Mercado Livre",
+    "preco": 119,
+    "precoAntigo": 185,
+    "cupom": "",
+    "link": "https://meli.la/1boCfNq",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5725053318-escrivaninha-industrial-90cm-mesa-estudo-aparador-aco-mdf-_jm",
+    "imagem": "img/a2f25baf9d52ad3f.jpg",
+    "data": "2026-12-17T22:01:06.676Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/actine-kit-gel-de-limpeza-facial-darrow-actine-140g-40g/p/mlb24603971",
+    "titulo": "BORA SE LIVRAR DAS ESPINHAS",
+    "loja": "Mercado Livre",
+    "preco": 44.5,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1TeSw89",
+    "produto": "https://www.mercadolivre.com.br/actine-kit-gel-de-limpeza-facial-darrow-actine-140g-40g/p/mlb24603971",
+    "imagem": "img/5620320c06c91a9c.jpg",
+    "data": "2026-12-17T21:57:46.345Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/balanca-digital-cozinha-10kg-alta-precisao-portatil-fitness/up/mlbu3719692840",
+    "titulo": "TÁ DADA A BALANCINHA",
+    "loja": "Mercado Livre",
+    "preco": 15.99,
+    "precoAntigo": 35,
+    "cupom": "",
+    "link": "https://meli.la/34n63pZ",
+    "produto": "https://www.mercadolivre.com.br/balanca-digital-cozinha-10kg-alta-precisao-portatil-fitness/up/mlbu3719692840",
+    "imagem": "img/ecd89d5fa0b9d158.jpg",
+    "data": "2026-12-17T21:51:46.455Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0f1zhnvwz",
     "titulo": "PISTACHE É BOM DEMAIS",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0fkjx8jvr",
     "imagem": "img/0de6d4ae5c6e4a26.jpg",
     "data": "2026-12-16T18:57:59.996Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/principia-kit-primeira-rotina-avancada-c-gl-02-nc-10-ah-2-ps-01/p/mlb43505055",
-    "titulo": "HORA DE CUIDAR DESSA LATARIA",
-    "loja": "Mercado Livre",
-    "preco": 155.14,
-    "precoAntigo": null,
-    "cupom": "MELIVO",
-    "link": "https://meli.la/2xgCCXc",
-    "produto": "https://www.mercadolivre.com.br/principia-kit-primeira-rotina-avancada-c-gl-02-nc-10-ah-2-ps-01/p/mlb43505055",
-    "imagem": "img/c42abcebf10c5611.jpg",
-    "data": "2026-12-16T18:56:29.659Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/combo-cuide-se-bem-suspiros-splash-sabonetes-locao/p/mlb2135943064",
-    "titulo": "JÁ QUE NINGUEM CUIDA DE VC, RECEBA",
-    "loja": "Mercado Livre",
-    "preco": 153.81,
-    "precoAntigo": null,
-    "cupom": "MELIVO",
-    "link": "https://meli.la/1heqMxa",
-    "produto": "https://www.mercadolivre.com.br/combo-cuide-se-bem-suspiros-splash-sabonetes-locao/p/mlb2135943064",
-    "imagem": "img/4caae293ee83d9f2.jpg",
-    "data": "2026-12-16T18:51:15.007Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cama-box-bau-e-colchao-airtech-molas-ensacadas-casal-ortobom/up/mlbu5657585903",
-    "titulo": "CHEGA DE DORMIR NO DURO",
-    "loja": "Mercado Livre",
-    "preco": 1209,
-    "precoAntigo": null,
-    "cupom": "JMLH18",
-    "link": "https://meli.la/1tiWPsH",
-    "produto": "https://www.mercadolivre.com.br/cama-box-bau-e-colchao-airtech-molas-ensacadas-casal-ortobom/up/mlbu5657585903",
-    "imagem": "img/2ac5e890ccd1926a.jpg",
-    "data": "2026-12-16T18:50:29.592Z"
   }
 ]
