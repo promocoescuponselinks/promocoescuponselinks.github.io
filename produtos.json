@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/422650277/19698315702",
+    "titulo": "SEU DOMINGO MERECE FICAR PENDURADO",
+    "loja": "Shopee",
+    "preco": 75,
+    "precoAntigo": 116,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/422650277/19698315702?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/422650277/19698315702",
+    "imagem": "img/59ca9642d1d0e4ff.jpg",
+    "data": "2026-12-17T14:35:50.472Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-6080756962-camiseta-americana-canelada-ribana-justa-textura-basica-moda-_jm",
+    "titulo": "CAMISETA CANELADA QUE VALORIZA TEU SHAPE",
+    "loja": "Mercado Livre",
+    "preco": 29.99,
+    "precoAntigo": 49.99,
+    "cupom": "",
+    "link": "https://meli.la/2tFbBKp",
+    "produto": "https://produto.mercadolivre.com.br/mlb-6080756962-camiseta-americana-canelada-ribana-justa-textura-basica-moda-_jm",
+    "imagem": "img/9942991ef020db5e.jpg",
+    "data": "2026-12-17T14:35:46.290Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5890639034-kit-4-shorts-2-em-1-dryfit-masculino-corrida-academia-treino-_jm",
+    "titulo": "SHORTS DUPLO PRO TREINO",
+    "loja": "Mercado Livre",
+    "preco": 68,
+    "precoAntigo": 142,
+    "cupom": "CUPOMDEHOJE",
+    "link": "https://meli.la/1HJW3ZU",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5890639034-kit-4-shorts-2-em-1-dryfit-masculino-corrida-academia-treino-_jm",
+    "imagem": "img/0ad147dfbe34836c.jpg",
+    "data": "2026-12-17T14:33:20.593Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0c3mz4k11",
     "titulo": "ERA SÓ UM CAFÉ E UM MISTO QUENTE AGORA...",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/conjunto-assadeiras-6-pecas-de-vidro-com-tampa-cinza-marinex/p/mlb28025230",
     "imagem": "img/88fb62603be8204b.jpg",
     "data": "2026-12-16T14:09:44.096Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5312090728-sapateira-organizador-sapatos-empilhavel-vertical-6-andares-_jm",
-    "titulo": "SAPATEIRA QUE GUARDA OS TÊNIS TODOS E LIBERA O ARMÁRIO",
-    "loja": "Mercado Livre",
-    "preco": 115.27,
-    "precoAntigo": 212,
-    "cupom": "",
-    "link": "https://meli.la/2hHE97v",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5312090728-sapateira-organizador-sapatos-empilhavel-vertical-6-andares-_jm",
-    "imagem": "img/6b8bf4f02e48e59f.jpg",
-    "data": "2026-12-16T14:07:45.247Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/furadeira-parafusadeira-bateria-12v-kit-wap-bpf-12k3-black/p/mlb38404757",
-    "titulo": "WAP TEM QUALIDADE",
-    "loja": "Mercado Livre",
-    "preco": 91,
-    "precoAntigo": 179,
-    "cupom": "",
-    "link": "https://meli.la/1WkD7mU",
-    "produto": "https://www.mercadolivre.com.br/furadeira-parafusadeira-bateria-12v-kit-wap-bpf-12k3-black/p/mlb38404757",
-    "imagem": "img/d592e7e80df426f6.jpg",
-    "data": "2026-12-16T14:03:57.703Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5453920876-bicicleta-eletrica-scooter-bikelete-mt2-500w-bateria-48v-_jm",
-    "titulo": "PRA CHEGAR FARMANDO AURA NA BALADA",
-    "loja": "Mercado Livre",
-    "preco": 2819,
-    "precoAntigo": 5199,
-    "cupom": "",
-    "link": "https://meli.la/19MPLMm",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5453920876-bicicleta-eletrica-scooter-bikelete-mt2-500w-bateria-48v-_jm",
-    "imagem": "img/194bfeacf7330269.jpg",
-    "data": "2026-12-16T13:58:41.820Z"
   }
 ]
