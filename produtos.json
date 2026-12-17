@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/960891164/22098878065",
+    "titulo": "PRESENTE PRA QUEM DOMINA O CONTROLE",
+    "loja": "Shopee",
+    "preco": 19.9,
+    "precoAntigo": 36.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/960891164/22098878065?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/960891164/22098878065",
+    "imagem": "img/ad97e58f4e569c1e.jpg",
+    "data": "2026-12-17T08:09:47.650Z"
+  },
+  {
     "id": "ae:1005010653594094",
     "titulo": "Sonda de aço inoxidável para medir a temperatura de alimentos, churrasqueiras, água, leite",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005007168889184",
     "imagem": "img/1a04d876bffe731e.jpg",
     "data": "2026-12-16T03:21:42.235Z"
-  },
-  {
-    "id": "https://shopee.com.br/m/materiais-de-construcao",
-    "titulo": "NOVO CUPOM SHOPEE",
-    "loja": "Shopee",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://shopee.com.br/m/materiais-de-construcao?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/m/materiais-de-construcao",
-    "imagem": "img/eadac8287d83356d.jpg",
-    "data": "2026-12-16T03:06:20.214Z"
   }
 ]
