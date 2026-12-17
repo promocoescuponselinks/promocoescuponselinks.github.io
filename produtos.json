@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/mochila-classic-3-bar-logo-adidas/p/mlb44895729",
+    "titulo": "MOCHILA DA TRÊS LISTRAS",
+    "loja": "Mercado Livre",
+    "preco": 138,
+    "precoAntigo": 199,
+    "cupom": "GSBMELI",
+    "link": "https://meli.la/2cRnJSk",
+    "produto": "https://www.mercadolivre.com.br/mochila-classic-3-bar-logo-adidas/p/mlb44895729",
+    "imagem": "img/b3fc5a717559c65e.jpg",
+    "data": "2026-12-17T18:57:21.084Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3944319297-kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha-_jm",
+    "titulo": "NÃO SOBROU NADA PROS BETINHAS",
+    "loja": "Mercado Livre",
+    "preco": 67,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/2i4Ha4R",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3944319297-kit-bermuda-lobocamiseta-lobo-dry-fitness-academia-alpha-_jm",
+    "imagem": "img/aa4c0f47922862ac.jpg",
+    "data": "2026-12-17T18:55:50.678Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07kyvskwr",
+    "titulo": "Gel De Limpeza Facial Effaclar Concentrado 300g La Roche Posay",
+    "loja": "Amazon",
+    "preco": 71,
+    "precoAntigo": 139,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07KYVSKWR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07kyvskwr",
+    "imagem": "img/8e068afc9666212a.jpg",
+    "data": "2026-12-17T18:52:06.619Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/garrafa-metalica-tampa-rosca-06-l-adidas-branco/p/mlb74048934",
     "titulo": "PRA LEVAR PROS SEUS TREINOS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/camera-lampada-wi-fi-panoramica-noturna-de-seguranca/up/mlbu5267575414",
     "imagem": "img/c93415f1173c3878.jpg",
     "data": "2026-12-16T16:39:46.706Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ez-black-eau-de-parfum-100ml-exclusivo/p/mlb65573554",
-    "titulo": "EZ BLACK SAINDO POR MENOS DE 60",
-    "loja": "Mercado Livre",
-    "preco": 56,
-    "precoAntigo": 68,
-    "cupom": "",
-    "link": "https://meli.la/2anA32h",
-    "produto": "https://www.mercadolivre.com.br/ez-black-eau-de-parfum-100ml-exclusivo/p/mlb65573554",
-    "imagem": "img/be56fbde4b9a125e.jpg",
-    "data": "2026-12-16T16:39:44.602Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b00cth0a1q",
-    "titulo": "O JEITO MAIS FÁCIL DE ACABAR COM AMIZADES",
-    "loja": "Amazon",
-    "preco": 14,
-    "precoAntigo": 30,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00CTH0A1Q?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b00cth0a1q",
-    "imagem": "img/e4556706d4386b31.jpg",
-    "data": "2026-12-16T16:39:12.762Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0ckkn7glt",
-    "titulo": "O TERROR DA STANLEY",
-    "loja": "Amazon",
-    "preco": 57,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CKKN7GLT?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0ckkn7glt",
-    "imagem": "img/f2fc22956e0d7740.jpg",
-    "data": "2026-12-16T16:38:27.895Z"
   }
 ]
