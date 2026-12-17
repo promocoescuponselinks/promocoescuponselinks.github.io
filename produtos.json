@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/grand-theft-auto-vi-playstation-5/p/mlb74108173",
+    "titulo": "CUPONS MERCADO LIVRE EM SELECIONADOS",
+    "loja": "Mercado Livre",
+    "preco": 1599,
+    "precoAntigo": null,
+    "cupom": "MNIFLI",
+    "link": "https://meli.la/1zjQob6",
+    "produto": "https://www.mercadolivre.com.br/grand-theft-auto-vi-playstation-5/p/mlb74108173",
+    "imagem": "img/fd18233ddde5dde0.jpg",
+    "data": "2026-12-17T12:01:06.593Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/rabanne-phantom-elixir-perfume-masculino-100ml/p/mlb46518803",
+    "titulo": "O ROBOZÃO MAIS INTENSO",
+    "loja": "Mercado Livre",
+    "preco": 482,
+    "precoAntigo": 889,
+    "cupom": "KITSDEPRESENTE",
+    "link": "https://meli.la/1uYHiWF",
+    "produto": "https://www.mercadolivre.com.br/rabanne-phantom-elixir-perfume-masculino-100ml/p/mlb46518803",
+    "imagem": "img/955f4606c6f83401.jpg",
+    "data": "2026-12-17T11:59:35.500Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0dxr1m87b",
     "titulo": "O FAMOSO CHICLETE GAMER",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/o-boticario-egeo-choc-mini-kit-presente-2-itens/up/mlbu6147958636",
     "imagem": "img/abbefb415d335672.jpg",
     "data": "2026-12-16T11:18:11.838Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/sanduicheira-el%c3%a9trica-cadence-click-220v/dp/b0cdj5dq7m",
-    "titulo": "PREÇÃO NA SANDUICHEIRA CADENCE CLICK",
-    "loja": "Amazon",
-    "preco": 62,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CDJ5DQ7M?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/sanduicheira-el%c3%a9trica-cadence-click-220v/dp/b0cdj5dq7m",
-    "imagem": "img/7560bee0ce68eb80.jpg",
-    "data": "2026-12-16T11:13:46.546Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/nvsp-30-b2-ventilador-super-power-mondial/dp/b0f8c4swkl",
-    "titulo": "AR CONDICIONADO DO CLT",
-    "loja": "Amazon",
-    "preco": 89.91,
-    "precoAntigo": null,
-    "cupom": "VENTILAR10",
-    "link": "https://www.amazon.com.br/dp/B0F8C4SWKL?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/nvsp-30-b2-ventilador-super-power-mondial/dp/b0f8c4swkl",
-    "imagem": "img/2ab7071788734beb.jpg",
-    "data": "2026-12-16T11:08:34.610Z"
   }
 ]
