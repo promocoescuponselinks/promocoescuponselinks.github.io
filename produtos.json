@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b09dl7c5p3",
+    "titulo": "A NOITE DO HAMBÚRGUER TÁ GARANTIDA",
+    "loja": "Amazon",
+    "preco": 161.92,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09DL7C5P3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09dl7c5p3",
+    "imagem": "img/0e469039a24aae9f.jpg",
+    "data": "2026-12-17T16:28:51.094Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-4-tigelas-pequenas-potes-americanos-de-vidro-150ml-marin/p/mlb41233382",
+    "titulo": "QUATRO TIGELINHAS DE VIDRO PRA MONTAR O LANCHE SEM BAGUNÇA",
+    "loja": "Mercado Livre",
+    "preco": 18.82,
+    "precoAntigo": 23.53,
+    "cupom": "",
+    "link": "https://meli.la/1BCsorN",
+    "produto": "https://www.mercadolivre.com.br/kit-4-tigelas-pequenas-potes-americanos-de-vidro-150ml-marin/p/mlb41233382",
+    "imagem": "img/f6dae9777ebe9362.jpg",
+    "data": "2026-12-17T16:23:46.315Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/calca-masculina-tactel-jogger-esportiva-academia-slim-treino/up/mlbu5265425697",
     "titulo": "29 CONTO NA CALÇA JOGGER",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/arvore-de-natal-branca-de-190-cm-com-600-galhos-xingwon-kit-de-enfeites-e-material-hipoalergenico-retardante-chamas-inodoro-com-11-lacos-dourados/p/mlb80301457",
     "imagem": "img/f23dbc564ae2821c.jpg",
     "data": "2026-12-16T14:43:42.291Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/borrifador-e-dosador-2-em-1-spray-azeite-oleo-vinagre-410ml/up/mlbu4904608075",
-    "titulo": "BORRIFADOR DE AZEITE 2 EM 1 PRA TUA COZINHA",
-    "loja": "Mercado Livre",
-    "preco": 19,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1piGUa8",
-    "produto": "https://www.mercadolivre.com.br/borrifador-e-dosador-2-em-1-spray-azeite-oleo-vinagre-410ml/up/mlbu4904608075",
-    "imagem": "img/57f53439a705c7ca.jpg",
-    "data": "2026-12-16T14:41:46.696Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4027416937-kit-3-oversized-masculina-stretwear-basica-lisa-premium-_jm",
-    "titulo": "KIT COM TRÊS OVERSIZED PRA VARIAR TEU GUARDA ROUPA",
-    "loja": "Mercado Livre",
-    "preco": 64,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://meli.la/2RFJfNC",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4027416937-kit-3-oversized-masculina-stretwear-basica-lisa-premium-_jm",
-    "imagem": "img/6b214ac6f810ff70.jpg",
-    "data": "2026-12-16T14:41:44.664Z"
   }
 ]
