@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hr2yfsd8",
+    "titulo": "BISCOFF É MUITO BOM, lançamento da lacta",
+    "loja": "Amazon",
+    "preco": 11,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HR2YFSD8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hr2yfsd8",
+    "imagem": "img/b7ef25585beb3485.jpg",
+    "data": "2026-12-17T17:31:06.087Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0csyprc2q",
+    "titulo": "MUNIÇÃO PRA SUA LAVA LOUÇAS",
+    "loja": "Amazon",
+    "preco": 39.75,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CSYPRC2Q?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0csyprc2q",
+    "imagem": "img/7b82852650d228f7.jpg",
+    "data": "2026-12-17T17:28:51.590Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/lego-editions-sports-trof%c3%a9u-oficial/dp/b0fmyygfqf",
+    "titulo": "TAÇA DA COPA EM LEGO 🤯",
+    "loja": "Amazon",
+    "preco": 749,
+    "precoAntigo": 1699,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FMYYGFQF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/lego-editions-sports-trof%c3%a9u-oficial/dp/b0fmyygfqf",
+    "imagem": "img/a22a61da41a3176f.jpg",
+    "data": "2026-12-17T17:27:23.366Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/air-fryer-oven-britania-11l-8-funcoes-1800w-painel-digital-baf11a/p/mlb62391404",
+    "titulo": "COM UMA DESSA VC PODE JOGAR O FOGÃO FORA",
+    "loja": "Mercado Livre",
+    "preco": 328.97,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2YZiGEz",
+    "produto": "https://www.mercadolivre.com.br/air-fryer-oven-britania-11l-8-funcoes-1800w-painel-digital-baf11a/p/mlb62391404",
+    "imagem": "img/64d117a4044d1ffd.jpg",
+    "data": "2026-12-17T17:25:50.666Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0b3sgktpx",
+    "titulo": "TODA MULHER FALA BEM DESSA MARCA",
+    "loja": "Amazon",
+    "preco": 53.39,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0B3SGKTPX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0b3sgktpx",
+    "imagem": "img/b606699c5095aa5b.jpg",
+    "data": "2026-12-17T17:24:21.974Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5770793464-macaco-longo-sofisticado-basico-c-bolso-ajustavel-pantalona-_jm",
     "titulo": "DE PANTALONA PRA PASSAR O NATAL",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mixer-com-copo-agratto-mxv-02-vermelho-200w/p/mlb15198591",
     "imagem": "img/381e323d90454eb1.jpg",
     "data": "2026-12-16T15:39:46.238Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/marmita-eletrica-preta-bivolt-portatil-domestica-110220v-veicular-1224v-lancheira-15l-com-divisorias-esquenta-rapido-refeicoes-praticas-trabalho-casa-carro-caminhao-viagem-faculdade-woosh/p/mlb37955040",
-    "titulo": "MARMITA ELÉTRICA PRA ESQUENTAR SUA COMIDA EM QUALQUER LUGAR",
-    "loja": "Mercado Livre",
-    "preco": 51,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/1Rs7sVJ",
-    "produto": "https://www.mercadolivre.com.br/marmita-eletrica-preta-bivolt-portatil-domestica-110220v-veicular-1224v-lancheira-15l-com-divisorias-esquenta-rapido-refeicoes-praticas-trabalho-casa-carro-caminhao-viagem-faculdade-woosh/p/mlb37955040",
-    "imagem": "img/57875f3efdd7bbbb.jpg",
-    "data": "2026-12-16T15:39:44.678Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gvgbvddh",
-    "titulo": "PRA VENDER BONEQUINHO NA FEIRA",
-    "loja": "Amazon",
-    "preco": 3134,
-    "precoAntigo": 4499,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GVGBVDDH?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gvgbvddh",
-    "imagem": "img/5371511efb837095.jpg",
-    "data": "2026-12-16T15:33:57.435Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/garrafa-termica-500ml-bebidas-quentes-e-frias-cor-preto-portatil-isolamento-de-aco-inoxidavel-304-termico-antiderrapante/p/mlb53176117",
-    "titulo": "GARRAFA TÉRMICA DE AÇO PRA DEIXAR A ÁGUA GELADA PRA TU",
-    "loja": "Mercado Livre",
-    "preco": 34.9,
-    "precoAntigo": 43,
-    "cupom": "",
-    "link": "https://meli.la/2yHGbpw",
-    "produto": "https://www.mercadolivre.com.br/garrafa-termica-500ml-bebidas-quentes-e-frias-cor-preto-portatil-isolamento-de-aco-inoxidavel-304-termico-antiderrapante/p/mlb53176117",
-    "imagem": "img/a02954714c02237c.jpg",
-    "data": "2026-12-16T15:33:44.756Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/deo-parfum-far-away-original-50ml-emb-nova-avon/up/mlbu1908463232",
-    "titulo": "FAR AWAY DA AVON PRA SER LEMBRADO",
-    "loja": "Mercado Livre",
-    "preco": 62,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/1QN6LAY",
-    "produto": "https://www.mercadolivre.com.br/deo-parfum-far-away-original-50ml-emb-nova-avon/up/mlbu1908463232",
-    "imagem": "img/2c074b02b5585430.jpg",
-    "data": "2026-12-16T15:31:44.775Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/arvore-de-natal-210-metros-600-galhos-grande-tradicional-luxo-cor-verde-premium-sambalele/p/mlb79982377",
-    "titulo": "AINDA DA TEMPO DE DECORAR PRO NATAL",
-    "loja": "Mercado Livre",
-    "preco": 94,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/1TWn8db",
-    "produto": "https://www.mercadolivre.com.br/arvore-de-natal-210-metros-600-galhos-grande-tradicional-luxo-cor-verde-premium-sambalele/p/mlb79982377",
-    "imagem": "img/d3c91702132a0783.jpg",
-    "data": "2026-12-16T15:21:56.840Z"
   }
 ]

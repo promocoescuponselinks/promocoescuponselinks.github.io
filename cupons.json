@@ -1,5 +1,27 @@
 [
   {
+    "codigo": "POUPAAGORA35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 02.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/1Qxfe5f",
+    "loja": "Mercado Livre",
+    "data": "2026-12-17T17:27:45.632Z"
+  },
+  {
+    "codigo": "LEVEAGORA35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 10.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/2hDBDe7",
+    "loja": "Mercado Livre",
+    "data": "2026-12-17T17:27:45.632Z"
+  },
+  {
     "codigo": "TECHMELIMAIS",
     "desconto": "10% OFF",
     "info": [
@@ -339,16 +361,6 @@
     "data": "2026-12-12T19:01:39.055Z"
   },
   {
-    "codigo": "LEVEAGORA35",
-    "desconto": "35% OFF",
-    "info": [
-      "Compra mín.: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2zvnkhc",
-    "loja": "Mercado Livre",
-    "data": "2026-12-12T19:01:39.055Z"
-  },
-  {
     "codigo": "MELIHOJE",
     "desconto": "8% OFF",
     "info": [
@@ -423,16 +435,6 @@
       "Compra mín.: R$1 | Desconto máx: R$500"
     ],
     "link": "https://meli.la/2548JhP",
-    "loja": "Mercado Livre",
-    "data": "2026-12-12T13:01:39.776Z"
-  },
-  {
-    "codigo": "POUPAAGORA35",
-    "desconto": "35% OFF",
-    "info": [
-      "Compra mín.: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2SejJw7",
     "loja": "Mercado Livre",
     "data": "2026-12-12T13:01:39.776Z"
   },
