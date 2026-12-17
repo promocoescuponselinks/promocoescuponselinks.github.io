@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/product/b0d2z4pkr5",
+    "titulo": "O MELHOR CAFÉ DA MANHÃ EXISTENTE",
+    "loja": "Amazon",
+    "preco": 16.55,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D2Z4PKR5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b0d2z4pkr5",
+    "imagem": "img/8f2e7eaf02d63ba3.jpg",
+    "data": "2026-12-17T23:28:07.383Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tablet-lenovo-ideatab-4gb-128gb-wifi-com-caneta-e-case-azul/p/mlb65036490",
+    "titulo": "CANETA NA MÃO PRA ESTUDAR E CRIAR",
+    "loja": "Mercado Livre",
+    "preco": 1424,
+    "precoAntigo": 1999,
+    "cupom": "",
+    "link": "https://meli.la/1Nx35mg",
+    "produto": "https://www.mercadolivre.com.br/tablet-lenovo-ideatab-4gb-128gb-wifi-com-caneta-e-case-azul/p/mlb65036490",
+    "imagem": "img/5a6e3475235d25b1.jpg",
+    "data": "2026-12-17T23:27:47.391Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/caixa-de-som-speaker-aiwa-sp-03-bl-15w-bluetooth-ipx4-rgb/p/mlb44553702",
+    "titulo": "É PEQUENA MAS FAZ ESTRAGO",
+    "loja": "Mercado Livre",
+    "preco": 148.31,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2oEYZzE",
+    "produto": "https://www.mercadolivre.com.br/caixa-de-som-speaker-aiwa-sp-03-bl-15w-bluetooth-ipx4-rgb/p/mlb44553702",
+    "imagem": "img/6931cb1f4a6dcdbb.jpg",
+    "data": "2026-12-17T23:24:22.205Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-2-garrafas-galao-de-agua-dagg-tank-2l-academia-treino/p/mlb44685753",
+    "titulo": "SEGUIDOR NÃO HIDRATADO EU NÃO QUERO",
+    "loja": "Mercado Livre",
+    "preco": 39.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2G7ZE4G",
+    "produto": "https://www.mercadolivre.com.br/kit-2-garrafas-galao-de-agua-dagg-tank-2l-academia-treino/p/mlb44685753",
+    "imagem": "img/a10ec14850544a75.jpg",
+    "data": "2026-12-17T23:22:06.802Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mascaras-de-tratamento-nutricao-hidratacao-stages-brae/p/mlb61637361",
+    "titulo": "MÁSCARAS BRAÉ PRA COMPLETAR O CRONOGRAMA",
+    "loja": "Mercado Livre",
+    "preco": 75,
+    "precoAntigo": 181,
+    "cupom": "",
+    "link": "https://meli.la/2xoN1WM",
+    "produto": "https://www.mercadolivre.com.br/mascaras-de-tratamento-nutricao-hidratacao-stages-brae/p/mlb61637361",
+    "imagem": "img/d96e90a6242ccaba.jpg",
+    "data": "2026-12-17T23:21:46.636Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/guarda-sol-praia-gigante-2-metros-articulavel-protecao-uv-piscina-camping-jardim-verao-cor-vermelho/p/mlb64197028",
     "titulo": "VOU COMPRAR PRA ALUGAR NA PRAIA",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/proteina-growth-supplements-basic-whey-em-po-sabor-morango-x-1kg/p/mlb72652758",
     "imagem": "img/1c82a97062517f5a.jpg",
     "data": "2026-12-16T20:55:45.185Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4182420507-calca-legging-leg-flare-zero-transparncia-grossa-academia-_jm",
-    "titulo": "LEGGING FLARE NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 26,
-    "precoAntigo": null,
-    "cupom": "VOLTAAQUI",
-    "link": "https://meli.la/14WJk7j",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4182420507-calca-legging-leg-flare-zero-transparncia-grossa-academia-_jm",
-    "imagem": "img/611eee9ed6046b0e.jpg",
-    "data": "2026-12-16T20:49:44.689Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-philco-extreme-pfo09p-over-ear-com-anc-50h-de-bateria-e-ipx4-preto/p/mlb68930584",
-    "titulo": "SEM FONEZIN A VIDA NÃO ANDA",
-    "loja": "Mercado Livre",
-    "preco": 104.91,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1fw4DEF",
-    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-philco-extreme-pfo09p-over-ear-com-anc-50h-de-bateria-e-ipx4-preto/p/mlb68930584",
-    "imagem": "img/0e232ac336639f1a.jpg",
-    "data": "2026-12-16T20:45:15.205Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3443829616-kit-3-bermudas-lisas-amarraco-shorts-academia-treino-praia-_jm",
-    "titulo": "BERMA PRO DIA A DIA",
-    "loja": "Mercado Livre",
-    "preco": 77,
-    "precoAntigo": 117,
-    "cupom": "",
-    "link": "https://meli.la/1MzYe5F",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3443829616-kit-3-bermudas-lisas-amarraco-shorts-academia-treino-praia-_jm",
-    "imagem": "img/8dc2bed062875626.jpg",
-    "data": "2026-12-16T20:40:46.743Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cappuccino-proteico-com-whey-canela-e-pimenta-200g-mu/p/mlb26255755",
-    "titulo": "MEU CAFÉ DA MANHÃ COM A VAQUINHA",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": 76,
-    "cupom": "",
-    "link": "https://meli.la/1Fzdpsb",
-    "produto": "https://www.mercadolivre.com.br/cappuccino-proteico-com-whey-canela-e-pimenta-200g-mu/p/mlb26255755",
-    "imagem": "img/44de1c3097a6d0eb.jpg",
-    "data": "2026-12-16T20:40:45.155Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bateria-wap-li-ion-1500mah-12v-recarregavel-e-nao-vicia/p/mlb36979859",
-    "titulo": "FONE DA PHILCO VOLTOU NO PREÇÃO",
-    "loja": "Mercado Livre",
-    "preco": 104,
-    "precoAntigo": 269,
-    "cupom": "",
-    "link": "https://meli.la/2KZCU5o",
-    "produto": "https://www.mercadolivre.com.br/bateria-wap-li-ion-1500mah-12v-recarregavel-e-nao-vicia/p/mlb36979859",
-    "imagem": "img/59d3291056187d03.jpg",
-    "data": "2026-12-16T20:31:45.044Z"
   }
 ]
