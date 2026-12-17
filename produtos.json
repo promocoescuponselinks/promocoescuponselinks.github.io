@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4109531316-oculos-de-sol-masculino-redondo-uv400-steampunk-_jm",
+    "titulo": "DIFERENCIADO PRA FICAR NO ESTILO",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 114,
+    "cupom": "",
+    "link": "https://meli.la/2DMfGuM",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4109531316-oculos-de-sol-masculino-redondo-uv400-steampunk-_jm",
+    "imagem": "img/811a8779c06d636f.jpg",
+    "data": "2026-12-17T19:40:51.088Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5308564682-kit-3-short-levanta-bumbum-feminino-academia-yoga-fitness-_jm",
+    "titulo": "SHORT PERFEITO PRA TREINAR",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 69,
+    "cupom": "ECONOMIZAMELI",
+    "link": "https://meli.la/2PVUwCY",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5308564682-kit-3-short-levanta-bumbum-feminino-academia-yoga-fitness-_jm",
+    "imagem": "img/40c065c6f92ef98e.jpg",
+    "data": "2026-12-17T19:39:21.356Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/mu-chocowheyfer-proteico-caixa-mista/dp/b08drhbkpw",
+    "titulo": "PREÇÃO NO CHOCOWHEYFER",
+    "loja": "Amazon",
+    "preco": 40,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08DRHBKPW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/mu-chocowheyfer-proteico-caixa-mista/dp/b08drhbkpw",
+    "imagem": "img/a4e86b7b23cbe440.jpg",
+    "data": "2026-12-17T19:33:21.796Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/geladeira-electrolux-frost-free-320l-duplex-branca-tf38/p/mlb57460792",
     "titulo": "GELADEIRA ELECTROLUX PARCELADINHA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07xqr5lr6",
     "imagem": "img/c19d019cd34421d8.jpg",
     "data": "2026-12-16T17:01:42.666Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-monohidratada-sabor-citrus-300g-3vs-nutrition/p/mlb23314191",
-    "titulo": "CREATINA SABOR CITRUS PRA TREINAR COM AQUELE APOIO",
-    "loja": "Mercado Livre",
-    "preco": 26.98,
-    "precoAntigo": 168.99,
-    "cupom": "VALEAGORA35",
-    "link": "https://meli.la/1quv4wk",
-    "produto": "https://www.mercadolivre.com.br/creatina-monohidratada-sabor-citrus-300g-3vs-nutrition/p/mlb23314191",
-    "imagem": "img/93c921fe3b2c1a7b.jpg",
-    "data": "2026-12-16T16:51:45.877Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4439932289-tnis-masculino-e-feminino-skyrocket-lite-2-puma-verde-liso-38-_jm",
-    "titulo": "PUMA SKYROCKET LITE 2 PRA CORRER LEVE E SEM PESO NO PÉ",
-    "loja": "Mercado Livre",
-    "preco": 129.98,
-    "precoAntigo": 349.99,
-    "cupom": "",
-    "link": "https://produto.mercadolivre.com.br/MLB-4439932289-tnis-masculino-e-feminino-skyrocket-lite-2-puma-verde-liso-38-_JM?matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4439932289-tnis-masculino-e-feminino-skyrocket-lite-2-puma-verde-liso-38-_jm",
-    "imagem": "img/8074bfbbb2b35370.jpg",
-    "data": "2026-12-16T16:51:44.279Z"
-  },
-  {
-    "id": "ae:1005009794039912",
-    "titulo": "SMAILWOLF RS7 Bluetooth mouse para jogos sem fio PAW3311 macro driver laptop desktop compu",
-    "loja": "AliExpress",
-    "preco": 73.13,
-    "precoAntigo": 188.75,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3lZILUN",
-    "produto": "ae:1005009794039912",
-    "imagem": "img/97a7c612484d0578.jpg",
-    "data": "2026-12-16T16:51:41.495Z"
   }
 ]
