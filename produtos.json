@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/674374329/58263591272",
+    "titulo": "TROCA ESSA BOLSA VELHA AGORA",
+    "loja": "Shopee",
+    "preco": 39.9,
+    "precoAntigo": 89.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/674374329/58263591272?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/674374329/58263591272",
+    "imagem": "img/b4166579d3809062.jpg",
+    "data": "2026-12-17T00:25:47.622Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-c4-body-splash-arabe-masculino-linha-exclusiva-body-man/up/mlbu5064704257",
+    "titulo": "SÓ COM ESSE CHEIRO PRA TER MAIS DE 3 MULHERES",
+    "loja": "Mercado Livre",
+    "preco": 64.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2UqVthh",
+    "produto": "https://www.mercadolivre.com.br/kit-c4-body-splash-arabe-masculino-linha-exclusiva-body-man/up/mlbu5064704257",
+    "imagem": "img/14aef36f56c2e7a3.jpg",
+    "data": "2026-12-17T00:23:33.328Z"
+  },
+  {
+    "id": "ae:1005007171248263",
+    "titulo": "Relógio esportivo digital masculino, à prova d'água, casual, luminoso, cronômetro, alarme,",
+    "loja": "AliExpress",
+    "preco": 18.02,
+    "precoAntigo": 36.03,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3O0IHTL",
+    "produto": "ae:1005007171248263",
+    "imagem": "img/194e7c0650260ad8.jpg",
+    "data": "2026-12-17T00:21:41.193Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0h3c2m3nx",
     "titulo": "O URUBU VAI CUIDAR DO SEU ROSTINHO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/creme-de-pentear-lola-cosmetics/dp/b074lvyzdj",
     "imagem": "img/53e5410d018c1ebc.jpg",
     "data": "2026-12-16T00:37:40.054Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3718380393-kit-10-pares-meias-mash-invisivel-esportiva-algodo-original-_jm",
-    "titulo": "Kit 10 Pares Meias Mash Invisível Esportiva Algodão Original",
-    "loja": "Mercado Livre",
-    "preco": 121.83,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1yvPMRp",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3718380393-kit-10-pares-meias-mash-invisivel-esportiva-algodo-original-_jm",
-    "imagem": "img/b38ae5d376a73e29.jpg",
-    "data": "2026-12-16T00:33:41.815Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/geladeira-consul-frost-free-455-litros-duplex-branca-crm53mb/p/mlb54479261",
-    "titulo": "VOLTOU A CONSUL 455L NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 2733,
-    "precoAntigo": 3030,
-    "cupom": "",
-    "link": "https://meli.la/2o1mbQr",
-    "produto": "https://www.mercadolivre.com.br/geladeira-consul-frost-free-455-litros-duplex-branca-crm53mb/p/mlb54479261",
-    "imagem": "img/b497131a42ab8c40.jpg",
-    "data": "2026-12-16T00:29:24.634Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5547139754-tnis-softride-exo-puma-_jm",
-    "titulo": "LINDO ESSE EXO DA PUMA",
-    "loja": "Mercado Livre",
-    "preco": 299.99,
-    "precoAntigo": 399.99,
-    "cupom": "",
-    "link": "https://meli.la/1V4GwDt",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5547139754-tnis-softride-exo-puma-_jm",
-    "imagem": "img/64d86b0ec9af86a9.jpg",
-    "data": "2026-12-16T00:27:42.103Z"
   }
 ]
