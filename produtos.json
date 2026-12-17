@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/987059980/21198282551",
+    "titulo": "PAPEL ALUMÍNIO VAI FICAR NO PASSADO",
+    "loja": "Shopee",
+    "preco": 10.8,
+    "precoAntigo": 25.71,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/987059980/21198282551?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/987059980/21198282551",
+    "imagem": "img/f100232250a393fc.jpg",
+    "data": "2026-12-17T07:49:56.041Z"
+  },
+  {
     "id": "ae:1005012993813919",
     "titulo": "Organizador de Fios para Cozinha, Suporte Fixo de Cabos Elétricos Sem Marcas para Uso Domé",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07gmcx5s4",
     "imagem": "img/9a64238e17ebdab2.jpg",
     "data": "2026-12-16T02:24:10.550Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/nivea-creme-hidratante-lata-145g-hidratacao-profunda-24h-corporal-multibeneficios-todas-as-peles/p/mlb19055489",
-    "titulo": "LATINHA NÍVEA CLÁSSICA PRA HIDRATAÇÃO",
-    "loja": "Mercado Livre",
-    "preco": 26.96,
-    "precoAntigo": 50.39,
-    "cupom": "",
-    "link": "https://meli.la/2hLeQN1",
-    "produto": "https://www.mercadolivre.com.br/nivea-creme-hidratante-lata-145g-hidratacao-profunda-24h-corporal-multibeneficios-todas-as-peles/p/mlb19055489",
-    "imagem": "img/0272a1423d41fcee.jpg",
-    "data": "2026-12-16T02:11:42.533Z"
   }
 ]
