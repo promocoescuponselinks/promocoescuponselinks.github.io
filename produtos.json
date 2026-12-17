@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0h3c2m3nx",
+    "titulo": "O URUBU VAI CUIDAR DO SEU ROSTINHO",
+    "loja": "Amazon",
+    "preco": 37.92,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H3C2M3NX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h3c2m3nx",
+    "imagem": "img/854ca69d6d1f9e90.jpg",
+    "data": "2026-12-17T00:21:18.935Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/macaco-hidraulico-garrafa-3-toneladas-sparta/p/mlb26838093",
+    "titulo": "ESSENCIAL PRO SEU CARRO",
+    "loja": "Mercado Livre",
+    "preco": 65,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/2YiB6oM",
+    "produto": "https://www.mercadolivre.com.br/macaco-hidraulico-garrafa-3-toneladas-sparta/p/mlb26838093",
+    "imagem": "img/b1a3f6f7591a5e24.jpg",
+    "data": "2026-12-17T00:13:04.329Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/camera-veicular-dashcam-3-canais-1080p-preta-frontal-interna-e-traseira-para-motorista-de-aplicativo-e-taxi-microfone-12v-sem-cartao-de-memoria-uber-99-yv-store/p/mlb80823173",
     "titulo": "VOCÊ VAI APARECER NO X-RACING",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5547139754-tnis-softride-exo-puma-_jm",
     "imagem": "img/64d86b0ec9af86a9.jpg",
     "data": "2026-12-16T00:27:42.103Z"
-  },
-  {
-    "id": "ae:1005009383963960",
-    "titulo": "Cabo USB-A para Type-C de carregamento rápido cabo extensor Micro USB para Android para Xi",
-    "loja": "AliExpress",
-    "preco": 10.1,
-    "precoAntigo": 22.21,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3lbi79f",
-    "produto": "ae:1005009383963960",
-    "imagem": "img/636b67eeae9ec55f.jpg",
-    "data": "2026-12-16T00:21:41.377Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mascara-capilar-combate-o-frizz-siage-eudora-250g/p/mlb19972126",
-    "titulo": "FIOS SEM FRIZZ COM ESSA MÁSCARA",
-    "loja": "Mercado Livre",
-    "preco": 35.4,
-    "precoAntigo": 59.9,
-    "cupom": "",
-    "link": "https://meli.la/2LkrVXr",
-    "produto": "https://www.mercadolivre.com.br/mascara-capilar-combate-o-frizz-siage-eudora-250g/p/mlb19972126",
-    "imagem": "img/cbe477d44ed2112a.jpg",
-    "data": "2026-12-16T00:19:42.160Z"
   }
 ]
