@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/detergentes-powerball-embalagem-econ%c3%b4mica-finish/dp/b07y3b33kg",
+    "titulo": "ALIMENTE SUA LAVA LOUÇAS",
+    "loja": "Amazon",
+    "preco": 125.01,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07Y3B33KG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/detergentes-powerball-embalagem-econ%c3%b4mica-finish/dp/b07y3b33kg",
+    "imagem": "img/38a3763e4d0cf03d.jpg",
+    "data": "2026-12-17T16:03:21.576Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07bsrm75g",
     "titulo": "SUAS LOUÇAS COM BRILHO PERFEITO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/relogio-casio-g-shock-masculino-digital-dw-5600uhr-1dr/p/mlb37313125",
     "imagem": "img/9dd9788fc5ab5be4.jpg",
     "data": "2026-12-16T14:39:11.912Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5826786000-chinelo-sandalia-havaianas-masculino-top-max-comfort-_jm",
-    "titulo": "HAVAINA ANATÔMICA",
-    "loja": "Mercado Livre",
-    "preco": 54,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/223fBT3",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5826786000-chinelo-sandalia-havaianas-masculino-top-max-comfort-_jm",
-    "imagem": "img/cc3af29ddc0e310a.jpg",
-    "data": "2026-12-16T14:36:12.142Z"
   }
 ]
