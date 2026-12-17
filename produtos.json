@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/panettone-recheado-chocolate-santa-edwiges/dp/b0bg8sw8nj",
+    "titulo": "PANETTONE DE DOCE DE LEITE🤤",
+    "loja": "Amazon",
+    "preco": 34,
+    "precoAntigo": 49,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BG8SW8NJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/panettone-recheado-chocolate-santa-edwiges/dp/b0bg8sw8nj",
+    "imagem": "img/62b03087e4403c38.jpg",
+    "data": "2026-12-17T19:10:51.817Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-10-boxer-mash-masculino-microfibra-sin-costura-71118/up/mlbu1655010116",
+    "titulo": "CUECA MASH DE POLIAMIDA",
+    "loja": "Mercado Livre",
+    "preco": 118,
+    "precoAntigo": 229,
+    "cupom": "",
+    "link": "https://meli.la/1C8Fhz3",
+    "produto": "https://www.mercadolivre.com.br/kit-10-boxer-mash-masculino-microfibra-sin-costura-71118/up/mlbu1655010116",
+    "imagem": "img/f7e8772a46dc97e8.jpg",
+    "data": "2026-12-17T19:04:51.689Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mochila-classic-3-bar-logo-adidas/p/mlb44895729",
     "titulo": "MOCHILA DA TRÊS LISTRAS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4184437127-bermuda-termica-anti-assadura-esportiva-sem-costura-bolso-_jm",
     "imagem": "img/a24aa9e1e3b0ed5e.jpg",
     "data": "2026-12-16T16:43:42.136Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-shorts-volei-liso-polo-wear-sortido/up/mlbu3934175616",
-    "titulo": "41 CONTO CADA SHORT VÔLEI",
-    "loja": "Mercado Livre",
-    "preco": 83,
-    "precoAntigo": 169,
-    "cupom": "",
-    "link": "https://meli.la/1xHaK5y",
-    "produto": "https://www.mercadolivre.com.br/kit-2-shorts-volei-liso-polo-wear-sortido/up/mlbu3934175616",
-    "imagem": "img/3e1cb5e528e5d7ff.jpg",
-    "data": "2026-12-16T16:39:57.176Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camera-lampada-wi-fi-panoramica-noturna-de-seguranca/up/mlbu5267575414",
-    "titulo": "AGORA VOU ACHAR QUEM COMEU MEU BOLO NA GELADEIRA 😡👍🏻",
-    "loja": "Mercado Livre",
-    "preco": 55.9,
-    "precoAntigo": 78.98,
-    "cupom": "",
-    "link": "https://meli.la/1zr7gPT",
-    "produto": "https://www.mercadolivre.com.br/camera-lampada-wi-fi-panoramica-noturna-de-seguranca/up/mlbu5267575414",
-    "imagem": "img/c93415f1173c3878.jpg",
-    "data": "2026-12-16T16:39:46.706Z"
   }
 ]
