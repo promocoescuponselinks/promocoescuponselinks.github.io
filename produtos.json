@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0b5wkt36q",
+    "titulo": "CUSTA O DOBRO NAS FARMÁCIAS",
+    "loja": "Amazon",
+    "preco": 18,
+    "precoAntigo": 36,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0B5WKT36Q?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0b5wkt36q",
+    "imagem": "img/fd7a997cbf6ad916.jpg",
+    "data": "2026-12-17T18:41:36.505Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mercusys-mc210-camera-seguranca-wifi-2k-3mp-360-por-tp-link/p/mlb65352564",
+    "titulo": "RECOMENDAÇÃO PRO SEU AMIGO 🐂",
+    "loja": "Mercado Livre",
+    "preco": 93,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1aT4ruU",
+    "produto": "https://www.mercadolivre.com.br/mercusys-mc210-camera-seguranca-wifi-2k-3mp-360-por-tp-link/p/mlb65352564",
+    "imagem": "img/5ddabda5f6c0bbfe.jpg",
+    "data": "2026-12-17T18:36:21.108Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-kappa-kontroll-20-masculino-feminino-corrida-academia/up/mlbu5291470696",
+    "titulo": "O MAIS BRABO DA KAPPA PRA CORRIDA",
+    "loja": "Mercado Livre",
+    "preco": 182,
+    "precoAntigo": 399,
+    "cupom": "GSBMELI",
+    "link": "https://meli.la/1SLwTB6",
+    "produto": "https://www.mercadolivre.com.br/tenis-kappa-kontroll-20-masculino-feminino-corrida-academia/up/mlbu5291470696",
+    "imagem": "img/9b6db869ebcbb6a3.jpg",
+    "data": "2026-12-17T18:32:36.220Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/hot-wheels-pista-city-shark-chompbeach-praia-tubarao/p/mlb62787157",
     "titulo": "JÁ É O PRESENTE DE NATAL DO SEU SOBRINHO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-casual-masculino-rebound-v6-low-puma/up/mlbu3152099806",
     "imagem": "img/bb3d41e80fdabbac.jpg",
     "data": "2026-12-16T16:31:44.225Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-48-mini-carrinhos-de-metal-escala-164-com-container-vermelho-que-vira-pista-carrinhos-de-friccao-miniatura-de-carro-colecionavel-liga-metalica-infantil-kizumba/p/mlb74418288",
-    "titulo": "PRA COMPLETAR A COLEÇÃO DO PEQUENO",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/2apT7pV",
-    "produto": "https://www.mercadolivre.com.br/kit-48-mini-carrinhos-de-metal-escala-164-com-container-vermelho-que-vira-pista-carrinhos-de-friccao-miniatura-de-carro-colecionavel-liga-metalica-infantil-kizumba/p/mlb74418288",
-    "imagem": "img/4954bb80254b1801.jpg",
-    "data": "2026-12-16T16:31:42.150Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fjscvhsk",
-    "titulo": "ESSE AQUI DEIXA O BAIRRO TODO PERFUMADO",
-    "loja": "Amazon",
-    "preco": 7,
-    "precoAntigo": 19,
-    "cupom": "LIMPA15",
-    "link": "https://www.amazon.com.br/dp/B0FJSCVHSK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fjscvhsk",
-    "imagem": "img/e52e945f5f87d309.jpg",
-    "data": "2026-12-16T16:30:12.591Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-halteres-barra-e-anilhas-musculacao-kettlebell-ajustaveis-peso-academia-15kg/p/mlb62279009",
-    "titulo": "KIT DE HALTERES E ANILHAS PRA MONTAR A ACADEMIA EM CASA",
-    "loja": "Mercado Livre",
-    "preco": 289,
-    "precoAntigo": 397.58,
-    "cupom": "",
-    "link": "https://meli.la/2uRcdoA",
-    "produto": "https://www.mercadolivre.com.br/kit-halteres-barra-e-anilhas-musculacao-kettlebell-ajustaveis-peso-academia-15kg/p/mlb62279009",
-    "imagem": "img/d9fe260cf04bace5.jpg",
-    "data": "2026-12-16T16:27:45.448Z"
   }
 ]
