@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/molho-tasty-billy-jack-gramas/dp/b0bvc3mqpn",
+    "titulo": "USO ATÉ NO CAFÉ DA MANHÃ",
+    "loja": "Amazon",
+    "preco": 8.37,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BVC3MQPN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/molho-tasty-billy-jack-gramas/dp/b0bvc3mqpn",
+    "imagem": "img/0b2a28f6000f4d8a.jpg",
+    "data": "2026-12-17T23:40:52.090Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3264891164-calca-legging-trifil-lupo-feminina-fitness-academia-original-_jm",
+    "titulo": "LEGGING DE QUALIDADE MENINAS",
+    "loja": "Mercado Livre",
+    "preco": 75,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/11HZX9v",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3264891164-calca-legging-trifil-lupo-feminina-fitness-academia-original-_jm",
+    "imagem": "img/77dbf90aad2f8d61.jpg",
+    "data": "2026-12-17T23:40:06.763Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/latas-red-bull-energ%c3%a9tico-a%c3%a7%c3%bacar/dp/b0fhsypgh6",
+    "titulo": "ZERO PRA ENTRAR NA SUA DIETA",
+    "loja": "Amazon",
+    "preco": 29.6,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FHSYPGH6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/latas-red-bull-energ%c3%a9tico-a%c3%a7%c3%bacar/dp/b0fhsypgh6",
+    "imagem": "img/85ec27e99f8e4046.jpg",
+    "data": "2026-12-17T23:36:22.504Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-com-4-caixas-organizadoras-roupas-intimas-multiuso-guarda-roupa-camisetas-calcas-meia/p/mlb76253344",
+    "titulo": "ORGANIZE O SEU ARMÁRIO",
+    "loja": "Mercado Livre",
+    "preco": 56,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/2MDyyev",
+    "produto": "https://www.mercadolivre.com.br/kit-com-4-caixas-organizadoras-roupas-intimas-multiuso-guarda-roupa-camisetas-calcas-meia/p/mlb76253344",
+    "imagem": "img/50f06dbdbc7c69d8.jpg",
+    "data": "2026-12-17T23:34:07.037Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/nestl%c3%a9-cereal-crunch-230g/dp/b0c37n5mwh",
+    "titulo": "O MELHOR CAFÉ DA MANHÃ EXISTENTE",
+    "loja": "Amazon",
+    "preco": 16.79,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C37N5MWH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/nestl%c3%a9-cereal-crunch-230g/dp/b0c37n5mwh",
+    "imagem": "img/c7ec702c8b08e872.jpg",
+    "data": "2026-12-17T23:31:52.009Z"
+  },
+  {
     "id": "https://www.amazon.com.br/gp/product/b0d2z4pkr5",
     "titulo": "O MELHOR CAFÉ DA MANHÃ EXISTENTE",
     "loja": "Amazon",
@@ -3538,65 +3598,5 @@
     "produto": "ae:1005010806470327",
     "imagem": "img/8b5b11d7e6b00e7c.jpg",
     "data": "2026-12-16T21:21:40.935Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-benetton-we-are-tribe-edt-90ml/p/mlb1022112696",
-    "titulo": "PRECINHO NO PERFUME DE MOLETOM",
-    "loja": "Mercado Livre",
-    "preco": 119,
-    "precoAntigo": 259,
-    "cupom": "",
-    "link": "https://meli.la/1VJHHmc",
-    "produto": "https://www.mercadolivre.com.br/perfume-benetton-we-are-tribe-edt-90ml/p/mlb1022112696",
-    "imagem": "img/4f0c719540fcad7e.jpg",
-    "data": "2026-12-16T21:14:29.979Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0h1j4hs4z",
-    "titulo": "SALGADO SECO NÃO DESCE",
-    "loja": "Amazon",
-    "preco": 16.49,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H1J4HS4Z?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0h1j4hs4z",
-    "imagem": "img/791d562635727a54.jpg",
-    "data": "2026-12-16T21:12:15.272Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dd8jkm7t",
-    "titulo": "SEU SINAL PRA COMER MACARRONADA HOJE",
-    "loja": "Amazon",
-    "preco": 11.69,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DD8JKM7T?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dd8jkm7t",
-    "imagem": "img/2145cfa28957deaf.jpg",
-    "data": "2026-12-16T21:11:30.498Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/console-nintendo-switch-neon-mario-wonder-3-meses-online-preto/p/mlb62829408",
-    "titulo": "BORA COM ESSE SWITCH PRA PRESENTEAR?",
-    "loja": "Mercado Livre",
-    "preco": 1614,
-    "precoAntigo": 2299,
-    "cupom": "",
-    "link": "https://meli.la/13bozv3",
-    "produto": "https://www.mercadolivre.com.br/console-nintendo-switch-neon-mario-wonder-3-meses-online-preto/p/mlb62829408",
-    "imagem": "img/b49d4232816495ed.jpg",
-    "data": "2026-12-16T21:03:45.935Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/proteina-growth-supplements-basic-whey-em-po-sabor-morango-x-1kg/p/mlb72652758",
-    "titulo": "WHEY BÁSICO DA GROWTH",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2JtwgaM",
-    "produto": "https://www.mercadolivre.com.br/proteina-growth-supplements-basic-whey-em-po-sabor-morango-x-1kg/p/mlb72652758",
-    "imagem": "img/1c82a97062517f5a.jpg",
-    "data": "2026-12-16T20:55:45.185Z"
   }
 ]
