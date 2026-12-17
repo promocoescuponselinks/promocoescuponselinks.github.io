@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0f1zhnvwz",
+    "titulo": "PISTACHE É BOM DEMAIS",
+    "loja": "Amazon",
+    "preco": 38,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F1ZHNVWZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f1zhnvwz",
+    "imagem": "img/a9bedb9449becd46.jpg",
+    "data": "2026-12-17T21:46:07.253Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/deo-colonia-natura-luna-nuit-75ml/p/mlb65283860",
+    "titulo": "NOVO CUPOM NATURA NO MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "NATURA",
+    "link": "https://meli.la/2TzuTSn",
+    "produto": "https://www.mercadolivre.com.br/deo-colonia-natura-luna-nuit-75ml/p/mlb65283860",
+    "imagem": "img/d2e0bc6fc5eb15d7.jpg",
+    "data": "2026-12-17T21:45:46.305Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hf8tzzc8",
+    "titulo": "PREÇÃO NA BALANÇA",
+    "loja": "Amazon",
+    "preco": 13,
+    "precoAntigo": 34,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HF8TZZC8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hf8tzzc8",
+    "imagem": "img/e7a33e267b0278d4.jpg",
+    "data": "2026-12-17T21:43:52.080Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-feminino-zenboost-adidas/up/mlbu3938348667",
     "titulo": "ADIDAS ZENBOOST PRA FECHAR O LOOK DA ACADEMIA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cama-box-bau-e-colchao-airtech-molas-ensacadas-casal-ortobom/up/mlbu5657585903",
     "imagem": "img/2ac5e890ccd1926a.jpg",
     "data": "2026-12-16T18:50:29.592Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/o-boticario-malbec-signature-eau-de-parfum-masculino-90ml/p/mlb36213701",
-    "titulo": "O MALBEC QUE VAI VIRAR ASSINATURA",
-    "loja": "Mercado Livre",
-    "preco": 278,
-    "precoAntigo": 379.9,
-    "cupom": "MELIVO",
-    "link": "https://meli.la/1iPCKZ5",
-    "produto": "https://www.mercadolivre.com.br/o-boticario-malbec-signature-eau-de-parfum-masculino-90ml/p/mlb36213701",
-    "imagem": "img/99fd6aeb031c978d.jpg",
-    "data": "2026-12-16T18:47:45.071Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cadeira-ergonomica-nr17-mesh-apoio-cabeca-lombar-giratoria/up/mlbu5511203082",
-    "titulo": "CADEIRA GAMER É COISA DO PASSADO",
-    "loja": "Mercado Livre",
-    "preco": 251,
-    "precoAntigo": 799,
-    "cupom": "JMLH18",
-    "link": "https://meli.la/2idVqtv",
-    "produto": "https://www.mercadolivre.com.br/cadeira-ergonomica-nr17-mesh-apoio-cabeca-lombar-giratoria/up/mlbu5511203082",
-    "imagem": "img/e25ad5f0af3fcd10.jpg",
-    "data": "2026-12-16T18:46:00.547Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-para-capacete-moto-bluetooth-motoboy-headset-rgb-comunicador-motoqueiro-sem-fio-kateluo/p/mlb81819641",
-    "titulo": "PRA VC FAZER O MOTOVLOG COM PASSAGEIRO",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/2aX3GyJ",
-    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-para-capacete-moto-bluetooth-motoboy-headset-rgb-comunicador-motoqueiro-sem-fio-kateluo/p/mlb81819641",
-    "imagem": "img/60bb9bc953deecff.jpg",
-    "data": "2026-12-16T18:44:31.538Z"
   }
 ]
