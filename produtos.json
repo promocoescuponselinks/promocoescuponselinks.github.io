@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0h34mkybt",
+    "titulo": "FAZER AQUELE ARROZ SOLTINHO 🤌",
+    "loja": "Amazon",
+    "preco": 135,
+    "precoAntigo": 209,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H34MKYBT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h34mkybt",
+    "imagem": "img/633c4288be80c348.jpg",
+    "data": "2026-12-17T20:58:06.897Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/ra%c3%a7%c3%a3o-%c3%9amida-gatos-adultos-friskies/dp/b08t22zf9g",
+    "titulo": "SEU GATINHO ME FALOU QUE TA QUERENDO ISSO AQUI",
+    "loja": "Amazon",
+    "preco": 8,
+    "precoAntigo": 34.1,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08T22ZF9G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/ra%c3%a7%c3%a3o-%c3%9amida-gatos-adultos-friskies/dp/b08t22zf9g",
+    "imagem": "img/1a30392d11c75676.jpg",
+    "data": "2026-12-17T20:57:22.432Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0h37s6y1m",
+    "titulo": "EU TE AMO PRINGLES NACHO, EU TE AMO",
+    "loja": "Amazon",
+    "preco": 19,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H37S6Y1M?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h37s6y1m",
+    "imagem": "img/eb66545999cce2c4.jpg",
+    "data": "2026-12-17T20:54:23.734Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cfgdcwsh",
+    "titulo": "PRA VOCÊ QUE TA SE COÇANDO IGUAL CACHORRO 👍",
+    "loja": "Amazon",
+    "preco": 34.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CFGDCWSH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cfgdcwsh",
+    "imagem": "img/6869eed3547094c9.jpg",
+    "data": "2026-12-17T20:54:21.840Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3831670281-tnis-fila-corrida-preto-feminino-amortecido-leve-_jm",
     "titulo": "CUSTO x BENEFÍCIO DA FILA",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/aparador-de-pelos-nariz-orelha-bigode-nose-mini-hair-trimmer-eletrico-recarregavel-crowley/p/mlb80139806",
     "imagem": "img/30572d6def3998d6.jpg",
     "data": "2026-12-16T18:21:59.381Z"
-  },
-  {
-    "id": "ae:1005012561363452",
-    "titulo": "20-100 peças de Interruptores de Teclado Mecânico Azul, Vermelho, Marrom, Personalizáveis,",
-    "loja": "AliExpress",
-    "preco": 15.32,
-    "precoAntigo": 36.23,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3e60b37",
-    "produto": "ae:1005012561363452",
-    "imagem": "img/ede62c5249ef1f1d.jpg",
-    "data": "2026-12-16T18:21:40.799Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cetaphil-healthy-renew-serum-facial-antirrugas-e-antissinais-30g-rejuvenescedor-anti-idade/p/mlb22938969",
-    "titulo": "CETAPHIL PRA DEIXAR A CARA LISINHA",
-    "loja": "Mercado Livre",
-    "preco": 107,
-    "precoAntigo": 206.9,
-    "cupom": "NATALCETAPHIL",
-    "link": "https://meli.la/2YppXGt",
-    "produto": "https://www.mercadolivre.com.br/cetaphil-healthy-renew-serum-facial-antirrugas-e-antissinais-30g-rejuvenescedor-anti-idade/p/mlb22938969",
-    "imagem": "img/367e4829593ffe0f.jpg",
-    "data": "2026-12-16T18:19:45.062Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/whey-grego-bar-protein-12-unidades-nutrata-sabor-cookies-and-cream/p/mlb44005009",
-    "titulo": "DOCINHO DOS RATOS DE ACADEMIA",
-    "loja": "Mercado Livre",
-    "preco": 57,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1kicZJ8",
-    "produto": "https://www.mercadolivre.com.br/whey-grego-bar-protein-12-unidades-nutrata-sabor-cookies-and-cream/p/mlb44005009",
-    "imagem": "img/7870cf2ec6e45756.jpg",
-    "data": "2026-12-16T18:17:29.471Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/carregador-port%c3%a1til-power-pocket-5000mah/dp/b0ckk4xltb",
-    "titulo": "CHAMANDO TODOS OS DONOS DE CARRO ELÉTRICO",
-    "loja": "Amazon",
-    "preco": 89.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CKK4XLTB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/carregador-port%c3%a1til-power-pocket-5000mah/dp/b0ckk4xltb",
-    "imagem": "img/f60ed737f0ff57f6.jpg",
-    "data": "2026-12-16T18:13:00.081Z"
   }
 ]
