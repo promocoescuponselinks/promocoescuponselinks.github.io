@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b00n6aknqw",
+    "titulo": "SABONETE PHEBO NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 34,
+    "precoAntigo": 50,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00N6AKNQW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b00n6aknqw",
+    "imagem": "img/d806b2ea718bed7b.jpg",
+    "data": "2026-12-17T11:40:05.360Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0gh2c25xl",
     "titulo": "67 CONTO NO VENTILADOR DE COLUNA",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0dlxx54kt",
     "imagem": "img/151addd38793072a.jpg",
     "data": "2026-12-16T10:57:11.699Z"
-  },
-  {
-    "id": "ae:1005010423580724",
-    "titulo": "67w 6a turbo carregador usb rápido para xiaomi 12 13 14 15 17 pro redmi nota 11 12 13 14 p",
-    "loja": "AliExpress",
-    "preco": 30.41,
-    "precoAntigo": 68.1,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4LVYhIh",
-    "produto": "ae:1005010423580724",
-    "imagem": "img/5ac606f8e1b98450.jpg",
-    "data": "2026-12-16T10:51:41.972Z"
   }
 ]
