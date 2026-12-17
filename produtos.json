@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5648205698-kit-2-shorts-linho-masculina-bermuda-estilo-mauricinho-leve-_jm",
+    "titulo": "VOU USAR ESSE NO RÉVEILLON EM TRANCOSO",
+    "loja": "Mercado Livre",
+    "preco": 51,
+    "precoAntigo": 85,
+    "cupom": "",
+    "link": "https://meli.la/1Ak22Nk",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5648205698-kit-2-shorts-linho-masculina-bermuda-estilo-mauricinho-leve-_jm",
+    "imagem": "img/1f786d343c45f070.jpg",
+    "data": "2026-12-17T22:49:51.769Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0g3d1nh7s",
+    "titulo": "DUPLEX DE 394L SAINDO POR 2K",
+    "loja": "Amazon",
+    "preco": 2036,
+    "precoAntigo": 3457,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0G3D1NH7S?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0g3d1nh7s",
+    "imagem": "img/2758bdfe42540cbe.jpg",
+    "data": "2026-12-17T22:46:06.992Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/garrafa-termica-inox-900ml-tampa-flip-straw-canudo-com-alca/up/mlbu4608076935",
     "titulo": "STANLEY DOS HUMILDES",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4550125401-sandalia-slide-nuvem-confortavel-chinelo-unissex-_jm",
     "imagem": "img/4aa520e98cc071a1.jpg",
     "data": "2026-12-16T19:42:59.894Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jaqueta-para-homem-rowers-inverno-manga-longa/up/mlbu2368250861",
-    "titulo": "JAQUETA CLÁSSICA QUE NÃO FALHA",
-    "loja": "Mercado Livre",
-    "preco": 82,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://meli.la/2JHcU2L",
-    "produto": "https://www.mercadolivre.com.br/jaqueta-para-homem-rowers-inverno-manga-longa/up/mlbu2368250861",
-    "imagem": "img/2745449b57c03304.jpg",
-    "data": "2026-12-16T19:34:46.840Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hb62p7cr",
-    "titulo": "AIR FRYER TECNOLOGICA COM PAINEL DIGITAL, corre q vai acabar rápido",
-    "loja": "Amazon",
-    "preco": 322,
-    "precoAntigo": 599,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HB62P7CR?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hb62p7cr",
-    "imagem": "img/df977ddb537afb4d.jpg",
-    "data": "2026-12-16T19:34:45.106Z"
   }
 ]
