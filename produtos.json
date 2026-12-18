@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1236023768/23398339348",
+    "titulo": "ACABOU O ROLO CAINDO NA PIA",
+    "loja": "Shopee",
+    "preco": 10,
+    "precoAntigo": 20,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1236023768/23398339348?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1236023768/23398339348",
+    "imagem": "img/8f61d4bbeb9b18a8.jpg",
+    "data": "2026-12-18T08:15:48.909Z"
+  },
+  {
     "id": "ae:1005007306670697",
     "titulo": "Toalha de mesa em couro para uso doméstico, fácil de limpar, protetor de mesa, base para c",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-fila-diffusion-corrida-caminhada-confortavel/up/mlbu4699412716",
     "imagem": "img/6a1f9b8a14cf8821.jpg",
     "data": "2026-12-16T23:40:48.311Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-de-facas-cozinha-8-pecas-com-tabua-de-bambu-e-afiador/up/mlbu3974568588",
-    "titulo": "PREPARADO PRO CHURRASCO DA VIRADA",
-    "loja": "Mercado Livre",
-    "preco": 48,
-    "precoAntigo": 92,
-    "cupom": "",
-    "link": "https://meli.la/2qYChZe",
-    "produto": "https://www.mercadolivre.com.br/jogo-de-facas-cozinha-8-pecas-com-tabua-de-bambu-e-afiador/up/mlbu3974568588",
-    "imagem": "img/dc05377ab3594fdb.jpg",
-    "data": "2026-12-16T23:31:48.313Z"
   }
 ]
