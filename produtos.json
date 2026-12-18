@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/434200296/8951834003",
+    "titulo": "ESSE TÁ VALENDO",
+    "loja": "Shopee",
+    "preco": 24.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/434200296/8951834003?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/434200296/8951834003",
+    "imagem": "img/fd56853d748ab5ea.jpg",
+    "data": "2026-12-18T11:21:58.366Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b08jp61mqm",
     "titulo": "PROMOÇÃO EXCLUSIVA PRA QUEM FAZ AMOR",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/ketchup-tradicional-hemmer-bisnaga-1kg/dp/b07xpck5h5",
     "imagem": "img/6ba727654e70ba9b.jpg",
     "data": "2026-12-16T23:59:33.953Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cooktop-4-bocas-a-gas-electrolux-mesa-de-vidro-efficient-grade-de-aco-fosco-ke4gr-bivolt/p/mlb50661985",
-    "titulo": "AS UNICAS BOCAS QUE VC PODE USAR NO MOMENTO",
-    "loja": "Mercado Livre",
-    "preco": 458.55,
-    "precoAntigo": null,
-    "cupom": "MELIMAISTECH",
-    "link": "https://meli.la/1rT9qqB",
-    "produto": "https://www.mercadolivre.com.br/cooktop-4-bocas-a-gas-electrolux-mesa-de-vidro-efficient-grade-de-aco-fosco-ke4gr-bivolt/p/mlb50661985",
-    "imagem": "img/d860231b9384974e.jpg",
-    "data": "2026-12-16T23:53:33.178Z"
   }
 ]
