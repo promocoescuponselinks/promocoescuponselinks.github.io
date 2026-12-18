@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b079vw31sf",
+    "titulo": "7 REAIS CADA SABONETE NIVEA",
+    "loja": "Amazon",
+    "preco": 7,
+    "precoAntigo": 15,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B079VW31SF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b079vw31sf",
+    "imagem": "img/ce4a326a0fcdb1ad.jpg",
+    "data": "2026-12-18T12:56:39.518Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0h7t4ndwy",
+    "titulo": "MENOS DE 100 CONTO NO PANETTONE KOPENHAGEN",
+    "loja": "Amazon",
+    "preco": 97,
+    "precoAntigo": 160,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H7T4NDWY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h7t4ndwy",
+    "imagem": "img/807397131a223bb1.jpg",
+    "data": "2026-12-18T12:55:09.307Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/conjunto-assadeiras-6-pecas-com-tampa-vermelha-marinex/p/mlb27411322",
+    "titulo": "6 ASSADEIRAS MARINEX PRAS RECEITAS DE NATAL",
+    "loja": "Mercado Livre",
+    "preco": 199,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2x3U8pX",
+    "produto": "https://www.mercadolivre.com.br/conjunto-assadeiras-6-pecas-com-tampa-vermelha-marinex/p/mlb27411322",
+    "imagem": "img/b61f36418e5ec3da.jpg",
+    "data": "2026-12-18T12:53:48.594Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07mlq34yp",
     "titulo": "3L DE DOWNY NO PRECINHO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005010037084184",
     "imagem": "img/3d223528a7ea9ca1.jpg",
     "data": "2026-12-17T01:51:40.820Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/notebook-dell-dc15-c3100-a20-156-fhd-core3-8gb-512gb-w11/p/mlb70040558",
-    "titulo": "NOTEBOOK DELL CORE 3 PRA AUMENTAR SUA PRODUTIVIDADE",
-    "loja": "Mercado Livre",
-    "preco": 3299,
-    "precoAntigo": 5699,
-    "cupom": "",
-    "link": "https://meli.la/1NXPxKt",
-    "produto": "https://www.mercadolivre.com.br/notebook-dell-dc15-c3100-a20-156-fhd-core3-8gb-512gb-w11/p/mlb70040558",
-    "imagem": "img/f483dabae5747741.jpg",
-    "data": "2026-12-17T01:45:45.448Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tonico-facial-creamy-skincare-com-acido-salicilico-2-e-90-ml-para-pele-oleosa/p/mlb22058685",
-    "titulo": "VAI AJUDAR HORRORES COM AS ESPINHAS",
-    "loja": "Mercado Livre",
-    "preco": 84.98,
-    "precoAntigo": 109.99,
-    "cupom": "",
-    "link": "https://meli.la/2pmniAK",
-    "produto": "https://www.mercadolivre.com.br/tonico-facial-creamy-skincare-com-acido-salicilico-2-e-90-ml-para-pele-oleosa/p/mlb22058685",
-    "imagem": "img/edd6530721745b28.jpg",
-    "data": "2026-12-17T01:43:46.355Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-casual-aramis-daily-slip-confortavel-moderno/up/mlbu4398969047",
-    "titulo": "O ARAMIS FAVORITO DO SITE EM PROMOÇÃO",
-    "loja": "Mercado Livre",
-    "preco": 169.99,
-    "precoAntigo": 339.99,
-    "cupom": "",
-    "link": "https://meli.la/2hvT4py",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-casual-aramis-daily-slip-confortavel-moderno/up/mlbu4398969047",
-    "imagem": "img/9bdc5d593ebbe077.jpg",
-    "data": "2026-12-17T01:41:45.341Z"
   }
 ]
