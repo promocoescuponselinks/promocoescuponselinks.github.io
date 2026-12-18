@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5298029156-tnis-jada-feminino-puma-_jm",
+    "titulo": "O QUERIDINHO DA PUMA DELAS",
+    "loja": "Mercado Livre",
+    "preco": 185,
+    "precoAntigo": 249,
+    "cupom": "VSUIKEN",
+    "link": "https://meli.la/1ZDVtpi",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5298029156-tnis-jada-feminino-puma-_jm",
+    "imagem": "img/6ad3cae7df5f42b5.jpg",
+    "data": "2026-12-18T18:43:10.617Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5826606776-chinelo-sandalia-top-praia-vero-cores-original-havaianas-_jm",
+    "titulo": "HAVAIANAS PRA PISAR NA AREIA E DEIXAR O PÉ FELIZ",
+    "loja": "Mercado Livre",
+    "preco": 35,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1Ut6H7Q",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5826606776-chinelo-sandalia-top-praia-vero-cores-original-havaianas-_jm",
+    "imagem": "img/c124ab2b5f14ee04.jpg",
+    "data": "2026-12-18T18:41:47.378Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4132087625-top-selene-alta-sustentaco-sem-costura-fitness-academia-_jm",
     "titulo": "TOP DA SELENE TEM QUALIDADE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-4-tigelas-pequenas-potes-americanos-de-vidro-150ml-marin/p/mlb41233382",
     "imagem": "img/f6dae9777ebe9362.jpg",
     "data": "2026-12-17T16:23:46.315Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/calca-masculina-tactel-jogger-esportiva-academia-slim-treino/up/mlbu5265425697",
-    "titulo": "29 CONTO NA CALÇA JOGGER",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 99,
-    "cupom": "SUPERCUPOM",
-    "link": "https://meli.la/16ah17M",
-    "produto": "https://www.mercadolivre.com.br/calca-masculina-tactel-jogger-esportiva-academia-slim-treino/up/mlbu5265425697",
-    "imagem": "img/809fee4a14d36bc0.jpg",
-    "data": "2026-12-17T16:16:50.961Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/967211054/23794529748",
-    "titulo": "SEM PIA CHEIA DEPOIS DO PARABÉNS",
-    "loja": "Shopee",
-    "preco": 26.99,
-    "precoAntigo": 49.9,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/967211054/23794529748?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/967211054/23794529748",
-    "imagem": "img/c53e86f86b017ccb.jpg",
-    "data": "2026-12-17T16:13:48.028Z"
   }
 ]
