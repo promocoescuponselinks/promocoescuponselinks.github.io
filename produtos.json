@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/lor%c3%a9al-elseve-collagen-shampoo-condicionador/dp/b0gtrrrwh4",
+    "titulo": "KITZAÇO DA L'OREAL NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 75,
+    "precoAntigo": 134,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GTRRRWH4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/lor%c3%a9al-elseve-collagen-shampoo-condicionador/dp/b0gtrrrwh4",
+    "imagem": "img/116a8b0c0d476e2a.jpg",
+    "data": "2026-12-18T23:27:26.788Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/aparador-de-pelos-philco-multigroom-8-em-1-pap16-cor-chumbo/p/mlb38714294",
+    "titulo": "PRA VOCÊ FICAR NA RÉGUA",
+    "loja": "Mercado Livre",
+    "preco": 123.64,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/12hjZnB",
+    "produto": "https://www.mercadolivre.com.br/aparador-de-pelos-philco-multigroom-8-em-1-pap16-cor-chumbo/p/mlb38714294",
+    "imagem": "img/b80920535c4394b0.jpg",
+    "data": "2026-12-18T23:25:56.781Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b09jzbtwv1",
     "titulo": "SÓ QUERIA UMA COQUINHA GELADA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/casinha-de-boneca-castelo-da-princesa-283-pcs-rosa-com-quatro-bonecas/p/mlb57759741",
     "imagem": "img/d00db707350cb734.jpg",
     "data": "2026-12-17T20:09:46.583Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0djcjp1pb",
-    "titulo": "A MELHOR DUPLA QUE EXISTE",
-    "loja": "Amazon",
-    "preco": 19,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DJCJP1PB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0djcjp1pb",
-    "imagem": "img/29361c61f1995a7f.jpg",
-    "data": "2026-12-17T20:08:36.684Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07vryjwpb",
-    "titulo": "ALIMENTE SUA LAVA LOUÇAS",
-    "loja": "Amazon",
-    "preco": 89.91,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07VRYJWPB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07vryjwpb",
-    "imagem": "img/495fe443149b1089.jpg",
-    "data": "2026-12-17T20:05:36.756Z"
   }
 ]
