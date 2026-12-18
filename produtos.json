@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/jbl-partybox-bluetooth-auracasttm-prote%c3%a7%c3%a3o/dp/b0h8qhddr7",
+    "titulo": "NOVA PARTYBOX DA JBL",
+    "loja": "Amazon",
+    "preco": 1752,
+    "precoAntigo": 2260,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H8QHDDR7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/jbl-partybox-bluetooth-auracasttm-prote%c3%a7%c3%a3o/dp/b0h8qhddr7",
+    "imagem": "img/62025c79eeb7fef9.jpg",
+    "data": "2026-12-18T00:55:07.606Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-2206088307-camiseta-nike-sportswear-just-do-it-masculina-_jm",
     "titulo": "CAMISETA \"VAI LÁ E FAZ\"",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/1655406395/58253052292",
     "imagem": "img/48d22ba667879713.jpg",
     "data": "2026-12-16T22:49:47.305Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/air-fryer-fritadeira-eletrica-electrolux-eaf40-1400w-sem-oleo-rita-lobo-56l-8-receitas-pre-sugeridas-timer-60-minutos-desligamento-automatico-cesto-removivel-dupla-camada-antiaderente-cinza/p/mlb46101113",
-    "titulo": "IMAGINA ISSO CHEIO DE PÃO DE QUEIJO",
-    "loja": "Mercado Livre",
-    "preco": 259.46,
-    "precoAntigo": null,
-    "cupom": "MELIMAISTECH",
-    "link": "https://meli.la/1tr2XhK",
-    "produto": "https://www.mercadolivre.com.br/air-fryer-fritadeira-eletrica-electrolux-eaf40-1400w-sem-oleo-rita-lobo-56l-8-receitas-pre-sugeridas-timer-60-minutos-desligamento-automatico-cesto-removivel-dupla-camada-antiaderente-cinza/p/mlb46101113",
-    "imagem": "img/62c634aa30be0420.jpg",
-    "data": "2026-12-16T22:45:18.141Z"
   }
 ]
