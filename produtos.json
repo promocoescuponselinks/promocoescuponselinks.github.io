@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07lffkw7z",
+    "titulo": "O SHAMPOO MAIS VENDIDO DO ML",
+    "loja": "Amazon",
+    "preco": 21,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07LFFKW7Z?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07lffkw7z",
+    "imagem": "img/3495a9cec90145a9.jpg",
+    "data": "2026-12-18T14:40:56.195Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/malbec-desodorante-colonia-100ml-o-boticario/p/mlb87727531",
+    "titulo": "MALBEC TRADICIONAL",
+    "loja": "Mercado Livre",
+    "preco": 179,
+    "precoAntigo": 284,
+    "cupom": "",
+    "link": "https://meli.la/1HfuGcv",
+    "produto": "https://www.mercadolivre.com.br/malbec-desodorante-colonia-100ml-o-boticario/p/mlb87727531",
+    "imagem": "img/fd0f72004c446876.jpg",
+    "data": "2026-12-18T14:37:54.597Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/escorredor-de-louca-duplo-prato-talheres-bancada-organizador-preto/p/mlb66838163",
     "titulo": "APROVEITA O ESCORREDOR DE LOUÇA COMPLETÃO NO PRECINHO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/rabanne-phantom-elixir-perfume-masculino-100ml/p/mlb46518803",
     "imagem": "img/955f4606c6f83401.jpg",
     "data": "2026-12-17T11:59:35.500Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dxr1m87b",
-    "titulo": "O FAMOSO CHICLETE GAMER",
-    "loja": "Amazon",
-    "preco": 42,
-    "precoAntigo": 83,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DXR1M87B?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dxr1m87b",
-    "imagem": "img/34edd582dac5b5f0.jpg",
-    "data": "2026-12-17T11:45:20.582Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b00n6aknqw",
-    "titulo": "SABONETE PHEBO NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 34,
-    "precoAntigo": 50,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00N6AKNQW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b00n6aknqw",
-    "imagem": "img/d806b2ea718bed7b.jpg",
-    "data": "2026-12-17T11:40:05.360Z"
   }
 ]
