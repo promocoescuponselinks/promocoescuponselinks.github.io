@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-2206088307-camiseta-nike-sportswear-just-do-it-masculina-_jm",
+    "titulo": "CAMISETA \"VAI LÁ E FAZ\"",
+    "loja": "Mercado Livre",
+    "preco": 79.99,
+    "precoAntigo": 129.99,
+    "cupom": "",
+    "link": "https://meli.la/1RbVcx5",
+    "produto": "https://produto.mercadolivre.com.br/mlb-2206088307-camiseta-nike-sportswear-just-do-it-masculina-_jm",
+    "imagem": "img/ae993ec46fa01a8f.jpg",
+    "data": "2026-12-18T00:45:46.542Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-4-top-com-bojo-fitness-academia-sem-costura-poliamida/up/mlbu3784092882",
+    "titulo": "TEM PRÉ TREINO MELHOR QUE LOOK NOVO?",
+    "loja": "Mercado Livre",
+    "preco": 52.1,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2PEhuRE",
+    "produto": "https://www.mercadolivre.com.br/kit-4-top-com-bojo-fitness-academia-sem-costura-poliamida/up/mlbu3784092882",
+    "imagem": "img/281333990d04f7d8.jpg",
+    "data": "2026-12-18T00:43:06.917Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/red-bull-energ%c3%a9tico-pomelo-a%c3%a7%c3%bacar/dp/b0dwb39c6r",
+    "titulo": "RED BULL POMELO ZERO TÁ LIBERADO",
+    "loja": "Amazon",
+    "preco": 28,
+    "precoAntigo": 41,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DWB39C6R?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/red-bull-energ%c3%a9tico-pomelo-a%c3%a7%c3%bacar/dp/b0dwb39c6r",
+    "imagem": "img/da44f7498ea4a173.jpg",
+    "data": "2026-12-18T00:41:37.425Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/smart-tv-55-4k-samsung-un55m75hagxzd-miniled-vision-ai/p/mlb2098899528",
     "titulo": "MINI LED 55\" SAMSUNG 2026 NO PRECINHO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/air-fryer-fritadeira-eletrica-electrolux-eaf40-1400w-sem-oleo-rita-lobo-56l-8-receitas-pre-sugeridas-timer-60-minutos-desligamento-automatico-cesto-removivel-dupla-camada-antiaderente-cinza/p/mlb46101113",
     "imagem": "img/62c634aa30be0420.jpg",
     "data": "2026-12-16T22:45:18.141Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4169989601-manguito-lupo-proteco-solar-uv50-vlei-ciclismo-motoqueiro-_jm",
-    "titulo": "BRAÇOS PROTEGIDOS DO SOLÃO",
-    "loja": "Mercado Livre",
-    "preco": 48,
-    "precoAntigo": 78,
-    "cupom": "GARIMPEI",
-    "link": "https://meli.la/1FqDy1D",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4169989601-manguito-lupo-proteco-solar-uv50-vlei-ciclismo-motoqueiro-_jm",
-    "imagem": "img/91fc18556e01866e.jpg",
-    "data": "2026-12-16T22:39:45.681Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/wap-aspirador-automotivo-recipiente-remov%c3%advel/dp/b0cldrs18s",
-    "titulo": "PRA MANTER SUA CARROÇA LIMPA",
-    "loja": "Amazon",
-    "preco": 79,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CLDRS18S?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/wap-aspirador-automotivo-recipiente-remov%c3%advel/dp/b0cldrs18s",
-    "imagem": "img/d5049528dd73cafe.jpg",
-    "data": "2026-12-16T22:38:33.851Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ducha-de-teto-chuveiro-slim-quadrada-braco-20x20-inox/up/mlbu4202754821",
-    "titulo": "DUCHA POR 20 CONTO",
-    "loja": "Mercado Livre",
-    "preco": 20,
-    "precoAntigo": 65,
-    "cupom": "",
-    "link": "https://meli.la/15rF5zt",
-    "produto": "https://www.mercadolivre.com.br/ducha-de-teto-chuveiro-slim-quadrada-braco-20x20-inox/up/mlbu4202754821",
-    "imagem": "img/7ff907d3853e83a0.jpg",
-    "data": "2026-12-16T22:31:48.696Z"
   }
 ]
