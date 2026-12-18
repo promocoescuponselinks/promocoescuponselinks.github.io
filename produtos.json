@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07mlq34yp",
+    "titulo": "3L DE DOWNY NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 34,
+    "precoAntigo": 71,
+    "cupom": "TAVALENDO20",
+    "link": "https://www.amazon.com.br/dp/B07MLQ34YP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07mlq34yp",
+    "imagem": "img/c01db55559a2ce57.jpg",
+    "data": "2026-12-18T12:47:41.099Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5039179504-calca-legging-leg-zero-transparncia-cintura-alta-academia-_jm",
+    "titulo": "PRECINHO NA LEGGING CINTURA ALTA DA KOENIG",
+    "loja": "Mercado Livre",
+    "preco": 27,
+    "precoAntigo": 49,
+    "cupom": "MELISUPERCLUB",
+    "link": "https://meli.la/2249h8A",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5039179504-calca-legging-leg-zero-transparncia-cintura-alta-academia-_jm",
+    "imagem": "img/c3e07ab4cbab700c.jpg",
+    "data": "2026-12-18T12:43:48.452Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creatina-soldiers-nutrition-em-po-sem-sabor-2x-600g/p/mlb67348665",
+    "titulo": "CORRE QUE SÃO DUAS CREATINAS DA SOLDIERS POR MENOS DE 80 REAIS",
+    "loja": "Mercado Livre",
+    "preco": 78.9,
+    "precoAntigo": 229.9,
+    "cupom": "",
+    "link": "https://meli.la/2zgHwn4",
+    "produto": "https://www.mercadolivre.com.br/creatina-soldiers-nutrition-em-po-sem-sabor-2x-600g/p/mlb67348665",
+    "imagem": "img/9613a12907a290eb.jpg",
+    "data": "2026-12-18T12:41:48.528Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/projetor-vlx-hy320-mini-4k-wi-fi-preto-bluetooth-android/up/mlbu3441163149",
     "titulo": "PROJETOR MINI COM WI-FI PRA ASSISTIR FILME NO TETO DO QUARTO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-masculino-casual-aramis-daily-slip-confortavel-moderno/up/mlbu4398969047",
     "imagem": "img/9bdc5d593ebbe077.jpg",
     "data": "2026-12-17T01:41:45.341Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b07lflrqxp",
-    "titulo": "NINGUEM MERECE BEIJAR UMA BOCA SECA",
-    "loja": "Amazon",
-    "preco": 9.91,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07LFLRQXP?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b07lflrqxp",
-    "imagem": "img/ed86cea7abbfbd9a.jpg",
-    "data": "2026-12-17T01:41:36.250Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mala-de-10kg-blogueirinha-bordo-com-frasqueira-promocao/up/mlbu5809872927",
-    "titulo": "PRONTINHO PRA DESCER PRA ITU",
-    "loja": "Mercado Livre",
-    "preco": 149.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1GjJn3t",
-    "produto": "https://www.mercadolivre.com.br/mala-de-10kg-blogueirinha-bordo-com-frasqueira-promocao/up/mlbu5809872927",
-    "imagem": "img/a86394c22a20b019.jpg",
-    "data": "2026-12-17T01:41:33.527Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/top-whey-3w-mais-sabor-pote-900g-max-titanium-whey-protein-3w-sabor-brigadeiro/p/mlb19506705",
-    "titulo": "TRÊS PROTEÍNAS EM UM BRIGADEIRO",
-    "loja": "Mercado Livre",
-    "preco": 192.65,
-    "precoAntigo": 341.82,
-    "cupom": "",
-    "link": "https://meli.la/1L7yFBR",
-    "produto": "https://www.mercadolivre.com.br/top-whey-3w-mais-sabor-pote-900g-max-titanium-whey-protein-3w-sabor-brigadeiro/p/mlb19506705",
-    "imagem": "img/a35e9874cda0c460.jpg",
-    "data": "2026-12-17T01:37:45.589Z"
   }
 ]
