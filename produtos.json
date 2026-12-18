@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b004q47n5g",
+    "titulo": "ÁGUA DE BANDIDO PRO FIM DE ANO",
+    "loja": "Amazon",
+    "preco": 74,
+    "precoAntigo": 115,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B004Q47N5G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b004q47n5g",
+    "imagem": "img/137d58fa9e6197b4.jpg",
+    "data": "2026-12-18T13:34:54.797Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0h1t7241z",
     "titulo": "A CASA QUE EU AINDA CONSIGO COMPRAR, o sonho da sua pequena parcelado",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://shopee.com.br/m/super-ofertas-v224",
     "imagem": "img/c068bf1a4ef597ad.jpg",
     "data": "2026-12-17T05:25:51.447Z"
-  },
-  {
-    "id": "ae:1005011822691924",
-    "titulo": "Carregador XIAOMI 45W 33W com carregamento turbo rápido, cabo USB-C e adaptador de viagem ",
-    "loja": "AliExpress",
-    "preco": 50.19,
-    "precoAntigo": 106.78,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4dVfkK5",
-    "produto": "ae:1005011822691924",
-    "imagem": "img/adccce6989d39cbc.jpg",
-    "data": "2026-12-17T04:51:41.838Z"
   }
 ]
