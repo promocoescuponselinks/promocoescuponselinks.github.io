@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4392538214-calca-jeans-masculina-tradicional-corte-reto-_jm",
+    "titulo": "CALÇA JEANS QUE NUNCA SAI DE MODA, POR 60 CONTO",
+    "loja": "Mercado Livre",
+    "preco": 59.99,
+    "precoAntigo": 99.92,
+    "cupom": "",
+    "link": "https://meli.la/2jD1jNu",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4392538214-calca-jeans-masculina-tradicional-corte-reto-_jm",
+    "imagem": "img/63e279e64ff87028.jpg",
+    "data": "2026-12-18T10:15:46.654Z"
+  },
+  {
     "id": "ae:1005012480773314",
     "titulo": "Chaveiro de Teclado Mecânico Iluminado 4Keys, Botão de Dedo Antiestresse, Keycap para Escr",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/kit-sabonete-phebo-amarelo-720g/dp/b00n6aknqw",
     "imagem": "img/1ed88756448a0f32.jpg",
     "data": "2026-12-16T23:46:50.622Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hd2dr2yp",
-    "titulo": "TU NÃO É O CASCÃO PRA ANDAR DE ROUPA SUJA",
-    "loja": "Amazon",
-    "preco": 23.65,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HD2DR2YP?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hd2dr2yp",
-    "imagem": "img/aedc338f2ead2f31.jpg",
-    "data": "2026-12-16T23:46:48.609Z"
   }
 ]
