@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/6550970407",
+    "titulo": "CLÁSSICO POR 12 CONTO",
+    "loja": "Amazon",
+    "preco": 12,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/6550970407?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/6550970407",
+    "imagem": "img/d170235b4c71b54c.jpg",
+    "data": "2026-12-18T15:40:55.812Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/bicicleta-bmx-pro-x-serie-1-aro-20-quadro-aco-carbono-pretobranco/p/mlb24167726",
+    "titulo": "CADÊ OS RADICAIS DO XET?",
+    "loja": "Mercado Livre",
+    "preco": 559,
+    "precoAntigo": 799,
+    "cupom": "B8MELI",
+    "link": "https://meli.la/2qucpx9",
+    "produto": "https://www.mercadolivre.com.br/bicicleta-bmx-pro-x-serie-1-aro-20-quadro-aco-carbono-pretobranco/p/mlb24167726",
+    "imagem": "img/fc084e8b01a71784.jpg",
+    "data": "2026-12-18T15:31:54.713Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5748008080-kit-3-shorts-masculinos-2-em-1-bermuda-dupla-para-academia-_jm",
     "titulo": "3 SHORTS DUPLOS PRO TREINO POR 22 CONTO CADA, CORRE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-3-body-splash-masculino-vibration-blunn-infalivel-fero-by-primacial-body-man/p/mlb74085271",
     "imagem": "img/0593081e493e7c45.jpg",
     "data": "2026-12-17T12:41:47.468Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gwf83pl4",
-    "titulo": "PRA FAZER UM MILKSHAKE LOGO CEDO",
-    "loja": "Amazon",
-    "preco": 199.89,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GWF83PL4?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gwf83pl4",
-    "imagem": "img/9db395b9e468ddbd.jpg",
-    "data": "2026-12-17T12:41:35.651Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fc82pdxc",
-    "titulo": "JA TÔ FICANDO BOM NESSE JOGO",
-    "loja": "Amazon",
-    "preco": 198.54,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FC82PDXC?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fc82pdxc",
-    "imagem": "img/e73e44971ba7b09f.jpg",
-    "data": "2026-12-17T12:39:20.628Z"
   }
 ]
