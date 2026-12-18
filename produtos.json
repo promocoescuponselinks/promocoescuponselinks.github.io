@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3401043657-camisetas-raglan-proteco-uv-termica-camisas-dry-fit-voker-_jm",
+    "titulo": "PEITA COM PROTEÇÃO UV",
+    "loja": "Mercado Livre",
+    "preco": 38,
+    "precoAntigo": 52,
+    "cupom": "",
+    "link": "https://meli.la/2QTSxLL",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3401043657-camisetas-raglan-proteco-uv-termica-camisas-dry-fit-voker-_jm",
+    "imagem": "img/f22bd9e79e98f6d4.jpg",
+    "data": "2026-12-18T14:08:42.147Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0clmvngfm",
+    "titulo": "PRA ORGANIZAR AS LATAS NA GELADEIRA",
+    "loja": "Amazon",
+    "preco": 47,
+    "precoAntigo": 72,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CLMVNGFM?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0clmvngfm",
+    "imagem": "img/bf940c7d2ad740f9.jpg",
+    "data": "2026-12-18T14:08:40.062Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0b5dw8vnv",
+    "titulo": "SÉRUM HIDRATANTE CAIU DE PREÇO",
+    "loja": "Amazon",
+    "preco": 63,
+    "precoAntigo": 137,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0B5DW8VNV?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0b5dw8vnv",
+    "imagem": "img/ecdb7c532917df80.jpg",
+    "data": "2026-12-18T14:05:40.897Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/suporte-de-celular-veicular-automotivo-pra-carro-mesa-porta-painel-parede-caminhao-vw-up-jetta-volkswagen-nix-corolla-gol-universal-ayann/p/mlb80271124",
     "titulo": "SUPORTE UNIVERSAL PRA CELULAR",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0hggnzy3y",
     "imagem": "img/5438e1aa1f060de5.jpg",
     "data": "2026-12-17T11:12:27.746Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-saco-para-lavar-sapatos-na-maquina-de-lavar-pratico/up/mlbu3869115439",
-    "titulo": "29 CONTO NO KIT 2 SACOS PRA LAVAR OS TÊNIS NA MÁQUINA",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 47,
-    "cupom": "",
-    "link": "https://meli.la/33rhi7k",
-    "produto": "https://www.mercadolivre.com.br/kit-2-saco-para-lavar-sapatos-na-maquina-de-lavar-pratico/up/mlbu3869115439",
-    "imagem": "img/ba906608478af2fb.jpg",
-    "data": "2026-12-17T11:09:52.285Z"
-  },
-  {
-    "id": "ae:1005008932814378",
-    "titulo": "Suportes para copos de carrinho de bebê, suporte para garrafa de carrinho de bebê, design ",
-    "loja": "AliExpress",
-    "preco": 21.79,
-    "precoAntigo": 47.77,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4dSYRQh",
-    "produto": "ae:1005008932814378",
-    "imagem": "img/f5db2eee65b757a5.jpg",
-    "data": "2026-12-17T10:51:41.860Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1483524634/22498848966",
-    "titulo": "PAPAI E MAMÃE, ANOTA ESSA DICA",
-    "loja": "Shopee",
-    "preco": 27.07,
-    "precoAntigo": 39.81,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1483524634/22498848966?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1483524634/22498848966",
-    "imagem": "img/349417e485f4e25c.jpg",
-    "data": "2026-12-17T10:33:49.463Z"
   }
 ]
