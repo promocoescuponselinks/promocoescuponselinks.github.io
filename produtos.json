@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/coca-cola-sem-a%c3%a7%c3%bacar-lt-350ml/dp/b09jzbtwv1",
+    "titulo": "SÓ QUERIA UMA COQUINHA GELADA",
+    "loja": "Amazon",
+    "preco": 3.33,
+    "precoAntigo": 19,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09JZBTWV1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/coca-cola-sem-a%c3%a7%c3%bacar-lt-350ml/dp/b09jzbtwv1",
+    "imagem": "img/3f86687aff6d511f.jpg",
+    "data": "2026-12-18T23:05:41.806Z"
+  },
+  {
     "id": "https://www.amazon.com.br/creme-avel%c3%a3-cacau-zero-flormel/dp/b07xshscgn",
     "titulo": "EU NÃO TENHO EDUCAÇÃO PRA COMER ISSO 🤤",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0c1zzg6w7",
     "imagem": "img/605daedd259081f0.jpg",
     "data": "2026-12-17T20:04:51.747Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/sabonete-liquido-500ml-coala-lavanda/dp/b0c6r9dhw6",
-    "titulo": "LAVA A MÃO SÓ COM ÁGUA NÃO DA",
-    "loja": "Amazon",
-    "preco": 17.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C6R9DHW6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/sabonete-liquido-500ml-coala-lavanda/dp/b0c6r9dhw6",
-    "imagem": "img/8cb7e6c4dc568da7.jpg",
-    "data": "2026-12-17T20:03:22.353Z"
   }
 ]
