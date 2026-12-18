@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5345093980-regata-masculina-oversized-macho-muscle-100-algodo-_jm",
+    "titulo": "OVERSIZED NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 26,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/1xURytM",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5345093980-regata-masculina-oversized-macho-muscle-100-algodo-_jm",
+    "imagem": "img/f0f0f34a8d616dde.jpg",
+    "data": "2026-12-18T20:04:11.120Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5189942698-kit-2-camisola-sexy-sem-bojo-com-calcinha-renda-pijama-baby-_jm",
+    "titulo": "E SE EU DORMISSE COM UMA DESSA DO SEU LADO?? 🌚",
+    "loja": "Mercado Livre",
+    "preco": 36,
+    "precoAntigo": 80,
+    "cupom": "",
+    "link": "https://meli.la/1hCF4sZ",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5189942698-kit-2-camisola-sexy-sem-bojo-com-calcinha-renda-pijama-baby-_jm",
+    "imagem": "img/5609c02e704930ee.jpg",
+    "data": "2026-12-18T20:02:41.119Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5341784160-kit-10-cuecas-mash-masculino-slip-algodo-cotton-original-_jm",
     "titulo": "BORA RENOVAR A GAVETA DE CUECA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4192351581-kit-3-pares-meia-antiderrapante-esportiva-futebol-treino-_jm",
     "imagem": "img/55f576b40aff45c8.jpg",
     "data": "2026-12-17T17:43:05.915Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fmyygfqf",
-    "titulo": "O MELHOR PRESENTE POSSÍVEL DE NATAL",
-    "loja": "Amazon",
-    "preco": 749,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FMYYGFQF?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fmyygfqf",
-    "imagem": "img/05bdaf8580fd8f96.jpg",
-    "data": "2026-12-17T17:31:51.446Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hr2yfsd8",
-    "titulo": "BISCOFF É MUITO BOM, lançamento da lacta",
-    "loja": "Amazon",
-    "preco": 11,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HR2YFSD8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hr2yfsd8",
-    "imagem": "img/b7ef25585beb3485.jpg",
-    "data": "2026-12-17T17:31:06.087Z"
   }
 ]
