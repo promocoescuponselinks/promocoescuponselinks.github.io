@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b09jzbtwv1",
+    "titulo": "SÓ QUERIA UMA COQUINHA GELADA",
+    "loja": "Amazon",
+    "preco": 3.17,
+    "precoAntigo": 19,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09JZBTWV1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09jzbtwv1",
+    "imagem": "img/7950df383f0b2555.jpg",
+    "data": "2026-12-18T23:19:49.107Z"
+  },
+  {
     "id": "https://www.amazon.com.br/coca-cola-sem-a%c3%a7%c3%bacar-lt-350ml/dp/b09jzbtwv1",
     "titulo": "SÓ QUERIA UMA COQUINHA GELADA",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07vryjwpb",
     "imagem": "img/495fe443149b1089.jpg",
     "data": "2026-12-17T20:05:36.756Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0c1zzg6w7",
-    "titulo": "DEIXA ATE LANCHE MOFADO GOSTOSO",
-    "loja": "Amazon",
-    "preco": 10.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C1ZZG6W7?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0c1zzg6w7",
-    "imagem": "img/605daedd259081f0.jpg",
-    "data": "2026-12-17T20:04:51.747Z"
   }
 ]
