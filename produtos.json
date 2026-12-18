@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0h1t7241z",
+    "titulo": "A CASA QUE EU AINDA CONSIGO COMPRAR, o sonho da sua pequena parcelado",
+    "loja": "Amazon",
+    "preco": 1699,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H1T7241Z?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h1t7241z",
+    "imagem": "img/974df2d1c7906ed3.jpg",
+    "data": "2026-12-18T13:23:39.725Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/6-pares-meia-corrida-em-poliamida-trifil-cano-medio-academia/up/mlbu3692761763",
     "titulo": "POLIAMIDA PROS CORREDORES",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005011822691924",
     "imagem": "img/adccce6989d39cbc.jpg",
     "data": "2026-12-17T04:51:41.838Z"
-  },
-  {
-    "id": "ae:1005009508789802",
-    "titulo": "Pulseira de Silicone para Redmi Watch 4/5/6, Pulseira para Xiaomi Watch 9pro 8pro, Acessór",
-    "loja": "AliExpress",
-    "preco": 10.42,
-    "precoAntigo": 22.4,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4bKTskv",
-    "produto": "ae:1005009508789802",
-    "imagem": "img/a79f3d0ace774cf2.jpg",
-    "data": "2026-12-17T03:21:41.463Z"
   }
 ]
