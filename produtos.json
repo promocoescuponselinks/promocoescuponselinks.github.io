@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/caixa-termica-32-l-com-mesa-e-cadeira-praia-camping-5-em-1-cor-azul/p/mlb57783126",
+    "titulo": "CAIXA TÉRMICA DIFERENCIADA",
+    "loja": "Mercado Livre",
+    "preco": 331,
+    "precoAntigo": 739,
+    "cupom": "",
+    "link": "https://meli.la/14JVbLN",
+    "produto": "https://www.mercadolivre.com.br/caixa-termica-32-l-com-mesa-e-cadeira-praia-camping-5-em-1-cor-azul/p/mlb57783126",
+    "imagem": "img/9f1f45a78a1dfbbd.jpg",
+    "data": "2026-12-18T18:16:11.095Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4120192403-kit-10-calcinhas-algodo-tanga-lisa-conforto-basica-feminina-_jm",
     "titulo": "VOU TER QUE USAR CALCINHA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005007618888957",
     "imagem": "img/794dd9982e8eb29d.jpg",
     "data": "2026-12-17T15:21:41.872Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camisa-social-microfibra-com-elastano-premium-conforto/up/mlbu3860531900",
-    "titulo": "CAMISA SOCIAL NO SHOPPING É 200 CONTO",
-    "loja": "Mercado Livre",
-    "preco": 54,
-    "precoAntigo": 88,
-    "cupom": "",
-    "link": "https://meli.la/2jQUiNL",
-    "produto": "https://www.mercadolivre.com.br/camisa-social-microfibra-com-elastano-premium-conforto/up/mlbu3860531900",
-    "imagem": "img/b57e5c869bbdabef.jpg",
-    "data": "2026-12-17T15:16:50.863Z"
   }
 ]
