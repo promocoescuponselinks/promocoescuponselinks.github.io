@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0g2syfr2f",
+    "titulo": "O MAIS PERTO QUE VC VAI CHEGAR DO RAYQUAZA",
+    "loja": "Amazon",
+    "preco": 699,
+    "precoAntigo": 1100,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0G2SYFR2F?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0g2syfr2f",
+    "imagem": "img/d19f3ab740c4a277.jpg",
+    "data": "2026-12-18T20:31:11.423Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/bone-ny-new-york-aba-curva-regulagem-fitao-bordado-unissex/up/mlbu5910757334",
+    "titulo": "MAIS BARATO QUE MINOXIDIL",
+    "loja": "Mercado Livre",
+    "preco": 30,
+    "precoAntigo": 59,
+    "cupom": "",
+    "link": "https://meli.la/1HRwrTf",
+    "produto": "https://www.mercadolivre.com.br/bone-ny-new-york-aba-curva-regulagem-fitao-bordado-unissex/up/mlbu5910757334",
+    "imagem": "img/6d58681ed64ac8f2.jpg",
+    "data": "2026-12-18T20:25:56.025Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-a11-128gb-6gb-ram-tela-de-11-camera-traseira-8mp-wifi-android-16/p/mlb64090053",
     "titulo": "NOVO CUPOM MERCADO LIVRE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit2sapateiras-8-pares-sapatos-pequena-para-entrada-da-porta/up/mlbu3156967357",
     "imagem": "img/04231386f48098e5.jpg",
     "data": "2026-12-17T18:18:20.872Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07flvc6by",
-    "titulo": "PODE IR PARANDO DE LAVAR O CABELO COM SABONETE",
-    "loja": "Amazon",
-    "preco": 21.09,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07FLVC6BY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07flvc6by",
-    "imagem": "img/fbde40f3d127c601.jpg",
-    "data": "2026-12-17T18:15:21.822Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-clash-presente-2-itens-o-boticario/p/mlb2090796798",
-    "titulo": "PRESENTE PERFEITO PRO COROA",
-    "loja": "Mercado Livre",
-    "preco": 155,
-    "precoAntigo": 254,
-    "cupom": "KITSDEPRESENTE",
-    "link": "https://meli.la/33xhWB7",
-    "produto": "https://www.mercadolivre.com.br/kit-clash-presente-2-itens-o-boticario/p/mlb2090796798",
-    "imagem": "img/5f337382bbd287e0.jpg",
-    "data": "2026-12-17T18:14:36.428Z"
   }
 ]
