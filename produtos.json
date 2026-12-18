@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0f1w51rzs",
+    "titulo": "O DIA NÃO COMEÇA SEM CAFÉ",
+    "loja": "Amazon",
+    "preco": 102.79,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F1W51RZS?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f1w51rzs",
+    "imagem": "img/783cc4c426955b4f.jpg",
+    "data": "2026-12-18T01:01:46.914Z"
+  },
+  {
     "id": "https://www.amazon.com.br/jbl-partybox-bluetooth-auracasttm-prote%c3%a7%c3%a3o/dp/b0h8qhddr7",
     "titulo": "NOVA PARTYBOX DA JBL",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005010677360742",
     "imagem": "img/59e1e11b094f1805.jpg",
     "data": "2026-12-16T22:51:40.230Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1655406395/58253052292",
-    "titulo": "CHEGA DE PARAR PRA VER O MAPA",
-    "loja": "Shopee",
-    "preco": 284,
-    "precoAntigo": 789.16,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1655406395/58253052292?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1655406395/58253052292",
-    "imagem": "img/48d22ba667879713.jpg",
-    "data": "2026-12-16T22:49:47.305Z"
   }
 ]
