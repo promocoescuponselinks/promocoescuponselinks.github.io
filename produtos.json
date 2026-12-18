@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d8cm9lnb",
+    "titulo": "MUNIÇÃO PRA SUA NESPRESSO",
+    "loja": "Amazon",
+    "preco": 11,
+    "precoAntigo": 23,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D8CM9LNB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d8cm9lnb",
+    "imagem": "img/7540864e383db049.jpg",
+    "data": "2026-12-18T14:42:27.360Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07lffkw7z",
     "titulo": "O SHAMPOO MAIS VENDIDO DO ML",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/grand-theft-auto-vi-playstation-5/p/mlb74108173",
     "imagem": "img/fd18233ddde5dde0.jpg",
     "data": "2026-12-17T12:01:06.593Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/rabanne-phantom-elixir-perfume-masculino-100ml/p/mlb46518803",
-    "titulo": "O ROBOZÃO MAIS INTENSO",
-    "loja": "Mercado Livre",
-    "preco": 482,
-    "precoAntigo": 889,
-    "cupom": "KITSDEPRESENTE",
-    "link": "https://meli.la/1uYHiWF",
-    "produto": "https://www.mercadolivre.com.br/rabanne-phantom-elixir-perfume-masculino-100ml/p/mlb46518803",
-    "imagem": "img/955f4606c6f83401.jpg",
-    "data": "2026-12-17T11:59:35.500Z"
   }
 ]
