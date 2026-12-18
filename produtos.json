@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dgmfw4vb",
+    "titulo": "CORREE, PREÇÃO NO IPHONE 16 PLUS 256GB",
+    "loja": "Amazon",
+    "preco": 5699,
+    "precoAntigo": 9299,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DGMFW4VB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dgmfw4vb",
+    "imagem": "img/26986a412b0802b3.jpg",
+    "data": "2026-12-18T21:07:56.603Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/macaquinho-fitness-alcas-largas-polo-wear-preto/up/mlbu4187050517",
     "titulo": "ATENÇÃO RATINHAS DE ACADEMIA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-kappa-kontroll-20-masculino-feminino-corrida-academia/up/mlbu5291470696",
     "imagem": "img/9b6db869ebcbb6a3.jpg",
     "data": "2026-12-17T18:32:36.220Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/hot-wheels-pista-city-shark-chompbeach-praia-tubarao/p/mlb62787157",
-    "titulo": "JÁ É O PRESENTE DE NATAL DO SEU SOBRINHO",
-    "loja": "Mercado Livre",
-    "preco": 164,
-    "precoAntigo": 299,
-    "cupom": "GSBMELI",
-    "link": "https://meli.la/31S97fQ",
-    "produto": "https://www.mercadolivre.com.br/hot-wheels-pista-city-shark-chompbeach-praia-tubarao/p/mlb62787157",
-    "imagem": "img/c896bb7ba850d6c1.jpg",
-    "data": "2026-12-17T18:31:06.397Z"
   }
 ]
