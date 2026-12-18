@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/secador-de-cabelos-mondial-2000w-scn-01/p/mlb18638650",
+    "titulo": "SECADOR MONDIAL PRA SECAR O CABELO RÁPIDO E SEM DRAMA",
+    "loja": "Mercado Livre",
+    "preco": 99,
+    "precoAntigo": 172,
+    "cupom": "",
+    "link": "https://meli.la/2MXQRKf",
+    "produto": "https://www.mercadolivre.com.br/secador-de-cabelos-mondial-2000w-scn-01/p/mlb18638650",
+    "imagem": "img/3162241f98fce204.jpg",
+    "data": "2026-12-18T11:39:47.625Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/varientais-certifica%c3%a7%c3%a3o-excellence-ind%c3%bastria-brasileira/dp/b084wlm5tf",
+    "titulo": "BOOOOM DIA COM CAFÉZINHO GOURMET",
+    "loja": "Amazon",
+    "preco": 33,
+    "precoAntigo": 47,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B084WLM5TF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/varientais-certifica%c3%a7%c3%a3o-excellence-ind%c3%bastria-brasileira/dp/b084wlm5tf",
+    "imagem": "img/b341515e1d1a5e2d.jpg",
+    "data": "2026-12-18T11:34:09.136Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/434200296/8951834003",
     "titulo": "ESSE TÁ VALENDO",
     "loja": "Shopee",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/macaco-hidraulico-garrafa-3-toneladas-sparta/p/mlb26838093",
     "imagem": "img/b1a3f6f7591a5e24.jpg",
     "data": "2026-12-17T00:13:04.329Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camera-veicular-dashcam-3-canais-1080p-preta-frontal-interna-e-traseira-para-motorista-de-aplicativo-e-taxi-microfone-12v-sem-cartao-de-memoria-uber-99-yv-store/p/mlb80823173",
-    "titulo": "VOCÊ VAI APARECER NO X-RACING",
-    "loja": "Mercado Livre",
-    "preco": 73,
-    "precoAntigo": 102,
-    "cupom": "",
-    "link": "https://meli.la/25KxecW",
-    "produto": "https://www.mercadolivre.com.br/camera-veicular-dashcam-3-canais-1080p-preta-frontal-interna-e-traseira-para-motorista-de-aplicativo-e-taxi-microfone-12v-sem-cartao-de-memoria-uber-99-yv-store/p/mlb80823173",
-    "imagem": "img/e3a2378190ac26bf.jpg",
-    "data": "2026-12-17T00:00:18.650Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/ketchup-tradicional-hemmer-bisnaga-1kg/dp/b07xpck5h5",
-    "titulo": "JOGO ATÉ NA SOPA",
-    "loja": "Amazon",
-    "preco": 14.59,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07XPCK5H5?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/ketchup-tradicional-hemmer-bisnaga-1kg/dp/b07xpck5h5",
-    "imagem": "img/6ba727654e70ba9b.jpg",
-    "data": "2026-12-16T23:59:33.953Z"
   }
 ]
