@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/smart-tv-55-4k-samsung-un55m75hagxzd-miniled-vision-ai/p/mlb2098899528",
+    "titulo": "MINI LED 55\" SAMSUNG 2026 NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 2531,
+    "precoAntigo": 3627,
+    "cupom": "TECHMELIMAIS",
+    "link": "https://meli.la/1dzEMEb",
+    "produto": "https://www.mercadolivre.com.br/smart-tv-55-4k-samsung-un55m75hagxzd-miniled-vision-ai/p/mlb2098899528",
+    "imagem": "img/7a2641d36068daf1.jpg",
+    "data": "2026-12-18T00:28:52.070Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/moletom-masculino-essentials-collegiate-adidas/up/mlbu3988495551",
+    "titulo": "MOLETOM LINDO DA ADIDAS",
+    "loja": "Mercado Livre",
+    "preco": 200,
+    "precoAntigo": 299.99,
+    "cupom": "",
+    "link": "https://meli.la/2xFbm7Y",
+    "produto": "https://www.mercadolivre.com.br/moletom-masculino-essentials-collegiate-adidas/up/mlbu3988495551",
+    "imagem": "img/2657ea7d2e67d047.jpg",
+    "data": "2026-12-18T00:23:47.155Z"
+  },
+  {
+    "id": "ae:1005009351056547",
+    "titulo": "20 Peças de Organizadores de Cabos Adesivos Reutilizáveis, Fitas de Nylon com Gancho e Laç",
+    "loja": "AliExpress",
+    "preco": 14.99,
+    "precoAntigo": 29.94,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3cmPpAH",
+    "produto": "ae:1005009351056547",
+    "imagem": "img/d2037e85ad160fcb.jpg",
+    "data": "2026-12-18T00:21:41.274Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cesto-roupa-bambu-retangular-dobravel-eps-3903-com-tampa-alcas-60l-bege/p/mlb60396629",
     "titulo": "LUGAR DE ROUPA SUJA NÃO É NO CHÃO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/ducha-de-teto-chuveiro-slim-quadrada-braco-20x20-inox/up/mlbu4202754821",
     "imagem": "img/7ff907d3853e83a0.jpg",
     "data": "2026-12-16T22:31:48.696Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/carregador-portatil-power-bank-i2go-10000mah-2-saidas-usb-preto-i2go-plus-preto/p/mlb21030521",
-    "titulo": "SEM BATERIA VOCÊ NÃO FICA MAIS",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 139,
-    "cupom": "",
-    "link": "https://meli.la/2Ld2ehN",
-    "produto": "https://www.mercadolivre.com.br/carregador-portatil-power-bank-i2go-10000mah-2-saidas-usb-preto-i2go-plus-preto/p/mlb21030521",
-    "imagem": "img/e1d24d998f98abf5.jpg",
-    "data": "2026-12-16T22:25:03.275Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-floratta-rose-bouquet-o-boticario-desodorante-colonia-75ml/p/mlb60264858",
-    "titulo": "DELICADEZA DE ROSAS NA PELE COM ESSE FLORATTA",
-    "loja": "Mercado Livre",
-    "preco": 119,
-    "precoAntigo": 174.9,
-    "cupom": "MELIVO",
-    "link": "https://meli.la/141NK1L",
-    "produto": "https://www.mercadolivre.com.br/perfume-floratta-rose-bouquet-o-boticario-desodorante-colonia-75ml/p/mlb60264858",
-    "imagem": "img/5d9bc38f2238a806.jpg",
-    "data": "2026-12-16T22:19:45.477Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/go-energy-gel-sach%c3%aas-atlhetica/dp/b07g7jwll1",
-    "titulo": "JÁ LEVANTA PRONTO PRA CORRER 20KM",
-    "loja": "Amazon",
-    "preco": 21.31,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07G7JWLL1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/go-energy-gel-sach%c3%aas-atlhetica/dp/b07g7jwll1",
-    "imagem": "img/4453ca6dba216a52.jpg",
-    "data": "2026-12-16T22:12:18.925Z"
   }
 ]
