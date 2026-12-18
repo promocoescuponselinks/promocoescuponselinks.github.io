@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005009874279226",
+    "titulo": "Câmera Mini HD 1080P sem fio com WiFi, monitor de bebê, segurança e vigilância interna, câ",
+    "loja": "AliExpress",
+    "preco": 22.11,
+    "precoAntigo": 47.05,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c39sBIhX",
+    "produto": "ae:1005009874279226",
+    "imagem": "img/525ebcfb03c04194.jpg",
+    "data": "2026-12-18T10:51:40.337Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4392538214-calca-jeans-masculina-tradicional-corte-reto-_jm",
     "titulo": "CALÇA JEANS QUE NUNCA SAI DE MODA, POR 60 CONTO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cafeteira-eletrica-electrolux-ecm25-experience-programavel-com-timer-preto-e-inox/p/mlb19434520",
     "imagem": "img/855314deb6db0fed.jpg",
     "data": "2026-12-16T23:52:03.275Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/kit-sabonete-phebo-amarelo-720g/dp/b00n6aknqw",
-    "titulo": "CHEIRO DE BINGO E JOGO DO BICHO",
-    "loja": "Amazon",
-    "preco": 34.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00N6AKNQW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/kit-sabonete-phebo-amarelo-720g/dp/b00n6aknqw",
-    "imagem": "img/1ed88756448a0f32.jpg",
-    "data": "2026-12-16T23:46:50.622Z"
   }
 ]
