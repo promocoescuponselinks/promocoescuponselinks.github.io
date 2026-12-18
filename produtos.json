@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/cesto-roupa-bambu-retangular-dobravel-eps-3903-com-tampa-alcas-60l-bege/p/mlb60396629",
+    "titulo": "LUGAR DE ROUPA SUJA NÃO É NO CHÃO",
+    "loja": "Mercado Livre",
+    "preco": 44,
+    "precoAntigo": 89,
+    "cupom": "",
+    "link": "https://meli.la/29urdtn",
+    "produto": "https://www.mercadolivre.com.br/cesto-roupa-bambu-retangular-dobravel-eps-3903-com-tampa-alcas-60l-bege/p/mlb60396629",
+    "imagem": "img/2c2bc609f672cfb8.jpg",
+    "data": "2026-12-18T00:16:07.175Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07xqm4ph3",
     "titulo": "QUINTA JA É QUASE SEXTA NÉ...",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/go-energy-gel-sach%c3%aas-atlhetica/dp/b07g7jwll1",
     "imagem": "img/4453ca6dba216a52.jpg",
     "data": "2026-12-16T22:12:18.925Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hcrdwf9c",
-    "titulo": "50 POLEGADAS NO PREÇÃO",
-    "loja": "Amazon",
-    "preco": 1842,
-    "precoAntigo": 2299,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HCRDWF9C?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hcrdwf9c",
-    "imagem": "img/89ee37f586fae637.jpg",
-    "data": "2026-12-16T22:01:52.387Z"
   }
 ]
