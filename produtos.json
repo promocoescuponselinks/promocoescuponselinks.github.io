@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b004hoeu4m",
+    "titulo": "SÓ CUIDADO COM O CORAÇÃO MINHA CARNIÇA",
+    "loja": "Amazon",
+    "preco": 29.6,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B004HOEU4M?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b004hoeu4m",
+    "imagem": "img/f44814c12fe91120.jpg",
+    "data": "2026-12-17T23:59:37.956Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07gtlkmf5",
+    "titulo": "NÃO GOSTEI MUITO DO GOSTO DESSE SORVETE",
+    "loja": "Amazon",
+    "preco": 17.01,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07GTLKMF5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07gtlkmf5",
+    "imagem": "img/bd6af105f8304c86.jpg",
+    "data": "2026-12-17T23:57:22.619Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0chzblsrq",
     "titulo": "ISSO AQUI E UM ENERGÉTICO, MIM ESQUECE",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/hipercalorico-mass-titanium-14kg-sabor-vitamina-de-frutas/p/mlb18724963",
     "imagem": "img/1fb87a2fe15b8ba3.jpg",
     "data": "2026-12-16T21:29:30.404Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/l%c3%a2mpada-inteligente-elgin-compat%c3%advel-google/dp/b0b59x7jqb",
-    "titulo": "ATÉ SUA LAMPADA VAI SER GAMER",
-    "loja": "Amazon",
-    "preco": 38.68,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0B59X7JQB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/l%c3%a2mpada-inteligente-elgin-compat%c3%advel-google/dp/b0b59x7jqb",
-    "imagem": "img/efe5df10dd18490f.jpg",
-    "data": "2026-12-16T21:28:45.352Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-sacos-para-lavar-tenis-sapatos-roupas-delicadas-na-maquina-de-lavar-reutilizavel-com-fechamento-em-ziper-cores-sortidas/p/mlb81094487",
-    "titulo": "CHEGA DE USAR TÊNIS SUJO",
-    "loja": "Mercado Livre",
-    "preco": 25,
-    "precoAntigo": 47,
-    "cupom": "",
-    "link": "https://meli.la/1gCUgRD",
-    "produto": "https://www.mercadolivre.com.br/kit-2-sacos-para-lavar-tenis-sapatos-roupas-delicadas-na-maquina-de-lavar-reutilizavel-com-fechamento-em-ziper-cores-sortidas/p/mlb81094487",
-    "imagem": "img/15f9717faf3ff8ac.jpg",
-    "data": "2026-12-16T21:25:45.244Z"
   }
 ]
