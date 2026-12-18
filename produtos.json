@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gy9wcwl1",
+    "titulo": "SE É COCA ENTÃO É BOA",
+    "loja": "Amazon",
+    "preco": 23.27,
+    "precoAntigo": 40.87,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GY9WCWL1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gy9wcwl1",
+    "imagem": "img/c1d8e606658e816a.jpg",
+    "data": "2026-12-18T01:39:47.300Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3855138191-camisa-de-linho-masculina-manga-curta-para-vero-moda-praia-_jm",
+    "titulo": "PRA PASSAR A VIRADA NA PRAIA",
+    "loja": "Mercado Livre",
+    "preco": 54,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/2j3gTZW",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3855138191-camisa-de-linho-masculina-manga-curta-para-vero-moda-praia-_jm",
+    "imagem": "img/5c3f930130089a2f.jpg",
+    "data": "2026-12-18T01:32:37.150Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/oleo-poderoso-9-em-1-wella-koleston-100ml-frizz-brilho-elixir-nutricao-capilar/p/mlb62190543",
     "titulo": "ÓLEO WELLA 9 EM 1, MAIS FUNÇÕES QUE EU NA VIDA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/relogio-de-pulso-masculino-minimalista-old-money-fortuna/up/mlbu6395544668",
     "imagem": "img/392e07ae32df6639.jpg",
     "data": "2026-12-16T23:01:03.377Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/polo-piquet-masculina-casual-polo-wear/up/mlbu4233690083",
-    "titulo": "DESPENCOU A POLO DA POLO WEAR",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://meli.la/1vkDqBd",
-    "produto": "https://www.mercadolivre.com.br/polo-piquet-masculina-casual-polo-wear/up/mlbu4233690083",
-    "imagem": "img/7cf9d02adb54f467.jpg",
-    "data": "2026-12-16T22:58:48.322Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6003039860-chinelo-kappa-beach-adulto-unissex-em-borracha-_jm",
-    "titulo": "CHINELINHO KAPPA PRO VERÃO",
-    "loja": "Mercado Livre",
-    "preco": 28,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://meli.la/27TnrpB",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6003039860-chinelo-kappa-beach-adulto-unissex-em-borracha-_jm",
-    "imagem": "img/d87b3d6049ca2eca.jpg",
-    "data": "2026-12-16T22:52:02.920Z"
   }
 ]
