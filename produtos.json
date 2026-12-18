@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/creme-avel%c3%a3-cacau-zero-flormel/dp/b07xshscgn",
+    "titulo": "EU NÃO TENHO EDUCAÇÃO PRA COMER ISSO 🤤",
+    "loja": "Amazon",
+    "preco": 17,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07XSHSCGN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/creme-avel%c3%a3-cacau-zero-flormel/dp/b07xshscgn",
+    "imagem": "img/73619bbe6386f7a5.jpg",
+    "data": "2026-12-18T22:53:42.834Z"
+  },
+  {
+    "id": "ae:1005009384540371",
+    "titulo": "Espátula Raspadora de Cozinha com Lâmina Macia e Escova para Limpeza de Panelas, Utensílio",
+    "loja": "AliExpress",
+    "preco": 12.32,
+    "precoAntigo": 25.67,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c2vcvX6H",
+    "produto": "ae:1005009384540371",
+    "imagem": "img/ce71307b55df34c0.jpg",
+    "data": "2026-12-18T22:51:41.028Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1063238683/23794696993",
     "titulo": "TÁ DADO",
     "loja": "Shopee",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/sabonete-liquido-500ml-coala-lavanda/dp/b0c6r9dhw6",
     "imagem": "img/8cb7e6c4dc568da7.jpg",
     "data": "2026-12-17T20:03:22.353Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/barbecue-defumado-hellmanns-supreme-squeeze/dp/b0fpmfh9d8",
-    "titulo": "O GOAT DOS CONDIMENTOS",
-    "loja": "Amazon",
-    "preco": 14.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FPMFH9D8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/barbecue-defumado-hellmanns-supreme-squeeze/dp/b0fpmfh9d8",
-    "imagem": "img/90197db41a961e65.jpg",
-    "data": "2026-12-17T19:58:51.533Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-sandrini-aero-rush-academia-confortavel/up/mlbu5567497524",
-    "titulo": "CxB DA SANDRINI PRA CORRIDA",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/1RSWy6X",
-    "produto": "https://www.mercadolivre.com.br/tenis-sandrini-aero-rush-academia-confortavel/up/mlbu5567497524",
-    "imagem": "img/32454969cd2ca9e1.jpg",
-    "data": "2026-12-17T19:58:06.432Z"
   }
 ]
