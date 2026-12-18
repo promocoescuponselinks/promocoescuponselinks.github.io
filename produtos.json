@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005012480773314",
+    "titulo": "Chaveiro de Teclado Mecânico Iluminado 4Keys, Botão de Dedo Antiestresse, Keycap para Escr",
+    "loja": "AliExpress",
+    "preco": 13.9,
+    "precoAntigo": 27.8,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4t1kC4H",
+    "produto": "ae:1005012480773314",
+    "imagem": "img/36c7043a734d69f8.jpg",
+    "data": "2026-12-18T09:21:40.194Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1236023768/23398339348",
     "titulo": "ACABOU O ROLO CAINDO NA PIA",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0hd2dr2yp",
     "imagem": "img/aedc338f2ead2f31.jpg",
     "data": "2026-12-16T23:46:48.609Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-fila-diffusion-corrida-caminhada-confortavel/up/mlbu4699412716",
-    "titulo": "PRA QUEM TEM PÉ TAM. 41",
-    "loja": "Mercado Livre",
-    "preco": 170,
-    "precoAntigo": 340,
-    "cupom": "",
-    "link": "https://meli.la/2mB9JvW",
-    "produto": "https://www.mercadolivre.com.br/tenis-fila-diffusion-corrida-caminhada-confortavel/up/mlbu4699412716",
-    "imagem": "img/6a1f9b8a14cf8821.jpg",
-    "data": "2026-12-16T23:40:48.311Z"
   }
 ]
