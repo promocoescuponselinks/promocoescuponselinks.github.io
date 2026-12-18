@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/544374309/58270107598",
+    "titulo": "LER NA CAMA SEM ACORDAR O POVO",
+    "loja": "Shopee",
+    "preco": 33.89,
+    "precoAntigo": 109.32,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/544374309/58270107598?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/544374309/58270107598",
+    "imagem": "img/444766b42bdc93f6.jpg",
+    "data": "2026-12-18T07:47:57.109Z"
+  },
+  {
     "id": "ae:1005012474801773",
     "titulo": "Suporte Criativo de Silicone para Celular - Suporte Flexível, Dobrável e Transformável par",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/micro-ondas-brastemp-32l-cinza-espelhado-900w-menu-gourmet-bms46ar/p/mlb19119110",
     "imagem": "img/0097d6fddaed0bcf.jpg",
     "data": "2026-12-16T23:19:03.163Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/batedeira-planetaria-bowl-inox-iii-obat641-oster-cor-preto-frequencia-1/p/mlb23406093",
-    "titulo": "AGORA EU APRENDO A FAZER UM BOLINHO",
-    "loja": "Mercado Livre",
-    "preco": 333.36,
-    "precoAntigo": null,
-    "cupom": "MELIMAISTECH",
-    "link": "https://meli.la/1gz4E8h",
-    "produto": "https://www.mercadolivre.com.br/batedeira-planetaria-bowl-inox-iii-obat641-oster-cor-preto-frequencia-1/p/mlb23406093",
-    "imagem": "img/0f6c1edf5350b4b3.jpg",
-    "data": "2026-12-16T23:12:18.295Z"
   }
 ]
