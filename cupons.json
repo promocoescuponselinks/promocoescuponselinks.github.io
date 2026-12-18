@@ -1,5 +1,35 @@
 [
   {
+    "codigo": "VICHY15OFF",
+    "desconto": "15% OFF",
+    "info": [
+      "Compra mín.: R$199 | Desconto máx.: R$300"
+    ],
+    "link": "https://www.mercadolivre.com.br/loja/vichy?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-18T18:03:48.464Z"
+  },
+  {
+    "codigo": "LAROCHE15OFF",
+    "desconto": "15% OFF",
+    "info": [
+      "Compra mín.: R$199 | Desconto máx.: R$300"
+    ],
+    "link": "https://www.mercadolivre.com.br/loja/la-roche-posay?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-18T18:03:48.464Z"
+  },
+  {
+    "codigo": "CERAVE15OFF",
+    "desconto": "15% OFF",
+    "info": [
+      "Compra mín.: R$199 | Desconto máx.: R$300"
+    ],
+    "link": "https://www.mercadolivre.com.br/loja/cerave?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-18T18:03:48.464Z"
+  },
+  {
     "codigo": "MELIMAISTEMTECH",
     "desconto": "10% OFF",
     "info": [
@@ -822,37 +852,6 @@
       "Compra mínima: R$1 | Desconto máx: R$500"
     ],
     "link": "https://meli.la/1ajnmHW",
-    "loja": "Mercado Livre",
-    "data": "2026-12-08T13:30:01.719Z"
-  },
-  {
-    "codigo": "OFERTAEXCLUSIVAML",
-    "desconto": "25% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/1hLxFWN",
-    "loja": "Mercado Livre",
-    "data": "2026-12-08T13:30:01.719Z"
-  },
-  {
-    "codigo": "CUPOMPARAVOCE",
-    "desconto": "30% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2g4VGRL",
-    "loja": "Mercado Livre",
-    "data": "2026-12-08T13:30:01.719Z"
-  },
-  {
-    "codigo": "MELIPROMOJA",
-    "desconto": "25% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500",
-      "Válido até 01.02, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://meli.la/2LX3oVq",
     "loja": "Mercado Livre",
     "data": "2026-12-08T13:30:01.719Z"
   }
