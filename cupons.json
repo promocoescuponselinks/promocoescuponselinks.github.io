@@ -1,5 +1,72 @@
 [
   {
+    "codigo": "MELIMAISTEMTECH",
+    "desconto": "10% OFF",
+    "info": [
+      "Tech e eletrodomésticos",
+      "Compra mínima: R$199 | Desconto máx: R$100",
+      "Válido somente em 18.12, para assinantes Meli+, enquanto durarem os estoques, em até 90% da categoria."
+    ],
+    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-18T13:03:48.654Z"
+  },
+  {
+    "codigo": "ECONOMIZAMAIS",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 01.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/2kKeF1q",
+    "loja": "Mercado Livre",
+    "data": "2026-12-18T13:03:48.654Z"
+  },
+  {
+    "codigo": "CUPOMADICIONAL",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 03.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/23TSyou",
+    "loja": "Mercado Livre",
+    "data": "2026-12-18T13:03:48.654Z"
+  },
+  {
+    "codigo": "DESCONTEI22",
+    "desconto": "22% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 09.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/18fhB4K",
+    "loja": "Mercado Livre",
+    "data": "2026-12-18T13:03:48.654Z"
+  },
+  {
+    "codigo": "CUPOMDISPONIVEL25",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 11.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/1L88hT2",
+    "loja": "Mercado Livre",
+    "data": "2026-12-18T13:03:48.654Z"
+  },
+  {
+    "codigo": "QUEROCUPONS22",
+    "desconto": "22% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 31.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/1Nde6EL",
+    "loja": "Mercado Livre",
+    "data": "2026-12-18T13:03:48.654Z"
+  },
+  {
     "codigo": "POUPAAGORA35",
     "desconto": "35% OFF",
     "info": [
@@ -788,68 +855,5 @@
     "link": "https://meli.la/2LX3oVq",
     "loja": "Mercado Livre",
     "data": "2026-12-08T13:30:01.719Z"
-  },
-  {
-    "codigo": "OFFPRATECHCASA",
-    "desconto": "10% OFF",
-    "info": [
-      "Eletrodoméstico",
-      "Compra mínima: R$199 | Desconto máx: R$150"
-    ],
-    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-08T13:01:59.766Z"
-  },
-  {
-    "codigo": "OFERTAS",
-    "desconto": "8% OFF",
-    "info": [
-      "Tech",
-      "Compra mínima: R$199 | Desconto máx: R$100"
-    ],
-    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-08T13:01:59.766Z"
-  },
-  {
-    "codigo": "SUPERPROMO35",
-    "desconto": "35% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/1XUoUcS",
-    "loja": "Mercado Livre",
-    "data": "2026-12-07T17:01:59.572Z"
-  },
-  {
-    "codigo": "OFERTAS35",
-    "desconto": "35% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2jU4y96",
-    "loja": "Mercado Livre",
-    "data": "2026-12-07T17:01:59.572Z"
-  },
-  {
-    "codigo": "ECONOMIACOMMELI",
-    "desconto": "25% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2zFf8Le",
-    "loja": "Mercado Livre",
-    "data": "2026-12-07T15:02:02.803Z"
-  },
-  {
-    "codigo": "MAISOFERTAS20",
-    "desconto": "20% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500",
-      "Válido até 20.01, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://meli.la/1MEg3gi",
-    "loja": "Mercado Livre",
-    "data": "2026-12-07T15:02:02.803Z"
   }
 ]
