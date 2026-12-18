@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07xqm4ph3",
+    "titulo": "QUINTA JA É QUASE SEXTA NÉ...",
+    "loja": "Amazon",
+    "preco": 79.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07XQM4PH3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07xqm4ph3",
+    "imagem": "img/29916dd29246a346.jpg",
+    "data": "2026-12-18T00:10:07.249Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/truss-novo-shampoo-uso-obrigat%c3%b3rio/dp/b0d9yt8fgp",
+    "titulo": "O CERTO É TROUXE",
+    "loja": "Amazon",
+    "preco": 68.97,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D9YT8FGP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/truss-novo-shampoo-uso-obrigat%c3%b3rio/dp/b0d9yt8fgp",
+    "imagem": "img/945d1efcdb3a70d1.jpg",
+    "data": "2026-12-18T00:07:52.291Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-break-start-adidas/up/mlbu3950218996",
+    "titulo": "ADIDAS PRA SALVAR SEUS LOOKS",
+    "loja": "Mercado Livre",
+    "preco": 191,
+    "precoAntigo": 399.99,
+    "cupom": "",
+    "link": "https://meli.la/2CDL2zM",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-break-start-adidas/up/mlbu3950218996",
+    "imagem": "img/d50811693aaa3495.jpg",
+    "data": "2026-12-18T00:07:46.534Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/coqueteleira-shaker-academia-600ml-growth-supplements-preto/p/mlb55204584",
+    "titulo": "CHEGA DE WHEY NA XICARA",
+    "loja": "Mercado Livre",
+    "preco": 16.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2iQseBn",
+    "produto": "https://www.mercadolivre.com.br/coqueteleira-shaker-academia-600ml-growth-supplements-preto/p/mlb55204584",
+    "imagem": "img/b244d9b045ad16e8.jpg",
+    "data": "2026-12-18T00:07:06.890Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dr3nglz5",
+    "titulo": "PRESENTEIA SEU AMADO E DEPOIS ME AGRADECE",
+    "loja": "Amazon",
+    "preco": 160.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DR3NGLZ5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dr3nglz5",
+    "imagem": "img/cb8edac06da3c8c7.jpg",
+    "data": "2026-12-18T00:03:22.575Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-giorgio-armani-eau-de-toilette-100-ml-masculino-adgh-limited-edition/up/mlbu5940616314",
+    "titulo": "ARMANI LIMITED EDITION É O PRESENTE DE NATAL À ALTURA DELE 🎁",
+    "loja": "Mercado Livre",
+    "preco": 544.98,
+    "precoAntigo": 1019,
+    "cupom": "",
+    "link": "https://meli.la/1i5DqMg",
+    "produto": "https://www.mercadolivre.com.br/kit-giorgio-armani-eau-de-toilette-100-ml-masculino-adgh-limited-edition/up/mlbu5940616314",
+    "imagem": "img/da5d86de43b8fac9.jpg",
+    "data": "2026-12-18T00:01:47.622Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b004hoeu4m",
     "titulo": "SÓ CUIDADO COM O CORAÇÃO MINHA CARNIÇA",
     "loja": "Amazon",
@@ -3526,77 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0hcrdwf9c",
     "imagem": "img/89ee37f586fae637.jpg",
     "data": "2026-12-16T22:01:52.387Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/sandalia-feminina-plataforma-moleca-papete-moderna-dia-a-dia/up/mlbu4507029280",
-    "titulo": "PRÓXIMO CUPOM 20% OFF MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2b5MCz6",
-    "produto": "https://www.mercadolivre.com.br/sandalia-feminina-plataforma-moleca-papete-moderna-dia-a-dia/up/mlbu4507029280",
-    "imagem": "img/796a328f159148f9.jpg",
-    "data": "2026-12-16T22:01:00.504Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1791027561/46812752245",
-    "titulo": "ESSE AQUI É CONFORTO DEMAIS",
-    "loja": "Shopee",
-    "preco": 19.98,
-    "precoAntigo": 48.9,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1791027561/46812752245?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1791027561/46812752245",
-    "imagem": "img/bc8d3b23a7549979.jpg",
-    "data": "2026-12-16T21:59:47.523Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1009975506/48568273832",
-    "titulo": "PRA DAR AQUELE TRATO NO POSANTE",
-    "loja": "Shopee",
-    "preco": 63,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1009975506/48568273832?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1009975506/48568273832",
-    "imagem": "img/6d288f0fd0e141a1.jpg",
-    "data": "2026-12-16T21:43:55.542Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-20-itens-esportivos-para-treino-em-casa-academia-fitness-funcional-com-elasticos-extensor-puxadores-massageador-faixas-elasticas-mini-band-p-exercicios-ginastica-fisioterapia-topsand-activewear/p/mlb63281934",
-    "titulo": "AGORA VC ENTRA NO SHAPE",
-    "loja": "Mercado Livre",
-    "preco": 48.97,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1btf84u",
-    "produto": "https://www.mercadolivre.com.br/kit-20-itens-esportivos-para-treino-em-casa-academia-fitness-funcional-com-elasticos-extensor-puxadores-massageador-faixas-elasticas-mini-band-p-exercicios-ginastica-fisioterapia-topsand-activewear/p/mlb63281934",
-    "imagem": "img/e97ea740f0fd2110.jpg",
-    "data": "2026-12-16T21:35:30.140Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/divine-shampoo-condicionador-masc-mini-essential-200-g-brae/p/mlb66637007",
-    "titulo": "KIT PRA UM CABELO DIVINE",
-    "loja": "Mercado Livre",
-    "preco": 128.05,
-    "precoAntigo": 363.45,
-    "cupom": "",
-    "link": "https://meli.la/2fiSbkj",
-    "produto": "https://www.mercadolivre.com.br/divine-shampoo-condicionador-masc-mini-essential-200-g-brae/p/mlb66637007",
-    "imagem": "img/1f5cccfb62f59736.jpg",
-    "data": "2026-12-16T21:31:45.311Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/hipercalorico-mass-titanium-14kg-sabor-vitamina-de-frutas/p/mlb18724963",
-    "titulo": "PRA DEIXAR DE SER MAGRINHO",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/1U3pSdz",
-    "produto": "https://www.mercadolivre.com.br/hipercalorico-mass-titanium-14kg-sabor-vitamina-de-frutas/p/mlb18724963",
-    "imagem": "img/1fb87a2fe15b8ba3.jpg",
-    "data": "2026-12-16T21:29:30.404Z"
   }
 ]
