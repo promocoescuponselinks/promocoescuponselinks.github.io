@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08jp61mqm",
+    "titulo": "PROMOÇÃO EXCLUSIVA PRA QUEM FAZ AMOR",
+    "loja": "Amazon",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08JP61MQM?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08jp61mqm",
+    "imagem": "img/0c706b0607ec29ca.jpg",
+    "data": "2026-12-18T11:18:24.526Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07f3cjzjw",
+    "titulo": "O URUBU NÃO DEIXA VOCÊ FICAR SEM CABEÇA",
+    "loja": "Amazon",
+    "preco": 37.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07F3CJZJW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07f3cjzjw",
+    "imagem": "img/dbaeef1cc4610f6d.jpg",
+    "data": "2026-12-18T11:13:55.509Z"
+  },
+  {
     "id": "ae:1005009874279226",
     "titulo": "Câmera Mini HD 1080P sem fio com WiFi, monitor de bebê, segurança e vigilância interna, câ",
     "loja": "AliExpress",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cooktop-4-bocas-a-gas-electrolux-mesa-de-vidro-efficient-grade-de-aco-fosco-ke4gr-bivolt/p/mlb50661985",
     "imagem": "img/d860231b9384974e.jpg",
     "data": "2026-12-16T23:53:33.178Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/chiclete-menta-verde-trident-unidades/dp/b07lgfgh8t",
-    "titulo": "PRA CAMUFLAR O BAFO DE SELVA",
-    "loja": "Amazon",
-    "preco": 33.29,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07LGFGH8T?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/chiclete-menta-verde-trident-unidades/dp/b07lgfgh8t",
-    "imagem": "img/1b70bc4ba2610b73.jpg",
-    "data": "2026-12-16T23:52:49.114Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cafeteira-eletrica-electrolux-ecm25-experience-programavel-com-timer-preto-e-inox/p/mlb19434520",
-    "titulo": "UM CAFEZINHO É SEMPRE BEM-VINDO",
-    "loja": "Mercado Livre",
-    "preco": 197.1,
-    "precoAntigo": null,
-    "cupom": "MELIMAISTECH",
-    "link": "https://meli.la/24Qzbbp",
-    "produto": "https://www.mercadolivre.com.br/cafeteira-eletrica-electrolux-ecm25-experience-programavel-com-timer-preto-e-inox/p/mlb19434520",
-    "imagem": "img/855314deb6db0fed.jpg",
-    "data": "2026-12-16T23:52:03.275Z"
   }
 ]
