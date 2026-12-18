@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/caf%c3%a9-japy-orfeu-gr%c3%a3os-arabica/dp/b0cpqz2h47",
+    "titulo": "PRA QUEM NÃO VIVE SEM CAFÉ",
+    "loja": "Amazon",
+    "preco": 31,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CPQZ2H47?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/caf%c3%a9-japy-orfeu-gr%c3%a3os-arabica/dp/b0cpqz2h47",
+    "imagem": "img/67501674147b06ce.jpg",
+    "data": "2026-12-18T19:07:56.639Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camiseta-ess-small-puma-logo-poly-tee-masculina-puma/up/mlbu4682758532",
+    "titulo": "TIGRINHO BÁSICO PRO DIA A DIA",
+    "loja": "Mercado Livre",
+    "preco": 80,
+    "precoAntigo": 119,
+    "cupom": "MELI427",
+    "link": "https://meli.la/2r1QWEF",
+    "produto": "https://www.mercadolivre.com.br/camiseta-ess-small-puma-logo-poly-tee-masculina-puma/up/mlbu4682758532",
+    "imagem": "img/34ce88d88bb4e17f.jpg",
+    "data": "2026-12-18T19:04:55.905Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5405524376-jaqueta-puffer-de-frio-blusa-impermeavel-inverno-intenso-_jm",
+    "titulo": "JAQUETA PUFFER QUENTINHA QUE TÁ NA MODA",
+    "loja": "Mercado Livre",
+    "preco": 64.9,
+    "precoAntigo": 129.99,
+    "cupom": "",
+    "link": "https://meli.la/1ss77p6",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5405524376-jaqueta-puffer-de-frio-blusa-impermeavel-inverno-intenso-_jm",
+    "imagem": "img/e9537cbce7e0088e.jpg",
+    "data": "2026-12-18T19:03:47.843Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-presente-coffee-woman-seduction-o-boticario-feminino-original/up/mlbu1863867136",
     "titulo": "ÓTIMA DICA DE PRESENTE PARA A AMADA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005009508920613",
     "imagem": "img/4d625f0382013a94.jpg",
     "data": "2026-12-17T16:51:41.394Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/gel-de-limpeza-facial-para-pele-normal-a-oleosa-454g-cerave/up/mlbu1097931078",
-    "titulo": "PELE OLEOSA AQUI NÃO, vai lavar esse rostinho",
-    "loja": "Mercado Livre",
-    "preco": 79,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/1jkBwcc",
-    "produto": "https://www.mercadolivre.com.br/gel-de-limpeza-facial-para-pele-normal-a-oleosa-454g-cerave/up/mlbu1097931078",
-    "imagem": "img/aea0e1d82294f71d.jpg",
-    "data": "2026-12-17T16:40:05.647Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-radio-comunicador-walkie-talkie-infantil-chamada-de-video-bateria-recarregavel/p/mlb75537214",
-    "titulo": "NA MINHA ÉPOCA ERA DOIS COPINHOS",
-    "loja": "Mercado Livre",
-    "preco": 105,
-    "precoAntigo": 209,
-    "cupom": "",
-    "link": "https://meli.la/2nuu4WB",
-    "produto": "https://www.mercadolivre.com.br/kit-2-radio-comunicador-walkie-talkie-infantil-chamada-de-video-bateria-recarregavel/p/mlb75537214",
-    "imagem": "img/2c3814d4fec668b4.jpg",
-    "data": "2026-12-17T16:37:50.868Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/capa-de-chuva-motoqueiro-impermeavel-reforcada-moto-motoboy/up/mlbu5594393586",
-    "titulo": "CAPA DE CHUVA REFORÇADA PQ NA CHUVA O IFOOD PAGA MAIS🤑",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/1B1YX8q",
-    "produto": "https://www.mercadolivre.com.br/capa-de-chuva-motoqueiro-impermeavel-reforcada-moto-motoboy/up/mlbu5594393586",
-    "imagem": "img/9ee58a3a521e6b92.jpg",
-    "data": "2026-12-17T16:37:46.194Z"
   }
 ]
