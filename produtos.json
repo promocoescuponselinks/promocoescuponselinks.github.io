@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0g4xfbynd",
+    "titulo": "MAS QUE PIPOQUEIRA BONITINHA 🤌",
+    "loja": "Amazon",
+    "preco": 97,
+    "precoAntigo": 259,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0G4XFBYND?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0g4xfbynd",
+    "imagem": "img/7668a3da06163afb.jpg",
+    "data": "2026-12-18T20:39:26.544Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-s10-fe-wifi-128gb-8gb-tela-109-90hz-s-pen-e-capa-inclusas-cinza/p/mlb47885021",
+    "titulo": "TELONA DE CINEMA NESSE TABLET DA SAMSUNG",
+    "loja": "Mercado Livre",
+    "preco": 2666,
+    "precoAntigo": 4799,
+    "cupom": "",
+    "link": "https://meli.la/2xJsoCP",
+    "produto": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-s10-fe-wifi-128gb-8gb-tela-109-90hz-s-pen-e-capa-inclusas-cinza/p/mlb47885021",
+    "imagem": "img/7cb130d3e5316064.jpg",
+    "data": "2026-12-18T20:31:47.547Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0g2syfr2f",
     "titulo": "O MAIS PERTO QUE VC VAI CHEGAR DO RAYQUAZA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005006863776682",
     "imagem": "img/e04b56498a3f4005.jpg",
     "data": "2026-12-17T18:21:40.847Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-54-tws-com-ear-clip-e-gancho-som-hifi-graves-potentes-e-3d-50h-bateria-e-carga-rapida-enc-cancelamento-de-ruido-ipx6-prova-dagua-ideal-para-academia-e-corrida-basike/p/mlb78181309",
-    "titulo": "ATENÇÃO CORREDORES, esse não cai da orelha",
-    "loja": "Mercado Livre",
-    "preco": 99,
-    "precoAntigo": 219,
-    "cupom": "",
-    "link": "https://meli.la/2naHaQt",
-    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-54-tws-com-ear-clip-e-gancho-som-hifi-graves-potentes-e-3d-50h-bateria-e-carga-rapida-enc-cancelamento-de-ruido-ipx6-prova-dagua-ideal-para-academia-e-corrida-basike/p/mlb78181309",
-    "imagem": "img/b7d5e8fbd769261b.jpg",
-    "data": "2026-12-17T18:19:06.197Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit2sapateiras-8-pares-sapatos-pequena-para-entrada-da-porta/up/mlbu3156967357",
-    "titulo": "NEM TENHO TÊNIS PRA ENCHER UMA DESSA",
-    "loja": "Mercado Livre",
-    "preco": 47.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/115mqkd",
-    "produto": "https://www.mercadolivre.com.br/kit2sapateiras-8-pares-sapatos-pequena-para-entrada-da-porta/up/mlbu3156967357",
-    "imagem": "img/04231386f48098e5.jpg",
-    "data": "2026-12-17T18:18:20.872Z"
   }
 ]
