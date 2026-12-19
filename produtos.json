@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/434200296/23997152231",
+    "titulo": "ESSE TÁ VALENDO",
+    "loja": "Shopee",
+    "preco": 24.84,
+    "precoAntigo": 40.06,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/434200296/23997152231?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/434200296/23997152231",
+    "imagem": "img/d4e507db94f46c48.jpg",
+    "data": "2026-12-19T12:09:59.675Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mouse-sem-fio-logitech-lift-vertical-rosa/p/mlb34292242",
+    "titulo": "DEITA A TENDINITE NA PORRADA",
+    "loja": "Mercado Livre",
+    "preco": 273,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1osyBVA",
+    "produto": "https://www.mercadolivre.com.br/mouse-sem-fio-logitech-lift-vertical-rosa/p/mlb34292242",
+    "imagem": "img/29f841df7002e266.jpg",
+    "data": "2026-12-19T12:05:44.809Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/growth-supplements-creatina-monohidratada-100-pura-po-250g/p/mlb19603205",
     "titulo": "37 CONTO NO POTE DE CREATINA DA GROWTH",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/guarda-sol-praia-gigante-2-metros-articulavel-protecao-uv-piscina-camping-jardim-verao-cor-vermelho/p/mlb64197028",
     "imagem": "img/e15a0d6423cb2f42.jpg",
     "data": "2026-12-17T23:21:22.148Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/darrow-actine-aquaforce-hidratante-dermatol%c3%b3gico/dp/b0cb4q36h7",
-    "titulo": "PERFEITO PRA QUEM TEM A PELE OLEOSA 👍",
-    "loja": "Amazon",
-    "preco": 64.27,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CB4Q36H7?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/darrow-actine-aquaforce-hidratante-dermatol%c3%b3gico/dp/b0cb4q36h7",
-    "imagem": "img/d89498026be57135.jpg",
-    "data": "2026-12-17T23:20:37.220Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b099ktrzp7",
-    "titulo": "NO MERCADO SÓ COMPRA SE DEIXAR O RIM",
-    "loja": "Amazon",
-    "preco": 37.18,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B099KTRZP7?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b099ktrzp7",
-    "imagem": "img/1a0edeccca8c52b6.jpg",
-    "data": "2026-12-17T23:16:08.064Z"
   }
 ]
