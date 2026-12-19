@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0h5cxfjgx",
+    "titulo": "PRA DEIXAR O PAINEL COMO NOVO",
+    "loja": "Amazon",
+    "preco": 56,
+    "precoAntigo": 71,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H5CXFJGX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h5cxfjgx",
+    "imagem": "img/c1247d0058a32ed4.jpg",
+    "data": "2026-12-19T11:49:59.957Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jogo-de-panelas-antiaderente-legacy-5-pecas-para-inducao-bege-colinox/p/mlb53009265",
+    "titulo": "PANELA NOVA TAMBÉM FAZ COMIDA BOA",
+    "loja": "Mercado Livre",
+    "preco": 208,
+    "precoAntigo": 496,
+    "cupom": "",
+    "link": "https://meli.la/31NDuvX",
+    "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-antiaderente-legacy-5-pecas-para-inducao-bege-colinox/p/mlb53009265",
+    "imagem": "img/bfb83a5573b13494.jpg",
+    "data": "2026-12-19T11:44:43.967Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5538382542-conjunto-linho-feminino-camisa-e-short-linha-premium-_jm",
     "titulo": "CONJUNTO DE LINHO PRAS MENINAS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/shampoo-clear-anticaspa-queda-control/dp/b07lfdhrbz",
     "imagem": "img/b2ce54b90796132d.jpg",
     "data": "2026-12-17T23:14:37.144Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jaqueta-corta-vento-impermeavel-monster-unissex-plusize-top/up/mlbu5967136494",
-    "titulo": "SIMPLESMENTE CORTA-VENTO DA MONSTER",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/2w9XU3R",
-    "produto": "https://www.mercadolivre.com.br/jaqueta-corta-vento-impermeavel-monster-unissex-plusize-top/up/mlbu5967136494",
-    "imagem": "img/f4267d96ef84eb87.jpg",
-    "data": "2026-12-17T23:10:54.760Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07h15rhf9",
-    "titulo": "MELHOR QUE PASSAR LIMÃO",
-    "loja": "Amazon",
-    "preco": 8.01,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07H15RHF9?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07h15rhf9",
-    "imagem": "img/28bff4e1ce1ec86d.jpg",
-    "data": "2026-12-17T23:10:52.134Z"
   }
 ]
