@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0ckkrc6qy",
+    "titulo": "O TERROR DA STANLEY",
+    "loja": "Amazon",
+    "preco": 57,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CKKRC6QY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0ckkrc6qy",
+    "imagem": "img/47406a9fb6cb96d8.jpg",
+    "data": "2026-12-19T12:55:15.079Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/escorredor-de-louca-grande-cozinha-prato-copo-tabua-preto/p/mlb74743117",
+    "titulo": "APROVEITA O ESCORREDOR DE LOUÇA COMPLETÃO NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 78,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/225tTBv",
+    "produto": "https://www.mercadolivre.com.br/escorredor-de-louca-grande-cozinha-prato-copo-tabua-preto/p/mlb74743117",
+    "imagem": "img/d9595e91da440d5b.jpg",
+    "data": "2026-12-19T12:51:48.830Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/churrasqueira-portatil-camping-praia-compacta-galvanizada/up/mlbu3487389163",
     "titulo": "AGORA SÓ FALTA O CHOPP",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3264891164-calca-legging-trifil-lupo-feminina-fitness-academia-original-_jm",
     "imagem": "img/77dbf90aad2f8d61.jpg",
     "data": "2026-12-17T23:40:06.763Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/latas-red-bull-energ%c3%a9tico-a%c3%a7%c3%bacar/dp/b0fhsypgh6",
-    "titulo": "ZERO PRA ENTRAR NA SUA DIETA",
-    "loja": "Amazon",
-    "preco": 29.6,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FHSYPGH6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/latas-red-bull-energ%c3%a9tico-a%c3%a7%c3%bacar/dp/b0fhsypgh6",
-    "imagem": "img/85ec27e99f8e4046.jpg",
-    "data": "2026-12-17T23:36:22.504Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-com-4-caixas-organizadoras-roupas-intimas-multiuso-guarda-roupa-camisetas-calcas-meia/p/mlb76253344",
-    "titulo": "ORGANIZE O SEU ARMÁRIO",
-    "loja": "Mercado Livre",
-    "preco": 56,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/2MDyyev",
-    "produto": "https://www.mercadolivre.com.br/kit-com-4-caixas-organizadoras-roupas-intimas-multiuso-guarda-roupa-camisetas-calcas-meia/p/mlb76253344",
-    "imagem": "img/50f06dbdbc7c69d8.jpg",
-    "data": "2026-12-17T23:34:07.037Z"
   }
 ]
