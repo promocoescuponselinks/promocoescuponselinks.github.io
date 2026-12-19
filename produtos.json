@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/growth-supplements-creatina-monohidratada-100-pura-po-250g/p/mlb19603205",
+    "titulo": "37 CONTO NO POTE DE CREATINA DA GROWTH",
+    "loja": "Mercado Livre",
+    "preco": 37,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://meli.la/2tESRGR",
+    "produto": "https://www.mercadolivre.com.br/growth-supplements-creatina-monohidratada-100-pura-po-250g/p/mlb19603205",
+    "imagem": "img/5d4216e55198e7d4.jpg",
+    "data": "2026-12-19T11:59:48.533Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0h5cxfjgx",
     "titulo": "PRA DEIXAR O PAINEL COMO NOVO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b099ktrzp7",
     "imagem": "img/1a0edeccca8c52b6.jpg",
     "data": "2026-12-17T23:16:08.064Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/shampoo-clear-anticaspa-queda-control/dp/b07lfdhrbz",
-    "titulo": "SERÁ QUE FUNCIONA SEM O CR7?",
-    "loja": "Amazon",
-    "preco": 23.51,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07LFDHRBZ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/shampoo-clear-anticaspa-queda-control/dp/b07lfdhrbz",
-    "imagem": "img/b2ce54b90796132d.jpg",
-    "data": "2026-12-17T23:14:37.144Z"
   }
 ]
