@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005012910377871",
+    "titulo": "Luzes de Advertência Sem Fio para Aeronaves, Helicópteros e Motocicletas, Luzes Estroboscó",
+    "loja": "AliExpress",
+    "preco": 29.49,
+    "precoAntigo": 58.94,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3WDGC05",
+    "produto": "ae:1005012910377871",
+    "imagem": "img/7ffc5cd584b864cf.jpg",
+    "data": "2026-12-19T21:21:40.996Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0h2ffj23w",
     "titulo": "TRES MASCARAS PRO CABELO AGRADECER",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3918857007-kit-60-bolas-bolinhas-enfeite-natal-3cm-lisa-fosca-glitter-_jm",
     "imagem": "img/b402048a16242e69.jpg",
     "data": "2026-12-18T15:23:39.289Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b087ngx6nx",
-    "titulo": "AGORA VC FAZ AQUELE LEG COM MEIA TONELADA",
-    "loja": "Amazon",
-    "preco": 34.38,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B087NGX6NX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b087ngx6nx",
-    "imagem": "img/44f9a81f37ab95f9.jpg",
-    "data": "2026-12-18T15:22:10.063Z"
   }
 ]
