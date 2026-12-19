@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/sanduicheira-e-grill-fama-fgr03a-dupla-resistencia-750w-preto-britania-127v/p/mlb59014519",
+    "titulo": "HMMMM MISTÃO NA CHAPA",
+    "loja": "Mercado Livre",
+    "preco": 86.3,
+    "precoAntigo": null,
+    "cupom": "EXCLUSIVONOMELI",
+    "link": "https://meli.la/1f6AP39",
+    "produto": "https://www.mercadolivre.com.br/sanduicheira-e-grill-fama-fgr03a-dupla-resistencia-750w-preto-britania-127v/p/mlb59014519",
+    "imagem": "img/2a038cda531ecdd5.jpg",
+    "data": "2026-12-19T14:31:14.110Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0042r36dk",
+    "titulo": "HEAD SHOULEDERS MUITO BARATO",
+    "loja": "Amazon",
+    "preco": 24,
+    "precoAntigo": 31,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0042R36DK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0042r36dk",
+    "imagem": "img/d00a2d1698bfccb8.jpg",
+    "data": "2026-12-19T14:23:45.203Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-4-saco-para-lavar-tenis-para-calcados/up/mlbu6156140287",
+    "titulo": "SEU TÊNIS NA MÁQUINA SEM MEDO",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/1Lx4VXB",
+    "produto": "https://www.mercadolivre.com.br/kit-4-saco-para-lavar-tenis-para-calcados/up/mlbu6156140287",
+    "imagem": "img/01b2d4e70aef35d1.jpg",
+    "data": "2026-12-19T14:22:14.293Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-2-moletons-careca-paris-flanelado-premium-diversas-cores/up/mlbu4708126548",
     "titulo": "DOIS MOLETOM FLANELADO POR 36 CADA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0gy9wcwl1",
     "imagem": "img/c1d8e606658e816a.jpg",
     "data": "2026-12-18T01:39:47.300Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3855138191-camisa-de-linho-masculina-manga-curta-para-vero-moda-praia-_jm",
-    "titulo": "PRA PASSAR A VIRADA NA PRAIA",
-    "loja": "Mercado Livre",
-    "preco": 54,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/2j3gTZW",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3855138191-camisa-de-linho-masculina-manga-curta-para-vero-moda-praia-_jm",
-    "imagem": "img/5c3f930130089a2f.jpg",
-    "data": "2026-12-18T01:32:37.150Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/oleo-poderoso-9-em-1-wella-koleston-100ml-frizz-brilho-elixir-nutricao-capilar/p/mlb62190543",
-    "titulo": "ÓLEO WELLA 9 EM 1, MAIS FUNÇÕES QUE EU NA VIDA",
-    "loja": "Mercado Livre",
-    "preco": 32.9,
-    "precoAntigo": 99.9,
-    "cupom": "",
-    "link": "https://meli.la/1r6jnAR",
-    "produto": "https://www.mercadolivre.com.br/oleo-poderoso-9-em-1-wella-koleston-100ml-frizz-brilho-elixir-nutricao-capilar/p/mlb62190543",
-    "imagem": "img/b4a1debf0f0cd157.jpg",
-    "data": "2026-12-18T01:27:46.628Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0f1w51rzs",
-    "titulo": "O DIA NÃO COMEÇA SEM CAFÉ",
-    "loja": "Amazon",
-    "preco": 102.79,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F1W51RZS?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0f1w51rzs",
-    "imagem": "img/783cc4c426955b4f.jpg",
-    "data": "2026-12-18T01:01:46.914Z"
   }
 ]
