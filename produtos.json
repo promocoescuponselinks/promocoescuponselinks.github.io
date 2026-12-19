@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kaiak-sonar-deo-colonia-natura-feminino-100-ml/p/mlb39016424",
+    "titulo": "ESSE KAIAK É NOVIDADE",
+    "loja": "Mercado Livre",
+    "preco": 75,
+    "precoAntigo": 189,
+    "cupom": "",
+    "link": "https://meli.la/1o7v23Y",
+    "produto": "https://www.mercadolivre.com.br/kaiak-sonar-deo-colonia-natura-feminino-100-ml/p/mlb39016424",
+    "imagem": "img/15fd3d5933519afb.jpg",
+    "data": "2026-12-19T15:19:59.142Z"
+  },
+  {
     "id": "https://www.amazon.com.br/matte-le%c3%a3o-lim%c3%a3o-290ml-unidades/dp/b0ckwcqp2p",
     "titulo": "EXISTEM POUCAS COISAS NESSA VIDA MELHOR QUE CHÁ GELADO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005012480773314",
     "imagem": "img/36c7043a734d69f8.jpg",
     "data": "2026-12-18T09:21:40.194Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1236023768/23398339348",
-    "titulo": "ACABOU O ROLO CAINDO NA PIA",
-    "loja": "Shopee",
-    "preco": 10,
-    "precoAntigo": 20,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1236023768/23398339348?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1236023768/23398339348",
-    "imagem": "img/8f61d4bbeb9b18a8.jpg",
-    "data": "2026-12-18T08:15:48.909Z"
   }
 ]
