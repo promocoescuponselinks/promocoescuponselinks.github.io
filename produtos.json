@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b01ncduzxd",
+    "titulo": "UNICA EPOCA TO ANO QUE VC PODE COMER ISSO",
+    "loja": "Amazon",
+    "preco": 29.8,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B01NCDUZXD?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b01ncduzxd",
+    "imagem": "img/8a1ac6adebbd6db5.jpg",
+    "data": "2026-12-19T14:49:14.422Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-casual-aramis-daily-slip-confortavel-moderno/up/mlbu4398970507",
+    "titulo": "O FAMOSO ARAMIS DIÁRIO",
+    "loja": "Mercado Livre",
+    "preco": 169,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2hgXttJ",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-casual-aramis-daily-slip-confortavel-moderno/up/mlbu4398970507",
+    "imagem": "img/f2cc6bcdd65daeaf.jpg",
+    "data": "2026-12-19T14:46:14.089Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mochila-masculina-20l-notebook-16-usb-escolar-faculdade-impermeavel-com-alca-reforcada/p/mlb72704233",
+    "titulo": "TEM USB NA MOCHILA, QUE LUXO",
+    "loja": "Mercado Livre",
+    "preco": 44,
+    "precoAntigo": 98,
+    "cupom": "",
+    "link": "https://meli.la/2Vis7AG",
+    "produto": "https://www.mercadolivre.com.br/mochila-masculina-20l-notebook-16-usb-escolar-faculdade-impermeavel-com-alca-reforcada/p/mlb72704233",
+    "imagem": "img/cdbe36e7b05b9288.jpg",
+    "data": "2026-12-19T14:43:58.908Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/627750190/22897502871",
     "titulo": "PREÇO BOM DEMAIS",
     "loja": "Shopee",
@@ -3562,41 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/544374309/58270107598",
     "imagem": "img/444766b42bdc93f6.jpg",
     "data": "2026-12-18T07:47:57.109Z"
-  },
-  {
-    "id": "ae:1005012474801773",
-    "titulo": "Suporte Criativo de Silicone para Celular - Suporte Flexível, Dobrável e Transformável par",
-    "loja": "AliExpress",
-    "preco": 14.99,
-    "precoAntigo": 32.87,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3Csa9hx",
-    "produto": "ae:1005012474801773",
-    "imagem": "img/03b9895a5b1988bd.jpg",
-    "data": "2026-12-18T06:21:42.210Z"
-  },
-  {
-    "id": "ae:1005006994762105",
-    "titulo": "Neon LED Car Interior Ambiente Foot Light Kit, RGB Backlight, App Remoto, Controle de Músi",
-    "loja": "AliExpress",
-    "preco": 28.2,
-    "precoAntigo": 58.74,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c2xiyMNX",
-    "produto": "ae:1005006994762105",
-    "imagem": "img/8fe717e8711648d7.jpg",
-    "data": "2026-12-18T04:51:40.590Z"
-  },
-  {
-    "id": "ae:1005013255279958",
-    "titulo": "Conjunto de Chaves de Precisão, Kit de Ferramentas para Laptop, Kit de Reparação de Chaves",
-    "loja": "AliExpress",
-    "preco": 17.09,
-    "precoAntigo": 34.89,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4ppBWK1",
-    "produto": "ae:1005013255279958",
-    "imagem": "img/2b640c02d52a5c3b.jpg",
-    "data": "2026-12-18T03:21:42.631Z"
   }
 ]
