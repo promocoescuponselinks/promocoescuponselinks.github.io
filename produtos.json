@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0bbstxv9x",
+    "titulo": "SEM DESCULPA PRA FICAR FEDIDO",
+    "loja": "Amazon",
+    "preco": 1.9,
+    "precoAntigo": 11,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BBSTXV9X?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0bbstxv9x",
+    "imagem": "img/b98920be663e6b92.jpg",
+    "data": "2026-12-19T01:28:57.268Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3925474800-shorts-jeans-feminino-cordo-cintura-alta-levanta-bumbum-_jm",
+    "titulo": "SHORTINHO JEANS PRO FIM DO ANO",
+    "loja": "Mercado Livre",
+    "preco": 50.34,
+    "precoAntigo": 99.9,
+    "cupom": "",
+    "link": "https://meli.la/2MfhD37",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3925474800-shorts-jeans-feminino-cordo-cintura-alta-levanta-bumbum-_jm",
+    "imagem": "img/5c27f9426cebeb03.jpg",
+    "data": "2026-12-19T01:27:47.938Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5792527808-tnis-sneaker-sandrini-spryte-masculino-urbano-casual-_jm",
+    "titulo": "Tênis Sneaker Sandrini Spryte Masculino Urbano Casual",
+    "loja": "Mercado Livre",
+    "preco": 78.99,
+    "precoAntigo": 189.99,
+    "cupom": "",
+    "link": "https://meli.la/1Jw4B48",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5792527808-tnis-sneaker-sandrini-spryte-masculino-urbano-casual-_jm",
+    "imagem": "img/ebac39789f26d680.jpg",
+    "data": "2026-12-19T01:25:47.754Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creme-reparador-protetor-avene-cicalfate-pele-sensivel-40ml/p/mlb25575456",
+    "titulo": "AVÈNE CICALFATE+ PRA AJUDAR COM A PELE SENSÍVEL",
+    "loja": "Mercado Livre",
+    "preco": 57.94,
+    "precoAntigo": 101.99,
+    "cupom": "",
+    "link": "https://meli.la/1poVga6",
+    "produto": "https://www.mercadolivre.com.br/creme-reparador-protetor-avene-cicalfate-pele-sensivel-40ml/p/mlb25575456",
+    "imagem": "img/1f4a987291ce6221.jpg",
+    "data": "2026-12-19T01:23:47.880Z"
+  },
+  {
     "id": "https://www.amazon.com.br/black-skull-whey-gourmet-chocolate/dp/b0d1lhddxk",
     "titulo": "NÃO QUERO NENHUM SEGUIDOR COM MENOS DE 40 DE BRAÇO",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0hf8tzzc8",
     "imagem": "img/e7a33e267b0278d4.jpg",
     "data": "2026-12-17T21:43:52.080Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-feminino-zenboost-adidas/up/mlbu3938348667",
-    "titulo": "ADIDAS ZENBOOST PRA FECHAR O LOOK DA ACADEMIA",
-    "loja": "Mercado Livre",
-    "preco": 312.29,
-    "precoAntigo": 699.99,
-    "cupom": "",
-    "link": "https://meli.la/1EzBtzJ",
-    "produto": "https://www.mercadolivre.com.br/tenis-feminino-zenboost-adidas/up/mlbu3938348667",
-    "imagem": "img/2efcbfc5d3b3bb2e.jpg",
-    "data": "2026-12-17T21:29:46.125Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2611465978-colcha-premium-casal-3-pecas-percal-400-fios-toque-macio-_jm",
-    "titulo": "ROUPA DE CAMA PREMIUM",
-    "loja": "Mercado Livre",
-    "preco": 54,
-    "precoAntigo": 77,
-    "cupom": "",
-    "link": "https://meli.la/2Ccyuk1",
-    "produto": "https://produto.mercadolivre.com.br/mlb-2611465978-colcha-premium-casal-3-pecas-percal-400-fios-toque-macio-_jm",
-    "imagem": "img/a9404cd77ada1cf3.jpg",
-    "data": "2026-12-17T21:26:36.456Z"
-  },
-  {
-    "id": "ae:1005012092571451",
-    "titulo": "Organizador de caixa de relógio para homens ou mulheres, estojo de viagem portátil para ar",
-    "loja": "AliExpress",
-    "preco": 28.49,
-    "precoAntigo": 60.62,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4cfBGvP",
-    "produto": "ae:1005012092571451",
-    "imagem": "img/8329dc748778a195.jpg",
-    "data": "2026-12-17T21:21:40.743Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3963270299-polo-sem-botao-masculina-minimalista-com-tecido-texturizado-_jm",
-    "titulo": "POLO TEXTURIZADA ELEGANTE",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/31H9Uyt",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3963270299-polo-sem-botao-masculina-minimalista-com-tecido-texturizado-_jm",
-    "imagem": "img/6f97130390fcc2ef.jpg",
-    "data": "2026-12-17T21:19:53.534Z"
   }
 ]
