@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4878418633-ventilador-de-teto-42-silencioso-com-lmpada-controle-5pas-_jm",
+    "titulo": "DORMIR COM VENTILADOR NO SILENCIOSO",
+    "loja": "Mercado Livre",
+    "preco": 215,
+    "precoAntigo": 499,
+    "cupom": "MELIGARANTEHOJE",
+    "link": "https://meli.la/1wJZ8dM",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4878418633-ventilador-de-teto-42-silencioso-com-lmpada-controle-5pas-_jm",
+    "imagem": "img/754268f7bc6e112a.jpg",
+    "data": "2026-12-19T18:54:29.782Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/micro-ondas-panasonic-21-litros-branco-nn-st25lwru/p/mlb17325969",
+    "titulo": "SOBRA DA CEIA QUENTINHA EM SEGUNDOS",
+    "loja": "Mercado Livre",
+    "preco": 444.06,
+    "precoAntigo": 649,
+    "cupom": "",
+    "link": "https://meli.la/1R859x5",
+    "produto": "https://www.mercadolivre.com.br/micro-ondas-panasonic-21-litros-branco-nn-st25lwru/p/mlb17325969",
+    "imagem": "img/a0ce81bbd1431e7f.jpg",
+    "data": "2026-12-19T18:53:49.060Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4959032422-kit2-camisa-polo-masculina-premium-piquer-poliester-varias-_jm",
     "titulo": "ALINHADO DA CEIA AO RÉVEILLON",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/desodorante-colonia-jequiti-star-wars-darth-vader-45ml/p/mlb62426049",
     "imagem": "img/3403109bcd7e600c.jpg",
     "data": "2026-12-18T13:49:47.422Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/polidora-eletrica-de-mao-holtter-ferramentas-lixadeira-politriz-600w-cor-azul/p/mlb29620401",
-    "titulo": "VOLTOU - CUPOM MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": 900,
-    "precoAntigo": null,
-    "cupom": "SAMSUNG10OFF",
-    "link": "https://meli.la/2fueHe9",
-    "produto": "https://www.mercadolivre.com.br/polidora-eletrica-de-mao-holtter-ferramentas-lixadeira-politriz-600w-cor-azul/p/mlb29620401",
-    "imagem": "img/b1ed1298c0ae29a9.jpg",
-    "data": "2026-12-18T13:44:40.166Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gfgbvrlk",
-    "titulo": "NÃO DURA 20 MIN NA MINHA MÃO",
-    "loja": "Amazon",
-    "preco": 10.86,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GFGBVRLK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gfgbvrlk",
-    "imagem": "img/6c8c190e3590823c.jpg",
-    "data": "2026-12-18T13:43:09.326Z"
   }
 ]
