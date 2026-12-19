@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/panificadora-automatica-master-bread-mondial-branco-700w-npf-54/p/mlb19765771",
+    "titulo": "AGORA DA PRA VC COMER PÃO DO DIA",
+    "loja": "Mercado Livre",
+    "preco": 446.24,
+    "precoAntigo": null,
+    "cupom": "MELIGARANTEHOJE",
+    "link": "https://meli.la/13Gd7ek",
+    "produto": "https://www.mercadolivre.com.br/panificadora-automatica-master-bread-mondial-branco-700w-npf-54/p/mlb19765771",
+    "imagem": "img/9dd3d81a1e7ec8d9.jpg",
+    "data": "2026-12-19T20:19:59.754Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-supremacy-not-only-intense-afnan-edparfum-x-100ml/p/mlb24558070",
+    "titulo": "CHEGOU PERFUME NOVO NO XET",
+    "loja": "Mercado Livre",
+    "preco": 318,
+    "precoAntigo": 459,
+    "cupom": "",
+    "link": "https://meli.la/1pEnKWi",
+    "produto": "https://www.mercadolivre.com.br/perfume-supremacy-not-only-intense-afnan-edparfum-x-100ml/p/mlb24558070",
+    "imagem": "img/567f24c04afb16d3.jpg",
+    "data": "2026-12-19T20:13:14.740Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/aquecedor-de-ar-eletrico-portatil-air-heat-2000w-220v-wap/p/mlb23244105",
     "titulo": "NO FRIO VOCÊS VÃO ME AGRADECER",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0d8cm9lnb",
     "imagem": "img/7540864e383db049.jpg",
     "data": "2026-12-18T14:42:27.360Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07lffkw7z",
-    "titulo": "O SHAMPOO MAIS VENDIDO DO ML",
-    "loja": "Amazon",
-    "preco": 21,
-    "precoAntigo": 39,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07LFFKW7Z?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07lffkw7z",
-    "imagem": "img/3495a9cec90145a9.jpg",
-    "data": "2026-12-18T14:40:56.195Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/malbec-desodorante-colonia-100ml-o-boticario/p/mlb87727531",
-    "titulo": "MALBEC TRADICIONAL",
-    "loja": "Mercado Livre",
-    "preco": 179,
-    "precoAntigo": 284,
-    "cupom": "",
-    "link": "https://meli.la/1HfuGcv",
-    "produto": "https://www.mercadolivre.com.br/malbec-desodorante-colonia-100ml-o-boticario/p/mlb87727531",
-    "imagem": "img/fd0f72004c446876.jpg",
-    "data": "2026-12-18T14:37:54.597Z"
   }
 ]
