@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1258554467/29535501772",
+    "titulo": "OLHA ISSO AQUI",
+    "loja": "Shopee",
+    "preco": 29.9,
+    "precoAntigo": 130,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1258554467/29535501772?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1258554467/29535501772",
+    "imagem": "img/427957df04a7e860.jpg",
+    "data": "2026-12-19T10:33:50.881Z"
+  },
+  {
     "id": "ae:1005010376378557",
     "titulo": "Aspirador de Pó Portátil Sem Fio 6000Pa para Carro e Casa, Aspiração a Seco e Líquidos com",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5648205698-kit-2-shorts-linho-masculina-bermuda-estilo-mauricinho-leve-_jm",
     "imagem": "img/1f786d343c45f070.jpg",
     "data": "2026-12-17T22:49:51.769Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0g3d1nh7s",
-    "titulo": "DUPLEX DE 394L SAINDO POR 2K",
-    "loja": "Amazon",
-    "preco": 2036,
-    "precoAntigo": 3457,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0G3D1NH7S?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0g3d1nh7s",
-    "imagem": "img/2758bdfe42540cbe.jpg",
-    "data": "2026-12-17T22:46:06.992Z"
   }
 ]
