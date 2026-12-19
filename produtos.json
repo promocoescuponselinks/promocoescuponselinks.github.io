@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/smart-tv-hisense-hi-qled-4k-75-polegadas-com-dolby-atmos-dolby-gaming-e-alexa-75q6qv/p/mlb65460134",
+    "titulo": "SMART TV HISENSE 75\",  MAIOR TELÃO DE CINEMA EM CASA",
+    "loja": "Mercado Livre",
+    "preco": 4145,
+    "precoAntigo": 5699,
+    "cupom": "",
+    "link": "https://meli.la/1PW9Lpc",
+    "produto": "https://www.mercadolivre.com.br/smart-tv-hisense-hi-qled-4k-75-polegadas-com-dolby-atmos-dolby-gaming-e-alexa-75q6qv/p/mlb65460134",
+    "imagem": "img/1d2b25185d8c62d5.jpg",
+    "data": "2026-12-19T21:47:49.602Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b01kznqica",
+    "titulo": "LOIRA ILUMINADA SEM PASSAR NO SALÃO",
+    "loja": "Amazon",
+    "preco": 23,
+    "precoAntigo": 84,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B01KZNQICA?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b01kznqica",
+    "imagem": "img/13e1313d42fecf47.jpg",
+    "data": "2026-12-19T21:42:31.207Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0b92vqxy8",
     "titulo": "PRA QUEM TEM PELE DE LIXA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mochila-tatica-grande-masculina-resistente-viagem-reforcada-preto-liso/p/mlb80184714",
     "imagem": "img/5096e5d883a3f069.jpg",
     "data": "2026-12-18T15:43:47.862Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/6550970407",
-    "titulo": "CLÁSSICO POR 12 CONTO",
-    "loja": "Amazon",
-    "preco": 12,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/6550970407?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/6550970407",
-    "imagem": "img/d170235b4c71b54c.jpg",
-    "data": "2026-12-18T15:40:55.812Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bicicleta-bmx-pro-x-serie-1-aro-20-quadro-aco-carbono-pretobranco/p/mlb24167726",
-    "titulo": "CADÊ OS RADICAIS DO XET?",
-    "loja": "Mercado Livre",
-    "preco": 559,
-    "precoAntigo": 799,
-    "cupom": "B8MELI",
-    "link": "https://meli.la/2qucpx9",
-    "produto": "https://www.mercadolivre.com.br/bicicleta-bmx-pro-x-serie-1-aro-20-quadro-aco-carbono-pretobranco/p/mlb24167726",
-    "imagem": "img/fc084e8b01a71784.jpg",
-    "data": "2026-12-18T15:31:54.713Z"
   }
 ]
