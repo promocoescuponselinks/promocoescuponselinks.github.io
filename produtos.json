@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/smartwatch-samsung-galaxy-fit3-display-16-grafite-promocao/up/mlbu1480098962",
+    "titulo": "SEU TREINO MONITORADO NO PULSO",
+    "loja": "Mercado Livre",
+    "preco": 206.09,
+    "precoAntigo": 432,
+    "cupom": "MELIGARANTEHOJE",
+    "link": "https://meli.la/2dyD5AS",
+    "produto": "https://www.mercadolivre.com.br/smartwatch-samsung-galaxy-fit3-display-16-grafite-promocao/up/mlbu1480098962",
+    "imagem": "img/27a28758ea7a4943.jpg",
+    "data": "2026-12-19T18:09:49.257Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0gxx17yn8",
+    "titulo": "CHURRASQUINHO NA AIR FRYER, BORA?",
+    "loja": "Amazon",
+    "preco": 696,
+    "precoAntigo": 999,
+    "cupom": "ELETROPORT10",
+    "link": "https://www.amazon.com.br/dp/B0GXX17YN8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gxx17yn8",
+    "imagem": "img/3bd7b6beae41489f.jpg",
+    "data": "2026-12-19T18:02:46.133Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/arvore-de-natal-180m-600-galhos-grande-pinheiro-tradicional/up/mlbu5456125458",
     "titulo": "1,80M DE ÁRVORE POR 78 CONTO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0h7t4ndwy",
     "imagem": "img/807397131a223bb1.jpg",
     "data": "2026-12-18T12:55:09.307Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/conjunto-assadeiras-6-pecas-com-tampa-vermelha-marinex/p/mlb27411322",
-    "titulo": "6 ASSADEIRAS MARINEX PRAS RECEITAS DE NATAL",
-    "loja": "Mercado Livre",
-    "preco": 199,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2x3U8pX",
-    "produto": "https://www.mercadolivre.com.br/conjunto-assadeiras-6-pecas-com-tampa-vermelha-marinex/p/mlb27411322",
-    "imagem": "img/b61f36418e5ec3da.jpg",
-    "data": "2026-12-18T12:53:48.594Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07mlq34yp",
-    "titulo": "3L DE DOWNY NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 34,
-    "precoAntigo": 71,
-    "cupom": "TAVALENDO20",
-    "link": "https://www.amazon.com.br/dp/B07MLQ34YP?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07mlq34yp",
-    "imagem": "img/c01db55559a2ce57.jpg",
-    "data": "2026-12-18T12:47:41.099Z"
   }
 ]
