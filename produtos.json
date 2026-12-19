@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tablet-positivo-vision-tab-11-com-capa-caneta-4gb-ram-128gb-wi-fi-ac-e-4g-octa-core-13mp-5mp-6000mah-tela-11-full-hd-ips-preto/p/mlb64230396",
+    "titulo": "PROS ARTISTAS DO URUBU",
+    "loja": "Mercado Livre",
+    "preco": 999.99,
+    "precoAntigo": null,
+    "cupom": "MELIGARANTEHOJE",
+    "link": "https://meli.la/2KHjdET",
+    "produto": "https://www.mercadolivre.com.br/tablet-positivo-vision-tab-11-com-capa-caneta-4gb-ram-128gb-wi-fi-ac-e-4g-octa-core-13mp-5mp-6000mah-tela-11-full-hd-ips-preto/p/mlb64230396",
+    "imagem": "img/aadb8a8b39397fcc.jpg",
+    "data": "2026-12-19T20:31:14.916Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5578321092-camisa-oversized-the-boston-camiseta-moda-gringa-estilosa-_jm",
+    "titulo": "OVERSIZED ESTILEIRA PURA",
+    "loja": "Mercado Livre",
+    "preco": 56.3,
+    "precoAntigo": 59.9,
+    "cupom": "",
+    "link": "https://meli.la/1WXnaUM",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5578321092-camisa-oversized-the-boston-camiseta-moda-gringa-estilosa-_jm",
+    "imagem": "img/8fd399e4a37729cc.jpg",
+    "data": "2026-12-19T20:23:49.279Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/panificadora-automatica-master-bread-mondial-branco-700w-npf-54/p/mlb19765771",
     "titulo": "AGORA DA PRA VC COMER PÃO DO DIA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0058gvp9q",
     "imagem": "img/6fec824b5c015957.jpg",
     "data": "2026-12-18T14:54:24.909Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-inteligente-smartwatch-ultra-bazik-prime-s35-ultra-max-masculino-e-feminino-cor-preto-para-android-ios-123-modos-esporte-ip67-47mm/p/mlb51601494",
-    "titulo": "SMARTWATCH PRA ACOMPANHAR SEUS TREINOS COM 123 MODOS ESPORTIVOS",
-    "loja": "Mercado Livre",
-    "preco": 144,
-    "precoAntigo": 269.7,
-    "cupom": "",
-    "link": "https://meli.la/32ZCFfz",
-    "produto": "https://www.mercadolivre.com.br/relogio-inteligente-smartwatch-ultra-bazik-prime-s35-ultra-max-masculino-e-feminino-cor-preto-para-android-ios-123-modos-esporte-ip67-47mm/p/mlb51601494",
-    "imagem": "img/d75bf27876003bba.jpg",
-    "data": "2026-12-18T14:53:47.452Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0d8cm9lnb",
-    "titulo": "MUNIÇÃO PRA SUA NESPRESSO",
-    "loja": "Amazon",
-    "preco": 11,
-    "precoAntigo": 23,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0D8CM9LNB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0d8cm9lnb",
-    "imagem": "img/7540864e383db049.jpg",
-    "data": "2026-12-18T14:42:27.360Z"
   }
 ]
