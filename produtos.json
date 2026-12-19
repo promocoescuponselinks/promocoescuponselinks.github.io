@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d9yqnt3y",
+    "titulo": "PRECINHO NA LAVADORA SAMSUNG",
+    "loja": "Amazon",
+    "preco": 2474,
+    "precoAntigo": 3577,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D9YQNT3Y?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d9yqnt3y",
+    "imagem": "img/b026008ac65d0b39.jpg",
+    "data": "2026-12-19T21:00:31.084Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-2-camisetas-aramis-basic-lisa/up/mlbu5952546794",
+    "titulo": "MINIMALISTA DA ARAMIS",
+    "loja": "Mercado Livre",
+    "preco": 100,
+    "precoAntigo": 499,
+    "cupom": "",
+    "link": "https://meli.la/2DTJDWT",
+    "produto": "https://www.mercadolivre.com.br/kit-2-camisetas-aramis-basic-lisa/up/mlbu5952546794",
+    "imagem": "img/45fa88500f456d73.jpg",
+    "data": "2026-12-19T20:58:15.112Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0bhmdtmym",
+    "titulo": "QUEM TÁ ESPERANDO O VERÃO CHEGAR?",
+    "loja": "Amazon",
+    "preco": 59,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BHMDTMYM?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0bhmdtmym",
+    "imagem": "img/84fc3c3a1002e69f.jpg",
+    "data": "2026-12-19T20:54:31.129Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4172326301-kit-05-tapete-p-banheiro-felpudo-45x70cm-100algodo-oferta-_jm",
     "titulo": "PRA NÃO MOLHAR O BANHEIRO TODO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-com-6-tacas-de-vidro-diamond-luxo-para-agua-e-vinho-330-ml/p/mlb56966780",
     "imagem": "img/93dac912dd4ce046.jpg",
     "data": "2026-12-18T15:21:25.471Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0f7mptrm7",
-    "titulo": "O PRIMO PERDIDO DO YOPRO",
-    "loja": "Amazon",
-    "preco": 52.94,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F7MPTRM7?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0f7mptrm7",
-    "imagem": "img/e4414e7dc1a428ea.jpg",
-    "data": "2026-12-18T15:19:09.864Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/condicionado-split-12000-inverter-s3nq12ja31l-eb2gam1-220v/dp/b0gl9ff7q5",
-    "titulo": "DUAL INVERTER DE 12K DA LB",
-    "loja": "Amazon",
-    "preco": 2526,
-    "precoAntigo": 3188,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GL9FF7Q5?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/condicionado-split-12000-inverter-s3nq12ja31l-eb2gam1-220v/dp/b0gl9ff7q5",
-    "imagem": "img/56edfda38c5ad546.jpg",
-    "data": "2026-12-18T15:16:09.800Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-40-carrinhos-com-friccao-caixa-maleta-organizadora/up/mlbu3787253415",
-    "titulo": "40 CARRINHOS PRA CRIANÇADA BRINCAR",
-    "loja": "Mercado Livre",
-    "preco": 53.88,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/24iauWh",
-    "produto": "https://www.mercadolivre.com.br/kit-40-carrinhos-com-friccao-caixa-maleta-organizadora/up/mlbu3787253415",
-    "imagem": "img/76fb35edd1503d6a.jpg",
-    "data": "2026-12-18T15:11:48.408Z"
   }
 ]
