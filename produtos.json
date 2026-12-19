@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/black-skull-whey-gourmet-chocolate/dp/b0d1lhddxk",
+    "titulo": "NÃO QUERO NENHUM SEGUIDOR COM MENOS DE 40 DE BRAÇO",
+    "loja": "Amazon",
+    "preco": 40,
+    "precoAntigo": 93.77,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D1LHDDXK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/black-skull-whey-gourmet-chocolate/dp/b0d1lhddxk",
+    "imagem": "img/bbf72453a49748a8.jpg",
+    "data": "2026-12-19T01:19:57.157Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fones-de-ouvido-sem-fio-qcy-t13-pro-bluetooth-60-anc-50db-ate-47h-de-autonomia-resistencia-ipx4-contra-respingos-cor-preto/p/mlb74777960",
+    "titulo": "QCY T13 PRO COM CANCELAMENTO DE RUÍDO",
+    "loja": "Mercado Livre",
+    "preco": 174,
+    "precoAntigo": 269,
+    "cupom": "",
+    "link": "https://meli.la/261KcZ2",
+    "produto": "https://www.mercadolivre.com.br/fones-de-ouvido-sem-fio-qcy-t13-pro-bluetooth-60-anc-50db-ate-47h-de-autonomia-resistencia-ipx4-contra-respingos-cor-preto/p/mlb74777960",
+    "imagem": "img/a23cdd664982aa2c.jpg",
+    "data": "2026-12-19T01:19:47.919Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3845301669-cordo-pisca-pisca-natal-100-leds-8-funcoes-10m-fio-verde-_jm",
+    "titulo": "A ÁRVORE BRILHANDO ATÉ O RÉVEILLON 🎄",
+    "loja": "Mercado Livre",
+    "preco": 19.46,
+    "precoAntigo": 49.9,
+    "cupom": "",
+    "link": "https://meli.la/2MDbCwG",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3845301669-cordo-pisca-pisca-natal-100-leds-8-funcoes-10m-fio-verde-_jm",
+    "imagem": "img/7daf846cdd222349.jpg",
+    "data": "2026-12-19T01:15:48.078Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/whiskas-sache-85g-caixa-24-un-sache-para-gatos-mix-frango-atum-carne/p/mlb67318715",
+    "titulo": "O REIZINHO BEM SERVIDO O MÊS TODO",
+    "loja": "Mercado Livre",
+    "preco": 54.32,
+    "precoAntigo": 80,
+    "cupom": "",
+    "link": "https://meli.la/1FaZ576",
+    "produto": "https://www.mercadolivre.com.br/whiskas-sache-85g-caixa-24-un-sache-para-gatos-mix-frango-atum-carne/p/mlb67318715",
+    "imagem": "img/44251e5865f292f3.jpg",
+    "data": "2026-12-19T01:13:48.506Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/compressor-de-ar-digital-portatil-com-auxiliar-de-partida-powerbank-tela-led-mini-bomba-para-carro-moto-e-bola/p/mlb67177589",
     "titulo": "PNEU CHEIO E BATERIA SALVA NA ESTRADA",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3963270299-polo-sem-botao-masculina-minimalista-com-tecido-texturizado-_jm",
     "imagem": "img/6f97130390fcc2ef.jpg",
     "data": "2026-12-17T21:19:53.534Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/refletor-led-200w-holofote-bivolt-prova-dagua-cor-branco-frio-6500k/p/mlb53880377",
-    "titulo": "PERFEITO PARA ÁREAS EXTERNAS",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://meli.la/2QpCWDv",
-    "produto": "https://www.mercadolivre.com.br/refletor-led-200w-holofote-bivolt-prova-dagua-cor-branco-frio-6500k/p/mlb53880377",
-    "imagem": "img/aa3dda14c3145720.jpg",
-    "data": "2026-12-17T21:19:06.887Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/chocolate-leite-nougat-am%c3%aandoas-toblerone/dp/b08566y4q9",
-    "titulo": "APENAS O GOAT DOS CHOCOLATES",
-    "loja": "Amazon",
-    "preco": 22.41,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08566Y4Q9?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/chocolate-leite-nougat-am%c3%aandoas-toblerone/dp/b08566y4q9",
-    "imagem": "img/ca63e026f961bc34.jpg",
-    "data": "2026-12-17T21:17:38.451Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-com-3-camisetas-masculinas-basicas-slim-cor-preto-hering/up/mlbu3343514030",
-    "titulo": "21 CONTO CADA HERING",
-    "loja": "Mercado Livre",
-    "preco": 63,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/2c2mDCt",
-    "produto": "https://www.mercadolivre.com.br/kit-com-3-camisetas-masculinas-basicas-slim-cor-preto-hering/up/mlbu3343514030",
-    "imagem": "img/f804bd749aa92742.jpg",
-    "data": "2026-12-17T21:14:36.877Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-6-meias-termicas-quentes-cano-alto-god-talent/up/mlbu800942938",
-    "titulo": "PARA OS PÉS FRIO DO GRUPO",
-    "loja": "Mercado Livre",
-    "preco": 19,
-    "precoAntigo": 39,
-    "cupom": "",
-    "link": "https://meli.la/1ZtaY5E",
-    "produto": "https://www.mercadolivre.com.br/kit-6-meias-termicas-quentes-cano-alto-god-talent/up/mlbu800942938",
-    "imagem": "img/6ba86237e71af48d.jpg",
-    "data": "2026-12-17T21:07:51.915Z"
   }
 ]
