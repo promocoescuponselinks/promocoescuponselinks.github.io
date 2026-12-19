@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/sab%c3%a3o-l%c3%adquido-omo-puro-cuidado/dp/b08xmb1xfj",
+    "titulo": "5 LITROS PRA LAVAR ROUPA ATÉ DO VIZINHO",
+    "loja": "Amazon",
+    "preco": 54.84,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08XMB1XFJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/sab%c3%a3o-l%c3%adquido-omo-puro-cuidado/dp/b08xmb1xfj",
+    "imagem": "img/56805f363283d9e6.jpg",
+    "data": "2026-12-19T00:40:57.030Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/protetor-solar-facial-antioleosidade-fps60-controle-de-oleosidade-por-12h-efeito-matte-sem-cor-solar-expertise-loreal-paris-40g/p/mlb19859310",
+    "titulo": "PROTEJA ESSE ROSTINHO DO SOL",
+    "loja": "Mercado Livre",
+    "preco": 38,
+    "precoAntigo": 60,
+    "cupom": "",
+    "link": "https://meli.la/2Xa36SQ",
+    "produto": "https://www.mercadolivre.com.br/protetor-solar-facial-antioleosidade-fps60-controle-de-oleosidade-por-12h-efeito-matte-sem-cor-solar-expertise-loreal-paris-40g/p/mlb19859310",
+    "imagem": "img/0550528d5c4c8bb6.jpg",
+    "data": "2026-12-19T00:34:56.503Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-12-meias-unissex-cano-curto-mash/up/mlbu770194372",
     "titulo": "3 CONTO CADA PAR DE MEIA MASH",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0h34mkybt",
     "imagem": "img/633c4288be80c348.jpg",
     "data": "2026-12-17T20:58:06.897Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/ra%c3%a7%c3%a3o-%c3%9amida-gatos-adultos-friskies/dp/b08t22zf9g",
-    "titulo": "SEU GATINHO ME FALOU QUE TA QUERENDO ISSO AQUI",
-    "loja": "Amazon",
-    "preco": 8,
-    "precoAntigo": 34.1,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08T22ZF9G?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/ra%c3%a7%c3%a3o-%c3%9amida-gatos-adultos-friskies/dp/b08t22zf9g",
-    "imagem": "img/1a30392d11c75676.jpg",
-    "data": "2026-12-17T20:57:22.432Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0h37s6y1m",
-    "titulo": "EU TE AMO PRINGLES NACHO, EU TE AMO",
-    "loja": "Amazon",
-    "preco": 19,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H37S6Y1M?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0h37s6y1m",
-    "imagem": "img/eb66545999cce2c4.jpg",
-    "data": "2026-12-17T20:54:23.734Z"
   }
 ]
