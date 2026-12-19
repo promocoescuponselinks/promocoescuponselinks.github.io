@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/jogo-de-mantimento-5-pecas-potes-oficial-oliplast/up/mlbu4825048623",
+    "titulo": "ARROZ E FEIJÃO MERECEM UM POTE",
+    "loja": "Mercado Livre",
+    "preco": 28,
+    "precoAntigo": 60,
+    "cupom": "COMPRAS",
+    "link": "https://meli.la/1dRgu8p",
+    "produto": "https://www.mercadolivre.com.br/jogo-de-mantimento-5-pecas-potes-oficial-oliplast/up/mlbu4825048623",
+    "imagem": "img/4707c3efafb9cb68.jpg",
+    "data": "2026-12-19T22:18:30.610Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/aparelho-de-jantar-e-cha-20-pecas-donna-cena-inglesa-biona/p/mlb33323759",
     "titulo": "ESTOU APAIXONADO POR ESSE MESA POSTA 😍",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b09vn2fcdf",
     "imagem": "img/995b02a3a9748575.jpg",
     "data": "2026-12-18T15:44:39.755Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b07qcvg94q",
-    "titulo": "DA PRA SENTIR O FEDOR DAS TUAS ROUPAS DAQUI...",
-    "loja": "Amazon",
-    "preco": 12.34,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07QCVG94Q?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b07qcvg94q",
-    "imagem": "img/5c1034ea3a280c46.jpg",
-    "data": "2026-12-18T15:43:54.914Z"
   }
 ]
