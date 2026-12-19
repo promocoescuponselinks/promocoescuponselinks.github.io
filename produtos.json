@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dpr95y72",
+    "titulo": "CHEGA DE ARROZ GRUDENTO",
+    "loja": "Amazon",
+    "preco": 118.74,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DPR95Y72?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dpr95y72",
+    "imagem": "img/5c29bec95a7ab5f4.jpg",
+    "data": "2026-12-19T17:29:02.045Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/lava-louca-electrolux-inox-com-programa-lava-e-seca-ls08e-cinza/p/mlb49503931",
+    "titulo": "ADEUS, PILHA DE LOUÇA DEPOIS DA CEIA",
+    "loja": "Mercado Livre",
+    "preco": 1756.55,
+    "precoAntigo": 3179,
+    "cupom": "",
+    "link": "https://meli.la/1f5Vfvn",
+    "produto": "https://www.mercadolivre.com.br/lava-louca-electrolux-inox-com-programa-lava-e-seca-ls08e-cinza/p/mlb49503931",
+    "imagem": "img/24e7816cec138874.jpg",
+    "data": "2026-12-19T17:23:49.323Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cafeteira-espresso-double-digital-oster-cor-prateadopreto/p/mlb35721766",
     "titulo": "ESPRESSO DE CAFETERIA NA SUA COZINHA ☕ com 50% off",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/suporte-articulado-para-monitor-13-a-32-pistao-a-gas-ajustavel-zinnia-nimbo-110-preto/p/mlb50722875",
     "imagem": "img/2b2e40f0cc1961f7.jpg",
     "data": "2026-12-18T12:31:47.266Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6216002052-kit-3-shorts-2-em-1-duplo-bolso-para-academia-treino-corrida-_jm",
-    "titulo": "KIT SHORTS 2 EM 1 COM DUPLO BOLSO 3 UNIDADES POR MENOS DE 65 PRA TU SEMPRE TER PRA TREINAR",
-    "loja": "Mercado Livre",
-    "preco": 64,
-    "precoAntigo": 102,
-    "cupom": "",
-    "link": "https://meli.la/1HXR5nK",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6216002052-kit-3-shorts-2-em-1-duplo-bolso-para-academia-treino-corrida-_jm",
-    "imagem": "img/6fecd03cf35f92ae.jpg",
-    "data": "2026-12-18T12:29:47.209Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/micro-ondas-electrolux-36l-branco-efficient-com-descongelamento-assistido-me36b/p/mlb19790745",
-    "titulo": "MICRO-ONDAS DE 36L QUE CABE O SEU PRATÃO DE PEDREIRO",
-    "loja": "Mercado Livre",
-    "preco": 531,
-    "precoAntigo": 899,
-    "cupom": "VWMELI",
-    "link": "https://meli.la/18fE8iE",
-    "produto": "https://www.mercadolivre.com.br/micro-ondas-electrolux-36l-branco-efficient-com-descongelamento-assistido-me36b/p/mlb19790745",
-    "imagem": "img/48409fd3363f0608.jpg",
-    "data": "2026-12-18T12:25:47.245Z"
   }
 ]
