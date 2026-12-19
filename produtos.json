@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/armani-beauty-perfume-feminino-my-way-eau-de-parfum-refilavel-30ml/p/mlb17941252",
+    "titulo": "MY WAY PRAS MULHERES DECIDIDAS",
+    "loja": "Mercado Livre",
+    "preco": 333.18,
+    "precoAntigo": 649,
+    "cupom": "",
+    "link": "https://meli.la/2aizT7Y",
+    "produto": "https://www.mercadolivre.com.br/armani-beauty-perfume-feminino-my-way-eau-de-parfum-refilavel-30ml/p/mlb17941252",
+    "imagem": "img/d0853d07e716d312.jpg",
+    "data": "2026-12-19T00:05:47.938Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-1611698355-armario-sapateira-organizadora-3-portas-safira-_jm",
+    "titulo": "CHEGA DE DEIXAR TENIS LARGADO EM CASA",
+    "loja": "Mercado Livre",
+    "preco": 179.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2uBcu9V",
+    "produto": "https://produto.mercadolivre.com.br/mlb-1611698355-armario-sapateira-organizadora-3-portas-safira-_jm",
+    "imagem": "img/75ad9ad69cbc626e.jpg",
+    "data": "2026-12-19T00:04:14.662Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07yn9zy5d",
+    "titulo": "LANCHE SEM MAIONESE NÃO EXISTE",
+    "loja": "Amazon",
+    "preco": 9.27,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07YN9ZY5D?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07yn9zy5d",
+    "imagem": "img/a2a2ad5054065dee.jpg",
+    "data": "2026-12-19T00:04:12.276Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/power-bank-20000mah-225w-carga-rapida-com-display-digital-carregador-portatil-carga-rapida-premium-compativel-com-todos-os-celulares-iphone-android-ios-apple-xiaomi-lg-samsung-motorola-marca-davely/p/mlb61496034",
     "titulo": "BATERIA QUE AGUENTA A VIAGEM INTEIRA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/box-bau-casal-colchao-nuvia-airtech-superpocket-ortobom-cinza/p/mlb73437605",
     "imagem": "img/45b0212ceab4c76d.jpg",
     "data": "2026-12-17T20:35:37.424Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0b2kqmtq3",
-    "titulo": "CORRE, MÁSCARA SIÀGE MUITO BARATO",
-    "loja": "Amazon",
-    "preco": 21,
-    "precoAntigo": 75,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0B2KQMTQ3?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0b2kqmtq3",
-    "imagem": "img/de45d0a04ff916f5.jpg",
-    "data": "2026-12-17T20:31:52.043Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-masculina-reserva-dia-dos-pais/up/mlbu4009198759",
-    "titulo": "PRESENTE PRO PAIZÃO",
-    "loja": "Mercado Livre",
-    "preco": 56,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://meli.la/1Zs94uq",
-    "produto": "https://www.mercadolivre.com.br/camiseta-masculina-reserva-dia-dos-pais/up/mlbu4009198759",
-    "imagem": "img/f1524e1cda65cfd1.jpg",
-    "data": "2026-12-17T20:23:36.503Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/shampoo-anticaspa-cabelos-normais-oleosos/dp/b0cz4btryr",
-    "titulo": "SE ESSE NÃO RESOLVER, PODE RASPAR",
-    "loja": "Amazon",
-    "preco": 90,
-    "precoAntigo": 153,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CZ4BTRYR?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/shampoo-anticaspa-cabelos-normais-oleosos/dp/b0cz4btryr",
-    "imagem": "img/921089d4b02ea439.jpg",
-    "data": "2026-12-17T20:18:21.510Z"
   }
 ]
