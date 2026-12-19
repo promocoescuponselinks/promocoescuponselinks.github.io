@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5314583074-sandalia-babuche-antiderrapante-leve-macia-confortavel-_jm",
+    "titulo": "O CROCS DO CLT NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 38,
+    "precoAntigo": 75,
+    "cupom": "",
+    "link": "https://meli.la/1moRPNP",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5314583074-sandalia-babuche-antiderrapante-leve-macia-confortavel-_jm",
+    "imagem": "img/12e58afe96f0fa09.jpg",
+    "data": "2026-12-19T15:40:14.774Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5355418766-kit-6-pecas-de-roupa-infantil-menino-masculino-vero-barato-_jm",
+    "titulo": "SEIS PEÇAS PRO GUARDA-ROUPA DO FILHO",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 81,
+    "cupom": "",
+    "link": "https://meli.la/2hqPmfp",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5355418766-kit-6-pecas-de-roupa-infantil-menino-masculino-vero-barato-_jm",
+    "imagem": "img/3bbad27a41decada.jpg",
+    "data": "2026-12-19T15:37:59.667Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/relogio-technos-masculino-quartzo-grafite-42mm-aco-resistente-agua/p/mlb19563882",
+    "titulo": "VAI DE RELÓGIO NO PULSO OU NÃO?",
+    "loja": "Mercado Livre",
+    "preco": 306,
+    "precoAntigo": 499,
+    "cupom": "EDJKF88",
+    "link": "https://meli.la/28qMfJQ",
+    "produto": "https://www.mercadolivre.com.br/relogio-technos-masculino-quartzo-grafite-42mm-aco-resistente-agua/p/mlb19563882",
+    "imagem": "img/74ee93949605b010.jpg",
+    "data": "2026-12-19T15:31:59.231Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b/p/mlb79391475",
     "titulo": "PREÇÃO NESSE MONITORZÃO 144HZ",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/varientais-certifica%c3%a7%c3%a3o-excellence-ind%c3%bastria-brasileira/dp/b084wlm5tf",
     "imagem": "img/b341515e1d1a5e2d.jpg",
     "data": "2026-12-18T11:34:09.136Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/434200296/8951834003",
-    "titulo": "ESSE TÁ VALENDO",
-    "loja": "Shopee",
-    "preco": 24.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/434200296/8951834003?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/434200296/8951834003",
-    "imagem": "img/fd56853d748ab5ea.jpg",
-    "data": "2026-12-18T11:21:58.366Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08jp61mqm",
-    "titulo": "PROMOÇÃO EXCLUSIVA PRA QUEM FAZ AMOR",
-    "loja": "Amazon",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08JP61MQM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08jp61mqm",
-    "imagem": "img/0c706b0607ec29ca.jpg",
-    "data": "2026-12-18T11:18:24.526Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07f3cjzjw",
-    "titulo": "O URUBU NÃO DEIXA VOCÊ FICAR SEM CABEÇA",
-    "loja": "Amazon",
-    "preco": 37.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07F3CJZJW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07f3cjzjw",
-    "imagem": "img/dbaeef1cc4610f6d.jpg",
-    "data": "2026-12-18T11:13:55.509Z"
   }
 ]
