@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/smart-tv-rig-vizzion-50-4k-led-com-google-tv-e-dolby-audio/p/mlb81048040",
+    "titulo": "CINEMA NA SALA EM 4K",
+    "loja": "Mercado Livre",
+    "preco": 1899,
+    "precoAntigo": 3199,
+    "cupom": "MELIGARANTEHOJE",
+    "link": "https://meli.la/1WpThz4",
+    "produto": "https://www.mercadolivre.com.br/smart-tv-rig-vizzion-50-4k-led-com-google-tv-e-dolby-audio/p/mlb81048040",
+    "imagem": "img/ee0ea12a5da663dc.jpg",
+    "data": "2026-12-19T18:20:45.024Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/smartwatch-samsung-galaxy-fit3-display-16-grafite-promocao/up/mlbu1480098962",
     "titulo": "SEU TREINO MONITORADO NO PULSO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b079vw31sf",
     "imagem": "img/ce4a326a0fcdb1ad.jpg",
     "data": "2026-12-18T12:56:39.518Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0h7t4ndwy",
-    "titulo": "MENOS DE 100 CONTO NO PANETTONE KOPENHAGEN",
-    "loja": "Amazon",
-    "preco": 97,
-    "precoAntigo": 160,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H7T4NDWY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0h7t4ndwy",
-    "imagem": "img/807397131a223bb1.jpg",
-    "data": "2026-12-18T12:55:09.307Z"
   }
 ]
