@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-feminino-leau-de-lily-soleil-75ml-de-o-boticario/p/mlb28535043",
+    "titulo": "SÓ QUERO SEGUIDORA CHEIROSA",
+    "loja": "Mercado Livre",
+    "preco": 154,
+    "precoAntigo": 163,
+    "cupom": "DHIEBAK",
+    "link": "https://meli.la/1WgW8Tn",
+    "produto": "https://www.mercadolivre.com.br/perfume-feminino-leau-de-lily-soleil-75ml-de-o-boticario/p/mlb28535043",
+    "imagem": "img/749d1581864fbc48.jpg",
+    "data": "2026-12-19T13:38:44.027Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-nina-ricci-nina-illusion-eau-de-parfum-80-ml-feminino/p/mlb36415228",
+    "titulo": "PRA QUEM AMA AQUELE CHEIRO FRUTADO",
+    "loja": "Mercado Livre",
+    "preco": 365,
+    "precoAntigo": 699,
+    "cupom": "DHIEBAK",
+    "link": "https://meli.la/1g6vj8t",
+    "produto": "https://www.mercadolivre.com.br/perfume-nina-ricci-nina-illusion-eau-de-parfum-80-ml-feminino/p/mlb36415228",
+    "imagem": "img/8b69569655693089.jpg",
+    "data": "2026-12-19T13:34:58.902Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/panela-eletrica-de-arroz-oster-06l-antiaderente-cinza/p/mlb75820278",
+    "titulo": "FAZER AQUELE ARROZ SOLTINHO",
+    "loja": "Mercado Livre",
+    "preco": 123,
+    "precoAntigo": 143,
+    "cupom": "DHIEBAK",
+    "link": "https://meli.la/2YrGuVf",
+    "produto": "https://www.mercadolivre.com.br/panela-eletrica-de-arroz-oster-06l-antiaderente-cinza/p/mlb75820278",
+    "imagem": "img/c55b920c4d2dcfb6.jpg",
+    "data": "2026-12-19T13:31:58.825Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mesa-pequena-dobravel-camping-aluminio-90x60cm-vira-maleta-branco-the-black-tools/p/mlb63686526",
     "titulo": "VIRA MALETA E VAI PRO CAMPING",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07xqm4ph3",
     "imagem": "img/29916dd29246a346.jpg",
     "data": "2026-12-18T00:10:07.249Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/truss-novo-shampoo-uso-obrigat%c3%b3rio/dp/b0d9yt8fgp",
-    "titulo": "O CERTO É TROUXE",
-    "loja": "Amazon",
-    "preco": 68.97,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0D9YT8FGP?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/truss-novo-shampoo-uso-obrigat%c3%b3rio/dp/b0d9yt8fgp",
-    "imagem": "img/945d1efcdb3a70d1.jpg",
-    "data": "2026-12-18T00:07:52.291Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-break-start-adidas/up/mlbu3950218996",
-    "titulo": "ADIDAS PRA SALVAR SEUS LOOKS",
-    "loja": "Mercado Livre",
-    "preco": 191,
-    "precoAntigo": 399.99,
-    "cupom": "",
-    "link": "https://meli.la/2CDL2zM",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-break-start-adidas/up/mlbu3950218996",
-    "imagem": "img/d50811693aaa3495.jpg",
-    "data": "2026-12-18T00:07:46.534Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/coqueteleira-shaker-academia-600ml-growth-supplements-preto/p/mlb55204584",
-    "titulo": "CHEGA DE WHEY NA XICARA",
-    "loja": "Mercado Livre",
-    "preco": 16.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2iQseBn",
-    "produto": "https://www.mercadolivre.com.br/coqueteleira-shaker-academia-600ml-growth-supplements-preto/p/mlb55204584",
-    "imagem": "img/b244d9b045ad16e8.jpg",
-    "data": "2026-12-18T00:07:06.890Z"
   }
 ]
