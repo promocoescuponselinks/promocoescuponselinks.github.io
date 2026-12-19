@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-1766510443-kit-2-bermudas-jeans-masculina-lycra-elastano-_jm",
+    "titulo": "ESSA QUE O GUSTAVO LIMA USA",
+    "loja": "Mercado Livre",
+    "preco": 77,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/2aCiA6X",
+    "produto": "https://produto.mercadolivre.com.br/mlb-1766510443-kit-2-bermudas-jeans-masculina-lycra-elastano-_jm",
+    "imagem": "img/3dad69bc8e4c96fd.jpg",
+    "data": "2026-12-19T23:35:45.783Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jaqueta-masculina-impermeavel-resistente-ao-frio-puffer/up/mlbu4283668764",
     "titulo": "JAQUETA PRA FUGIR DA CHUVA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/creatina-monohidratada-pura-300g-suplemento-alimentar-sem-sabor/p/mlb50964456",
     "imagem": "img/5653248f21aef98d.jpg",
     "data": "2026-12-18T16:01:49.078Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bone-aba-curva-premium-verao-estilo-old-money-cacife-brand/up/mlbu6309844799",
-    "titulo": "BONÉZIN MÍDIA DEMAIS, tá praticamente dado",
-    "loja": "Mercado Livre",
-    "preco": 63,
-    "precoAntigo": 149,
-    "cupom": "CACIFEVERAO2027",
-    "link": "https://meli.la/273iFGs",
-    "produto": "https://www.mercadolivre.com.br/bone-aba-curva-premium-verao-estilo-old-money-cacife-brand/up/mlbu6309844799",
-    "imagem": "img/9bd0337c4f0eb243.jpg",
-    "data": "2026-12-18T16:00:25.119Z"
   }
 ]
