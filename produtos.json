@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/churrasqueira-portatil-camping-praia-compacta-galvanizada/up/mlbu3487389163",
+    "titulo": "AGORA SÓ FALTA O CHOPP",
+    "loja": "Mercado Livre",
+    "preco": 52,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/2gSjySL",
+    "produto": "https://www.mercadolivre.com.br/churrasqueira-portatil-camping-praia-compacta-galvanizada/up/mlbu3487389163",
+    "imagem": "img/9c02c96dfa03b343.jpg",
+    "data": "2026-12-19T12:47:43.795Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/chave-impacto-martelete-manual-profissional-reversivel-13pc/up/mlbu3872414972",
+    "titulo": "PARAFUSO EMPERRADO NÃO RESISTE A ISSO",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://meli.la/2UnFaPR",
+    "produto": "https://www.mercadolivre.com.br/chave-impacto-martelete-manual-profissional-reversivel-13pc/up/mlbu3872414972",
+    "imagem": "img/5e7ce8bf3db57fbe.jpg",
+    "data": "2026-12-19T12:45:29.289Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/soprador-folha-portatil-velocidade-max-360kmh-bateria-21v/up/mlbu3672217912",
     "titulo": "PRA DEIXAR O QUINTAL LIMPINHO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-com-4-caixas-organizadoras-roupas-intimas-multiuso-guarda-roupa-camisetas-calcas-meia/p/mlb76253344",
     "imagem": "img/50f06dbdbc7c69d8.jpg",
     "data": "2026-12-17T23:34:07.037Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/nestl%c3%a9-cereal-crunch-230g/dp/b0c37n5mwh",
-    "titulo": "O MELHOR CAFÉ DA MANHÃ EXISTENTE",
-    "loja": "Amazon",
-    "preco": 16.79,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C37N5MWH?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/nestl%c3%a9-cereal-crunch-230g/dp/b0c37n5mwh",
-    "imagem": "img/c7ec702c8b08e872.jpg",
-    "data": "2026-12-17T23:31:52.009Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b0d2z4pkr5",
-    "titulo": "O MELHOR CAFÉ DA MANHÃ EXISTENTE",
-    "loja": "Amazon",
-    "preco": 16.55,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0D2Z4PKR5?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b0d2z4pkr5",
-    "imagem": "img/8f2e7eaf02d63ba3.jpg",
-    "data": "2026-12-17T23:28:07.383Z"
   }
 ]
