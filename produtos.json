@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5538382542-conjunto-linho-feminino-camisa-e-short-linha-premium-_jm",
+    "titulo": "CONJUNTO DE LINHO PRAS MENINAS",
+    "loja": "Mercado Livre",
+    "preco": 65,
+    "precoAntigo": 156,
+    "cupom": "",
+    "link": "https://meli.la/2LKMPju",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5538382542-conjunto-linho-feminino-camisa-e-short-linha-premium-_jm",
+    "imagem": "img/752c918f4b29ea6d.jpg",
+    "data": "2026-12-19T11:40:58.722Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-wilson-ace-30-clay-court-p-jogar-tennis-saibro/up/mlbu4021113003",
+    "titulo": "CADÊ OS TENISTAS DO GRUPO?",
+    "loja": "Mercado Livre",
+    "preco": 149,
+    "precoAntigo": 459,
+    "cupom": "",
+    "link": "https://meli.la/2xXcQRB",
+    "produto": "https://www.mercadolivre.com.br/tenis-wilson-ace-30-clay-court-p-jogar-tennis-saibro/up/mlbu4021113003",
+    "imagem": "img/6ea2616ed6d9285c.jpg",
+    "data": "2026-12-19T11:38:44.097Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cp6cr795",
+    "titulo": "PRECINHO NO 15 DA MAÇÃ",
+    "loja": "Amazon",
+    "preco": 3499,
+    "precoAntigo": 5999,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CP6CR795?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cp6cr795",
+    "imagem": "img/c753414e93036066.jpg",
+    "data": "2026-12-19T11:35:45.698Z"
+  },
+  {
     "id": "ae:1005012636332742",
     "titulo": "Conjunto de 7 Cartões Essenciais de Nós para Atividades ao Ar Livre: Guia de 27 Nós Clássi",
     "loja": "AliExpress",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07h15rhf9",
     "imagem": "img/28bff4e1ce1ec86d.jpg",
     "data": "2026-12-17T23:10:52.134Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/aparelho-de-jantar-tramontina-floralis-porcelana-20-pecas/p/mlb44555716",
-    "titulo": "FICA UM CHARME NA MESA POSTA",
-    "loja": "Mercado Livre",
-    "preco": 215,
-    "precoAntigo": 396,
-    "cupom": "",
-    "link": "https://meli.la/2R8qNMb",
-    "produto": "https://www.mercadolivre.com.br/aparelho-de-jantar-tramontina-floralis-porcelana-20-pecas/p/mlb44555716",
-    "imagem": "img/60e1cc2fec200690.jpg",
-    "data": "2026-12-17T23:04:51.997Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-de-pulso-minimalista-old-money-feminino-premium-moda/up/mlbu4355031450",
-    "titulo": "PRESENTE NO PRECINHO, ela vai pensar que você pagou muito caro",
-    "loja": "Mercado Livre",
-    "preco": 63,
-    "precoAntigo": 199,
-    "cupom": "FORTUNAVERAO20",
-    "link": "https://meli.la/33xZFJk",
-    "produto": "https://www.mercadolivre.com.br/relogio-de-pulso-minimalista-old-money-feminino-premium-moda/up/mlbu4355031450",
-    "imagem": "img/8504667094d5f87d.jpg",
-    "data": "2026-12-17T23:01:06.722Z"
-  },
-  {
-    "id": "ae:1005009045275547",
-    "titulo": "90w carregador original turbo carga adaptador para xiaomi 15 ultra 15 14 poco x7 pro f7 pr",
-    "loja": "AliExpress",
-    "preco": 35.69,
-    "precoAntigo": 71.38,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3EIvGqZ",
-    "produto": "ae:1005009045275547",
-    "imagem": "img/4013dd182ed4a6ab.jpg",
-    "data": "2026-12-17T22:51:40.109Z"
   }
 ]
