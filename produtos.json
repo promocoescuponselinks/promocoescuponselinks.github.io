@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0h2ffj23w",
+    "titulo": "TRES MASCARAS PRO CABELO AGRADECER",
+    "loja": "Amazon",
+    "preco": 16,
+    "precoAntigo": 49,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H2FFJ23W?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h2ffj23w",
+    "imagem": "img/d730fb28605ac070.jpg",
+    "data": "2026-12-19T21:16:16.482Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/moletom-masculino-essentials-big-logo-adidas/up/mlbu3564185564",
+    "titulo": "MOLETOM DA ADIDAS PRAS XETZETS",
+    "loja": "Mercado Livre",
+    "preco": 162,
+    "precoAntigo": 299,
+    "cupom": "",
+    "link": "https://meli.la/33waAdF",
+    "produto": "https://www.mercadolivre.com.br/moletom-masculino-essentials-big-logo-adidas/up/mlbu3564185564",
+    "imagem": "img/a49536710c2fe92f.jpg",
+    "data": "2026-12-19T21:14:45.457Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0d9yqnt3y",
     "titulo": "PRECINHO NA LAVADORA SAMSUNG",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b087ngx6nx",
     "imagem": "img/44f9a81f37ab95f9.jpg",
     "data": "2026-12-18T15:22:10.063Z"
-  },
-  {
-    "id": "ae:1005012910575041",
-    "titulo": "Relógio masculino com mostrador em formato de tonneau, pulseira de silicone casual, relógi",
-    "loja": "AliExpress",
-    "preco": 21.99,
-    "precoAntigo": 46.3,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3VSFq1r",
-    "produto": "ae:1005012910575041",
-    "imagem": "img/1582485400bb5de8.jpg",
-    "data": "2026-12-18T15:21:41.081Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-com-6-tacas-de-vidro-diamond-luxo-para-agua-e-vinho-330-ml/p/mlb56966780",
-    "titulo": "MENOS DE 5 CONTO CADA TAÇA",
-    "loja": "Mercado Livre",
-    "preco": 27,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://meli.la/33hDgHW",
-    "produto": "https://www.mercadolivre.com.br/kit-com-6-tacas-de-vidro-diamond-luxo-para-agua-e-vinho-330-ml/p/mlb56966780",
-    "imagem": "img/93dac912dd4ce046.jpg",
-    "data": "2026-12-18T15:21:25.471Z"
   }
 ]
