@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/barra-whey-grego-40g-display-com-12-unidades-morango-com-chantilly-nutrata/p/mlb18723721",
+    "titulo": "PROMETA QUE VC VAI COMER SÓ UM POR DIA",
+    "loja": "Mercado Livre",
+    "preco": 63.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1fbB67R",
+    "produto": "https://www.mercadolivre.com.br/barra-whey-grego-40g-display-com-12-unidades-morango-com-chantilly-nutrata/p/mlb18723721",
+    "imagem": "img/d4dd4c9c643a7c8b.jpg",
+    "data": "2026-12-19T00:42:26.856Z"
+  },
+  {
     "id": "https://www.amazon.com.br/sab%c3%a3o-l%c3%adquido-omo-puro-cuidado/dp/b08xmb1xfj",
     "titulo": "5 LITROS PRA LAVAR ROUPA ATÉ DO VIZINHO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/moletom-com-capuz-essentials-nature-20-graphic-feminino-pum/up/mlbu4371211817",
     "imagem": "img/993d3ce54bda2aec.jpg",
     "data": "2026-12-17T21:01:51.359Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0h34mkybt",
-    "titulo": "FAZER AQUELE ARROZ SOLTINHO 🤌",
-    "loja": "Amazon",
-    "preco": 135,
-    "precoAntigo": 209,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H34MKYBT?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0h34mkybt",
-    "imagem": "img/633c4288be80c348.jpg",
-    "data": "2026-12-17T20:58:06.897Z"
   }
 ]
