@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/627750190/22897502871",
+    "titulo": "PREÇO BOM DEMAIS",
+    "loja": "Shopee",
+    "preco": 54.99,
+    "precoAntigo": 69.61,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/627750190/22897502871?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/627750190/22897502871",
+    "imagem": "img/1a0048a539840fc2.jpg",
+    "data": "2026-12-19T14:35:50.703Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/keune-care-keratin-smooth-mask-50ml/p/mlb49575751",
+    "titulo": "PRA DOMAR O FRIZZ DO DIA A DIA",
+    "loja": "Mercado Livre",
+    "preco": 19,
+    "precoAntigo": 73,
+    "cupom": "",
+    "link": "https://meli.la/2ibmEFy",
+    "produto": "https://www.mercadolivre.com.br/keune-care-keratin-smooth-mask-50ml/p/mlb49575751",
+    "imagem": "img/834a74bcc17515ff.jpg",
+    "data": "2026-12-19T14:31:58.957Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/sanduicheira-e-grill-fama-fgr03a-dupla-resistencia-750w-preto-britania-127v/p/mlb59014519",
     "titulo": "HMMMM MISTÃO NA CHAPA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005013255279958",
     "imagem": "img/2b640c02d52a5c3b.jpg",
     "data": "2026-12-18T03:21:42.631Z"
-  },
-  {
-    "id": "ae:1005006995971056",
-    "titulo": "Pote para Picles com Garfos, Dispensador para Picles e Azeitonas Secas e Moles, Pote em Fo",
-    "loja": "AliExpress",
-    "preco": 45.99,
-    "precoAntigo": 92.01,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3FPQfAN",
-    "produto": "ae:1005006995971056",
-    "imagem": "img/11afcb5861ca1731.jpg",
-    "data": "2026-12-18T01:51:41.710Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gy9wcwl1",
-    "titulo": "SE É COCA ENTÃO É BOA",
-    "loja": "Amazon",
-    "preco": 23.27,
-    "precoAntigo": 40.87,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GY9WCWL1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gy9wcwl1",
-    "imagem": "img/c1d8e606658e816a.jpg",
-    "data": "2026-12-18T01:39:47.300Z"
   }
 ]
