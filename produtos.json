@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/6589647194",
+    "titulo": "CLÁSSICO DE CAPA ALMOFADADA POR 11 CONTO",
+    "loja": "Amazon",
+    "preco": 11,
+    "precoAntigo": 29,
+    "cupom": "PODEM",
+    "link": "https://www.amazon.com.br/dp/6589647194?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/6589647194",
+    "imagem": "img/996efd38ef877f11.jpg",
+    "data": "2026-12-19T19:50:49.207Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dd8nfthm",
+    "titulo": "SEU SINAL PRA COMER MACARRONADA HOJE",
+    "loja": "Amazon",
+    "preco": 11.69,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DD8NFTHM?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dd8nfthm",
+    "imagem": "img/a655b1d21ce28ee9.jpg",
+    "data": "2026-12-19T19:50:45.636Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0f6b9j986",
+    "titulo": "JÁ GARANTE PRO PRÓXIMO ROLE",
+    "loja": "Amazon",
+    "preco": 69,
+    "precoAntigo": 117,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F6B9J986?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f6b9j986",
+    "imagem": "img/c90f44596798634f.jpg",
+    "data": "2026-12-19T19:46:16.060Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cx1tkc62",
+    "titulo": "PRA VOCE FAZER SUAS PROTEINAS LIQUIDAS",
+    "loja": "Amazon",
+    "preco": 136.5,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CX1TKC62?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cx1tkc62",
+    "imagem": "img/ae49139dcf291ff0.jpg",
+    "data": "2026-12-19T19:43:15.321Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/protetor-solar-bastao-fps90-com-cor-3-15g-sallve/p/mlb44868356",
     "titulo": "PROTEÇÃO PRÁTICA QUE CABE NO BOLSO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-6-pote-vidro-porta-temperos-hermetico-cozinha-organiza-v/up/mlbu3880729472",
     "imagem": "img/a09f172959d16bb4.jpg",
     "data": "2026-12-18T14:17:47.369Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/dolce-gabbana-perfume-masculino-pour-homme-edt-75ml/p/mlb3821811",
-    "titulo": "DESIGNER PARCELADINHO, oferta exclusiva meli+",
-    "loja": "Mercado Livre",
-    "preco": 367,
-    "precoAntigo": 829,
-    "cupom": "MELIMAISTEMTEC",
-    "link": "https://www.mercadolivre.com.br/dolce-gabbana-perfume-masculino-pour-homme-edt-75ml/p/MLB3821811?pdp_filters=item_id%3AMLB3353908277&matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://www.mercadolivre.com.br/dolce-gabbana-perfume-masculino-pour-homme-edt-75ml/p/mlb3821811",
-    "imagem": "img/1854c5c4a299aec7.jpg",
-    "data": "2026-12-18T14:16:54.183Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/aspirador-de-agua-e-po-wap-gtw-10-compacto-1400w-10-litros-amarelo/p/mlb8923630",
-    "titulo": "ASPIRADOR DE ÁGUA E PÓ PRA FAXINA PESADA DE FIM DE ANO",
-    "loja": "Mercado Livre",
-    "preco": 266.58,
-    "precoAntigo": 399,
-    "cupom": "",
-    "link": "https://meli.la/1yxNu63",
-    "produto": "https://www.mercadolivre.com.br/aspirador-de-agua-e-po-wap-gtw-10-compacto-1400w-10-litros-amarelo/p/mlb8923630",
-    "imagem": "img/c1e093576a0a1868.jpg",
-    "data": "2026-12-18T14:15:48.446Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camera-tomada-wi-fi-ambiente-interno-app-yoosee/up/mlbu3129550482",
-    "titulo": "CÂMERA PRA TU ACHAR O CACHORRO QUE MIJA NO SEU PORTÃO",
-    "loja": "Mercado Livre",
-    "preco": 68.99,
-    "precoAntigo": 300,
-    "cupom": "",
-    "link": "https://meli.la/2raG6XV",
-    "produto": "https://www.mercadolivre.com.br/camera-tomada-wi-fi-ambiente-interno-app-yoosee/up/mlbu3129550482",
-    "imagem": "img/759f5e983c70d3e9.jpg",
-    "data": "2026-12-18T14:13:48.516Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3401043657-camisetas-raglan-proteco-uv-termica-camisas-dry-fit-voker-_jm",
-    "titulo": "PEITA COM PROTEÇÃO UV",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 52,
-    "cupom": "",
-    "link": "https://meli.la/2QTSxLL",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3401043657-camisetas-raglan-proteco-uv-termica-camisas-dry-fit-voker-_jm",
-    "imagem": "img/f22bd9e79e98f6d4.jpg",
-    "data": "2026-12-18T14:08:42.147Z"
   }
 ]
