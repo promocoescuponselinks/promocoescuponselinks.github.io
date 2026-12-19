@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/eau-de-toilette-lacoste-l1212-blanc-para-homem-100-ml/p/mlb41851395",
+    "titulo": "QUEM AQUI SAI CHEIROSO DE CASA?",
+    "loja": "Mercado Livre",
+    "preco": 367,
+    "precoAntigo": 529,
+    "cupom": "DHIEBAK",
+    "link": "https://meli.la/19VC1m6",
+    "produto": "https://www.mercadolivre.com.br/eau-de-toilette-lacoste-l1212-blanc-para-homem-100-ml/p/mlb41851395",
+    "imagem": "img/ec87d5d07df819a9.jpg",
+    "data": "2026-12-19T13:09:29.415Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3274998198-kit-c12-utensilios-de-cozinha-silicone-cabo-madeira-_jm",
+    "titulo": "12 UTENSÍLIOS DE SILICONE E MADEIRA PRA SUA COZINHA",
+    "loja": "Mercado Livre",
+    "preco": 39,
+    "precoAntigo": 60,
+    "cupom": "",
+    "link": "https://meli.la/2a3HEsR",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3274998198-kit-c12-utensilios-de-cozinha-silicone-cabo-madeira-_jm",
+    "imagem": "img/f20721ee656b3a8b.jpg",
+    "data": "2026-12-19T13:01:48.583Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0ckkrc6qy",
     "titulo": "O TERROR DA STANLEY",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/lo%c3%a7%c3%a3o-hidratante-firmador-400ml-nivea/dp/b07f5rmgyw",
     "imagem": "img/001fe08ff3ee3480.jpg",
     "data": "2026-12-17T23:43:07.454Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/molho-tasty-billy-jack-gramas/dp/b0bvc3mqpn",
-    "titulo": "USO ATÉ NO CAFÉ DA MANHÃ",
-    "loja": "Amazon",
-    "preco": 8.37,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BVC3MQPN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/molho-tasty-billy-jack-gramas/dp/b0bvc3mqpn",
-    "imagem": "img/0b2a28f6000f4d8a.jpg",
-    "data": "2026-12-17T23:40:52.090Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3264891164-calca-legging-trifil-lupo-feminina-fitness-academia-original-_jm",
-    "titulo": "LEGGING DE QUALIDADE MENINAS",
-    "loja": "Mercado Livre",
-    "preco": 75,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/11HZX9v",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3264891164-calca-legging-trifil-lupo-feminina-fitness-academia-original-_jm",
-    "imagem": "img/77dbf90aad2f8d61.jpg",
-    "data": "2026-12-17T23:40:06.763Z"
   }
 ]
