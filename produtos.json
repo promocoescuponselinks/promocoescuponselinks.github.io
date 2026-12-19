@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-12-meias-unissex-cano-curto-mash/up/mlbu770194372",
+    "titulo": "3 CONTO CADA PAR DE MEIA MASH",
+    "loja": "Mercado Livre",
+    "preco": 40,
+    "precoAntigo": 127,
+    "cupom": "",
+    "link": "https://meli.la/2u9PQUH",
+    "produto": "https://www.mercadolivre.com.br/kit-12-meias-unissex-cano-curto-mash/up/mlbu770194372",
+    "imagem": "img/962671361168658b.jpg",
+    "data": "2026-12-19T00:25:11.655Z"
+  },
+  {
+    "id": "ae:1005012061834096",
+    "titulo": "Kit de Ferramentas para Reparação de Carros com 46 Peças, Chave de Torque, Chave de Fenda,",
+    "loja": "AliExpress",
+    "preco": 123.99,
+    "precoAntigo": 247.98,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4DZHgLT",
+    "produto": "ae:1005012061834096",
+    "imagem": "img/ee1a562a335b528a.jpg",
+    "data": "2026-12-19T00:21:40.959Z"
+  },
+  {
     "id": "https://www.amazon.com.br/mixer-power-inox-elgin-lunar/dp/b0dckbmvh9",
     "titulo": "CHEGA DE BATER TUDO NA COLHER DE PAU",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0h37s6y1m",
     "imagem": "img/eb66545999cce2c4.jpg",
     "data": "2026-12-17T20:54:23.734Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cfgdcwsh",
-    "titulo": "PRA VOCÊ QUE TA SE COÇANDO IGUAL CACHORRO 👍",
-    "loja": "Amazon",
-    "preco": 34.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CFGDCWSH?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cfgdcwsh",
-    "imagem": "img/6869eed3547094c9.jpg",
-    "data": "2026-12-17T20:54:21.840Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3831670281-tnis-fila-corrida-preto-feminino-amortecido-leve-_jm",
-    "titulo": "CUSTO x BENEFÍCIO DA FILA",
-    "loja": "Mercado Livre",
-    "preco": 158,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/1jSJrtr",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3831670281-tnis-fila-corrida-preto-feminino-amortecido-leve-_jm",
-    "imagem": "img/d5ab2e841a04c377.jpg",
-    "data": "2026-12-17T20:46:06.581Z"
   }
 ]
