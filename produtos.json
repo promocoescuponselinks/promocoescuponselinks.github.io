@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-2-moletons-careca-paris-flanelado-premium-diversas-cores/up/mlbu4708126548",
+    "titulo": "DOIS MOLETOM FLANELADO POR 36 CADA",
+    "loja": "Mercado Livre",
+    "preco": 73,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/18NGEDP",
+    "produto": "https://www.mercadolivre.com.br/kit-2-moletons-careca-paris-flanelado-premium-diversas-cores/up/mlbu4708126548",
+    "imagem": "img/e0531316b8e1797d.jpg",
+    "data": "2026-12-19T14:13:59.290Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-2198874084-camiseta-tommy-hilfiger-masculina-azul-marinho-original-_jm",
+    "titulo": "TOMMY É DE PATRÃO",
+    "loja": "Mercado Livre",
+    "preco": 145,
+    "precoAntigo": 279,
+    "cupom": "",
+    "link": "https://meli.la/2NgT8qt",
+    "produto": "https://produto.mercadolivre.com.br/mlb-2198874084-camiseta-tommy-hilfiger-masculina-azul-marinho-original-_jm",
+    "imagem": "img/559730deaac8824c.jpg",
+    "data": "2026-12-19T14:12:29.152Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/escova-secadora-alisadora-elgin-agile-glossy-roxo/p/mlb50257453",
     "titulo": "PRECINHO NESSA ESCOVA, oferta exclusiva no APP",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0f1w51rzs",
     "imagem": "img/783cc4c426955b4f.jpg",
     "data": "2026-12-18T01:01:46.914Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/jbl-partybox-bluetooth-auracasttm-prote%c3%a7%c3%a3o/dp/b0h8qhddr7",
-    "titulo": "NOVA PARTYBOX DA JBL",
-    "loja": "Amazon",
-    "preco": 1752,
-    "precoAntigo": 2260,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H8QHDDR7?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/jbl-partybox-bluetooth-auracasttm-prote%c3%a7%c3%a3o/dp/b0h8qhddr7",
-    "imagem": "img/62025c79eeb7fef9.jpg",
-    "data": "2026-12-18T00:55:07.606Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2206088307-camiseta-nike-sportswear-just-do-it-masculina-_jm",
-    "titulo": "CAMISETA \"VAI LÁ E FAZ\"",
-    "loja": "Mercado Livre",
-    "preco": 79.99,
-    "precoAntigo": 129.99,
-    "cupom": "",
-    "link": "https://meli.la/1RbVcx5",
-    "produto": "https://produto.mercadolivre.com.br/mlb-2206088307-camiseta-nike-sportswear-just-do-it-masculina-_jm",
-    "imagem": "img/ae993ec46fa01a8f.jpg",
-    "data": "2026-12-18T00:45:46.542Z"
   }
 ]
