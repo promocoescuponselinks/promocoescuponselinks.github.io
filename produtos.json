@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1719323300/58254063850",
+    "titulo": "PREÇO DE HOJE",
+    "loja": "Shopee",
+    "preco": 54,
+    "precoAntigo": 94.66,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1719323300/58254063850?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1719323300/58254063850",
+    "imagem": "img/cce9ca16ddef83a1.jpg",
+    "data": "2026-12-19T22:48:00.183Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creme-hidratante-corporal-creamy-ceramide-body-cream-400ml/up/mlbu3159347303",
+    "titulo": "CREAMY ARRASA DEMAIS NESSE HIDRATANTE",
+    "loja": "Mercado Livre",
+    "preco": 69.99,
+    "precoAntigo": 76.99,
+    "cupom": "",
+    "link": "https://meli.la/2LV3w2t",
+    "produto": "https://www.mercadolivre.com.br/creme-hidratante-corporal-creamy-ceramide-body-cream-400ml/up/mlbu3159347303",
+    "imagem": "img/4e74bbbfec20f297.jpg",
+    "data": "2026-12-19T22:45:49.654Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/deo-parfum-homem-coragio-elixir-masculino-100ml/p/mlb80572899",
     "titulo": "NINGUÉM RESISTE AO CORAGIO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-1972946124-kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica-_jm",
     "imagem": "img/b9fb155480987590.jpg",
     "data": "2026-12-18T15:55:54.667Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-monohidratada-500g-100-pura-soldiers-nutrition/p/mlb18725308",
-    "titulo": "MEIO QUILO DE CREATINA 100% PURA DA SOLDIERS",
-    "loja": "Mercado Livre",
-    "preco": 44.9,
-    "precoAntigo": 79.9,
-    "cupom": "",
-    "link": "https://meli.la/2NpLM9X",
-    "produto": "https://www.mercadolivre.com.br/creatina-monohidratada-500g-100-pura-soldiers-nutrition/p/mlb18725308",
-    "imagem": "img/7fa2e1be091915ab.jpg",
-    "data": "2026-12-18T15:51:47.683Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/aparelho-de-jantar-solar-16-pecas-em-vidro-opalino-branco-com-pratos-e-bowls-design-liso-e-moderno-para-mesa-posta-resistente-para-usar-no-dia-a-dia/p/mlb71570229",
-    "titulo": "ALEGRIA DE ADULTO É ISSO AQUI",
-    "loja": "Mercado Livre",
-    "preco": 146,
-    "precoAntigo": 219,
-    "cupom": "",
-    "link": "https://meli.la/12ApcXU",
-    "produto": "https://www.mercadolivre.com.br/aparelho-de-jantar-solar-16-pecas-em-vidro-opalino-branco-com-pratos-e-bowls-design-liso-e-moderno-para-mesa-posta-resistente-para-usar-no-dia-a-dia/p/mlb71570229",
-    "imagem": "img/74133f8f4e0f6243.jpg",
-    "data": "2026-12-18T15:46:09.935Z"
   }
 ]
