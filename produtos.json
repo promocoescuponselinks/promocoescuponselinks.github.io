@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005010376378557",
+    "titulo": "Aspirador de Pó Portátil Sem Fio 6000Pa para Carro e Casa, Aspiração a Seco e Líquidos com",
+    "loja": "AliExpress",
+    "preco": 44.69,
+    "precoAntigo": 89.33,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3BCow8l",
+    "produto": "ae:1005010376378557",
+    "imagem": "img/cdfda72cb39e8033.jpg",
+    "data": "2026-12-19T09:21:41.246Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/279362466/58265191669",
     "titulo": "ESSE PREÇO TÁ CERTO",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0g3d1nh7s",
     "imagem": "img/2758bdfe42540cbe.jpg",
     "data": "2026-12-17T22:46:06.992Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/garrafa-termica-inox-900ml-tampa-flip-straw-canudo-com-alca/up/mlbu4608076935",
-    "titulo": "STANLEY DOS HUMILDES",
-    "loja": "Mercado Livre",
-    "preco": 44,
-    "precoAntigo": 128,
-    "cupom": "",
-    "link": "https://meli.la/1LJhtto",
-    "produto": "https://www.mercadolivre.com.br/garrafa-termica-inox-900ml-tampa-flip-straw-canudo-com-alca/up/mlbu4608076935",
-    "imagem": "img/2032330c671ff57c.jpg",
-    "data": "2026-12-17T22:31:07.029Z"
   }
 ]
