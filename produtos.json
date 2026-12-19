@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0bg6d7qvb",
+    "titulo": "VIRA PORTÁTIL PRA LIMPAR O CARRO",
+    "loja": "Amazon",
+    "preco": 99,
+    "precoAntigo": 319,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BG6D7QVB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0bg6d7qvb",
+    "imagem": "img/303c0abdf553a270.jpg",
+    "data": "2026-12-19T12:13:15.120Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/434200296/23997152231",
     "titulo": "ESSE TÁ VALENDO",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mascaras-de-tratamento-nutricao-hidratacao-stages-brae/p/mlb61637361",
     "imagem": "img/d96e90a6242ccaba.jpg",
     "data": "2026-12-17T23:21:46.636Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/guarda-sol-praia-gigante-2-metros-articulavel-protecao-uv-piscina-camping-jardim-verao-cor-vermelho/p/mlb64197028",
-    "titulo": "VOU COMPRAR PRA ALUGAR NA PRAIA",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/1YgtS3j",
-    "produto": "https://www.mercadolivre.com.br/guarda-sol-praia-gigante-2-metros-articulavel-protecao-uv-piscina-camping-jardim-verao-cor-vermelho/p/mlb64197028",
-    "imagem": "img/e15a0d6423cb2f42.jpg",
-    "data": "2026-12-17T23:21:22.148Z"
   }
 ]
