@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3716046226-toalha-de-mesa-retangular-grande-linho-rustico-400-x-140-m-_jm",
+    "titulo": "MESA DA CEIA PRONTA PRA RECEBER TODO MUNDO",
+    "loja": "Mercado Livre",
+    "preco": 48.9,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/2cibUSH",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3716046226-toalha-de-mesa-retangular-grande-linho-rustico-400-x-140-m-_jm",
+    "imagem": "img/5c3801b16342c341.jpg",
+    "data": "2026-12-19T01:39:47.868Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creamy-skincare-protetor-solar-facial-40ml-fps-50-watery-fluid-toque-seco-efeito-matte-rapida-absorcao-resistente-agua-e-suor-formula-inodora-todos-os-tipos-de-pele/p/mlb62536056",
+    "titulo": "PROTEÇÃO SOLAR COM EFEITO MATTE DA CREAMY",
+    "loja": "Mercado Livre",
+    "preco": 59.99,
+    "precoAntigo": 65.99,
+    "cupom": "",
+    "link": "https://meli.la/2fUySoq",
+    "produto": "https://www.mercadolivre.com.br/creamy-skincare-protetor-solar-facial-40ml-fps-50-watery-fluid-toque-seco-efeito-matte-rapida-absorcao-resistente-agua-e-suor-formula-inodora-todos-os-tipos-de-pele/p/mlb62536056",
+    "imagem": "img/19a7d31bcaac98bb.jpg",
+    "data": "2026-12-19T01:37:48.007Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0bbstxv9x",
     "titulo": "SEM DESCULPA PRA FICAR FEDIDO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0f1zhnvwz",
     "imagem": "img/a9bedb9449becd46.jpg",
     "data": "2026-12-17T21:46:07.253Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/deo-colonia-natura-luna-nuit-75ml/p/mlb65283860",
-    "titulo": "NOVO CUPOM NATURA NO MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "NATURA",
-    "link": "https://meli.la/2TzuTSn",
-    "produto": "https://www.mercadolivre.com.br/deo-colonia-natura-luna-nuit-75ml/p/mlb65283860",
-    "imagem": "img/d2e0bc6fc5eb15d7.jpg",
-    "data": "2026-12-17T21:45:46.305Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hf8tzzc8",
-    "titulo": "PREÇÃO NA BALANÇA",
-    "loja": "Amazon",
-    "preco": 13,
-    "precoAntigo": 34,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HF8TZZC8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hf8tzzc8",
-    "imagem": "img/e7a33e267b0278d4.jpg",
-    "data": "2026-12-17T21:43:52.080Z"
   }
 ]
