@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/deo-parfum-homem-coragio-elixir-masculino-100ml/p/mlb80572899",
+    "titulo": "NINGUÉM RESISTE AO CORAGIO",
+    "loja": "Mercado Livre",
+    "preco": 173,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1UaftiY",
+    "produto": "https://www.mercadolivre.com.br/deo-parfum-homem-coragio-elixir-masculino-100ml/p/mlb80572899",
+    "imagem": "img/ef71ad7366ca6fbc.jpg",
+    "data": "2026-12-19T22:37:49.914Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-feminino-eau-de-parfum-fragrancia-floral-oriental-com-notas-de-rosa-negra-orquidea-baunilha-e-patchouli-la-nuit-tresor-lancome-frasco-com-30ml/p/mlb6234314",
+    "titulo": "PERFUME SIMPLESMENTE INISQUECÍVEL",
+    "loja": "Mercado Livre",
+    "preco": 368.86,
+    "precoAntigo": 789,
+    "cupom": "",
+    "link": "https://meli.la/29PVF1X",
+    "produto": "https://www.mercadolivre.com.br/perfume-feminino-eau-de-parfum-fragrancia-floral-oriental-com-notas-de-rosa-negra-orquidea-baunilha-e-patchouli-la-nuit-tresor-lancome-frasco-com-30ml/p/mlb6234314",
+    "imagem": "img/cde8c9d5fc49f1db.jpg",
+    "data": "2026-12-19T22:31:49.490Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jogo-de-mantimento-5-pecas-potes-oficial-oliplast/up/mlbu4825048623",
     "titulo": "ARROZ E FEIJÃO MERECEM UM POTE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/aparelho-de-jantar-solar-16-pecas-em-vidro-opalino-branco-com-pratos-e-bowls-design-liso-e-moderno-para-mesa-posta-resistente-para-usar-no-dia-a-dia/p/mlb71570229",
     "imagem": "img/74133f8f4e0f6243.jpg",
     "data": "2026-12-18T15:46:09.935Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09hwqypm2",
-    "titulo": "VAI COMEÇAR 2027 DE JUBA CUIDADA",
-    "loja": "Amazon",
-    "preco": 25.63,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09HWQYPM2?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09hwqypm2",
-    "imagem": "img/a99bfba7e190b388.jpg",
-    "data": "2026-12-18T15:45:25.555Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09vn2fcdf",
-    "titulo": "PERFUME DE EMPRESÁRIO",
-    "loja": "Amazon",
-    "preco": 386.98,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09VN2FCDF?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09vn2fcdf",
-    "imagem": "img/995b02a3a9748575.jpg",
-    "data": "2026-12-18T15:44:39.755Z"
   }
 ]
