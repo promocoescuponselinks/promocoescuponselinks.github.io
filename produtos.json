@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0b92vqxy8",
+    "titulo": "PRA QUEM TEM PELE DE LIXA",
+    "loja": "Amazon",
+    "preco": 54,
+    "precoAntigo": 122,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0B92VQXY8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0b92vqxy8",
+    "imagem": "img/947002a9db225b3b.jpg",
+    "data": "2026-12-19T21:36:31.294Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-cronograma-capilar-fios-perfeitos-150ml-wella/p/mlb28085965",
+    "titulo": "CRONOGRAMA CAPILAR SEM SAIR DE CASA",
+    "loja": "Mercado Livre",
+    "preco": 287,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://meli.la/1ssw2fo",
+    "produto": "https://www.mercadolivre.com.br/kit-cronograma-capilar-fios-perfeitos-150ml-wella/p/mlb28085965",
+    "imagem": "img/ac6b0314b7c51537.jpg",
+    "data": "2026-12-19T21:35:00.226Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3470488361-calca-feminina-pantalona-duna-wide-leg-cintura-alta-_jm",
+    "titulo": "PANTALONA QUE VOA NO VENTO, 29 CONTO",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://meli.la/1cJCQmd",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3470488361-calca-feminina-pantalona-duna-wide-leg-cintura-alta-_jm",
+    "imagem": "img/d42e76d3e216f513.jpg",
+    "data": "2026-12-19T21:32:45.354Z"
+  },
+  {
     "id": "ae:1005012910377871",
     "titulo": "Luzes de Advertência Sem Fio para Aeronaves, Helicópteros e Motocicletas, Luzes Estroboscó",
     "loja": "AliExpress",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/bicicleta-bmx-pro-x-serie-1-aro-20-quadro-aco-carbono-pretobranco/p/mlb24167726",
     "imagem": "img/fc084e8b01a71784.jpg",
     "data": "2026-12-18T15:31:54.713Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5748008080-kit-3-shorts-masculinos-2-em-1-bermuda-dupla-para-academia-_jm",
-    "titulo": "3 SHORTS DUPLOS PRO TREINO POR 22 CONTO CADA, CORRE",
-    "loja": "Mercado Livre",
-    "preco": 66,
-    "precoAntigo": 128,
-    "cupom": "",
-    "link": "https://meli.la/2y75iVN",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5748008080-kit-3-shorts-masculinos-2-em-1-bermuda-dupla-para-academia-_jm",
-    "imagem": "img/8996e5a789cd9645.jpg",
-    "data": "2026-12-18T15:29:47.704Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1494995608/19399649615",
-    "titulo": "VALE CADA CENTAVO",
-    "loja": "Shopee",
-    "preco": 136,
-    "precoAntigo": 402.38,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1494995608/19399649615?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1494995608/19399649615",
-    "imagem": "img/cc41e4ca91d52b05.jpg",
-    "data": "2026-12-18T15:25:49.563Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3918857007-kit-60-bolas-bolinhas-enfeite-natal-3cm-lisa-fosca-glitter-_jm",
-    "titulo": "AINDA DÁ TEMPO DE DECORAR SUA ÁRVORE",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://meli.la/2fSrxxB",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3918857007-kit-60-bolas-bolinhas-enfeite-natal-3cm-lisa-fosca-glitter-_jm",
-    "imagem": "img/b402048a16242e69.jpg",
-    "data": "2026-12-18T15:23:39.289Z"
   }
 ]
