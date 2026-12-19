@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/mixer-power-inox-elgin-lunar/dp/b0dckbmvh9",
+    "titulo": "CHEGA DE BATER TUDO NA COLHER DE PAU",
+    "loja": "Amazon",
+    "preco": 101.83,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DCKBMVH9?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/mixer-power-inox-elgin-lunar/dp/b0dckbmvh9",
+    "imagem": "img/c1bd92418290c714.jpg",
+    "data": "2026-12-19T00:16:57.071Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/armani-beauty-perfume-feminino-my-way-eau-de-parfum-refilavel-30ml/p/mlb17941252",
     "titulo": "MY WAY PRAS MULHERES DECIDIDAS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3831670281-tnis-fila-corrida-preto-feminino-amortecido-leve-_jm",
     "imagem": "img/d5ab2e841a04c377.jpg",
     "data": "2026-12-17T20:46:06.581Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/box-bau-casal-colchao-nuvia-airtech-superpocket-ortobom-cinza/p/mlb73437605",
-    "titulo": "BOX BAÚ E COLCHÃO CASAL ORTOBOM PARCELADO",
-    "loja": "Mercado Livre",
-    "preco": 1049,
-    "precoAntigo": 2777,
-    "cupom": "",
-    "link": "https://meli.la/15fRMcN",
-    "produto": "https://www.mercadolivre.com.br/box-bau-casal-colchao-nuvia-airtech-superpocket-ortobom-cinza/p/mlb73437605",
-    "imagem": "img/45b0212ceab4c76d.jpg",
-    "data": "2026-12-17T20:35:37.424Z"
   }
 ]
