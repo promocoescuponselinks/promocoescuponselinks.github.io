@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/279362466/58265191669",
+    "titulo": "ESSE PREÇO TÁ CERTO",
+    "loja": "Shopee",
+    "preco": 15.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/279362466/58265191669?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/279362466/58265191669",
+    "imagem": "img/e9787849cbd94485.jpg",
+    "data": "2026-12-19T08:15:50.499Z"
+  },
+  {
     "id": "ae:1005012594260409",
     "titulo": "4k 8mp hd wifi câmera ptz ao ar livre 4mp lente dupla tela ai rastreamento automático câme",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/garrafa-termica-inox-900ml-tampa-flip-straw-canudo-com-alca/up/mlbu4608076935",
     "imagem": "img/2032330c671ff57c.jpg",
     "data": "2026-12-17T22:31:07.029Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/boneco-racing-mclaren-ayrton-senna-funko-pop/up/mlbu2869277440",
-    "titulo": "TEM FÃ DO SENNA NO XET?",
-    "loja": "Mercado Livre",
-    "preco": 65,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/1ZoNDeZ",
-    "produto": "https://www.mercadolivre.com.br/boneco-racing-mclaren-ayrton-senna-funko-pop/up/mlbu2869277440",
-    "imagem": "img/b710c59ab1f91946.jpg",
-    "data": "2026-12-17T22:24:21.450Z"
   }
 ]
