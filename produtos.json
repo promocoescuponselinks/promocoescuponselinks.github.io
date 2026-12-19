@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/natura-deo-parfum-essencial-oud-vanilla-feminino-100ml/p/mlb36061372",
+    "titulo": "BORRIFA UM OUD VANILLA ANTES DE SAIR",
+    "loja": "Mercado Livre",
+    "preco": 125,
+    "precoAntigo": 289,
+    "cupom": "DHIEBAK",
+    "link": "https://meli.la/1hdZj33",
+    "produto": "https://www.mercadolivre.com.br/natura-deo-parfum-essencial-oud-vanilla-feminino-100ml/p/mlb36061372",
+    "imagem": "img/2db6fc7345a3663e.jpg",
+    "data": "2026-12-19T13:20:43.940Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/1-million-rabanne-masculino-edt-100ml-travel-10ml/p/mlb75875306",
+    "titulo": "O CHEIRO QUE ENTRA ANTES DE VOCÊ",
+    "loja": "Mercado Livre",
+    "preco": 482,
+    "precoAntigo": 769,
+    "cupom": "DHIEBAK",
+    "link": "https://meli.la/1tbKZFz",
+    "produto": "https://www.mercadolivre.com.br/1-million-rabanne-masculino-edt-100ml-travel-10ml/p/mlb75875306",
+    "imagem": "img/c78fe27f4e9e9d82.jpg",
+    "data": "2026-12-19T13:13:58.888Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/eau-de-toilette-lacoste-l1212-blanc-para-homem-100-ml/p/mlb41851395",
     "titulo": "QUEM AQUI SAI CHEIROSO DE CASA?",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07gtlkmf5",
     "imagem": "img/bd6af105f8304c86.jpg",
     "data": "2026-12-17T23:57:22.619Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0chzblsrq",
-    "titulo": "ISSO AQUI E UM ENERGÉTICO, MIM ESQUECE",
-    "loja": "Amazon",
-    "preco": 16.29,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CHZBLSRQ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0chzblsrq",
-    "imagem": "img/d402f852335479c7.jpg",
-    "data": "2026-12-17T23:45:22.514Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/lo%c3%a7%c3%a3o-hidratante-firmador-400ml-nivea/dp/b07f5rmgyw",
-    "titulo": "O INIMIGO DA PELE SECA",
-    "loja": "Amazon",
-    "preco": 24.1,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07F5RMGYW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/lo%c3%a7%c3%a3o-hidratante-firmador-400ml-nivea/dp/b07f5rmgyw",
-    "imagem": "img/001fe08ff3ee3480.jpg",
-    "data": "2026-12-17T23:43:07.454Z"
   }
 ]
