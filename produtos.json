@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/432069203/58206129432",
+    "titulo": "TÁ DADO",
+    "loja": "Shopee",
+    "preco": 49.9,
+    "precoAntigo": 118.81,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/432069203/58206129432?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/432069203/58206129432",
+    "imagem": "img/40e6b5708fd4a27c.jpg",
+    "data": "2026-12-19T07:45:58.341Z"
+  },
+  {
     "id": "ae:1005011653807638",
     "titulo": "Teclado Mecânico de 9 Teclas Sem Luz, Brinquedo Anti-stress, Botão DIY, Keycap, Chaveiro F",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-7770166304-polo-piquet-com-boto-polo-wear-_jm",
     "imagem": "img/ada4829e55271d5c.jpg",
     "data": "2026-12-17T22:17:40.469Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/b",
-    "titulo": "Resgate após concluir as missões",
-    "loja": "Amazon",
-    "preco": 20,
-    "precoAntigo": 60,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/b?node=223186555011&btn_type=ss&btn_ref=srctok-3a1a83b4ea85d5d2&tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/b",
-    "imagem": "img/4066168f9e1e328c.jpg",
-    "data": "2026-12-17T22:17:38.603Z"
   }
 ]
