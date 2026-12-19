@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4959032422-kit2-camisa-polo-masculina-premium-piquer-poliester-varias-_jm",
+    "titulo": "ALINHADO DA CEIA AO RÉVEILLON",
+    "loja": "Mercado Livre",
+    "preco": 61.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2H2UhP9",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4959032422-kit2-camisa-polo-masculina-premium-piquer-poliester-varias-_jm",
+    "imagem": "img/f69297696b9f9de3.jpg",
+    "data": "2026-12-19T18:47:49.063Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jogo-de-panelas-antiaderente-ceramica-gas-inducao-10-pecas/up/mlbu3552047602",
+    "titulo": "JA TÔ FICANDO BOM NESSE JOGO",
+    "loja": "Mercado Livre",
+    "preco": 362.15,
+    "precoAntigo": null,
+    "cupom": "MELIGARANTEHOJE",
+    "link": "https://meli.la/2fTBLgC",
+    "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-antiaderente-ceramica-gas-inducao-10-pecas/up/mlbu3552047602",
+    "imagem": "img/268e3ccbae19e03e.jpg",
+    "data": "2026-12-19T18:45:30.146Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-sauvage-eau-de-toilette-dior-masculino/up/mlbu6011584687",
     "titulo": "SAUVAGE NA PROMO, oferta exclusiva meli+",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0gfgbvrlk",
     "imagem": "img/6c8c190e3590823c.jpg",
     "data": "2026-12-18T13:43:09.326Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b004q47n5g",
-    "titulo": "ÁGUA DE BANDIDO PRO FIM DE ANO",
-    "loja": "Amazon",
-    "preco": 74,
-    "precoAntigo": 115,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B004Q47N5G?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b004q47n5g",
-    "imagem": "img/137d58fa9e6197b4.jpg",
-    "data": "2026-12-18T13:34:54.797Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0h1t7241z",
-    "titulo": "A CASA QUE EU AINDA CONSIGO COMPRAR, o sonho da sua pequena parcelado",
-    "loja": "Amazon",
-    "preco": 1699,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H1T7241Z?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0h1t7241z",
-    "imagem": "img/974df2d1c7906ed3.jpg",
-    "data": "2026-12-18T13:23:39.725Z"
   }
 ]
