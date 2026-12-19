@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0050eb0q4",
+    "titulo": "MONTBLANC LENDÁRIO",
+    "loja": "Amazon",
+    "preco": 359,
+    "precoAntigo": 809,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0050EB0Q4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0050eb0q4",
+    "imagem": "img/6dc2866200ca0ea0.jpg",
+    "data": "2026-12-19T19:07:16.280Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4878418633-ventilador-de-teto-42-silencioso-com-lmpada-controle-5pas-_jm",
     "titulo": "DORMIR COM VENTILADOR NO SILENCIOSO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005008721341343",
     "imagem": "img/02eb4a1e585f4f1f.jpg",
     "data": "2026-12-18T13:51:41.209Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/desodorante-colonia-jequiti-star-wars-darth-vader-45ml/p/mlb62426049",
-    "titulo": "O LADO SOMBRIO DO CHEIRO COM O DARTH VADER DA JEQUITI",
-    "loja": "Mercado Livre",
-    "preco": 34,
-    "precoAntigo": 89.9,
-    "cupom": "",
-    "link": "https://meli.la/1jJzeGj",
-    "produto": "https://www.mercadolivre.com.br/desodorante-colonia-jequiti-star-wars-darth-vader-45ml/p/mlb62426049",
-    "imagem": "img/3403109bcd7e600c.jpg",
-    "data": "2026-12-18T13:49:47.422Z"
   }
 ]
