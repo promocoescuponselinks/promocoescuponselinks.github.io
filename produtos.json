@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fbdlylsz",
+    "titulo": "PRA PELE QUE RESSECA NO INVERNO",
+    "loja": "Amazon",
+    "preco": 33,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FBDLYLSZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fbdlylsz",
+    "imagem": "img/d8a6c8c3d120b184.jpg",
+    "data": "2026-12-20T15:05:06.622Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/furadeira-parafusadeira-bateria-kit-wap-bpf-12k3-black/p/mlb38404757",
     "titulo": "DURMO COM A MINHA DEBAIXO DO TRAVESSEIRO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-brae-stages-hydration-shampoo-condicionador-mascara/p/mlb38284885",
     "imagem": "img/fd53d9c56e3de048.jpg",
     "data": "2026-12-18T18:55:55.711Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cfsdvhfr",
-    "titulo": "PRA NÃO FALTAR PAPEL TOALHA",
-    "loja": "Amazon",
-    "preco": 29.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CFSDVHFR?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cfsdvhfr",
-    "imagem": "img/b3e77772d7c1e3fd.jpg",
-    "data": "2026-12-18T18:53:50.407Z"
   }
 ]
