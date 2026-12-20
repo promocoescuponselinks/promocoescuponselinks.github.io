@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08bzsrzgs",
+    "titulo": "WHEY SABOR CHOCOLATE E AVELÃ, VAI ENCARAR?",
+    "loja": "Amazon",
+    "preco": 227,
+    "precoAntigo": 466,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08BZSRZGS?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08bzsrzgs",
+    "imagem": "img/69a0f2636c9d0ada.jpg",
+    "data": "2026-12-20T23:50:06.532Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/hidratante-antioleosidade-40g-sallve/p/mlb46937778",
+    "titulo": "PRA QUEM BRILHA SÓ NO ESPELHO",
+    "loja": "Mercado Livre",
+    "preco": 37,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2gdT5pZ",
+    "produto": "https://www.mercadolivre.com.br/hidratante-antioleosidade-40g-sallve/p/mlb46937778",
+    "imagem": "img/2b7b2c007cc37e26.jpg",
+    "data": "2026-12-20T23:44:49.670Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1219045536/49267919798",
     "titulo": "SUA SALA TÁ PEDINDO UM CHARME",
     "loja": "Shopee",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/whiskas-sache-85g-caixa-24-un-sache-para-gatos-mix-frango-atum-carne/p/mlb67318715",
     "imagem": "img/44251e5865f292f3.jpg",
     "data": "2026-12-19T01:13:48.506Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/compressor-de-ar-digital-portatil-com-auxiliar-de-partida-powerbank-tela-led-mini-bomba-para-carro-moto-e-bola/p/mlb67177589",
-    "titulo": "PNEU CHEIO E BATERIA SALVA NA ESTRADA",
-    "loja": "Mercado Livre",
-    "preco": 153.99,
-    "precoAntigo": 439.98,
-    "cupom": "",
-    "link": "https://meli.la/128A631",
-    "produto": "https://www.mercadolivre.com.br/compressor-de-ar-digital-portatil-com-auxiliar-de-partida-powerbank-tela-led-mini-bomba-para-carro-moto-e-bola/p/mlb67177589",
-    "imagem": "img/40c8f7812eb4be9c.jpg",
-    "data": "2026-12-19T00:51:48.053Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/barra-whey-grego-40g-display-com-12-unidades-morango-com-chantilly-nutrata/p/mlb18723721",
-    "titulo": "PROMETA QUE VC VAI COMER SÓ UM POR DIA",
-    "loja": "Mercado Livre",
-    "preco": 63.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1fbB67R",
-    "produto": "https://www.mercadolivre.com.br/barra-whey-grego-40g-display-com-12-unidades-morango-com-chantilly-nutrata/p/mlb18723721",
-    "imagem": "img/d4dd4c9c643a7c8b.jpg",
-    "data": "2026-12-19T00:42:26.856Z"
   }
 ]
