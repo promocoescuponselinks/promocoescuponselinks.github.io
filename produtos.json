@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-2-chinelos-antiderrapantes-polo-wear-original/up/mlbu3787539971",
+    "titulo": "MELHOR QUE ANDAR DESCALÇO",
+    "loja": "Mercado Livre",
+    "preco": 44,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/13CaJub",
+    "produto": "https://www.mercadolivre.com.br/kit-2-chinelos-antiderrapantes-polo-wear-original/up/mlbu3787539971",
+    "imagem": "img/ece21fbf002bee47.jpg",
+    "data": "2026-12-20T13:19:17.720Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cz9nmbnl",
+    "titulo": "CORPO E ROSTO PROTEGIDOS NO FPS 50",
+    "loja": "Amazon",
+    "preco": 50,
+    "precoAntigo": 139,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CZ9NMBNL?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cz9nmbnl",
+    "imagem": "img/949b00428d7c3bb2.jpg",
+    "data": "2026-12-20T13:13:19.235Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1921399168/58269277355",
     "titulo": "PEGA ESSE",
     "loja": "Shopee",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5755209454-vestido-feminino-midi-florido-acinturado-camponesa-leve-_jm",
     "imagem": "img/77c8b0f4dee30061.jpg",
     "data": "2026-12-18T17:05:47.542Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bicicleta-eletrica-500w-48v-bateria-de-litio-dobravel-com-banco-bau-traseiro-farol-freio-hidraulico-aro-14-velocidade-32kmh-autonomia-ate-25km-preta-mobilidade-urbana/p/mlb80325090",
-    "titulo": "CHEGA DE PEGAR UBER",
-    "loja": "Mercado Livre",
-    "preco": 2549,
-    "precoAntigo": null,
-    "cupom": "MELIMAISTEMTEC",
-    "link": "https://meli.la/1twUzZm",
-    "produto": "https://www.mercadolivre.com.br/bicicleta-eletrica-500w-48v-bateria-de-litio-dobravel-com-banco-bau-traseiro-farol-freio-hidraulico-aro-14-velocidade-32kmh-autonomia-ate-25km-preta-mobilidade-urbana/p/mlb80325090",
-    "imagem": "img/0f8c342be104670a.jpg",
-    "data": "2026-12-18T17:05:40.745Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smartwatch-s10-serie-10-relogio-digital-masculino-feminino-resistente-a-agua-caixa-preta-com-2-pulseiras-smartwatch-completo-compativel-android-e-ios-monitor-atividades-3-tech-preto-liso/p/mlb64997788",
-    "titulo": "CORRE, PRECINHO NO SMARTWATCH CUSTO BENEFÍCIO",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 183,
-    "cupom": "",
-    "link": "https://meli.la/1Btd78a",
-    "produto": "https://www.mercadolivre.com.br/smartwatch-s10-serie-10-relogio-digital-masculino-feminino-resistente-a-agua-caixa-preta-com-2-pulseiras-smartwatch-completo-compativel-android-e-ios-monitor-atividades-3-tech-preto-liso/p/mlb64997788",
-    "imagem": "img/69102395b5bd6e7a.jpg",
-    "data": "2026-12-18T17:01:52.695Z"
   }
 ]
