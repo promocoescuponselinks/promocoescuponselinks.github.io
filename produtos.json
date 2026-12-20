@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/processador-de-alimentos-philco-420w-500ml-com-pulsar-compacto-pmn04a/p/mlb49951212",
+    "titulo": "FICA MUITO MAIS FÁCIL COZINHAR COM ISSO AQUI",
+    "loja": "Mercado Livre",
+    "preco": 124.7,
+    "precoAntigo": 146.12,
+    "cupom": "",
+    "link": "https://meli.la/1Bi2Dds",
+    "produto": "https://www.mercadolivre.com.br/processador-de-alimentos-philco-420w-500ml-com-pulsar-compacto-pmn04a/p/mlb49951212",
+    "imagem": "img/10cba66ef8250f26.jpg",
+    "data": "2026-12-20T19:33:50.642Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1632861524/58268087574",
+    "titulo": "VALE CADA CENTAVO",
+    "loja": "Shopee",
+    "preco": 58,
+    "precoAntigo": 99.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1632861524/58268087574?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1632861524/58268087574",
+    "imagem": "img/029b61caf7bd5c11.jpg",
+    "data": "2026-12-20T19:31:53.132Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4089204371-sueter-masculino-l-tricot-manga-longa-xadrez-blusa-de-frio-_jm",
     "titulo": "VAI FICAR ELEGANTE E QUENTINHO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0g4xfbynd",
     "imagem": "img/7668a3da06163afb.jpg",
     "data": "2026-12-18T20:39:26.544Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-s10-fe-wifi-128gb-8gb-tela-109-90hz-s-pen-e-capa-inclusas-cinza/p/mlb47885021",
-    "titulo": "TELONA DE CINEMA NESSE TABLET DA SAMSUNG",
-    "loja": "Mercado Livre",
-    "preco": 2666,
-    "precoAntigo": 4799,
-    "cupom": "",
-    "link": "https://meli.la/2xJsoCP",
-    "produto": "https://www.mercadolivre.com.br/tablet-samsung-galaxy-tab-s10-fe-wifi-128gb-8gb-tela-109-90hz-s-pen-e-capa-inclusas-cinza/p/mlb47885021",
-    "imagem": "img/7cb130d3e5316064.jpg",
-    "data": "2026-12-18T20:31:47.547Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0g2syfr2f",
-    "titulo": "O MAIS PERTO QUE VC VAI CHEGAR DO RAYQUAZA",
-    "loja": "Amazon",
-    "preco": 699,
-    "precoAntigo": 1100,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0G2SYFR2F?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0g2syfr2f",
-    "imagem": "img/d19f3ab740c4a277.jpg",
-    "data": "2026-12-18T20:31:11.423Z"
   }
 ]
