@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0djftj6lx",
+    "titulo": "HORA DE TROCAR O MOTOG COM TELA TRINCADA",
+    "loja": "Amazon",
+    "preco": 4049,
+    "precoAntigo": 6799,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DJFTJ6LX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0djftj6lx",
+    "imagem": "img/a8b736df0c93726a.jpg",
+    "data": "2026-12-20T14:26:48.932Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5393345993-kit-4-shorts-de-linho-bermuda-vero-mascuulino-_jm",
+    "titulo": "LINHO PRO CALOR, QUATRO DE UMA VEZ",
+    "loja": "Mercado Livre",
+    "preco": 23,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://meli.la/33pAnNk",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5393345993-kit-4-shorts-de-linho-bermuda-vero-mascuulino-_jm",
+    "imagem": "img/ee39a757b86f5199.jpg",
+    "data": "2026-12-20T14:23:03.134Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/barra-de-proteina-mu-chocowheyfer-baunilha-12-un/p/mlb19550547",
     "titulo": "O WAFER QUE CABE NO TREINO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-8-potes-hermetico-starhouse-mantimentos-quadrado-cozinha-super-vedacao-lavavel-livre-de-bpa-transparente/p/mlb74346039",
     "imagem": "img/591950f640f95dbe.jpg",
     "data": "2026-12-18T18:39:25.929Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/presente-celebre-agora-feminino-o-boticario/p/mlb59112943",
-    "titulo": "PRESENTE DE NATAL BARATO",
-    "loja": "Mercado Livre",
-    "preco": 95,
-    "precoAntigo": 149,
-    "cupom": "MELI427",
-    "link": "https://meli.la/1ipPC4N",
-    "produto": "https://www.mercadolivre.com.br/presente-celebre-agora-feminino-o-boticario/p/mlb59112943",
-    "imagem": "img/6e63c926edff68f6.jpg",
-    "data": "2026-12-18T18:35:40.597Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3676440389-polo-masculina-lacoste-original-_jm",
-    "titulo": "ESSA POLO TÁ FAMOSA",
-    "loja": "Mercado Livre",
-    "preco": 195,
-    "precoAntigo": 499,
-    "cupom": "VSUIKEN",
-    "link": "https://meli.la/2C4vTCR",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3676440389-polo-masculina-lacoste-original-_jm",
-    "imagem": "img/ed3363cc664196c0.jpg",
-    "data": "2026-12-18T18:34:55.551Z"
   }
 ]
