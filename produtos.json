@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b00xtzxc5s",
+    "titulo": "PRO CABELO QUE PEDE SOCORRO",
+    "loja": "Amazon",
+    "preco": 106,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00XTZXC5S?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b00xtzxc5s",
+    "imagem": "img/5e2d4a8204e833ef.jpg",
+    "data": "2026-12-20T22:17:50.977Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/body-splash-intense-goat-by-matheus-ueta-200ml-barbours/p/mlb88690260",
+    "titulo": "BORRIFA ANTES DE SAIR DE CASA",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2kVu1HC",
+    "produto": "https://www.mercadolivre.com.br/body-splash-intense-goat-by-matheus-ueta-200ml-barbours/p/mlb88690260",
+    "imagem": "img/51865168cb0d3bd1.jpg",
+    "data": "2026-12-20T22:14:49.370Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s25-ultra-5g-256gb-12gb-cam-quad-titanium-black/p/mlb45517552",
     "titulo": "GALAXY S25 ULTRA TOP DE LINHA 45% OFF",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/creme-avel%c3%a3-cacau-zero-flormel/dp/b07xshscgn",
     "imagem": "img/73619bbe6386f7a5.jpg",
     "data": "2026-12-18T22:53:42.834Z"
-  },
-  {
-    "id": "ae:1005009384540371",
-    "titulo": "Espátula Raspadora de Cozinha com Lâmina Macia e Escova para Limpeza de Panelas, Utensílio",
-    "loja": "AliExpress",
-    "preco": 12.32,
-    "precoAntigo": 25.67,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c2vcvX6H",
-    "produto": "ae:1005009384540371",
-    "imagem": "img/ce71307b55df34c0.jpg",
-    "data": "2026-12-18T22:51:41.028Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1063238683/23794696993",
-    "titulo": "TÁ DADO",
-    "loja": "Shopee",
-    "preco": 17.96,
-    "precoAntigo": 39.91,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1063238683/23794696993?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1063238683/23794696993",
-    "imagem": "img/39a472c2b87ebc3a.jpg",
-    "data": "2026-12-18T22:49:49.817Z"
   }
 ]
