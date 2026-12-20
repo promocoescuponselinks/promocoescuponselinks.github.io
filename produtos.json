@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5697125202-kit-3-calca-jeans-masculina-skinny-costura-reforcada-_jm",
+    "titulo": "TROQUE AGORA SUA JEANS VELHA",
+    "loja": "Mercado Livre",
+    "preco": 116,
+    "precoAntigo": 227,
+    "cupom": "",
+    "link": "https://meli.la/2PiyxgJ",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5697125202-kit-3-calca-jeans-masculina-skinny-costura-reforcada-_jm",
+    "imagem": "img/77457ff632bbc9bf.jpg",
+    "data": "2026-12-20T20:59:49.061Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-brae-stages-by-bruna-tavares-shampoo-250ml-cond-250ml-mascara-200g/p/mlb66440883",
     "titulo": "SEU CABELO VAI AGRADECER ESSE TRIO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-4-cuecas-boxer-zorba-masculino-871/up/mlbu4246121772",
     "imagem": "img/b62a9d3fc2a681d0.jpg",
     "data": "2026-12-18T21:53:41.337Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07g56xf47",
-    "titulo": "CUIDADO COM AS ESFERAS DO DRAGÃO",
-    "loja": "Amazon",
-    "preco": 89.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07G56XF47?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07g56xf47",
-    "imagem": "img/4623555c89b596de.jpg",
-    "data": "2026-12-18T21:46:11.614Z"
   }
 ]
