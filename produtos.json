@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fms84rfj",
+    "titulo": "O DELOREAN TÁ NA PROMO HOJE",
+    "loja": "Amazon",
+    "preco": 177,
+    "precoAntigo": 249,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FMS84RFJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fms84rfj",
+    "imagem": "img/799f80e4383a4fc4.jpg",
+    "data": "2026-12-19T23:54:31.768Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/whey-protein-profit-100-quality-concentrate-em-po-sabor-chocolate-x-900g/p/mlb42447159",
     "titulo": "SHAKE DEPOIS DO TREINO, SABOR CHOCOLATE",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/shampoo-lava-auto-com-cera-automotivo-neutro-concentrado-5l/p/mlb39472634",
     "imagem": "img/fa9274aeb4cd90e4.jpg",
     "data": "2026-12-18T16:17:47.926Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/caf%c3%a9-arara-orfeu-gr%c3%a3os-arabica/dp/b0cpqs1lks",
-    "titulo": "ADULTO NÃO FICA SEM CAFÉ",
-    "loja": "Amazon",
-    "preco": 31.49,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CPQS1LKS?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/caf%c3%a9-arara-orfeu-gr%c3%a3os-arabica/dp/b0cpqs1lks",
-    "imagem": "img/1747e40089cfd5d9.jpg",
-    "data": "2026-12-18T16:13:55.121Z"
   }
 ]
