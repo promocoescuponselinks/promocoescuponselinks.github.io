@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08t6kmbxk",
+    "titulo": "DUAS CREATINAS DA MAX NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 34,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08T6KMBXK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08t6kmbxk",
+    "imagem": "img/97320ae5c163d956.jpg",
+    "data": "2026-12-20T17:50:05.286Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/body-splash-natura-tododia-roma-e-amendoas-glaceadas-200ml/p/mlb62065417",
+    "titulo": "PERFUMINHO LEVE PRO DIA INTEIRO",
+    "loja": "Mercado Livre",
+    "preco": 49.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1A27cC1",
+    "produto": "https://www.mercadolivre.com.br/body-splash-natura-tododia-roma-e-amendoas-glaceadas-200ml/p/mlb62065417",
+    "imagem": "img/88356fe77d55f59f.jpg",
+    "data": "2026-12-20T17:45:50.608Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/deo-parfum-feminino-una-elegance/p/mlb79764570",
     "titulo": "TEM MULHER ELEGANTE NO XET?",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/calca-legging-fitness-polo-wear/up/mlbu4205233108",
     "imagem": "img/a5ab72b5d8c9c13d.jpg",
     "data": "2026-12-18T20:13:55.972Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4387699291-tnis-sandrini-axys-onyx-masculino-street-skate-_jm",
-    "titulo": "SKATISTAS  🤝 SANDRINI",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": 202,
-    "cupom": "",
-    "link": "https://meli.la/1WYa6N7",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4387699291-tnis-sandrini-axys-onyx-masculino-street-skate-_jm",
-    "imagem": "img/c297168715760d82.jpg",
-    "data": "2026-12-18T20:11:42.041Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5345093980-regata-masculina-oversized-macho-muscle-100-algodo-_jm",
-    "titulo": "OVERSIZED NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 26,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/1xURytM",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5345093980-regata-masculina-oversized-macho-muscle-100-algodo-_jm",
-    "imagem": "img/f0f0f34a8d616dde.jpg",
-    "data": "2026-12-18T20:04:11.120Z"
   }
 ]
