@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/caf%c3%a9-sol%c3%bavel-original-nescaf%c3%a9-100g/dp/b000oj451w",
+    "titulo": "SEM CAFÉ MEU DIA NEM COMEÇA",
+    "loja": "Amazon",
+    "preco": 23.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B000OJ451W?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/caf%c3%a9-sol%c3%bavel-original-nescaf%c3%a9-100g/dp/b000oj451w",
+    "imagem": "img/b1d5c270b8d1e839.jpg",
+    "data": "2026-12-20T17:14:04.075Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3963819178-sapatnis-lacoste-europa-casual-_jm",
     "titulo": "SAPATENIS QUE VAI DO TRABALHO AO BAR",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/aparador-de-pelos-super-groom-06-mondial-bivolt-bg-04/p/mlb54944960",
     "imagem": "img/eae9e80a875f43a9.jpg",
     "data": "2026-12-18T19:57:25.820Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-5-sacos-protetores-para-lavar-roupas-delicadas-com-ziper-de-nailon/p/mlb68602042",
-    "titulo": "AGORA SUAS ROUPAS DURAM UMA VIDA",
-    "loja": "Mercado Livre",
-    "preco": 27,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://meli.la/1H9LZEj",
-    "produto": "https://www.mercadolivre.com.br/kit-5-sacos-protetores-para-lavar-roupas-delicadas-com-ziper-de-nailon/p/mlb68602042",
-    "imagem": "img/f6968e8029d03408.jpg",
-    "data": "2026-12-18T19:55:10.886Z"
   }
 ]
