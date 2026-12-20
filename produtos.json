@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/205598859/16804675335",
+    "titulo": "ESSE PREÇO TÁ CERTO",
+    "loja": "Shopee",
+    "preco": 9.6,
+    "precoAntigo": 11.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/205598859/16804675335?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/205598859/16804675335",
+    "imagem": "img/e8757c5e1d774283.jpg",
+    "data": "2026-12-20T08:07:51.952Z"
+  },
+  {
     "id": "ae:1005011781139937",
     "titulo": "Conjunto de 4 relógios de pulso masculinos, com design elegante e textura sofisticada, um ",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-jogo-de-ferramentas-completo-122-pecas-com-soquetes-chaves-martelo-trena-alicate-bits-maleta-tbnt13-the-black-tools/p/mlb74952764",
     "imagem": "img/aa82ee977aa44179.jpg",
     "data": "2026-12-18T16:49:48.461Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07cn97914",
-    "titulo": "SIM, ISSO É UMA INDIRETA",
-    "loja": "Amazon",
-    "preco": 18.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07CN97914?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07cn97914",
-    "imagem": "img/d2f841675281b205.jpg",
-    "data": "2026-12-18T16:49:10.267Z"
   }
 ]
