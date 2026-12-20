@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07sbxmsgb",
+    "titulo": "ÓLEO DE ARGAN REPARADOR DA LOLA",
+    "loja": "Amazon",
+    "preco": 18,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07SBXMSGB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07sbxmsgb",
+    "imagem": "img/951641837f33b627.jpg",
+    "data": "2026-12-20T15:49:51.604Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cronometro-digital-de-mao-esportivo-profissional-corrida-treino-futebol-competicao-alarme-relogio-data-com-cordao-lcd/p/mlb74979555",
     "titulo": "TEM TREINADOR DE VÁRZEA NO XET?",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/carregador-veicular-usb-12v-para-carro-automotivo/up/mlbu3829337601",
     "imagem": "img/b42af863ce860ede.jpg",
     "data": "2026-12-18T19:12:25.994Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/caf%c3%a9-japy-orfeu-gr%c3%a3os-arabica/dp/b0cpqz2h47",
-    "titulo": "PRA QUEM NÃO VIVE SEM CAFÉ",
-    "loja": "Amazon",
-    "preco": 31,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CPQZ2H47?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/caf%c3%a9-japy-orfeu-gr%c3%a3os-arabica/dp/b0cpqz2h47",
-    "imagem": "img/67501674147b06ce.jpg",
-    "data": "2026-12-18T19:07:56.639Z"
   }
 ]
