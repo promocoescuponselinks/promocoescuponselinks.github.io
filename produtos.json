@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1921399168/58269277355",
+    "titulo": "PEGA ESSE",
+    "loja": "Shopee",
+    "preco": 21,
+    "precoAntigo": 35,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1921399168/58269277355?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1921399168/58269277355",
+    "imagem": "img/66628f481bd40ac0.jpg",
+    "data": "2026-12-20T12:59:52.492Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-10-potes-hermeticos-vidro-370ml-starhouse-marmita-forno-micro-ondas-airfryer-com-4-travas-de-super-vedacao/p/mlb53222545",
     "titulo": "10 POTES DE VIDRO HERMÉTICOS STARHOUSE 370ML",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/smartwatch-s10-serie-10-relogio-digital-masculino-feminino-resistente-a-agua-caixa-preta-com-2-pulseiras-smartwatch-completo-compativel-android-e-ios-monitor-atividades-3-tech-preto-liso/p/mlb64997788",
     "imagem": "img/69102395b5bd6e7a.jpg",
     "data": "2026-12-18T17:01:52.695Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/poltrona-inflavel-comprateca-com-pufe-e-inflador-100-kg/p/mlb24673624",
-    "titulo": "POLTRONA INFLÁVEL COM PUFE PRA ESTICAR AS PERNAS E MARATONAR SÉRIE",
-    "loja": "Mercado Livre",
-    "preco": 65.74,
-    "precoAntigo": 199.99,
-    "cupom": "",
-    "link": "https://meli.la/15uYo3n",
-    "produto": "https://www.mercadolivre.com.br/poltrona-inflavel-comprateca-com-pufe-e-inflador-100-kg/p/mlb24673624",
-    "imagem": "img/9f3ac8c7ef87328d.jpg",
-    "data": "2026-12-18T17:01:48.869Z"
   }
 ]
