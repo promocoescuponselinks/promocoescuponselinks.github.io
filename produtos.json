@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b088f2f1px",
+    "titulo": "CABELO ARREPIADO NÃO COMBINA COM VOCÊ",
+    "loja": "Amazon",
+    "preco": 56,
+    "precoAntigo": 105,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B088F2F1PX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b088f2f1px",
+    "imagem": "img/144d29fe7a11d461.jpg",
+    "data": "2026-12-20T23:00:35.662Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/smart-tv-philco-50-p50vik-4k-uhd-led-roku-dolby-audio-wi-fi-hdr10-110220v/p/mlb67267597",
+    "titulo": "FILME DE NATAL COM IMAGEM DE CINEMA",
+    "loja": "Mercado Livre",
+    "preco": 2099,
+    "precoAntigo": 3499,
+    "cupom": "",
+    "link": "https://meli.la/1WySg6B",
+    "produto": "https://www.mercadolivre.com.br/smart-tv-philco-50-p50vik-4k-uhd-led-roku-dolby-audio-wi-fi-hdr10-110220v/p/mlb67267597",
+    "imagem": "img/7c57dd78e5903e2c.jpg",
+    "data": "2026-12-20T22:53:50.502Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/proteina-vegetal-vegan-tasty-sabor-brownie-de-chocolate-lata-com-420g-nutrify/p/mlb21382673",
+    "titulo": "CADÊ OS VEGANOS DO GRUPO?",
+    "loja": "Mercado Livre",
+    "preco": 89,
+    "precoAntigo": 180,
+    "cupom": "",
+    "link": "https://meli.la/2o7ydRE",
+    "produto": "https://www.mercadolivre.com.br/proteina-vegetal-vegan-tasty-sabor-brownie-de-chocolate-lata-com-420g-nutrify/p/mlb21382673",
+    "imagem": "img/1fbbd220c207c0dc.jpg",
+    "data": "2026-12-20T22:53:49.392Z"
+  },
+  {
+    "id": "ae:1005011939901900",
+    "titulo": "Cenrr 98000pa aspirador de pó portátil sem fio, poderosa sucção forte, máquina de limpeza ",
+    "loja": "AliExpress",
+    "preco": 119.59,
+    "precoAntigo": 249.15,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c32VcfhL",
+    "produto": "ae:1005011939901900",
+    "imagem": "img/865002bf36640d91.jpg",
+    "data": "2026-12-20T22:51:41.316Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-3-pares-palmilha-de-gel-ortopedica-anatomica-confortavel-tamanho-da-palmilha-39/p/mlb67490006",
     "titulo": "VOU SALVAR SEUS PÉS 🫵",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-1611698355-armario-sapateira-organizadora-3-portas-safira-_jm",
     "imagem": "img/75ad9ad69cbc626e.jpg",
     "data": "2026-12-19T00:04:14.662Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07yn9zy5d",
-    "titulo": "LANCHE SEM MAIONESE NÃO EXISTE",
-    "loja": "Amazon",
-    "preco": 9.27,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07YN9ZY5D?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07yn9zy5d",
-    "imagem": "img/a2a2ad5054065dee.jpg",
-    "data": "2026-12-19T00:04:12.276Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/power-bank-20000mah-225w-carga-rapida-com-display-digital-carregador-portatil-carga-rapida-premium-compativel-com-todos-os-celulares-iphone-android-ios-apple-xiaomi-lg-samsung-motorola-marca-davely/p/mlb61496034",
-    "titulo": "BATERIA QUE AGUENTA A VIAGEM INTEIRA",
-    "loja": "Mercado Livre",
-    "preco": 72.9,
-    "precoAntigo": 109.9,
-    "cupom": "",
-    "link": "https://meli.la/2gx5s8r",
-    "produto": "https://www.mercadolivre.com.br/power-bank-20000mah-225w-carga-rapida-com-display-digital-carregador-portatil-carga-rapida-premium-compativel-com-todos-os-celulares-iphone-android-ios-apple-xiaomi-lg-samsung-motorola-marca-davely/p/mlb61496034",
-    "imagem": "img/53eb92e41232c970.jpg",
-    "data": "2026-12-18T23:45:47.961Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-integralmedica-300g-pura/p/mlb6204289",
-    "titulo": "CREATINA DA INTEGRALMEDICA PRO MÊS",
-    "loja": "Mercado Livre",
-    "preco": 38.99,
-    "precoAntigo": 79.9,
-    "cupom": "",
-    "link": "https://meli.la/1Hf4oHe",
-    "produto": "https://www.mercadolivre.com.br/creatina-integralmedica-300g-pura/p/mlb6204289",
-    "imagem": "img/04a3cf004dd63bca.jpg",
-    "data": "2026-12-18T23:37:47.682Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/creatina-reload-60-c%c3%a1psulas-integral/dp/b07l5t3x9s",
-    "titulo": "PRA VC QUE NÃO GOSTA EM PÓ",
-    "loja": "Amazon",
-    "preco": 18.79,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07L5T3X9S?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/creatina-reload-60-c%c3%a1psulas-integral/dp/b07l5t3x9s",
-    "imagem": "img/b533375e90f2e981.jpg",
-    "data": "2026-12-18T23:36:27.197Z"
   }
 ]
