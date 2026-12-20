@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/277527048/23892878533",
+    "titulo": "PREÇO BOM DEMAIS",
+    "loja": "Shopee",
+    "preco": 36.55,
+    "precoAntigo": 42.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/277527048/23892878533?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/277527048/23892878533",
+    "imagem": "img/62d63b9493d0445e.jpg",
+    "data": "2026-12-20T07:48:00.141Z"
+  },
+  {
     "id": "ae:1005009089182731",
     "titulo": "Bolsa Tática Compacta 1000D com Corte a Laser Molle, Resistente à Água, para Utilidades, A",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4054011533-tnis-kappa-sparta-unissex-original-confortavel-caminhada-_jm",
     "imagem": "img/a96bede4084b30d2.jpg",
     "data": "2026-12-18T16:47:47.463Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-masculino-azzaro-wanted-edt-100ml/p/mlb6279691",
-    "titulo": "PROJEÇÃO E FIXAÇÃO ABSURDA, esse vale cada centavo",
-    "loja": "Mercado Livre",
-    "preco": 402,
-    "precoAntigo": 799,
-    "cupom": "",
-    "link": "https://meli.la/2HAxGjL",
-    "produto": "https://www.mercadolivre.com.br/perfume-masculino-azzaro-wanted-edt-100ml/p/mlb6279691",
-    "imagem": "img/de1961fc0aa039aa.jpg",
-    "data": "2026-12-18T16:40:54.612Z"
   }
 ]
