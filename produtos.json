@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5677475590-sunga-masculina-com-forro-boxer-praia-piscina-nataco-cordo-_jm",
+    "titulo": "BORA PRA PRAIA COM ESSA SUNGA?",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1WLrLE1",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5677475590-sunga-masculina-com-forro-boxer-praia-piscina-nataco-cordo-_jm",
+    "imagem": "img/7202060ce4845f99.jpg",
+    "data": "2026-12-20T20:10:19.058Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/lava-e-seca-11kg-philco-inverter-plus-16-programas-pls10b/p/mlb41035561",
+    "titulo": "LAVA E SECA SEM DEPENDER DO SOL",
+    "loja": "Mercado Livre",
+    "preco": 2459,
+    "precoAntigo": 3611,
+    "cupom": "",
+    "link": "https://meli.la/2g5vZUQ",
+    "produto": "https://www.mercadolivre.com.br/lava-e-seca-11kg-philco-inverter-plus-16-programas-pls10b/p/mlb41035561",
+    "imagem": "img/09cb924da3c14045.jpg",
+    "data": "2026-12-20T20:08:49.221Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cz4c6mrn",
+    "titulo": "PRA QUEM DEIXOU CAIR NEVE NA CABEÇA",
+    "loja": "Amazon",
+    "preco": 55.84,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CZ4C6MRN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cz4c6mrn",
+    "imagem": "img/ddc5a084907cbf0d.jpg",
+    "data": "2026-12-20T20:06:35.399Z"
+  },
+  {
     "id": "ae:1005007805630498",
     "titulo": "Switch Outemu Silent Peach V3 Lubrificado, Switches Silent Lemon V3 para Teclado Mecânico,",
     "loja": "AliExpress",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/05-pendente-luminaria-teto-area-de-churrasco-rustico-marrom/up/mlbu1740095072",
     "imagem": "img/81f9efa31462dc8a.jpg",
     "data": "2026-12-18T21:19:56.196Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-west-coast-original-mascfem-novas-cores-nf/up/mlbu4515584709",
-    "titulo": "Tênis West Coast",
-    "loja": "Mercado Livre",
-    "preco": 79,
-    "precoAntigo": 299.9,
-    "cupom": "",
-    "link": "https://meli.la/32HGEyg",
-    "produto": "https://www.mercadolivre.com.br/tenis-west-coast-original-mascfem-novas-cores-nf/up/mlbu4515584709",
-    "imagem": "img/c2afb13dfa299428.jpg",
-    "data": "2026-12-18T21:17:47.505Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dgmfw4vb",
-    "titulo": "CORREE, PREÇÃO NO IPHONE 16 PLUS 256GB",
-    "loja": "Amazon",
-    "preco": 5699,
-    "precoAntigo": 9299,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DGMFW4VB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dgmfw4vb",
-    "imagem": "img/26986a412b0802b3.jpg",
-    "data": "2026-12-18T21:07:56.603Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/macaquinho-fitness-alcas-largas-polo-wear-preto/up/mlbu4187050517",
-    "titulo": "ATENÇÃO RATINHAS DE ACADEMIA",
-    "loja": "Mercado Livre",
-    "preco": 65,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/1LoEjWR",
-    "produto": "https://www.mercadolivre.com.br/macaquinho-fitness-alcas-largas-polo-wear-preto/up/mlbu4187050517",
-    "imagem": "img/b474cc47162c27eb.jpg",
-    "data": "2026-12-18T21:01:11.218Z"
   }
 ]
