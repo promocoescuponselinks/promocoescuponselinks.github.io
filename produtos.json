@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1219045536/49267919798",
+    "titulo": "SUA SALA TÁ PEDINDO UM CHARME",
+    "loja": "Shopee",
+    "preco": 19.76,
+    "precoAntigo": 39.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1219045536/49267919798?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1219045536/49267919798",
+    "imagem": "img/a75e5061b78e86cb.jpg",
+    "data": "2026-12-20T23:35:52.933Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3872187252-short-masculino-bermuda-2-bolsos-ziper-secagem-rapida-fina-_jm",
     "titulo": "BERMA COM ZÍPER MUITO CxB",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/barra-whey-grego-40g-display-com-12-unidades-morango-com-chantilly-nutrata/p/mlb18723721",
     "imagem": "img/d4dd4c9c643a7c8b.jpg",
     "data": "2026-12-19T00:42:26.856Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/sab%c3%a3o-l%c3%adquido-omo-puro-cuidado/dp/b08xmb1xfj",
-    "titulo": "5 LITROS PRA LAVAR ROUPA ATÉ DO VIZINHO",
-    "loja": "Amazon",
-    "preco": 54.84,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08XMB1XFJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/sab%c3%a3o-l%c3%adquido-omo-puro-cuidado/dp/b08xmb1xfj",
-    "imagem": "img/56805f363283d9e6.jpg",
-    "data": "2026-12-19T00:40:57.030Z"
   }
 ]
