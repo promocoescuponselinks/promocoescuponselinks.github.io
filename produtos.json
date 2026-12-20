@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/iphone-air-512gb-dourado-claro-somente-esim-distribuidor-autorizado/p/mlb1054107103",
+    "titulo": "512 GB PRA GUARDAR FOTO SEM MEDO",
+    "loja": "Mercado Livre",
+    "preco": 5669,
+    "precoAntigo": 9919,
+    "cupom": "",
+    "link": "https://meli.la/2UpfUkM",
+    "produto": "https://www.mercadolivre.com.br/iphone-air-512gb-dourado-claro-somente-esim-distribuidor-autorizado/p/mlb1054107103",
+    "imagem": "img/ce5c06e08ae22f89.jpg",
+    "data": "2026-12-20T21:25:19.313Z"
+  },
+  {
+    "id": "ae:1005009456675950",
+    "titulo": "Baseus Security S1 Lite Câmera de segurança solar Câmera externa sem fio Energia contínua ",
+    "loja": "AliExpress",
+    "preco": 353.57,
+    "precoAntigo": 717.89,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3Xz1EUl",
+    "produto": "ae:1005009456675950",
+    "imagem": "img/db7836cb1f41c018.jpg",
+    "data": "2026-12-20T21:21:41.864Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/coberdrom-edredom-grosso-dupla-face-blend-conforto-solteiro-altenburg/p/mlb64885321",
     "titulo": "CONFORTO EXTRA NA HORA DE DORMIR",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/conjunto-19-pecas-utensilios-cozinha-silicone-preto/up/mlbu3789461201",
     "imagem": "img/83b432ae14471975.jpg",
     "data": "2026-12-18T22:21:26.316Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/principia-kit-completo-para-pele-sensivel-com-fps-60/up/mlbu3332004882",
-    "titulo": "VOCÊ NÃO É FEIO",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 152,
-    "cupom": "20BELEZA",
-    "link": "https://meli.la/1jrkkUb",
-    "produto": "https://www.mercadolivre.com.br/principia-kit-completo-para-pele-sensivel-com-fps-60/up/mlbu3332004882",
-    "imagem": "img/4460ee8cc3f36a1e.jpg",
-    "data": "2026-12-18T22:19:56.416Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08n2ghtn6",
-    "titulo": "VAI FICAR COM O ROSTINHO IGUAL DE NENEM",
-    "loja": "Amazon",
-    "preco": 22.49,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08N2GHTN6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08n2ghtn6",
-    "imagem": "img/098f22dc479a8ac0.jpg",
-    "data": "2026-12-18T22:18:27.899Z"
   }
 ]
