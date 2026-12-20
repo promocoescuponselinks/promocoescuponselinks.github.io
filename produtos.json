@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b00384ybe6",
+    "titulo": "O FRASCO DOURADO CHEGOU NO XET",
+    "loja": "Amazon",
+    "preco": 519,
+    "precoAntigo": 959,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00384YBE6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b00384ybe6",
+    "imagem": "img/5f4050b7b8a9ffcf.jpg",
+    "data": "2026-12-20T14:36:34.471Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mini-moto-infantil-bang-toys-verde-6v-ate-5-anos-30kg-5kmh/p/mlb54233878",
+    "titulo": "SE LIGA NO POSSANTE",
+    "loja": "Mercado Livre",
+    "preco": 347,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1gAoJUg",
+    "produto": "https://www.mercadolivre.com.br/mini-moto-infantil-bang-toys-verde-6v-ate-5-anos-30kg-5kmh/p/mlb54233878",
+    "imagem": "img/618c0449ba929dd2.jpg",
+    "data": "2026-12-20T14:33:33.020Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0djftj6lx",
     "titulo": "HORA DE TROCAR O MOTOG COM TELA TRINCADA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5826606776-chinelo-sandalia-top-praia-vero-cores-original-havaianas-_jm",
     "imagem": "img/c124ab2b5f14ee04.jpg",
     "data": "2026-12-18T18:41:47.378Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4132087625-top-selene-alta-sustentaco-sem-costura-fitness-academia-_jm",
-    "titulo": "TOP DA SELENE TEM QUALIDADE",
-    "loja": "Mercado Livre",
-    "preco": 28,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/1UTDDb7",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4132087625-top-selene-alta-sustentaco-sem-costura-fitness-academia-_jm",
-    "imagem": "img/04eee6aeb62f250e.jpg",
-    "data": "2026-12-18T18:40:55.777Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-8-potes-hermetico-starhouse-mantimentos-quadrado-cozinha-super-vedacao-lavavel-livre-de-bpa-transparente/p/mlb74346039",
-    "titulo": "ORGANIZE SUA DISPENSA",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 110,
-    "cupom": "",
-    "link": "https://meli.la/33Xc9Rd",
-    "produto": "https://www.mercadolivre.com.br/kit-8-potes-hermetico-starhouse-mantimentos-quadrado-cozinha-super-vedacao-lavavel-livre-de-bpa-transparente/p/mlb74346039",
-    "imagem": "img/591950f640f95dbe.jpg",
-    "data": "2026-12-18T18:39:25.929Z"
   }
 ]
