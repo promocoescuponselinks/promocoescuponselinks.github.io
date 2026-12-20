@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-brae-stages-by-bruna-tavares-shampoo-250ml-cond-250ml-mascara-200g/p/mlb66440883",
+    "titulo": "SEU CABELO VAI AGRADECER ESSE TRIO",
+    "loja": "Mercado Livre",
+    "preco": 363,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1f42aFp",
+    "produto": "https://www.mercadolivre.com.br/kit-brae-stages-by-bruna-tavares-shampoo-250ml-cond-250ml-mascara-200g/p/mlb66440883",
+    "imagem": "img/97226b18fbe806f9.jpg",
+    "data": "2026-12-20T20:47:49.148Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-clareador-facial-hidrabene-skincare-4-itens-hidratante/p/mlb2123172444",
+    "titulo": "KIT HIDRABENE PRO SEU SKINCARE",
+    "loja": "Mercado Livre",
+    "preco": 199,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2fBNRU3",
+    "produto": "https://www.mercadolivre.com.br/kit-clareador-facial-hidrabene-skincare-4-itens-hidratante/p/mlb2123172444",
+    "imagem": "img/4b736e3a70f24686.jpg",
+    "data": "2026-12-20T20:46:19.145Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/coffret-joop-homme-eau-de-toilette-75ml-gel-de-banho-75ml-masculino-intenso-marcante/up/mlbu4295413796",
+    "titulo": "PERFUME E GEL DE BANHO NO KIT",
+    "loja": "Mercado Livre",
+    "preco": 174,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2CwoEnt",
+    "produto": "https://www.mercadolivre.com.br/coffret-joop-homme-eau-de-toilette-75ml-gel-de-banho-75ml-masculino-intenso-marcante/up/mlbu4295413796",
+    "imagem": "img/f423d25f98daf08e.jpg",
+    "data": "2026-12-20T20:44:04.275Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0h6fv1ylf",
     "titulo": "TADINHO DO VIZINHO DE QUEM TEM ISSO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07g56xf47",
     "imagem": "img/4623555c89b596de.jpg",
     "data": "2026-12-18T21:46:11.614Z"
-  },
-  {
-    "id": "https://shopee.com.br/product-i.1576328185.22494275045",
-    "titulo": "SEU CARRO TÁ IMPLORANDO UMA LIMPEZA PESADA",
-    "loja": "Shopee",
-    "preco": 42,
-    "precoAntigo": 60,
-    "cupom": "",
-    "link": "https://shopee.com.br/product-i.1576328185.22494275045?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/product-i.1576328185.22494275045",
-    "imagem": "img/f3ffe1af5d5c3dcf.jpg",
-    "data": "2026-12-18T21:42:36.610Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pre-treino-panic-300g-adaptogen-sabor-limonada/p/mlb78700464",
-    "titulo": "ESSE PRÉ TREINO VEIO NERVOSO",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 89,
-    "cupom": "PAGUEMENOS",
-    "link": "https://meli.la/2HPQMan",
-    "produto": "https://www.mercadolivre.com.br/pre-treino-panic-300g-adaptogen-sabor-limonada/p/mlb78700464",
-    "imagem": "img/ebcfb9fb09711042.jpg",
-    "data": "2026-12-18T21:40:56.334Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/melatonina-lavitan-em-comprimidos-sabor-morango-de-150-un/p/mlb19533191",
-    "titulo": "PRA DORMIR MANSINHO",
-    "loja": "Mercado Livre",
-    "preco": 19,
-    "precoAntigo": 35,
-    "cupom": "",
-    "link": "https://meli.la/1ySQyse",
-    "produto": "https://www.mercadolivre.com.br/melatonina-lavitan-em-comprimidos-sabor-morango-de-150-un/p/mlb19533191",
-    "imagem": "img/a930ca2ff92892c5.jpg",
-    "data": "2026-12-18T21:38:41.274Z"
   }
 ]
