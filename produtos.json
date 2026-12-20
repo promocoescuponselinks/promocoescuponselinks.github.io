@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4013706753-camiseta-polo-aramis-masculina-basic-piquet-preta-_jm",
+    "titulo": "ARAMIS MINIMALISTA",
+    "loja": "Mercado Livre",
+    "preco": 115,
+    "precoAntigo": 279,
+    "cupom": "MELIZN",
+    "link": "https://meli.la/1j2dFfp",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4013706753-camiseta-polo-aramis-masculina-basic-piquet-preta-_jm",
+    "imagem": "img/b38d1a10589b0cc1.jpg",
+    "data": "2026-12-20T22:29:49.287Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-1935369017-lustre-cristal-acrilico-quarto-sala-vai-montado-promoco-_jm",
+    "titulo": "SALA A CARA DA RIQUEZA PRO ANO NOVO",
+    "loja": "Mercado Livre",
+    "preco": 78.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1XnZbM2",
+    "produto": "https://produto.mercadolivre.com.br/mlb-1935369017-lustre-cristal-acrilico-quarto-sala-vai-montado-promoco-_jm",
+    "imagem": "img/8efce337c10b3384.jpg",
+    "data": "2026-12-20T22:25:50.703Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/multimidia-7pol-2din-mp5-touch-screen-mirrorlink-camera-re/up/mlbu3876641715",
+    "titulo": "PRA NUNCA MAIS ERRAR A BALIZA",
+    "loja": "Mercado Livre",
+    "preco": 183,
+    "precoAntigo": 358,
+    "cupom": "MELIZN",
+    "link": "https://meli.la/1ri8Bwa",
+    "produto": "https://www.mercadolivre.com.br/multimidia-7pol-2din-mp5-touch-screen-mirrorlink-camera-re/up/mlbu3876641715",
+    "imagem": "img/2a4013b5226c2cff.jpg",
+    "data": "2026-12-20T22:25:19.475Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b00xtzxc5s",
     "titulo": "PRO CABELO QUE PEDE SOCORRO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/aparador-de-pelos-philco-multigroom-8-em-1-pap16-cor-chumbo/p/mlb38714294",
     "imagem": "img/b80920535c4394b0.jpg",
     "data": "2026-12-18T23:25:56.781Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09jzbtwv1",
-    "titulo": "SÓ QUERIA UMA COQUINHA GELADA",
-    "loja": "Amazon",
-    "preco": 3.17,
-    "precoAntigo": 19,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09JZBTWV1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09jzbtwv1",
-    "imagem": "img/7950df383f0b2555.jpg",
-    "data": "2026-12-18T23:19:49.107Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/coca-cola-sem-a%c3%a7%c3%bacar-lt-350ml/dp/b09jzbtwv1",
-    "titulo": "SÓ QUERIA UMA COQUINHA GELADA",
-    "loja": "Amazon",
-    "preco": 3.33,
-    "precoAntigo": 19,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09JZBTWV1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/coca-cola-sem-a%c3%a7%c3%bacar-lt-350ml/dp/b09jzbtwv1",
-    "imagem": "img/3f86687aff6d511f.jpg",
-    "data": "2026-12-18T23:05:41.806Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/creme-avel%c3%a3-cacau-zero-flormel/dp/b07xshscgn",
-    "titulo": "EU NÃO TENHO EDUCAÇÃO PRA COMER ISSO 🤤",
-    "loja": "Amazon",
-    "preco": 17,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07XSHSCGN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/creme-avel%c3%a3-cacau-zero-flormel/dp/b07xshscgn",
-    "imagem": "img/73619bbe6386f7a5.jpg",
-    "data": "2026-12-18T22:53:42.834Z"
   }
 ]
