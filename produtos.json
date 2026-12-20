@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b00c12tab0",
+    "titulo": "ESSE AQUI É DOCE DOCE COMO MEL",
+    "loja": "Amazon",
+    "preco": 109.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00C12TAB0?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b00c12tab0",
+    "imagem": "img/cef15788e9c64a0b.jpg",
+    "data": "2026-12-20T18:08:50.062Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-sige-eudora-hair-plastia-shampoo-250ml-e-condicionador-125ml/p/mlb32147029",
     "titulo": "KIT SIÀGE PRA RENOVAR OS FIOS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/lavadora-de-alta-pressao-krcher-compacta-1500-psi-1400w-300lh-com-aplicador-de-detergente-e-lanca-regulavel/p/mlb40583845",
     "imagem": "img/1c43281be6967d5b.jpg",
     "data": "2026-12-18T20:15:26.070Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2758900183-kit-com-5-cuecas-boxer-masculina-microfibra-original-_jm",
-    "titulo": "PRECINHO NA CUECA DOS ESPARTANOS",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": 138,
-    "cupom": "MELISUPERCLUB",
-    "link": "https://meli.la/1S8oQhs",
-    "produto": "https://produto.mercadolivre.com.br/mlb-2758900183-kit-com-5-cuecas-boxer-masculina-microfibra-original-_jm",
-    "imagem": "img/6b10d902fbbb7be7.jpg",
-    "data": "2026-12-18T20:13:57.465Z"
   }
 ]
