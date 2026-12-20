@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005013288950013",
+    "titulo": "Brinquedo Fidget Clicker com Interruptor Mecânico, Keycap Iluminado DIY Impresso em 3D, In",
+    "loja": "AliExpress",
+    "preco": 11.11,
+    "precoAntigo": 23.15,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3CHjxrX",
+    "produto": "ae:1005013288950013",
+    "imagem": "img/6a2e077d95f0b2b1.jpg",
+    "data": "2026-12-20T01:51:42.446Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/creatina-atlhetica-nutrition-100-pure-em-po-sem-sabor/p/mlb18947493",
     "titulo": "JÁ TOMOU SUA CREATINA HJ?",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-10-panos-de-microfibra-flanela-lava-carro-moto-multiuso/up/mlbu5805858173",
     "imagem": "img/600023d88973ec00.jpg",
     "data": "2026-12-18T16:27:47.887Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/whisky-ballantines-bourbon-barrel-750ml/dp/b08vhrnj3m",
-    "titulo": "SEU FINAL DE ANO MERECE",
-    "loja": "Amazon",
-    "preco": 79,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08VHRNJ3M?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/whisky-ballantines-bourbon-barrel-750ml/dp/b08vhrnj3m",
-    "imagem": "img/1b069340c8ea9efb.jpg",
-    "data": "2026-12-18T16:26:40.024Z"
   }
 ]
