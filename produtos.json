@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5256505083-tnis-casual-camurca-premium-polo-wear-preto-_jm",
+    "titulo": "CAMURÇA NO PÉ MUDA O VISUAL",
+    "loja": "Mercado Livre",
+    "preco": 154,
+    "precoAntigo": 299,
+    "cupom": "MELIZN",
+    "link": "https://meli.la/34kY1pn",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5256505083-tnis-casual-camurca-premium-polo-wear-preto-_jm",
+    "imagem": "img/a7a19a5259952f3a.jpg",
+    "data": "2026-12-20T22:36:34.234Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4013706753-camiseta-polo-aramis-masculina-basic-piquet-preta-_jm",
     "titulo": "ARAMIS MINIMALISTA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/lor%c3%a9al-elseve-collagen-shampoo-condicionador/dp/b0gtrrrwh4",
     "imagem": "img/116a8b0c0d476e2a.jpg",
     "data": "2026-12-18T23:27:26.788Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/aparador-de-pelos-philco-multigroom-8-em-1-pap16-cor-chumbo/p/mlb38714294",
-    "titulo": "PRA VOCÊ FICAR NA RÉGUA",
-    "loja": "Mercado Livre",
-    "preco": 123.64,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/12hjZnB",
-    "produto": "https://www.mercadolivre.com.br/aparador-de-pelos-philco-multigroom-8-em-1-pap16-cor-chumbo/p/mlb38714294",
-    "imagem": "img/b80920535c4394b0.jpg",
-    "data": "2026-12-18T23:25:56.781Z"
   }
 ]
