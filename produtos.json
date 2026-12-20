@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b09dczwn1k",
+    "titulo": "NINGUÉM GOSTA ATÉ ENFIAR NA BOCA",
+    "loja": "Amazon",
+    "preco": 114,
+    "precoAntigo": 266,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09DCZWN1K?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09dczwn1k",
+    "imagem": "img/5e4dfc9feb55ab38.jpg",
+    "data": "2026-12-20T00:55:16.688Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5263609248-oculos-de-sol-hexagonal-feminino-proteco-uv-unissex-premium-_jm",
+    "titulo": "ÓCULOS QUE FICA BOM EM TODO TIPO DE ROSTO",
+    "loja": "Mercado Livre",
+    "preco": 67,
+    "precoAntigo": 139,
+    "cupom": "FORTUNAVERAO20",
+    "link": "https://meli.la/2oFsjs7",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5263609248-oculos-de-sol-hexagonal-feminino-proteco-uv-unissex-premium-_jm",
+    "imagem": "img/80f3301523e2993a.jpg",
+    "data": "2026-12-20T00:53:45.684Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/deo-parfum-natura-essencial-exclusivo-masculino-100ml/up/mlbu3926494168",
     "titulo": "O MELHOR DA LINHA ESSENCIAL",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-estetica-automotiva-shiny-restaurax-tok-final-brilho/up/mlbu5841362004",
     "imagem": "img/fa4cfe6d50668fc5.jpg",
     "data": "2026-12-18T16:23:47.638Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lavadora-de-alta-pressao-krcher-portatil-1500-psilibras-1400w-300-lh-com-aplicador-de-detergente-220v/p/mlb43403294",
-    "titulo": "DESPENCOU O PREÇO NESSA LAVADORA, cupom exclusivo meli+",
-    "loja": "Mercado Livre",
-    "preco": 247,
-    "precoAntigo": 498,
-    "cupom": "MELIMAISTEMTEC",
-    "link": "https://meli.la/1KkePfv",
-    "produto": "https://www.mercadolivre.com.br/lavadora-de-alta-pressao-krcher-portatil-1500-psilibras-1400w-300-lh-com-aplicador-de-detergente-220v/p/mlb43403294",
-    "imagem": "img/32abdacfd82952eb.jpg",
-    "data": "2026-12-18T16:19:54.563Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/samsung-galaxy-s25-5g-256gb-12gb-camera-tripla-azul-claro/p/mlb45513356",
-    "titulo": "GARANTE TEU S25 BRABÍSSIMO",
-    "loja": "Mercado Livre",
-    "preco": 3499,
-    "precoAntigo": 4042,
-    "cupom": "",
-    "link": "https://meli.la/1ht9fqk",
-    "produto": "https://www.mercadolivre.com.br/samsung-galaxy-s25-5g-256gb-12gb-camera-tripla-azul-claro/p/mlb45513356",
-    "imagem": "img/84cc7835262d0726.jpg",
-    "data": "2026-12-18T16:19:49.785Z"
   }
 ]
