@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/electrolux-capacidade-pr%c3%a9-programadas-removivel-antiaderente/dp/b07k7p2s8q",
+    "titulo": "IMPOSSÍVEL ERRAR O ARROZ COM UMA DESSA",
+    "loja": "Amazon",
+    "preco": 296.91,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07K7P2S8Q?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/electrolux-capacidade-pr%c3%a9-programadas-removivel-antiaderente/dp/b07k7p2s8q",
+    "imagem": "img/e326799801c1eb16.jpg",
+    "data": "2026-12-21T10:40:21.737Z"
+  },
+  {
     "id": "ae:1005006733786843",
     "titulo": "Neon LED Car Interior Ambiente Foot Light Kit, RGB Backlight, App Remoto, Controle de Músi",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005010376378557",
     "imagem": "img/cdfda72cb39e8033.jpg",
     "data": "2026-12-19T09:21:41.246Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/279362466/58265191669",
-    "titulo": "ESSE PREÇO TÁ CERTO",
-    "loja": "Shopee",
-    "preco": 15.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/279362466/58265191669?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/279362466/58265191669",
-    "imagem": "img/e9787849cbd94485.jpg",
-    "data": "2026-12-19T08:15:50.499Z"
   }
 ]
