@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/perfume-club-nuit-intense-105ml/dp/b00m3ifumk",
+    "titulo": "LEMBRA DEMAIS O AVENTUS",
+    "loja": "Amazon",
+    "preco": 205,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00M3IFUMK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/perfume-club-nuit-intense-105ml/dp/b00m3ifumk",
+    "imagem": "img/9ddead888d74b6c6.jpg",
+    "data": "2026-12-21T13:17:52.653Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0f4kpqkm4",
+    "titulo": "DOCINHO GARANTIDO PRA SOBREMESA",
+    "loja": "Amazon",
+    "preco": 5.99,
+    "precoAntigo": 9.69,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F4KPQKM4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f4kpqkm4",
+    "imagem": "img/01df0ef5a2499cfe.jpg",
+    "data": "2026-12-21T13:17:52.227Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/meia-nike-everyday-cushioned-3-pares-unissex/up/mlbu5780423943",
     "titulo": "AS MELHORES MEIAS DA NIKE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005007937953912",
     "imagem": "img/dd7703197a4f557c.jpg",
     "data": "2026-12-19T13:51:40.897Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-feminino-leau-de-lily-soleil-75ml-de-o-boticario/p/mlb28535043",
-    "titulo": "SÓ QUERO SEGUIDORA CHEIROSA",
-    "loja": "Mercado Livre",
-    "preco": 154,
-    "precoAntigo": 163,
-    "cupom": "DHIEBAK",
-    "link": "https://meli.la/1WgW8Tn",
-    "produto": "https://www.mercadolivre.com.br/perfume-feminino-leau-de-lily-soleil-75ml-de-o-boticario/p/mlb28535043",
-    "imagem": "img/749d1581864fbc48.jpg",
-    "data": "2026-12-19T13:38:44.027Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-nina-ricci-nina-illusion-eau-de-parfum-80-ml-feminino/p/mlb36415228",
-    "titulo": "PRA QUEM AMA AQUELE CHEIRO FRUTADO",
-    "loja": "Mercado Livre",
-    "preco": 365,
-    "precoAntigo": 699,
-    "cupom": "DHIEBAK",
-    "link": "https://meli.la/1g6vj8t",
-    "produto": "https://www.mercadolivre.com.br/perfume-nina-ricci-nina-illusion-eau-de-parfum-80-ml-feminino/p/mlb36415228",
-    "imagem": "img/8b69569655693089.jpg",
-    "data": "2026-12-19T13:34:58.902Z"
   }
 ]
