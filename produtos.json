@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/escova-rotativa-brit%c3%a2nia-ber20pd-temperaturas/dp/b0c7n2b3pp",
+    "titulo": "PRESENTE DE NATAL DELAS",
+    "loja": "Amazon",
+    "preco": 139,
+    "precoAntigo": 210,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C7N2B3PP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/escova-rotativa-brit%c3%a2nia-ber20pd-temperaturas/dp/b0c7n2b3pp",
+    "imagem": "img/9bd4b377e252f071.jpg",
+    "data": "2026-12-21T18:38:08.024Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/faqueiro-24-pecas-inox-bambu-mesa-elegante-talheres-hold-on/p/mlb76320087",
+    "titulo": "BAMBU ATÉ NO TALHER",
+    "loja": "Mercado Livre",
+    "preco": 41,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/2BGQL3j",
+    "produto": "https://www.mercadolivre.com.br/faqueiro-24-pecas-inox-bambu-mesa-elegante-talheres-hold-on/p/mlb76320087",
+    "imagem": "img/ffb8cee73a00a3b3.jpg",
+    "data": "2026-12-21T18:33:37.926Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3079764623-chinelo-kenner-new-summer-masculino-dgx-gel-_jm",
     "titulo": "OS CRIAS TÃO DE KENNER",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0dd8nfthm",
     "imagem": "img/a655b1d21ce28ee9.jpg",
     "data": "2026-12-19T19:50:45.636Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0f6b9j986",
-    "titulo": "JÁ GARANTE PRO PRÓXIMO ROLE",
-    "loja": "Amazon",
-    "preco": 69,
-    "precoAntigo": 117,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F6B9J986?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0f6b9j986",
-    "imagem": "img/c90f44596798634f.jpg",
-    "data": "2026-12-19T19:46:16.060Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cx1tkc62",
-    "titulo": "PRA VOCE FAZER SUAS PROTEINAS LIQUIDAS",
-    "loja": "Amazon",
-    "preco": 136.5,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CX1TKC62?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cx1tkc62",
-    "imagem": "img/ae49139dcf291ff0.jpg",
-    "data": "2026-12-19T19:43:15.321Z"
   }
 ]
