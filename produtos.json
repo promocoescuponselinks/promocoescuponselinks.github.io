@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/395166866/22093231630",
+    "titulo": "VC LAVA O ROSTO OU SÓ MOLHA?",
+    "loja": "Shopee",
+    "preco": 59.92,
+    "precoAntigo": 74.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/395166866/22093231630?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/395166866/22093231630",
+    "imagem": "img/cfcc936c45d7f65b.jpg",
+    "data": "2026-12-21T13:47:53.580Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-floratta-red-passion-presente-o-boticario/up/mlbu3248052879",
     "titulo": "KIT QUE É PRESENTE DE RAINHA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mochila-termica-bolsa-termica-viagem-espacosa-bag-comida-trabalho-bebida-com-alca-cooler-praia-passeio-azul-marmita-bebidas-grande-isotermica-lancheira-litros-impermeavel-premium-lfal/p/mlb69628125",
     "imagem": "img/8dd9c9c59068219f.jpg",
     "data": "2026-12-19T14:09:29.392Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fritadeira-air-fryer-11-litros-8-funcoes-1800w-philco-paf11b-220v/p/mlb56654849",
-    "titulo": "AIR FRYER DE 11 LITROS PRA FAMÍLIA TODA",
-    "loja": "Mercado Livre",
-    "preco": 296,
-    "precoAntigo": 530,
-    "cupom": "",
-    "link": "https://meli.la/2UMP4SY",
-    "produto": "https://www.mercadolivre.com.br/fritadeira-air-fryer-11-litros-8-funcoes-1800w-philco-paf11b-220v/p/mlb56654849",
-    "imagem": "img/ff6fec6edeccb13d.jpg",
-    "data": "2026-12-19T14:07:59.307Z"
   }
 ]
