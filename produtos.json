@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1773403493/48358752217",
+    "titulo": "LARGA ESSA FACA E VEM PRA CÁ",
+    "loja": "Shopee",
+    "preco": 21.99,
+    "precoAntigo": 54.47,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1773403493/48358752217?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1773403493/48358752217",
+    "imagem": "img/2f054e50a5b3dc18.jpg",
+    "data": "2026-12-21T12:59:53.859Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hnl6tqs5",
+    "titulo": "URUBU TE LEMBRANDO DE PASSAR PROTETOR SOLAR...",
+    "loja": "Amazon",
+    "preco": 75.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HNL6TQS5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hnl6tqs5",
+    "imagem": "img/36fbda4f125c541a.jpg",
+    "data": "2026-12-21T12:59:07.227Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4240314159-calca-legging-fitness-zero-transparncia-cintura-alta-koenig-_jm",
     "titulo": "TÁ DADA ESSA LEGGING MENINAS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mesa-pequena-dobravel-camping-aluminio-90x60cm-vira-maleta-branco-the-black-tools/p/mlb63686526",
     "imagem": "img/eebb10411120267b.jpg",
     "data": "2026-12-19T13:27:29.008Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/whey-fort-3w-900g-protein-sabor-baunilha-vitafor/p/mlb22336595",
-    "titulo": "BAIXOU O WHEY DA VITAFOR",
-    "loja": "Mercado Livre",
-    "preco": 166,
-    "precoAntigo": 373,
-    "cupom": "DHIEBAK",
-    "link": "https://meli.la/34oLnYr",
-    "produto": "https://www.mercadolivre.com.br/whey-fort-3w-900g-protein-sabor-baunilha-vitafor/p/mlb22336595",
-    "imagem": "img/49cd5d4ee3e16959.jpg",
-    "data": "2026-12-19T13:25:59.040Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3904422855-calca-tactel-jogger-com-elastano-active-wear-void-vero-_jm",
-    "titulo": "CALÇA PRO TREINO COM ZÍPER NO BOLSO",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 61,
-    "cupom": "SOECONOMIA",
-    "link": "https://meli.la/1u76NvD",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3904422855-calca-tactel-jogger-com-elastano-active-wear-void-vero-_jm",
-    "imagem": "img/cec66ffdc0015c6a.jpg",
-    "data": "2026-12-19T13:24:30.517Z"
   }
 ]
