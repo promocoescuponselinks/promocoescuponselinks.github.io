@@ -1,5 +1,27 @@
 [
   {
+    "codigo": "PRECOSPECIALML",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 01.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/2DbY3Jw",
+    "loja": "Mercado Livre",
+    "data": "2026-12-21T17:01:52.423Z"
+  },
+  {
+    "codigo": "CUPOMNAHORA30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 05.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/2gdwJ3e",
+    "loja": "Mercado Livre",
+    "data": "2026-12-21T17:01:52.423Z"
+  },
+  {
     "codigo": "CUPOMESPECIAL25",
     "desconto": "25% OFF",
     "info": [
@@ -830,26 +852,5 @@
     "link": "https://meli.la/2WaVDCt",
     "loja": "Mercado Livre",
     "data": "2026-12-09T13:54:43.640Z"
-  },
-  {
-    "codigo": "CUPOMCOMDESCONTO",
-    "desconto": "30% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/13Qyk5M",
-    "loja": "Mercado Livre",
-    "data": "2026-12-09T13:54:43.640Z"
-  },
-  {
-    "codigo": "AQUITEMPROMO",
-    "desconto": "10% OFF",
-    "info": [
-      "Eletrodoméstico",
-      "Compra mínima: R$199 | Desconto máx: R$150"
-    ],
-    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-09T13:02:42.674Z"
   }
 ]
