@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/oster-otor650-220v-torradeira-220v-otor650/dp/b0b729qd5y",
+    "titulo": "COISA DE CAFÉ DA MANHÃ DE BURGUES",
+    "loja": "Amazon",
+    "preco": 90.15,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0B729QD5Y?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/oster-otor650-220v-torradeira-220v-otor650/dp/b0b729qd5y",
+    "imagem": "img/88b277cd4c14e2d5.jpg",
+    "data": "2026-12-21T18:45:38.014Z"
+  },
+  {
     "id": "https://www.amazon.com.br/escova-rotativa-brit%c3%a2nia-ber20pd-temperaturas/dp/b0c7n2b3pp",
     "titulo": "PRESENTE DE NATAL DELAS",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/6589647194",
     "imagem": "img/996efd38ef877f11.jpg",
     "data": "2026-12-19T19:50:49.207Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dd8nfthm",
-    "titulo": "SEU SINAL PRA COMER MACARRONADA HOJE",
-    "loja": "Amazon",
-    "preco": 11.69,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DD8NFTHM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dd8nfthm",
-    "imagem": "img/a655b1d21ce28ee9.jpg",
-    "data": "2026-12-19T19:50:45.636Z"
   }
 ]
