@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cqd3cqhy",
+    "titulo": "MONSTER ZERO A NUTRI LIBERA",
+    "loja": "Amazon",
+    "preco": 49,
+    "precoAntigo": 62,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CQD3CQHY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cqd3cqhy",
+    "imagem": "img/7be15f780700cf5b.jpg",
+    "data": "2026-12-21T01:19:20.281Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-jbl-wave-buds-2-fit-preto/p/mlb43534649",
+    "titulo": "ESSE CANCELA O BARULHO DO ÔNIBUS?",
+    "loja": "Mercado Livre",
+    "preco": 279,
+    "precoAntigo": 450,
+    "cupom": "",
+    "link": "https://meli.la/2sB285j",
+    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-jbl-wave-buds-2-fit-preto/p/mlb43534649",
+    "imagem": "img/dba962ecd0de1fcb.jpg",
+    "data": "2026-12-21T01:17:05.763Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/whey-protein-mu-chocowheyfer-em-barra-de-cereais-sabor-mix-x-300g-12-un/p/mlb41102051",
     "titulo": "Mu Chocowheyfer Mixed Box 12 Unidades",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/relogio-champion-masculino-social-original-couro-preto-cor-do-bisel-azul/p/mlb23208407",
     "imagem": "img/d022a604a5155aec.jpg",
     "data": "2026-12-19T01:57:47.738Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-casual-aramis-daily-slip-confortavel-moderno/up/mlbu4398972021",
-    "titulo": "DÁ PRA SER PRÁTICO E VESTIR GRIFE",
-    "loja": "Mercado Livre",
-    "preco": 169.99,
-    "precoAntigo": 339.99,
-    "cupom": "",
-    "link": "https://meli.la/1r66aWw",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-casual-aramis-daily-slip-confortavel-moderno/up/mlbu4398972021",
-    "imagem": "img/1eb59e7ca56d98d5.jpg",
-    "data": "2026-12-19T01:53:48.783Z"
-  },
-  {
-    "id": "ae:1005007539885644",
-    "titulo": "16 cores rgb lâmpada led multicolorida e27 220v iluminação doméstica regulável 24 teclas c",
-    "loja": "AliExpress",
-    "preco": 13.11,
-    "precoAntigo": 26.2,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4ondJBr",
-    "produto": "ae:1005007539885644",
-    "imagem": "img/9164f56f0e33de1b.jpg",
-    "data": "2026-12-19T01:51:41.150Z"
   }
 ]
