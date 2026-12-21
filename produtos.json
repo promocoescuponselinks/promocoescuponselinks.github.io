@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dzxw5xj3",
+    "titulo": "WEBCAM DA INTELBRAS NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 189,
+    "precoAntigo": 339,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DZXW5XJ3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dzxw5xj3",
+    "imagem": "img/435557ea15272385.jpg",
+    "data": "2026-12-21T15:27:37.810Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-feminino-floratta-red-blossom-colonia-75ml-o-boticario/p/mlb45729099",
+    "titulo": "RED BLOSSOM POR MENOS DE 100 REAIS",
+    "loja": "Mercado Livre",
+    "preco": 98,
+    "precoAntigo": 174,
+    "cupom": "HSMELI",
+    "link": "https://meli.la/2bKUmo3",
+    "produto": "https://www.mercadolivre.com.br/perfume-feminino-floratta-red-blossom-colonia-75ml-o-boticario/p/mlb45729099",
+    "imagem": "img/2577f04eb669587c.jpg",
+    "data": "2026-12-21T15:24:37.405Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4232381531-sapatenis-democrata-denim-jake-masculino-adultos-_jm",
+    "titulo": "PRA GALERA QUE CURTE DEMOCRATA",
+    "loja": "Mercado Livre",
+    "preco": 184,
+    "precoAntigo": 319,
+    "cupom": "HSMELI",
+    "link": "https://meli.la/2xMKpfL",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4232381531-sapatenis-democrata-denim-jake-masculino-adultos-_jm",
+    "imagem": "img/990514c6c93f1f0a.jpg",
+    "data": "2026-12-21T15:22:23.682Z"
+  },
+  {
+    "id": "ae:1005010044160651",
+    "titulo": "Câmera Mini X5 1080P HD Wifi Sem Fio com Visão Noturna, Detecção de Movimento, Câmera de S",
+    "loja": "AliExpress",
+    "preco": 19.79,
+    "precoAntigo": 41.23,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3nNcoJb",
+    "produto": "ae:1005010044160651",
+    "imagem": "img/e97b83d747a04de0.jpg",
+    "data": "2026-12-21T15:21:41.864Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/pista-de-carrinho-dinossauro-com-luz-277-pecas-brinquedo-verde/p/mlb51866405",
     "titulo": "AINDA DA TEMPO DE GARANTIR O PRESENTE",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-210-figurinhas-do-album-copa-do-mundo-2026-30-envelopes/up/mlbu4408217475",
     "imagem": "img/5a5344594ea70fc6.jpg",
     "data": "2026-12-19T16:31:14.456Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ferro-de-passar-a-seco-multi-easyglide-1200w-ho700-preto/p/mlb61210688",
-    "titulo": "ROUPA LISA EM MINUTOS",
-    "loja": "Mercado Livre",
-    "preco": 58,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/18JZANk",
-    "produto": "https://www.mercadolivre.com.br/ferro-de-passar-a-seco-multi-easyglide-1200w-ho700-preto/p/mlb61210688",
-    "imagem": "img/1222a5621a58212f.jpg",
-    "data": "2026-12-19T16:23:49.066Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/monitor-gamer-aoc-215-full-hd-gaming-120hz-1ms-22b30hm23/up/mlbu3352066345",
-    "titulo": "TA NA HORA DE UM SEGUNDO MONITOR NÉ",
-    "loja": "Mercado Livre",
-    "preco": 359.1,
-    "precoAntigo": null,
-    "cupom": "MELIGARANTEHOJE",
-    "link": "https://meli.la/2tMTtLr",
-    "produto": "https://www.mercadolivre.com.br/monitor-gamer-aoc-215-full-hd-gaming-120hz-1ms-22b30hm23/up/mlbu3352066345",
-    "imagem": "img/4332de951d11abed.jpg",
-    "data": "2026-12-19T16:08:44.120Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-rabanne-olympea-eau-de-parfum-80ml-for-women/p/mlb41178466",
-    "titulo": "PERFUME OFICIAL DA MULHER CHEIROSA",
-    "loja": "Mercado Livre",
-    "preco": 421.2,
-    "precoAntigo": null,
-    "cupom": "MELIGARANTEHOJE",
-    "link": "https://meli.la/2tfTX7A",
-    "produto": "https://www.mercadolivre.com.br/perfume-rabanne-olympea-eau-de-parfum-80ml-for-women/p/mlb41178466",
-    "imagem": "img/9c35a7e29e57a53a.jpg",
-    "data": "2026-12-19T16:03:29.389Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/chave-de-impacto-a-bateria-21v-bivolt-brushless-profissional/up/mlbu3703228227",
-    "titulo": "UMA MÃO NA RODA PRA SE TER EM CASA",
-    "loja": "Mercado Livre",
-    "preco": 112.75,
-    "precoAntigo": null,
-    "cupom": "MELIGARANTEHOJE",
-    "link": "https://meli.la/2gdXwb8",
-    "produto": "https://www.mercadolivre.com.br/chave-de-impacto-a-bateria-21v-bivolt-brushless-profissional/up/mlbu3703228227",
-    "imagem": "img/809fdfcdbba68cfe.jpg",
-    "data": "2026-12-19T16:02:00.413Z"
   }
 ]
