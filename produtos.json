@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4190196371-kit-3-calcas-jeans-masculina-com-elastano-super-confortavel-_jm",
+    "titulo": "JEANS NUNCA É DEMAIS",
+    "loja": "Mercado Livre",
+    "preco": 119,
+    "precoAntigo": 179,
+    "cupom": "",
+    "link": "https://meli.la/25uAceH",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4190196371-kit-3-calcas-jeans-masculina-com-elastano-super-confortavel-_jm",
+    "imagem": "img/a1cc1b9ba68551fe.jpg",
+    "data": "2026-12-21T17:50:07.748Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0h59kzbfv",
     "titulo": "ESSE PRO VERÃO É UMA DELICIA",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/central-multimidia-mp5-1-din-7-touch-bluetooth-radio-fm/up/mlbu4686078301",
     "imagem": "img/eac85a57b5bc1611.jpg",
     "data": "2026-12-19T18:33:30.001Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cooktop-itatiaia-itamaster-5-bocas-a-gas-triplachama-bivolt-branco/p/mlb27361051",
-    "titulo": "CINCO BOCAS PRA COZINHAR SEM FILA",
-    "loja": "Mercado Livre",
-    "preco": 444,
-    "precoAntigo": 694,
-    "cupom": "MELIGARANTEHOJE",
-    "link": "https://meli.la/1ntNorj",
-    "produto": "https://www.mercadolivre.com.br/cooktop-itatiaia-itamaster-5-bocas-a-gas-triplachama-bivolt-branco/p/mlb27361051",
-    "imagem": "img/11188346c63c2e12.jpg",
-    "data": "2026-12-19T18:31:14.873Z"
   }
 ]
