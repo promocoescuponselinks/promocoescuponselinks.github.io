@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1597425469/58204620137",
+    "titulo": "CHEGA DE PEDIR FURADEIRA EMPRESTADA PRO VIZINHO",
+    "loja": "Shopee",
+    "preco": 39.98,
+    "precoAntigo": 121.15,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1597425469/58204620137?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1597425469/58204620137",
+    "imagem": "img/ecb270cb65ead502.jpg",
+    "data": "2026-12-21T08:55:53.799Z"
+  },
+  {
     "id": "ae:1005013255449327",
     "titulo": "Conjunto de 6/10 peças de tesouras de unhas portáteis para uso doméstico, kit de manicure ",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005012594260409",
     "imagem": "img/942b6d11ed5dbe64.jpg",
     "data": "2026-12-19T07:51:41.003Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/432069203/58206129432",
-    "titulo": "TÁ DADO",
-    "loja": "Shopee",
-    "preco": 49.9,
-    "precoAntigo": 118.81,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/432069203/58206129432?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/432069203/58206129432",
-    "imagem": "img/40e6b5708fd4a27c.jpg",
-    "data": "2026-12-19T07:45:58.341Z"
   }
 ]
