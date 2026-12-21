@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/oculos-de-sol-quadrado-doxa-bambu-com-protecao-uv-cinza-escuro/p/mlb23277147",
+    "titulo": "MAIS BARATO QUE NO CAMELÔ",
+    "loja": "Mercado Livre",
+    "preco": 19,
+    "precoAntigo": 44,
+    "cupom": "",
+    "link": "https://meli.la/262RiUV",
+    "produto": "https://www.mercadolivre.com.br/oculos-de-sol-quadrado-doxa-bambu-com-protecao-uv-cinza-escuro/p/mlb23277147",
+    "imagem": "img/5c1c100351f8e8e5.jpg",
+    "data": "2026-12-21T21:44:53.537Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dpb55mcy",
+    "titulo": "VAMO HIDRATAR ESSA PELE",
+    "loja": "Amazon",
+    "preco": 29.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DPB55MCY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dpb55mcy",
+    "imagem": "img/a68c14f41dcf5881.jpg",
+    "data": "2026-12-21T21:41:53.589Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/maleta-de-ferramenta-infantil-3-em-1-mochila-bancada-22-peca/p/mlb2067507650",
     "titulo": "SEU FILHO VAI VIRAR O BOB CONSTRUTOR",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/creatina-atlhetica-nutrition-100-pure-em-po-sem-sabor/p/mlb18947493",
     "imagem": "img/3ea370771415dc9b.jpg",
     "data": "2026-12-20T01:09:31.148Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09dczwn1k",
-    "titulo": "NINGUÉM GOSTA ATÉ ENFIAR NA BOCA",
-    "loja": "Amazon",
-    "preco": 114,
-    "precoAntigo": 266,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09DCZWN1K?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09dczwn1k",
-    "imagem": "img/5e4dfc9feb55ab38.jpg",
-    "data": "2026-12-20T00:55:16.688Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5263609248-oculos-de-sol-hexagonal-feminino-proteco-uv-unissex-premium-_jm",
-    "titulo": "ÓCULOS QUE FICA BOM EM TODO TIPO DE ROSTO",
-    "loja": "Mercado Livre",
-    "preco": 67,
-    "precoAntigo": 139,
-    "cupom": "FORTUNAVERAO20",
-    "link": "https://meli.la/2oFsjs7",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5263609248-oculos-de-sol-hexagonal-feminino-proteco-uv-unissex-premium-_jm",
-    "imagem": "img/80f3301523e2993a.jpg",
-    "data": "2026-12-20T00:53:45.684Z"
   }
 ]
