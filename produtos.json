@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4983153156-kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto-_jm",
+    "titulo": "AS MEIAS DA NEW BALANCE",
+    "loja": "Mercado Livre",
+    "preco": 41,
+    "precoAntigo": 74,
+    "cupom": "",
+    "link": "https://meli.la/1rcqMei",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4983153156-kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto-_jm",
+    "imagem": "img/3fcec3e365271e12.jpg",
+    "data": "2026-12-21T12:17:51.488Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/placa-mae-msi-pro-a620am-b-evo-amd-a620-ddr5-911-7e36-002-preto/p/mlb63638861",
+    "titulo": "NOVOS CUPONS MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "MELI3E",
+    "link": "https://meli.la/2yfRNdk",
+    "produto": "https://www.mercadolivre.com.br/placa-mae-msi-pro-a620am-b-evo-amd-a620-ddr5-911-7e36-002-preto/p/mlb63638861",
+    "imagem": "img/29a07047ccbb0160.jpg",
+    "data": "2026-12-21T12:14:01.521Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/perfume-david-beckham-instinct-masculino/dp/b0c9yt2mr4",
+    "titulo": "IMPOSSÍVEL FICAR SOLTEIRO COM ESSE",
+    "loja": "Amazon",
+    "preco": 56,
+    "precoAntigo": 179,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C9YT2MR4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/perfume-david-beckham-instinct-masculino/dp/b0c9yt2mr4",
+    "imagem": "img/8a28c50e25449c02.jpg",
+    "data": "2026-12-21T12:11:52.054Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/aspirador-de-po-e-agua-wap-gtw-inox-12-1400w-127v-q11-aco-inoxidavelpretoamar/p/mlb6339958",
     "titulo": "ASPIRA ÁGUA, POEIRA, FOLHA, ÁRVORE, CACHORRO...",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/churrasqueira-portatil-camping-praia-compacta-galvanizada/up/mlbu3487389163",
     "imagem": "img/9c02c96dfa03b343.jpg",
     "data": "2026-12-19T12:47:43.795Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/chave-impacto-martelete-manual-profissional-reversivel-13pc/up/mlbu3872414972",
-    "titulo": "PARAFUSO EMPERRADO NÃO RESISTE A ISSO",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://meli.la/2UnFaPR",
-    "produto": "https://www.mercadolivre.com.br/chave-impacto-martelete-manual-profissional-reversivel-13pc/up/mlbu3872414972",
-    "imagem": "img/5e7ce8bf3db57fbe.jpg",
-    "data": "2026-12-19T12:45:29.289Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/soprador-folha-portatil-velocidade-max-360kmh-bateria-21v/up/mlbu3672217912",
-    "titulo": "PRA DEIXAR O QUINTAL LIMPINHO",
-    "loja": "Mercado Livre",
-    "preco": 89,
-    "precoAntigo": 199,
-    "cupom": "DHIEBAK",
-    "link": "https://meli.la/15pE6RU",
-    "produto": "https://www.mercadolivre.com.br/soprador-folha-portatil-velocidade-max-360kmh-bateria-21v/up/mlbu3672217912",
-    "imagem": "img/ff5f88a7b7658919.jpg",
-    "data": "2026-12-19T12:27:29.164Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/controlador-com-fio-advantage-interruptor-de-controle-com-fio-2-cores-preto/p/mlb61233473",
-    "titulo": "PRA QUEM SÓ QUER JOGAR SEM DRIFT",
-    "loja": "Mercado Livre",
-    "preco": 134,
-    "precoAntigo": 249,
-    "cupom": "",
-    "link": "https://meli.la/1mUwdrM",
-    "produto": "https://www.mercadolivre.com.br/controlador-com-fio-advantage-interruptor-de-controle-com-fio-2-cores-preto/p/mlb61233473",
-    "imagem": "img/4b099feba9951d1f.jpg",
-    "data": "2026-12-19T12:25:58.980Z"
   }
 ]
