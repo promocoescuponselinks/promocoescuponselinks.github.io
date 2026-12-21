@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1542862511/22094434324",
+    "titulo": "ABRE ESSE CONTROLE E RESOLVE SOZINHO",
+    "loja": "Shopee",
+    "preco": 27,
+    "precoAntigo": 34.88,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1542862511/22094434324?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1542862511/22094434324",
+    "imagem": "img/c08ed81c10db6652.jpg",
+    "data": "2026-12-21T21:58:02.599Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/oster-cafeteira-ocaf200-preto-inox/dp/b095yzpjtr",
+    "titulo": "PASSAR O DIA SEM CAFÉ NÃO DA NÉ",
+    "loja": "Amazon",
+    "preco": 96.71,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B095YZPJTR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/oster-cafeteira-ocaf200-preto-inox/dp/b095yzpjtr",
+    "imagem": "img/ace4cf752ce479d4.jpg",
+    "data": "2026-12-21T21:53:53.561Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/oculos-de-sol-quadrado-doxa-bambu-com-protecao-uv-cinza-escuro/p/mlb23277147",
     "titulo": "MAIS BARATO QUE NO CAMELÔ",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005007010437525",
     "imagem": "img/524c03d5b1341e9e.jpg",
     "data": "2026-12-20T03:21:43.047Z"
-  },
-  {
-    "id": "ae:1005013288950013",
-    "titulo": "Brinquedo Fidget Clicker com Interruptor Mecânico, Keycap Iluminado DIY Impresso em 3D, In",
-    "loja": "AliExpress",
-    "preco": 11.11,
-    "precoAntigo": 23.15,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3CHjxrX",
-    "produto": "ae:1005013288950013",
-    "imagem": "img/6a2e077d95f0b2b1.jpg",
-    "data": "2026-12-20T01:51:42.446Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-atlhetica-nutrition-100-pure-em-po-sem-sabor/p/mlb18947493",
-    "titulo": "JÁ TOMOU SUA CREATINA HJ?",
-    "loja": "Mercado Livre",
-    "preco": 40,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1roKs7o",
-    "produto": "https://www.mercadolivre.com.br/creatina-atlhetica-nutrition-100-pure-em-po-sem-sabor/p/mlb18947493",
-    "imagem": "img/3ea370771415dc9b.jpg",
-    "data": "2026-12-20T01:09:31.148Z"
   }
 ]
