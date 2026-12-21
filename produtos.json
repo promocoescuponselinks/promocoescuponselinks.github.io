@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0h59kzbfv",
+    "titulo": "ESSE PRO VERÃO É UMA DELICIA",
+    "loja": "Amazon",
+    "preco": 133,
+    "precoAntigo": 249,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H59KZBFV?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h59kzbfv",
+    "imagem": "img/58c53e0bc26fa3c6.jpg",
+    "data": "2026-12-21T17:38:07.798Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/suporte-tv-fixo-universal-10-a-100-polegadas-forte-para-todas-as-marcas/p/mlb45862017",
+    "titulo": "VAI PENDURAR A TV NOVA AONDE?",
+    "loja": "Mercado Livre",
+    "preco": 15,
+    "precoAntigo": 49,
+    "cupom": "PAGUEMENOS",
+    "link": "https://meli.la/2AYmzQg",
+    "produto": "https://www.mercadolivre.com.br/suporte-tv-fixo-universal-10-a-100-polegadas-forte-para-todas-as-marcas/p/mlb45862017",
+    "imagem": "img/9cff0d2f9409da36.jpg",
+    "data": "2026-12-21T17:35:07.284Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-6-pares-meia-puma-cano-curto-soquete-masculina-academia/up/mlbu4320533375",
+    "titulo": "CANO CURTO DO TIGRINHO",
+    "loja": "Mercado Livre",
+    "preco": 44,
+    "precoAntigo": 149,
+    "cupom": "PRECOSPECIALML",
+    "link": "https://meli.la/2v8prZr",
+    "produto": "https://www.mercadolivre.com.br/kit-6-pares-meia-puma-cano-curto-soquete-masculina-academia/up/mlbu4320533375",
+    "imagem": "img/c8ee31833cb76487.jpg",
+    "data": "2026-12-21T17:33:37.706Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/relogio-mormaii-masculino-digital-prova-dagua-100-metros-preto-cinza/p/mlb67166465",
     "titulo": "NESSE EU SEI VER HORAS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cooktop-itatiaia-itamaster-5-bocas-a-gas-triplachama-bivolt-branco/p/mlb27361051",
     "imagem": "img/11188346c63c2e12.jpg",
     "data": "2026-12-19T18:31:14.873Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml/p/mlb69399299",
-    "titulo": "DUPE DO SUN SONG DA YVES",
-    "loja": "Mercado Livre",
-    "preco": 164,
-    "precoAntigo": 381,
-    "cupom": "MELI63N",
-    "link": "https://meli.la/14Ura41",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-maison-alhambra-jean-lowe-summer-vibes-100ml/p/mlb69399299",
-    "imagem": "img/2ee562d35ca5c5c1.jpg",
-    "data": "2026-12-19T18:28:14.976Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tinta-de-acrilico-suvinil-standard-rende-cobre-muito-com-acabamento-fosco-de-18l-gelo/p/mlb46097857",
-    "titulo": "BOOBIE GOODS DO CLT",
-    "loja": "Mercado Livre",
-    "preco": 295,
-    "precoAntigo": 385,
-    "cupom": "MELI63N",
-    "link": "https://meli.la/1DFfyZL",
-    "produto": "https://www.mercadolivre.com.br/tinta-de-acrilico-suvinil-standard-rende-cobre-muito-com-acabamento-fosco-de-18l-gelo/p/mlb46097857",
-    "imagem": "img/ecda187f31db62d1.jpg",
-    "data": "2026-12-19T18:23:44.840Z"
-  },
-  {
-    "id": "ae:1005012519221948",
-    "titulo": "Faca Multifuncional 3 em 1 para Cortar Legumes e Frutas com Cabo de Madeira - Utensílio de",
-    "loja": "AliExpress",
-    "preco": 14.89,
-    "precoAntigo": 29.75,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3uoIahf",
-    "produto": "ae:1005012519221948",
-    "imagem": "img/cf3304660589192d.jpg",
-    "data": "2026-12-19T18:21:41.417Z"
   }
 ]
