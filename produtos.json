@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/meia-nike-everyday-cushioned-3-pares-unissex/up/mlbu5780423943",
+    "titulo": "AS MELHORES MEIAS DA NIKE",
+    "loja": "Mercado Livre",
+    "preco": 79,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://meli.la/25Rhg8K",
+    "produto": "https://www.mercadolivre.com.br/meia-nike-everyday-cushioned-3-pares-unissex/up/mlbu5780423943",
+    "imagem": "img/1555614273cc6f5d.jpg",
+    "data": "2026-12-21T13:08:06.737Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b09xjk1xs1",
+    "titulo": "PRECINHO NOS POTES DA ELECTROLUX",
+    "loja": "Amazon",
+    "preco": 56,
+    "precoAntigo": 89,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09XJK1XS1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09xjk1xs1",
+    "imagem": "img/bf3b4f1f30ec64c9.jpg",
+    "data": "2026-12-21T13:02:52.572Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1773403493/48358752217",
     "titulo": "LARGA ESSA FACA E VEM PRA CÁ",
     "loja": "Shopee",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-nina-ricci-nina-illusion-eau-de-parfum-80-ml-feminino/p/mlb36415228",
     "imagem": "img/8b69569655693089.jpg",
     "data": "2026-12-19T13:34:58.902Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/panela-eletrica-de-arroz-oster-06l-antiaderente-cinza/p/mlb75820278",
-    "titulo": "FAZER AQUELE ARROZ SOLTINHO",
-    "loja": "Mercado Livre",
-    "preco": 123,
-    "precoAntigo": 143,
-    "cupom": "DHIEBAK",
-    "link": "https://meli.la/2YrGuVf",
-    "produto": "https://www.mercadolivre.com.br/panela-eletrica-de-arroz-oster-06l-antiaderente-cinza/p/mlb75820278",
-    "imagem": "img/c55b920c4d2dcfb6.jpg",
-    "data": "2026-12-19T13:31:58.825Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mesa-pequena-dobravel-camping-aluminio-90x60cm-vira-maleta-branco-the-black-tools/p/mlb63686526",
-    "titulo": "VIRA MALETA E VAI PRO CAMPING",
-    "loja": "Mercado Livre",
-    "preco": 130,
-    "precoAntigo": 250,
-    "cupom": "DHIEBAK",
-    "link": "https://meli.la/1UaXKnZ",
-    "produto": "https://www.mercadolivre.com.br/mesa-pequena-dobravel-camping-aluminio-90x60cm-vira-maleta-branco-the-black-tools/p/mlb63686526",
-    "imagem": "img/eebb10411120267b.jpg",
-    "data": "2026-12-19T13:27:29.008Z"
   }
 ]
