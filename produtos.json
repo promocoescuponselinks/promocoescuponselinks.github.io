@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gkw5sw3c",
+    "titulo": "KIT PRA LAVAR SEU CARRO",
+    "loja": "Amazon",
+    "preco": 96,
+    "precoAntigo": 165,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GKW5SW3C?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gkw5sw3c",
+    "imagem": "img/b9f342ba39b1d13b.jpg",
+    "data": "2026-12-21T15:03:37.905Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-masculino-banderas-the-secret-edt-200-ml/p/mlb1019175924",
     "titulo": "MENOR VALOR NESSE SECRET",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/relogio-technos-masculino-quartzo-grafite-42mm-aco-resistente-agua/p/mlb19563882",
     "imagem": "img/74ee93949605b010.jpg",
     "data": "2026-12-19T15:31:59.231Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b/p/mlb79391475",
-    "titulo": "PREÇÃO NESSE MONITORZÃO 144HZ",
-    "loja": "Mercado Livre",
-    "preco": 620,
-    "precoAntigo": 1039,
-    "cupom": "MELIGARANTEHOJE",
-    "link": "https://meli.la/2Tczq2f",
-    "produto": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b/p/mlb79391475",
-    "imagem": "img/ac7d16bbc62ea302.jpg",
-    "data": "2026-12-19T15:28:14.068Z"
   }
 ]
