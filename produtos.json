@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0c7dnnyvl",
+    "titulo": "ESSA NÃO ROUBA METADE DO OVO",
+    "loja": "Amazon",
+    "preco": 49.01,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C7DNNYVL?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0c7dnnyvl",
+    "imagem": "img/904ac985cb4706c5.jpg",
+    "data": "2026-12-21T19:43:23.044Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3101936779-conjunto-masculino-camisa-praia-e-short-vero-moda-praia-_jm",
     "titulo": "CONJUNTO PRA PASSAR O RELLOIÓN, REVOILON, REI LEÃO, SEI LÁ O NOME",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0bhmdtmym",
     "imagem": "img/84fc3c3a1002e69f.jpg",
     "data": "2026-12-19T20:54:31.129Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4172326301-kit-05-tapete-p-banheiro-felpudo-45x70cm-100algodo-oferta-_jm",
-    "titulo": "PRA NÃO MOLHAR O BANHEIRO TODO",
-    "loja": "Mercado Livre",
-    "preco": 35,
-    "precoAntigo": 43,
-    "cupom": "",
-    "link": "https://meli.la/33xBond",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4172326301-kit-05-tapete-p-banheiro-felpudo-45x70cm-100algodo-oferta-_jm",
-    "imagem": "img/030165083a91b1fe.jpg",
-    "data": "2026-12-19T20:51:30.108Z"
   }
 ]
