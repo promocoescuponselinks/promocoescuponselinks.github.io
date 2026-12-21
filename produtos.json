@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gwrpb2j9",
+    "titulo": "SÓ PRA COMEÇAR BEM A SEMANA",
+    "loja": "Amazon",
+    "preco": 109.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GWRPB2J9?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gwrpb2j9",
+    "imagem": "img/53406d89c37bc135.jpg",
+    "data": "2026-12-21T23:43:23.694Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5926156010-kit-6-regata-modelo-americano-canelada-premium-masculina-_jm",
     "titulo": "6 REGATAS POR MENOS DE 19 CONTO IGUAL DO CIDINEI DO GTA:SA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/azzaro-kit-the-most-wanted-edp-intense-masculino-amadeirado/up/mlbu3952658347",
     "imagem": "img/8cd20537ac85bdef.jpg",
     "data": "2026-12-20T13:34:17.659Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6258109596-short-gkd-sem-costura-na-frente-zero-transparncia-original-_jm",
-    "titulo": "SHORTINHO PRAS RATINHAS DE ACADEMIA",
-    "loja": "Mercado Livre",
-    "preco": 24,
-    "precoAntigo": 39,
-    "cupom": "LEVEAGORA",
-    "link": "https://meli.la/2AbzN4M",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6258109596-short-gkd-sem-costura-na-frente-zero-transparncia-original-_jm",
-    "imagem": "img/9e927e51c0766a3e.jpg",
-    "data": "2026-12-20T13:32:47.680Z"
   }
 ]
