@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-6152956046-cadeira-dobravel-porta-copos-pesca-praia-acampamento-bolsa-_jm",
+    "titulo": "ESSA TE SALVA DE SENTAR NO TRONCO",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/25rPtHW",
+    "produto": "https://produto.mercadolivre.com.br/mlb-6152956046-cadeira-dobravel-porta-copos-pesca-praia-acampamento-bolsa-_jm",
+    "imagem": "img/6cbbefbe03312341.jpg",
+    "data": "2026-12-21T22:07:23.608Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/nivea-sun-protetor-solar-protect-hidrata-fps-70-200ml/p/mlb17413377",
+    "titulo": "PROMOÇÃO PARA VAMPIROS",
+    "loja": "Mercado Livre",
+    "preco": 33.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2amzEY1",
+    "produto": "https://www.mercadolivre.com.br/nivea-sun-protetor-solar-protect-hidrata-fps-70-200ml/p/mlb17413377",
+    "imagem": "img/f6f6bd04b28e4ada.jpg",
+    "data": "2026-12-21T22:05:08.626Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0044bw6u8",
+    "titulo": "ACORDA ATÉ DEFUNTO",
+    "loja": "Amazon",
+    "preco": 13.77,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0044BW6U8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0044bw6u8",
+    "imagem": "img/aaae8dbc965541cf.jpg",
+    "data": "2026-12-21T22:03:39.032Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1542862511/22094434324",
     "titulo": "ABRE ESSE CONTROLE E RESOLVE SOZINHO",
     "loja": "Shopee",
@@ -3562,41 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/277527048/23892878533",
     "imagem": "img/62d63b9493d0445e.jpg",
     "data": "2026-12-20T07:48:00.141Z"
-  },
-  {
-    "id": "ae:1005009089182731",
-    "titulo": "Bolsa Tática Compacta 1000D com Corte a Laser Molle, Resistente à Água, para Utilidades, A",
-    "loja": "AliExpress",
-    "preco": 35.4,
-    "precoAntigo": 76.95,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3sBSOEZ",
-    "produto": "ae:1005009089182731",
-    "imagem": "img/39bc07fff6e7ad95.jpg",
-    "data": "2026-12-20T06:21:41.923Z"
-  },
-  {
-    "id": "ae:1005012070008847",
-    "titulo": "Soprador de neve elétrico 990000RPM ventilador turbo potente 380g pressão do vento soprado",
-    "loja": "AliExpress",
-    "preco": 128.1,
-    "precoAntigo": 316.08,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c2xilNIz",
-    "produto": "ae:1005012070008847",
-    "imagem": "img/e62764af39f1e7c9.jpg",
-    "data": "2026-12-20T04:51:42.655Z"
-  },
-  {
-    "id": "ae:1005007010437525",
-    "titulo": "Dash Cam 4K UHD Gravação Câmera de carro DVR Visão noturna Gravador de vídeo Suporte Wi-Fi",
-    "loja": "AliExpress",
-    "preco": 234.53,
-    "precoAntigo": 538.71,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3Zyw6FL",
-    "produto": "ae:1005007010437525",
-    "imagem": "img/524c03d5b1341e9e.jpg",
-    "data": "2026-12-20T03:21:43.047Z"
   }
 ]
