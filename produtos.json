@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/cesto-de-roupa-suja-de-bambu-com-tampa-e-alcas-50-litros-kontuz/p/mlb25294667",
+    "titulo": "CESTO PRA DEIXAR A LAVANDERIA ORGANIZADA E BONITA",
+    "loja": "Mercado Livre",
+    "preco": 34.9,
+    "precoAntigo": 119.9,
+    "cupom": "",
+    "link": "https://meli.la/12S2Spi",
+    "produto": "https://www.mercadolivre.com.br/cesto-de-roupa-suja-de-bambu-com-tampa-e-alcas-50-litros-kontuz/p/mlb25294667",
+    "imagem": "img/7a299fc2097e36ef.jpg",
+    "data": "2026-12-21T11:39:51.884Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/gp/product/b00n6aknqw",
+    "titulo": "CHEIRINHO DE TELE SENA",
+    "loja": "Amazon",
+    "preco": 34.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00N6AKNQW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b00n6aknqw",
+    "imagem": "img/b7a3484ad3528c03.jpg",
+    "data": "2026-12-21T11:32:06.976Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3977570781-opk-relogio-masculino-original-aco-inoxidavel-quartzo-8135-_jm",
     "titulo": "OPK POR MENOS DE 80 CONTO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-antiaderente-legacy-5-pecas-para-inducao-bege-colinox/p/mlb53009265",
     "imagem": "img/bfb83a5573b13494.jpg",
     "data": "2026-12-19T11:44:43.967Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5538382542-conjunto-linho-feminino-camisa-e-short-linha-premium-_jm",
-    "titulo": "CONJUNTO DE LINHO PRAS MENINAS",
-    "loja": "Mercado Livre",
-    "preco": 65,
-    "precoAntigo": 156,
-    "cupom": "",
-    "link": "https://meli.la/2LKMPju",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5538382542-conjunto-linho-feminino-camisa-e-short-linha-premium-_jm",
-    "imagem": "img/752c918f4b29ea6d.jpg",
-    "data": "2026-12-19T11:40:58.722Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-wilson-ace-30-clay-court-p-jogar-tennis-saibro/up/mlbu4021113003",
-    "titulo": "CADÊ OS TENISTAS DO GRUPO?",
-    "loja": "Mercado Livre",
-    "preco": 149,
-    "precoAntigo": 459,
-    "cupom": "",
-    "link": "https://meli.la/2xXcQRB",
-    "produto": "https://www.mercadolivre.com.br/tenis-wilson-ace-30-clay-court-p-jogar-tennis-saibro/up/mlbu4021113003",
-    "imagem": "img/6ea2616ed6d9285c.jpg",
-    "data": "2026-12-19T11:38:44.097Z"
   }
 ]
