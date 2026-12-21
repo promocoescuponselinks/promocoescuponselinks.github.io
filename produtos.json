@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/perfume-david-beckham-instinct-masculino/dp/b0c9yrrkky",
+    "titulo": "PERFUME ESPORTIVO REFRESCANTE",
+    "loja": "Amazon",
+    "preco": 67,
+    "precoAntigo": 179,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C9YRRKKY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/perfume-david-beckham-instinct-masculino/dp/b0c9yrrkky",
+    "imagem": "img/ba81372c2b539629.jpg",
+    "data": "2026-12-21T11:59:52.151Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b08s23w892",
+    "titulo": "ESPRESSO CHIQUE COM A PASSIONE 3 CORAÇÕES",
+    "loja": "Amazon",
+    "preco": 395.12,
+    "precoAntigo": 449,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08S23W892?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08s23w892",
+    "imagem": "img/bc711521fae9fed7.jpg",
+    "data": "2026-12-21T11:55:52.010Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/nautica-toilette-spray-voyage-homens/dp/b01i54itp0",
+    "titulo": "MENOS DE 80 CONTO NO NAUTICA, tá valendo muito",
+    "loja": "Amazon",
+    "preco": 79,
+    "precoAntigo": 157,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B01I54ITP0?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/nautica-toilette-spray-voyage-homens/dp/b01i54itp0",
+    "imagem": "img/5f1d16b9000d2df6.jpg",
+    "data": "2026-12-21T11:52:22.107Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/oleo-capilar-brae-essential-oil-blend-60ml-reparador-protetor-termico/p/mlb23637314",
     "titulo": "FIOS PROTEGIDOS DO CALOR NOS PENTEADOS DAS FESTAS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0bg6d7qvb",
     "imagem": "img/303c0abdf553a270.jpg",
     "data": "2026-12-19T12:13:15.120Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/434200296/23997152231",
-    "titulo": "ESSE TÁ VALENDO",
-    "loja": "Shopee",
-    "preco": 24.84,
-    "precoAntigo": 40.06,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/434200296/23997152231?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/434200296/23997152231",
-    "imagem": "img/d4e507db94f46c48.jpg",
-    "data": "2026-12-19T12:09:59.675Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mouse-sem-fio-logitech-lift-vertical-rosa/p/mlb34292242",
-    "titulo": "DEITA A TENDINITE NA PORRADA",
-    "loja": "Mercado Livre",
-    "preco": 273,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1osyBVA",
-    "produto": "https://www.mercadolivre.com.br/mouse-sem-fio-logitech-lift-vertical-rosa/p/mlb34292242",
-    "imagem": "img/29f841df7002e266.jpg",
-    "data": "2026-12-19T12:05:44.809Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/growth-supplements-creatina-monohidratada-100-pura-po-250g/p/mlb19603205",
-    "titulo": "37 CONTO NO POTE DE CREATINA DA GROWTH",
-    "loja": "Mercado Livre",
-    "preco": 37,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/2tESRGR",
-    "produto": "https://www.mercadolivre.com.br/growth-supplements-creatina-monohidratada-100-pura-po-250g/p/mlb19603205",
-    "imagem": "img/5d4216e55198e7d4.jpg",
-    "data": "2026-12-19T11:59:48.533Z"
   }
 ]
