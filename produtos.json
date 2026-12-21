@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08lcwcjl3",
+    "titulo": "ESSA BARRINHA É BOA DEMAIS",
+    "loja": "Amazon",
+    "preco": 56,
+    "precoAntigo": 104,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08LCWCJL3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08lcwcjl3",
+    "imagem": "img/fef0e25f66794a63.jpg",
+    "data": "2026-12-21T21:01:26.107Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/gp/product/b0042r36dk",
+    "titulo": "PRA QUEM DEIXOU CAIR NEVE NA CABEÇA",
+    "loja": "Amazon",
+    "preco": 18.04,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0042R36DK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b0042r36dk",
+    "imagem": "img/4620c9ec24fd8897.jpg",
+    "data": "2026-12-21T21:01:23.460Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07f8jqyll",
+    "titulo": "AQUECENDO PRO RÉVEILLON",
+    "loja": "Amazon",
+    "preco": 79,
+    "precoAntigo": 144,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07F8JQYLL?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07f8jqyll",
+    "imagem": "img/78da35836e554dc4.jpg",
+    "data": "2026-12-21T20:59:53.357Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/iphone-17-pro-512gb-azul-profundo-distribuidor-autorizado/p/mlb1055308802",
     "titulo": "IPHONE 17 PRO DE 512GB PRA PASSAR O FINAL DO ANO LUXANDO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/nutrify-60-capsulas-sabor-neutro/p/mlb40005994",
     "imagem": "img/fe1d81a4d83b7224.jpg",
     "data": "2026-12-20T00:11:45.491Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/barra-whey-grego-40g-display-com-12-unidades-mousse-de-maracuja-nutrata/p/mlb18723723",
-    "titulo": "É HOJE QUE A DIETA COMEÇA",
-    "loja": "Mercado Livre",
-    "preco": 56,
-    "precoAntigo": 95,
-    "cupom": "",
-    "link": "https://meli.la/2zMjsYi",
-    "produto": "https://www.mercadolivre.com.br/barra-whey-grego-40g-display-com-12-unidades-mousse-de-maracuja-nutrata/p/mlb18723723",
-    "imagem": "img/25683b5392f1749d.jpg",
-    "data": "2026-12-20T00:08:46.223Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fms84rfj",
-    "titulo": "O DELOREAN TÁ NA PROMO HOJE",
-    "loja": "Amazon",
-    "preco": 177,
-    "precoAntigo": 249,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FMS84RFJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fms84rfj",
-    "imagem": "img/799f80e4383a4fc4.jpg",
-    "data": "2026-12-19T23:54:31.768Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/whey-protein-profit-100-quality-concentrate-em-po-sabor-chocolate-x-900g/p/mlb42447159",
-    "titulo": "SHAKE DEPOIS DO TREINO, SABOR CHOCOLATE",
-    "loja": "Mercado Livre",
-    "preco": 64,
-    "precoAntigo": 94,
-    "cupom": "MEGADESCONTO",
-    "link": "https://meli.la/1SruGq7",
-    "produto": "https://www.mercadolivre.com.br/whey-protein-profit-100-quality-concentrate-em-po-sabor-chocolate-x-900g/p/mlb42447159",
-    "imagem": "img/e29dc0c16a134027.jpg",
-    "data": "2026-12-19T23:50:00.661Z"
   }
 ]
