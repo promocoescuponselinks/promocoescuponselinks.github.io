@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0chz18wjw",
+    "titulo": "PRESENTÃO PRO SEU MOLEQUE",
+    "loja": "Amazon",
+    "preco": 133,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CHZ18WJW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0chz18wjw",
+    "imagem": "img/f878c2b39e76a43a.jpg",
+    "data": "2026-12-21T12:40:22.959Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/secador-de-cabelos-philco-motor-bldc-6-acessorios-fast-dry-1450w-psd16a-127v/p/mlb65038397",
+    "titulo": "NEM PRECISA IR NO SALÃO MAIS",
+    "loja": "Mercado Livre",
+    "preco": 343.07,
+    "precoAntigo": null,
+    "cupom": "MELI3E",
+    "link": "https://meli.la/1FGUQZR",
+    "produto": "https://www.mercadolivre.com.br/secador-de-cabelos-philco-motor-bldc-6-acessorios-fast-dry-1450w-psd16a-127v/p/mlb65038397",
+    "imagem": "img/f0477513849635c1.jpg",
+    "data": "2026-12-21T12:32:51.721Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mondo-eau-de-parfum-95ml-o-boticario/up/mlbu5303920287",
     "titulo": "ESSE DÁ UMA SURRA EM MUITOS IMPORTADOS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/natura-deo-parfum-essencial-oud-vanilla-feminino-100ml/p/mlb36061372",
     "imagem": "img/2db6fc7345a3663e.jpg",
     "data": "2026-12-19T13:20:43.940Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/1-million-rabanne-masculino-edt-100ml-travel-10ml/p/mlb75875306",
-    "titulo": "O CHEIRO QUE ENTRA ANTES DE VOCÊ",
-    "loja": "Mercado Livre",
-    "preco": 482,
-    "precoAntigo": 769,
-    "cupom": "DHIEBAK",
-    "link": "https://meli.la/1tbKZFz",
-    "produto": "https://www.mercadolivre.com.br/1-million-rabanne-masculino-edt-100ml-travel-10ml/p/mlb75875306",
-    "imagem": "img/c78fe27f4e9e9d82.jpg",
-    "data": "2026-12-19T13:13:58.888Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/eau-de-toilette-lacoste-l1212-blanc-para-homem-100-ml/p/mlb41851395",
-    "titulo": "QUEM AQUI SAI CHEIROSO DE CASA?",
-    "loja": "Mercado Livre",
-    "preco": 367,
-    "precoAntigo": 529,
-    "cupom": "DHIEBAK",
-    "link": "https://meli.la/19VC1m6",
-    "produto": "https://www.mercadolivre.com.br/eau-de-toilette-lacoste-l1212-blanc-para-homem-100-ml/p/mlb41851395",
-    "imagem": "img/ec87d5d07df819a9.jpg",
-    "data": "2026-12-19T13:09:29.415Z"
   }
 ]
