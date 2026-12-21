@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hjthstwh",
+    "titulo": "CHEGA DE LAVAR ROUPA NO TANQUE",
+    "loja": "Amazon",
+    "preco": 1250,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HJTHSTWH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hjthstwh",
+    "imagem": "img/46d8d781db9b0ff7.jpg",
+    "data": "2026-12-21T16:54:37.716Z"
+  },
+  {
+    "id": "ae:1005007857255208",
+    "titulo": "CENRR 998000 PA aspirador de pó de carro poderoso portátil aspirador de pó para carro sem ",
+    "loja": "AliExpress",
+    "preco": 215.99,
+    "precoAntigo": 449.98,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3G4kUSZ",
+    "produto": "ae:1005007857255208",
+    "imagem": "img/2f35149dc2ed8e68.jpg",
+    "data": "2026-12-21T16:51:41.975Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3403422547-conjunto-feminino-academia-top-short-duplo-cintura-alta-_jm",
     "titulo": "TOP + SHORTS NO PRECINHO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-feminino-eau-de-parfum-fragrancia-floral-gourmand-inebriante-com-iris-nobre-e-baunilha-aroma-de-felicidade-e-feminilidade-la-vie-est-belle-lancome-frasco-com-30ml/p/mlb5360656",
     "imagem": "img/2bb2b0ecd302d4da.jpg",
     "data": "2026-12-19T17:37:49.552Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-fila-sprint-masculino-esportivo-caminhada-confortavel/up/mlbu4370465779",
-    "titulo": "FILA SPRINT NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 164,
-    "precoAntigo": 484,
-    "cupom": "",
-    "link": "https://meli.la/2nhi6rG",
-    "produto": "https://www.mercadolivre.com.br/tenis-fila-sprint-masculino-esportivo-caminhada-confortavel/up/mlbu4370465779",
-    "imagem": "img/c7d90f2c972bee82.jpg",
-    "data": "2026-12-19T17:32:44.633Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dpr95y72",
-    "titulo": "CHEGA DE ARROZ GRUDENTO",
-    "loja": "Amazon",
-    "preco": 118.74,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DPR95Y72?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dpr95y72",
-    "imagem": "img/5c29bec95a7ab5f4.jpg",
-    "data": "2026-12-19T17:29:02.045Z"
   }
 ]
