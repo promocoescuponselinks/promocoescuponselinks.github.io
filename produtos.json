@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/friskies-salm%c3%a3o-molho-85g-unidades/dp/b08t1tyq71",
+    "titulo": "SEU GATINHO ME FALOU QUE TA QUERENDO ISSO AQUI",
+    "loja": "Amazon",
+    "preco": 27.07,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08T1TYQ71?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/friskies-salm%c3%a3o-molho-85g-unidades/dp/b08t1tyq71",
+    "imagem": "img/a7deb04aff79a155.jpg",
+    "data": "2026-12-21T19:26:08.507Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/balanca-corporal-bioimpedancia-inteligente-bluetooth-com-app-tela-lcd-vidro-temperado-180kg-preto-epsilon/p/mlb65374941",
+    "titulo": "O TERROR DOS NUTRICIONISTAS",
+    "loja": "Mercado Livre",
+    "preco": 23,
+    "precoAntigo": 59,
+    "cupom": "",
+    "link": "https://meli.la/2oKEjrU",
+    "produto": "https://www.mercadolivre.com.br/balanca-corporal-bioimpedancia-inteligente-bluetooth-com-app-tela-lcd-vidro-temperado-180kg-preto-epsilon/p/mlb65374941",
+    "imagem": "img/d139a0d6290315c9.jpg",
+    "data": "2026-12-21T19:25:23.223Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3970370255-opk-relogio-masculino-quartz-original-em-aco-inoxidavel-6026-_jm",
     "titulo": "O ACESSÓRIO QUE TODO HOMEM TEM QUE TER",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tablet-positivo-vision-tab-11-com-capa-caneta-4gb-ram-128gb-wi-fi-ac-e-4g-octa-core-13mp-5mp-6000mah-tela-11-full-hd-ips-preto/p/mlb64230396",
     "imagem": "img/aadb8a8b39397fcc.jpg",
     "data": "2026-12-19T20:31:14.916Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5578321092-camisa-oversized-the-boston-camiseta-moda-gringa-estilosa-_jm",
-    "titulo": "OVERSIZED ESTILEIRA PURA",
-    "loja": "Mercado Livre",
-    "preco": 56.3,
-    "precoAntigo": 59.9,
-    "cupom": "",
-    "link": "https://meli.la/1WXnaUM",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5578321092-camisa-oversized-the-boston-camiseta-moda-gringa-estilosa-_jm",
-    "imagem": "img/8fd399e4a37729cc.jpg",
-    "data": "2026-12-19T20:23:49.279Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/panificadora-automatica-master-bread-mondial-branco-700w-npf-54/p/mlb19765771",
-    "titulo": "AGORA DA PRA VC COMER PÃO DO DIA",
-    "loja": "Mercado Livre",
-    "preco": 446.24,
-    "precoAntigo": null,
-    "cupom": "MELIGARANTEHOJE",
-    "link": "https://meli.la/13Gd7ek",
-    "produto": "https://www.mercadolivre.com.br/panificadora-automatica-master-bread-mondial-branco-700w-npf-54/p/mlb19765771",
-    "imagem": "img/9dd3d81a1e7ec8d9.jpg",
-    "data": "2026-12-19T20:19:59.754Z"
   }
 ]
