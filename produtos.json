@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d4rhrr3v",
+    "titulo": "MEU CAFÉ DA MANHÃ 👆",
+    "loja": "Amazon",
+    "preco": 66,
+    "precoAntigo": 101,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D4RHRR3V?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d4rhrr3v",
+    "imagem": "img/f1536952d4f6e3e9.jpg",
+    "data": "2026-12-22T20:58:27.519Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/aparador-de-pelos-classic-mondial-pretoprata-bivolt-tr-01/p/mlb27019453",
+    "titulo": "PRA VC ENFIAR NAQUELE LUGAR",
+    "loja": "Mercado Livre",
+    "preco": 23,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://meli.la/2Xvs2aQ",
+    "produto": "https://www.mercadolivre.com.br/aparador-de-pelos-classic-mondial-pretoprata-bivolt-tr-01/p/mlb27019453",
+    "imagem": "img/3a6076f74f67a8a8.jpg",
+    "data": "2026-12-22T20:51:42.093Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b079vvy5fg",
     "titulo": "POTÃO DE 200ML DA NEUTROGENA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/acer-aspire-5-156-fhd-i7-12650h-ssd-256gb-8gb-linux-gutta-cor-gamut/p/mlb35688622",
     "imagem": "img/00aadc32b9d12149.jpg",
     "data": "2026-12-21T12:28:21.428Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cooktop-4-bocas-a-gas-fischer-fit-line-trempe-iron-bivolt/up/mlbu5564924890",
-    "titulo": "SÓ A PARTE QUE IMPORTA DO FOGÃO",
-    "loja": "Mercado Livre",
-    "preco": 499.77,
-    "precoAntigo": null,
-    "cupom": "MELI3E",
-    "link": "https://meli.la/2bX92Ax",
-    "produto": "https://www.mercadolivre.com.br/cooktop-4-bocas-a-gas-fischer-fit-line-trempe-iron-bivolt/up/mlbu5564924890",
-    "imagem": "img/7a84214ec34bfc31.jpg",
-    "data": "2026-12-21T12:26:51.475Z"
-  },
-  {
-    "id": "ae:1005013684322299",
-    "titulo": "Mouse Sem Fio Ultraleve ATTACK SHARK X11Ultra/X11/X11SE 42000DPI Sensor PAW3950Max Nordic ",
-    "loja": "AliExpress",
-    "preco": 135.59,
-    "precoAntigo": 271.28,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3ySA3gD",
-    "produto": "ae:1005013684322299",
-    "imagem": "img/615de37d7db6ab1a.jpg",
-    "data": "2026-12-21T12:21:42.301Z"
   }
 ]
