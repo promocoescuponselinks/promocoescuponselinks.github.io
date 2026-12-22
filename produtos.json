@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/desodorante-antitranspirante-gillette-hydra-aloe/dp/b0847kgpy5",
+    "titulo": "DESODORANTES DA GILLETTE É BOM D+",
+    "loja": "Amazon",
+    "preco": 16,
+    "precoAntigo": 22,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0847KGPY5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/desodorante-antitranspirante-gillette-hydra-aloe/dp/b0847kgpy5",
+    "imagem": "img/7b38d6a426b646df.jpg",
+    "data": "2026-12-22T15:29:58.132Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0b94slnxk",
+    "titulo": "2.2KG DE SABÃO BRILHANTE",
+    "loja": "Amazon",
+    "preco": 18,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0B94SLNXK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0b94slnxk",
+    "imagem": "img/d3d76ea926865be9.jpg",
+    "data": "2026-12-22T15:26:11.640Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camiseta-alive-star-marrom/up/mlbu4234394257",
+    "titulo": "CAMISETA ALIVE STAR BONITONA",
+    "loja": "Mercado Livre",
+    "preco": 48.9,
+    "precoAntigo": 129.99,
+    "cupom": "",
+    "link": "https://meli.la/1ATmQLT",
+    "produto": "https://www.mercadolivre.com.br/camiseta-alive-star-marrom/up/mlbu4234394257",
+    "imagem": "img/da75280e8eeeed3a.jpg",
+    "data": "2026-12-22T15:21:54.870Z"
+  },
+  {
+    "id": "ae:1005009278124396",
+    "titulo": "1 unidade de estojo para relógios com 5 compartimentos | Organizador de Viagem com Capa Rí",
+    "loja": "AliExpress",
+    "preco": 29.89,
+    "precoAntigo": 59.7,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c36mt25G",
+    "produto": "ae:1005009278124396",
+    "imagem": "img/05208da8986d6cb5.jpg",
+    "data": "2026-12-22T15:21:43.332Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/pack-alfajor-dr-peanut-com-whey-protein-sabor-doce-de-leite-e-cobertura-de-chocolate-12-unidades/p/mlb74787844",
     "titulo": "NÃO DURA 20 MINUTOS NA MINHA MÃO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/lava-e-seca-11kg-philco-inverter-plus-16-programas-pls10b/p/mlb41035561",
     "imagem": "img/09cb924da3c14045.jpg",
     "data": "2026-12-20T20:08:49.221Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cz4c6mrn",
-    "titulo": "PRA QUEM DEIXOU CAIR NEVE NA CABEÇA",
-    "loja": "Amazon",
-    "preco": 55.84,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CZ4C6MRN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cz4c6mrn",
-    "imagem": "img/ddc5a084907cbf0d.jpg",
-    "data": "2026-12-20T20:06:35.399Z"
-  },
-  {
-    "id": "ae:1005007805630498",
-    "titulo": "Switch Outemu Silent Peach V3 Lubrificado, Switches Silent Lemon V3 para Teclado Mecânico,",
-    "loja": "AliExpress",
-    "preco": 15.99,
-    "precoAntigo": 33.31,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3Pi02Tb",
-    "produto": "ae:1005007805630498",
-    "imagem": "img/a330d78d4cc8d54d.jpg",
-    "data": "2026-12-20T19:51:41.373Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/processador-de-alimentos-philco-420w-500ml-com-pulsar-compacto-pmn04a/p/mlb49951212",
-    "titulo": "FICA MUITO MAIS FÁCIL COZINHAR COM ISSO AQUI",
-    "loja": "Mercado Livre",
-    "preco": 124.7,
-    "precoAntigo": 146.12,
-    "cupom": "",
-    "link": "https://meli.la/1Bi2Dds",
-    "produto": "https://www.mercadolivre.com.br/processador-de-alimentos-philco-420w-500ml-com-pulsar-compacto-pmn04a/p/mlb49951212",
-    "imagem": "img/10cba66ef8250f26.jpg",
-    "data": "2026-12-20T19:33:50.642Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1632861524/58268087574",
-    "titulo": "VALE CADA CENTAVO",
-    "loja": "Shopee",
-    "preco": 58,
-    "precoAntigo": 99.9,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1632861524/58268087574?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1632861524/58268087574",
-    "imagem": "img/029b61caf7bd5c11.jpg",
-    "data": "2026-12-20T19:31:53.132Z"
   }
 ]
