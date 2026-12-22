@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/m%c3%a1quina-colormaq-lavagem-programas-lca13abranac/dp/b0hjthstwh",
+    "titulo": "CAIU O PREÇO DESSA LAVADORA",
+    "loja": "Amazon",
+    "preco": 1250,
+    "precoAntigo": 2199,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HJTHSTWH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/m%c3%a1quina-colormaq-lavagem-programas-lca13abranac/dp/b0hjthstwh",
+    "imagem": "img/ff0b7cef22eb7611.jpg",
+    "data": "2026-12-22T19:11:12.171Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-6-pote-vidro-porta-temperos-hermetico-cozinha-organiza/up/mlbu3259870167",
+    "titulo": "KIT 6 POTES DE VIDRO PRA GUARDAR SEUS TEMPEROS SECRETOS",
+    "loja": "Mercado Livre",
+    "preco": 74.67,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/13zRHWR",
+    "produto": "https://www.mercadolivre.com.br/kit-6-pote-vidro-porta-temperos-hermetico-cozinha-organiza/up/mlbu3259870167",
+    "imagem": "img/ce66dbc409305c26.jpg",
+    "data": "2026-12-22T19:03:54.984Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/relogio-masculino-champion-cn27670t-cor-da-correia-prateado-com-fundo-preto-prova-dagua-50-metros-minimalista/p/mlb25469678",
+    "titulo": "O RELÓGIO DOS CAMPEÕES",
+    "loja": "Mercado Livre",
+    "preco": 169,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://meli.la/1srnUpT",
+    "produto": "https://www.mercadolivre.com.br/relogio-masculino-champion-cn27670t-cor-da-correia-prateado-com-fundo-preto-prova-dagua-50-metros-minimalista/p/mlb25469678",
+    "imagem": "img/1ab77625f3316617.jpg",
+    "data": "2026-12-22T19:03:42.406Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b08ppkqtfb",
     "titulo": "SEU CABELO LIGOU PEDINDO UM DESSE",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/ventilador-de-teto-lampada-led-80w-com-controle-remoto-5-helices-luz-ajustavel-branco-soquete-e27-para-quarto-sala-cozinha-escritorio-ventilador-luminaria-de-teto-compacto-branco-commlite/p/mlb79094180",
     "imagem": "img/eafc281491431acd.jpg",
     "data": "2026-12-21T00:23:04.884Z"
-  },
-  {
-    "id": "ae:1005011822745753",
-    "titulo": "Colete de Hidratação para Corrida para Mulheres e Homens, Resistente à Água, Respirável, M",
-    "loja": "AliExpress",
-    "preco": 26.2,
-    "precoAntigo": 54.57,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c2RZ8bO5",
-    "produto": "ae:1005011822745753",
-    "imagem": "img/8a3cffb2c9e82876.jpg",
-    "data": "2026-12-21T00:21:41.443Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-sandrini-aero-rush-academia-confortavel/up/mlbu5521660107",
-    "titulo": "CXB DA SANDRINI PRA CORRIDA",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/16qo9fK",
-    "produto": "https://www.mercadolivre.com.br/tenis-sandrini-aero-rush-academia-confortavel/up/mlbu5521660107",
-    "imagem": "img/6bb82f1de37eb4d5.jpg",
-    "data": "2026-12-21T00:15:34.613Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3999187823-kit-7-calcinhas-feminina-fio-sem-costura-no-marca-_jm",
-    "titulo": "NADA DE MARCAR NA CALÇA JUSTA",
-    "loja": "Mercado Livre",
-    "preco": 6,
-    "precoAntigo": 39,
-    "cupom": "",
-    "link": "https://meli.la/29RV4HA",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3999187823-kit-7-calcinhas-feminina-fio-sem-costura-no-marca-_jm",
-    "imagem": "img/d065128f6af34646.jpg",
-    "data": "2026-12-21T00:14:04.768Z"
   }
 ]
