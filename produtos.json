@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/8595081530",
+    "titulo": "CLÁSSICO SOBRE EDUCAÇÃO FINANCEIRA",
+    "loja": "Amazon",
+    "preco": 15,
+    "precoAntigo": 37,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/8595081530?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/8595081530",
+    "imagem": "img/31d7a7cb570d9c1e.jpg",
+    "data": "2026-12-22T23:28:29.483Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/ketchup-heinz-tabasco-397g-picante/dp/b0hgcbk4f8",
+    "titulo": "PRA SALVAR AQUELE LANCHE SECO",
+    "loja": "Amazon",
+    "preco": 10.79,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HGCBK4F8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/ketchup-heinz-tabasco-397g-picante/dp/b0hgcbk4f8",
+    "imagem": "img/bbd8e78dd6e61227.jpg",
+    "data": "2026-12-22T23:26:13.743Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camiseta-t-shit-feminina-malha-peruana-basica-oversized/up/mlbu5310637717",
+    "titulo": "OVERSIZED DE MALHA PERUANA COMBINA COM TUDO",
+    "loja": "Mercado Livre",
+    "preco": 43,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/252WfDs",
+    "produto": "https://www.mercadolivre.com.br/camiseta-t-shit-feminina-malha-peruana-basica-oversized/up/mlbu5310637717",
+    "imagem": "img/90def3ee92d8ddfe.jpg",
+    "data": "2026-12-22T23:25:55.275Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creatina-soldiers-nutrition-em-po-sem-sabor-x-1kg/p/mlb18725310",
+    "titulo": "1KG DE CREATINA DOS SOLDADOS",
+    "loja": "Mercado Livre",
+    "preco": 68,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/2gWwXja",
+    "produto": "https://www.mercadolivre.com.br/creatina-soldiers-nutrition-em-po-sem-sabor-x-1kg/p/mlb18725310",
+    "imagem": "img/734540b1e0a59535.jpg",
+    "data": "2026-12-22T23:23:14.904Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camisa-termica-masculina-segunda-pele-manga-longa-com-ziper/up/mlbu4015825584",
+    "titulo": "PRA VC NÃO TORRAR OS BRACINHOS NESSE SOL",
+    "loja": "Mercado Livre",
+    "preco": 37.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1cHUzdS",
+    "produto": "https://www.mercadolivre.com.br/camisa-termica-masculina-segunda-pele-manga-longa-com-ziper/up/mlbu4015825584",
+    "imagem": "img/d7d5d5f6bb5dc098.jpg",
+    "data": "2026-12-22T23:23:13.331Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml/p/mlb1024693613",
     "titulo": "PASSA NA FRENTE E DEIXA O RASTRO",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/massageador-de-maozinha-para-pescoco-ombro-corporal-eletrico/up/mlbu4193891569",
     "imagem": "img/99a57ba674f80643.jpg",
     "data": "2026-12-21T15:38:52.317Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/club-6-cassino-desodorante-colonia-95ml/up/mlbu5953414564",
-    "titulo": "PREÇÃO NO EUDORA 6",
-    "loja": "Mercado Livre",
-    "preco": 86,
-    "precoAntigo": 154,
-    "cupom": "",
-    "link": "https://meli.la/13DEFdb",
-    "produto": "https://www.mercadolivre.com.br/club-6-cassino-desodorante-colonia-95ml/up/mlbu5953414564",
-    "imagem": "img/4aa7ade7e6bca956.jpg",
-    "data": "2026-12-21T15:38:07.076Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3759565547-tnis-puma-flyer-flex-bdp-preto-e-verde-_jm",
-    "titulo": "PRECINHO CANALHA NESSE PUMA",
-    "loja": "Mercado Livre",
-    "preco": 126,
-    "precoAntigo": 249,
-    "cupom": "HSMELI",
-    "link": "https://meli.la/2k7bXCR",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3759565547-tnis-puma-flyer-flex-bdp-preto-e-verde-_jm",
-    "imagem": "img/0651642138dc332f.jpg",
-    "data": "2026-12-21T15:35:52.299Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dzxw5xj3",
-    "titulo": "WEBCAM DA INTELBRAS NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 189,
-    "precoAntigo": 339,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DZXW5XJ3?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dzxw5xj3",
-    "imagem": "img/435557ea15272385.jpg",
-    "data": "2026-12-21T15:27:37.810Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-feminino-floratta-red-blossom-colonia-75ml-o-boticario/p/mlb45729099",
-    "titulo": "RED BLOSSOM POR MENOS DE 100 REAIS",
-    "loja": "Mercado Livre",
-    "preco": 98,
-    "precoAntigo": 174,
-    "cupom": "HSMELI",
-    "link": "https://meli.la/2bKUmo3",
-    "produto": "https://www.mercadolivre.com.br/perfume-feminino-floratta-red-blossom-colonia-75ml-o-boticario/p/mlb45729099",
-    "imagem": "img/2577f04eb669587c.jpg",
-    "data": "2026-12-21T15:24:37.405Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4232381531-sapatenis-democrata-denim-jake-masculino-adultos-_jm",
-    "titulo": "PRA GALERA QUE CURTE DEMOCRATA",
-    "loja": "Mercado Livre",
-    "preco": 184,
-    "precoAntigo": 319,
-    "cupom": "HSMELI",
-    "link": "https://meli.la/2xMKpfL",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4232381531-sapatenis-democrata-denim-jake-masculino-adultos-_jm",
-    "imagem": "img/990514c6c93f1f0a.jpg",
-    "data": "2026-12-21T15:22:23.682Z"
   }
 ]
