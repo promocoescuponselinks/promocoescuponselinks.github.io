@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/954794634/57968769044",
+    "titulo": "DÁ UM JEITO NESSA PAREDE VAZIA",
+    "loja": "Shopee",
+    "preco": 20.94,
+    "precoAntigo": 45.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/954794634/57968769044?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/954794634/57968769044",
+    "imagem": "img/1dcb334220ac26d8.jpg",
+    "data": "2026-12-22T08:57:56.333Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1268034115/45600183451",
     "titulo": "CAPRICHA NO SEU TRABALHO MANUAL AGORA",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-2801100614-regata-de-linho-feminina-decote-v-hering-_jm",
     "imagem": "img/a7a4ad59b65afe58.jpg",
     "data": "2026-12-20T13:53:02.674Z"
-  },
-  {
-    "id": "ae:1005006860856850",
-    "titulo": "1/3 pces-coador tigela de arroz cesta de drenagem tigela de frutas cesta de drenagem de la",
-    "loja": "AliExpress",
-    "preco": 12.48,
-    "precoAntigo": 24.95,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3nkqQWZ",
-    "produto": "ae:1005006860856850",
-    "imagem": "img/a48999c19185206a.jpg",
-    "data": "2026-12-20T13:51:41.992Z"
   }
 ]
