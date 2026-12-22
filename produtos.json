@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-3-t-shirts-oversized-intense-algodao-clea-store/up/mlbu4286899816",
+    "titulo": "ESTILO OVERSIZED PRAS MENINAS",
+    "loja": "Mercado Livre",
+    "preco": 119,
+    "precoAntigo": 387,
+    "cupom": "",
+    "link": "https://meli.la/19g7D4M",
+    "produto": "https://www.mercadolivre.com.br/kit-3-t-shirts-oversized-intense-algodao-clea-store/up/mlbu4286899816",
+    "imagem": "img/ee88c70749133285.jpg",
+    "data": "2026-12-22T14:39:41.297Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1890119213/58272218651",
+    "titulo": "JOGA NA MOCHILA E RESOLVE TUDO",
+    "loja": "Shopee",
+    "preco": 23.99,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1890119213/58272218651?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1890119213/58272218651",
+    "imagem": "img/b65a147dff696084.jpg",
+    "data": "2026-12-22T14:38:06.438Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0cb6jmkg5",
     "titulo": "PRA DAR AQUELE PRESENTE DE NATAL ATRASADO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b00c12tab0",
     "imagem": "img/cef15788e9c64a0b.jpg",
     "data": "2026-12-20T18:08:50.062Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-sige-eudora-hair-plastia-shampoo-250ml-e-condicionador-125ml/p/mlb32147029",
-    "titulo": "KIT SIÀGE PRA RENOVAR OS FIOS",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 109.9,
-    "cupom": "",
-    "link": "https://meli.la/1ABnpHM",
-    "produto": "https://www.mercadolivre.com.br/kit-sige-eudora-hair-plastia-shampoo-250ml-e-condicionador-125ml/p/mlb32147029",
-    "imagem": "img/4663c46a1b232770.jpg",
-    "data": "2026-12-20T17:53:50.397Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08t6kmbxk",
-    "titulo": "DUAS CREATINAS DA MAX NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 34,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08T6KMBXK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08t6kmbxk",
-    "imagem": "img/97320ae5c163d956.jpg",
-    "data": "2026-12-20T17:50:05.286Z"
   }
 ]
