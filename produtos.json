@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07dkptkx2",
+    "titulo": "BANHO NUTRITIVO NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 5,
+    "precoAntigo": 11,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DKPTKX2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07dkptkx2",
+    "imagem": "img/e7112177c9823680.jpg",
+    "data": "2026-12-22T13:36:41.587Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/body-splash-masculino-vibration-200ml-primacial-perfume-bergamota-fresco/p/mlb70449712",
     "titulo": "BRABO DEMAIS, simplesmente igual ao vibrato",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/barbeador-philips-oneblade-verde-limao-qp1424/p/mlb42906727",
     "imagem": "img/8357bb0b681eceeb.jpg",
     "data": "2026-12-20T17:03:50.721Z"
-  },
-  {
-    "id": "ae:1005007345735350",
-    "titulo": "Kit de Escova para Limpeza de Vidros de Carro, Ferramenta de Limpeza de Para-brisa, Limpad",
-    "loja": "AliExpress",
-    "preco": 11.18,
-    "precoAntigo": 22.37,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4b4gJBJ",
-    "produto": "ae:1005007345735350",
-    "imagem": "img/ed43a8480b99dad4.jpg",
-    "data": "2026-12-20T16:51:42.468Z"
   }
 ]
