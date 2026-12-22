@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b003abn88w",
+    "titulo": "HAVAIANAS COM BANDEIRINHA",
+    "loja": "Amazon",
+    "preco": 37,
+    "precoAntigo": 49,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B003ABN88W?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b003abn88w",
+    "imagem": "img/52ea556c49d8e347.jpg",
+    "data": "2026-12-22T13:48:42.867Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cxbjmsqf",
+    "titulo": "SÉRUM DA DOVE NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 22,
+    "precoAntigo": 50,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CXBJMSQF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cxbjmsqf",
+    "imagem": "img/2ba0616d2a33a275.jpg",
+    "data": "2026-12-22T13:47:57.971Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/opk-relogio-masculino-de-quartzo-prova-dagua-8171-prateado-dourado-preto/p/mlb73509551",
+    "titulo": "AINDA DÁ TEMPO DE COMPRAR UM PRESENTE PRA ELE",
+    "loja": "Mercado Livre",
+    "preco": 99,
+    "precoAntigo": 225.7,
+    "cupom": "",
+    "link": "https://meli.la/2Xx4yF2",
+    "produto": "https://www.mercadolivre.com.br/opk-relogio-masculino-de-quartzo-prova-dagua-8171-prateado-dourado-preto/p/mlb73509551",
+    "imagem": "img/5edc77e12a8045a9.jpg",
+    "data": "2026-12-22T13:47:54.959Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-presente-ilia-deo-parfum-flor-de-laranjeira-50ml-oleo-desodorante-corporal-15ml/up/mlbu5783753212",
+    "titulo": "KIT ILÍA FLOR DE LARANJEIRA É CARINHO E CUIDADO",
+    "loja": "Mercado Livre",
+    "preco": 182.48,
+    "precoAntigo": 196.86,
+    "cupom": "",
+    "link": "https://meli.la/1L4jzw7",
+    "produto": "https://www.mercadolivre.com.br/kit-presente-ilia-deo-parfum-flor-de-laranjeira-50ml-oleo-desodorante-corporal-15ml/up/mlbu5783753212",
+    "imagem": "img/7720198616e4d764.jpg",
+    "data": "2026-12-22T13:43:54.930Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07dkptkx2",
     "titulo": "BANHO NUTRITIVO NO PRECINHO",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3963819178-sapatnis-lacoste-europa-casual-_jm",
     "imagem": "img/d01bec1d4defceae.jpg",
     "data": "2026-12-20T17:11:03.720Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-armaf-club-de-nuit-elite-edp-105ml-masculino/up/mlbu5202220979",
-    "titulo": "PERFUME DE HOMEM GROSSO, 105ML",
-    "loja": "Mercado Livre",
-    "preco": 288,
-    "precoAntigo": 649,
-    "cupom": "MELIIO",
-    "link": "https://meli.la/26pymqD",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-armaf-club-de-nuit-elite-edp-105ml-masculino/up/mlbu5202220979",
-    "imagem": "img/a68fae7eef386516.jpg",
-    "data": "2026-12-20T17:08:03.592Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/437195453/21999551448",
-    "titulo": "VALE CADA CENTAVO",
-    "loja": "Shopee",
-    "preco": 12.85,
-    "precoAntigo": 49.42,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/437195453/21999551448?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/437195453/21999551448",
-    "imagem": "img/8f8c2a6ec4d0d5a4.jpg",
-    "data": "2026-12-20T17:06:02.293Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/magnesio-bisglicinato-1400mg-60-capsulas-nutrify/p/mlb19640094",
-    "titulo": "PRA REDUZIR O ESTRESSE E A ANSIEDADE",
-    "loja": "Mercado Livre",
-    "preco": 36,
-    "precoAntigo": 65,
-    "cupom": "",
-    "link": "https://meli.la/1VVUrof",
-    "produto": "https://www.mercadolivre.com.br/magnesio-bisglicinato-1400mg-60-capsulas-nutrify/p/mlb19640094",
-    "imagem": "img/7dffd502cd91fa24.jpg",
-    "data": "2026-12-20T17:05:03.929Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/barbeador-philips-oneblade-verde-limao-qp1424/p/mlb42906727",
-    "titulo": "BARBA NA RÉGUA RAPIDINHO",
-    "loja": "Mercado Livre",
-    "preco": 149,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2WfyALh",
-    "produto": "https://www.mercadolivre.com.br/barbeador-philips-oneblade-verde-limao-qp1424/p/mlb42906727",
-    "imagem": "img/8357bb0b681eceeb.jpg",
-    "data": "2026-12-20T17:03:50.721Z"
   }
 ]
