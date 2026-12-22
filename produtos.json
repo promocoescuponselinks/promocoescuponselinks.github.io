@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07dz7jp87",
+    "titulo": "PRA DAR UMA MORAL NO BANHEIRO",
+    "loja": "Amazon",
+    "preco": 13.01,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DZ7JP87?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07dz7jp87",
+    "imagem": "img/8e8763b101eecff9.jpg",
+    "data": "2026-12-22T11:11:21.576Z"
+  },
+  {
     "id": "ae:1005008077441709",
     "titulo": "Aspirador de pó para carro, portátil, alta potência, sem fio, motor sem escova, máquina de",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0dxr6mkr8",
     "imagem": "img/0a52496c7d9a3868.jpg",
     "data": "2026-12-20T13:59:48.990Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09smbb1kn",
-    "titulo": "ISDIN TEM MUITA QUALIDADE",
-    "loja": "Amazon",
-    "preco": 57,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09SMBB1KN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09smbb1kn",
-    "imagem": "img/b5ee1266011cc5c8.jpg",
-    "data": "2026-12-20T13:58:19.175Z"
   }
 ]
