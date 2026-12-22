@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1268034115/45600183451",
+    "titulo": "CAPRICHA NO SEU TRABALHO MANUAL AGORA",
+    "loja": "Shopee",
+    "preco": 23.5,
+    "precoAntigo": 33.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1268034115/45600183451?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1268034115/45600183451",
+    "imagem": "img/69de940655d98d5e.jpg",
+    "data": "2026-12-22T07:54:04.885Z"
+  },
+  {
+    "id": "ae:1005007805708183",
+    "titulo": "Teclado mecânico AJAZZ AK820/Pro sem fio/com fio, Bluetooth 5.1, 2.4G, USB-C, hot-swappabl",
+    "loja": "AliExpress",
+    "preco": 201.59,
+    "precoAntigo": 419.98,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3fKMfyZ",
+    "produto": "ae:1005007805708183",
+    "imagem": "img/863f0e7294461f12.jpg",
+    "data": "2026-12-22T07:51:41.854Z"
+  },
+  {
     "id": "ae:1005007850898729",
     "titulo": "F1 prendeu o rato do jogo com iluminação colorida, para janelas do microsoft e o sistema d",
     "loja": "AliExpress",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005006860856850",
     "imagem": "img/a48999c19185206a.jpg",
     "data": "2026-12-20T13:51:41.992Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-de-panelas-bianchini-provence-5-pecas-revestimento/up/mlbu5405380850",
-    "titulo": "JA TÔ FICANDO BOM NESSE JOGO",
-    "loja": "Mercado Livre",
-    "preco": 175,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2yq6rQZ",
-    "produto": "https://www.mercadolivre.com.br/jogo-de-panelas-bianchini-provence-5-pecas-revestimento/up/mlbu5405380850",
-    "imagem": "img/1c9c2fae131fe828.jpg",
-    "data": "2026-12-20T13:51:32.614Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camera-lampada-de-seguranca-brazuca-cell-ip-wifi-com-visao-noturna-full-hd-interna-externa-app-espia-360-giratoria/p/mlb81042469",
-    "titulo": "TÁ BARATO PROTEGER SUA CASA",
-    "loja": "Mercado Livre",
-    "preco": 47,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/13LJWh9",
-    "produto": "https://www.mercadolivre.com.br/camera-lampada-de-seguranca-brazuca-cell-ip-wifi-com-visao-noturna-full-hd-interna-externa-app-espia-360-giratoria/p/mlb81042469",
-    "imagem": "img/f2c04c1a96bfcca3.jpg",
-    "data": "2026-12-20T13:48:32.850Z"
   }
 ]
