@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/deo-colonia-unissex-natura-ekos-ryo-vivo-75-ml/p/mlb39015448",
+    "titulo": "FRESCOR DA NATUREZA PRA ELE E PRA ELA",
+    "loja": "Mercado Livre",
+    "preco": 79.95,
+    "precoAntigo": 199.9,
+    "cupom": "",
+    "link": "https://meli.la/3337TRs",
+    "produto": "https://www.mercadolivre.com.br/deo-colonia-unissex-natura-ekos-ryo-vivo-75-ml/p/mlb39015448",
+    "imagem": "img/ce05b86e67256e63.jpg",
+    "data": "2026-12-22T16:47:54.968Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/desodorante-gillette-clear-stick-antitranspirante/dp/b07mdxgchk",
+    "titulo": "EVITE SER O FEDORENTO DO GRUPO",
+    "loja": "Amazon",
+    "preco": 16.24,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07MDXGCHK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/desodorante-gillette-clear-stick-antitranspirante/dp/b07mdxgchk",
+    "imagem": "img/9bd0113dd2d2e1bf.jpg",
+    "data": "2026-12-22T16:42:41.773Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-12v-sem-fio-epsilon-eps-8579-com-bateria-carregador/p/mlb79105879",
     "titulo": "MENOS DE 60 CONTO NA PARAFUSADEIRA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005009456675950",
     "imagem": "img/db7836cb1f41c018.jpg",
     "data": "2026-12-20T21:21:41.864Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/coberdrom-edredom-grosso-dupla-face-blend-conforto-solteiro-altenburg/p/mlb64885321",
-    "titulo": "CONFORTO EXTRA NA HORA DE DORMIR",
-    "loja": "Mercado Livre",
-    "preco": 135.91,
-    "precoAntigo": 179.9,
-    "cupom": "",
-    "link": "https://meli.la/21bAqur",
-    "produto": "https://www.mercadolivre.com.br/coberdrom-edredom-grosso-dupla-face-blend-conforto-solteiro-altenburg/p/mlb64885321",
-    "imagem": "img/b01f074d60a77cfe.jpg",
-    "data": "2026-12-20T21:17:50.881Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3872589723-kit-3-bermudas-dry-fit-de-alto-padro-para-academia-_jm",
-    "titulo": "BOLSO COM ZÍPER É OUTRO NÍVEL",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 179,
-    "cupom": "",
-    "link": "https://meli.la/28GToxS",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3872589723-kit-3-bermudas-dry-fit-de-alto-padro-para-academia-_jm",
-    "imagem": "img/588549b7159a109a.jpg",
-    "data": "2026-12-20T21:16:19.447Z"
   }
 ]
