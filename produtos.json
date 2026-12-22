@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/vittak-barra-fixa-para-porta-ajustavel-de-aco-prateado/p/mlb37965210",
+    "titulo": "NO MÍNIMO TEM QUE FAZER 10 BARRAS",
+    "loja": "Mercado Livre",
+    "preco": 45,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2NvwEE8",
+    "produto": "https://www.mercadolivre.com.br/vittak-barra-fixa-para-porta-ajustavel-de-aco-prateado/p/mlb37965210",
+    "imagem": "img/a3923121be71b366.jpg",
+    "data": "2026-12-22T20:03:42.413Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0flrc6rs3",
+    "titulo": "PERFEITO PRA VIAGENS...",
+    "loja": "Amazon",
+    "preco": 39.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FLRC6RS3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0flrc6rs3",
+    "imagem": "img/d322467f6f734cf9.jpg",
+    "data": "2026-12-22T20:02:57.422Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dental-r%c3%a1pido-al%c3%advio-sens%c3%adveis-sensodyne/dp/b07f3rmj2q",
+    "titulo": "TO SENTINDO TEU BAFO DAQUI",
+    "loja": "Amazon",
+    "preco": 23.39,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07F3RMJ2Q?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dental-r%c3%a1pido-al%c3%advio-sens%c3%adveis-sensodyne/dp/b07f3rmj2q",
+    "imagem": "img/3c77047a7561846a.jpg",
+    "data": "2026-12-22T20:02:15.014Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-feliz-ano-novo-cortina-metalizada-baloes-frase-decoracao/up/mlbu2808867526",
     "titulo": "RÉVEILLON TÁ LOGO AI, já garante o balão",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cesto-de-roupa-suja-de-bambu-com-tampa-e-alcas-50-litros-kontuz/p/mlb25294667",
     "imagem": "img/7a299fc2097e36ef.jpg",
     "data": "2026-12-21T11:39:51.884Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b00n6aknqw",
-    "titulo": "CHEIRINHO DE TELE SENA",
-    "loja": "Amazon",
-    "preco": 34.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00N6AKNQW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b00n6aknqw",
-    "imagem": "img/b7a3484ad3528c03.jpg",
-    "data": "2026-12-21T11:32:06.976Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3977570781-opk-relogio-masculino-original-aco-inoxidavel-quartzo-8135-_jm",
-    "titulo": "OPK POR MENOS DE 80 CONTO",
-    "loja": "Mercado Livre",
-    "preco": 73,
-    "precoAntigo": 225,
-    "cupom": "EXCLUSIVONOMELI",
-    "link": "https://meli.la/1pTG7f4",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3977570781-opk-relogio-masculino-original-aco-inoxidavel-quartzo-8135-_jm",
-    "imagem": "img/e970cc00827f3456.jpg",
-    "data": "2026-12-21T11:19:21.775Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/granado-terrapeutics-trio-gengibre-revigorante/dp/b0fwmj64sp",
-    "titulo": "PRECINHO PRA PRESENTAR NO NATAL",
-    "loja": "Amazon",
-    "preco": 71,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FWMJ64SP?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/granado-terrapeutics-trio-gengibre-revigorante/dp/b0fwmj64sp",
-    "imagem": "img/92808c62813b086e.jpg",
-    "data": "2026-12-21T11:12:37.932Z"
   }
 ]
