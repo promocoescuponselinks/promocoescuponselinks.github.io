@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/product/b0hnm4k199",
+    "titulo": "PREÇÃO NA BOOSTER BOX",
+    "loja": "Amazon",
+    "preco": 459,
+    "precoAntigo": null,
+    "cupom": "COLLECT20",
+    "link": "https://www.amazon.com.br/dp/B0HNM4K199?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b0hnm4k199",
+    "imagem": "img/dc98194045e54ce2.jpg",
+    "data": "2026-12-22T11:29:10.941Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1929663743/58269935753",
+    "titulo": "SUA FILA DE JOGOS NÃO SE ZERA SOZINHA",
+    "loja": "Shopee",
+    "preco": 4148.28,
+    "precoAntigo": 4599,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1929663743/58269935753?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1929663743/58269935753",
+    "imagem": "img/8ea43e1221e4bea1.jpg",
+    "data": "2026-12-22T11:24:05.231Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0ch1dkt6n",
     "titulo": "A BIRITA DO REVEILLON TA GARANTIDA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mini-fogareiro-portatil-dobravel-a-gas-butano-camping-1-boca/up/mlbu5968934920",
     "imagem": "img/c2f64829c2e3c2ee.jpg",
     "data": "2026-12-20T14:10:17.898Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-creatina-melancia-500g-exquenta-pink-lemonade-500g-mu/p/mlb62990210",
-    "titulo": "CREATINA DE MELANCIA VAI BEM DEMAIS",
-    "loja": "Mercado Livre",
-    "preco": 128,
-    "precoAntigo": 201,
-    "cupom": "",
-    "link": "https://meli.la/2yh4bet",
-    "produto": "https://www.mercadolivre.com.br/kit-creatina-melancia-500g-exquenta-pink-lemonade-500g-mu/p/mlb62990210",
-    "imagem": "img/17d3a067d0040feb.jpg",
-    "data": "2026-12-20T14:08:48.050Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-9-pares-meias-kappa-sapatilha-soquete-invisivel-original/up/mlbu4518098674",
-    "titulo": "SOQUETE DA KAPPA NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 57,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/345hzP8",
-    "produto": "https://www.mercadolivre.com.br/kit-9-pares-meias-kappa-sapatilha-soquete-invisivel-original/up/mlbu4518098674",
-    "imagem": "img/2978fd0163e06c43.jpg",
-    "data": "2026-12-20T14:07:18.952Z"
   }
 ]
