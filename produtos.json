@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4033973680-kit-3-regata-macho-masculina-fitness-plus-size-dry-fit-_jm",
+    "titulo": "TREINO FRESCO E SEM APERTO",
+    "loja": "Mercado Livre",
+    "preco": 78.99,
+    "precoAntigo": 98.64,
+    "cupom": "",
+    "link": "https://meli.la/2AgJQ86",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4033973680-kit-3-regata-macho-masculina-fitness-plus-size-dry-fit-_jm",
+    "imagem": "img/17152ee46a7321e2.jpg",
+    "data": "2026-12-22T12:43:54.759Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/pack-bonecos-marvel-articulados-homem-aranha-homem-de-ferro-e-capitao-america-da-hasbro/p/mlb63018115",
     "titulo": "BONEQUINHOS DOS VINGADORES",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/carolina-herrera-ch-wild-love-edicao-limitada-edp-100ml/p/mlb52435811",
     "imagem": "img/3da88e175acc69b9.jpg",
     "data": "2026-12-20T15:59:03.013Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07sbxmsgb",
-    "titulo": "ÓLEO DE ARGAN REPARADOR DA LOLA",
-    "loja": "Amazon",
-    "preco": 18,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07SBXMSGB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07sbxmsgb",
-    "imagem": "img/951641837f33b627.jpg",
-    "data": "2026-12-20T15:49:51.604Z"
   }
 ]
