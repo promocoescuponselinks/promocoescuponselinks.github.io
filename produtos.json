@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-churrasco-9-pecas-aco-inox-com-estojo-heplo/p/mlb2061548273",
+    "titulo": "KIT BÁSICO PRO CHURRASQUINHO",
+    "loja": "Mercado Livre",
+    "preco": 55,
+    "precoAntigo": 89,
+    "cupom": "",
+    "link": "https://meli.la/2tbqo3Y",
+    "produto": "https://www.mercadolivre.com.br/kit-churrasco-9-pecas-aco-inox-com-estojo-heplo/p/mlb2061548273",
+    "imagem": "img/d783621fc9fca909.jpg",
+    "data": "2026-12-22T16:05:56.824Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-reparo-pneus-23-remendo-macarrao-moto-carro-sem-camara/up/mlbu3756728052",
+    "titulo": "PRA QUEM VIVE FURANDO A RODINHA",
+    "loja": "Mercado Livre",
+    "preco": 23,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://meli.la/1ibx42m",
+    "produto": "https://www.mercadolivre.com.br/kit-reparo-pneus-23-remendo-macarrao-moto-carro-sem-camara/up/mlbu3756728052",
+    "imagem": "img/cdce07697e5810ea.jpg",
+    "data": "2026-12-22T16:04:26.704Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0cvclgv1w",
     "titulo": "VOLTOU O FIT3 NO PREÇÃO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0h6fv1ylf",
     "imagem": "img/0efda91dc652f08c.jpg",
     "data": "2026-12-20T20:34:19.483Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/balanca-digital-bioimpedancia-app-corporal-bluetooth-180kg-preto/p/mlb23901476",
-    "titulo": "A BALANÇA NÃO MENTE, INFELIZMENTE",
-    "loja": "Mercado Livre",
-    "preco": 22,
-    "precoAntigo": 39,
-    "cupom": "",
-    "link": "https://meli.la/31MUy7D",
-    "produto": "https://www.mercadolivre.com.br/balanca-digital-bioimpedancia-app-corporal-bluetooth-180kg-preto/p/mlb23901476",
-    "imagem": "img/199ff337ff463923.jpg",
-    "data": "2026-12-20T20:22:19.149Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-body-splash-masculino-selvagem-misterious-vip-200ml/up/mlbu5055098480",
-    "titulo": "TRÊS CHEIROS PRO MESMO ARMÁRIO",
-    "loja": "Mercado Livre",
-    "preco": 62,
-    "precoAntigo": 140,
-    "cupom": "",
-    "link": "https://meli.la/2D53MV4",
-    "produto": "https://www.mercadolivre.com.br/kit-body-splash-masculino-selvagem-misterious-vip-200ml/up/mlbu5055098480",
-    "imagem": "img/f13cef1c2fdb94be.jpg",
-    "data": "2026-12-20T20:18:34.364Z"
   }
 ]
