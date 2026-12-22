@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gq39jjx8",
+    "titulo": "DESPENCOU O PREÇO DESSA HAVAIANAS",
+    "loja": "Amazon",
+    "preco": 45,
+    "precoAntigo": 94,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GQ39JJX8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gq39jjx8",
+    "imagem": "img/69ff6c589798eafa.jpg",
+    "data": "2026-12-22T12:20:57.553Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/chinelo-havaianas-color-essential-varias-cores/up/mlbu5430496024",
+    "titulo": "HAVAIANAS DIFERENCIADA",
+    "loja": "Mercado Livre",
+    "preco": 33,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://meli.la/2cH4AUW",
+    "produto": "https://www.mercadolivre.com.br/chinelo-havaianas-color-essential-varias-cores/up/mlbu5430496024",
+    "imagem": "img/b1e662a0cea06f41.jpg",
+    "data": "2026-12-22T12:20:55.453Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b001qz5guw",
+    "titulo": "AQUI EU JÁ GARANTI O DO ANO NOVO",
+    "loja": "Amazon",
+    "preco": 104,
+    "precoAntigo": 159,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B001QZ5GUW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b001qz5guw",
+    "imagem": "img/db39c31b392be678.jpg",
+    "data": "2026-12-22T12:16:26.796Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5738835876-tnis-corrida-de-rua-confortavel-resistente-borracha-adiwear-_jm",
+    "titulo": "ADIDAS PRA CORRER ATÉ CHEGAR O ANO QUE VEM",
+    "loja": "Mercado Livre",
+    "preco": 368.85,
+    "precoAntigo": 799.99,
+    "cupom": "MELI5L",
+    "link": "https://meli.la/1j9gwWA",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5738835876-tnis-corrida-de-rua-confortavel-resistente-borracha-adiwear-_jm",
+    "imagem": "img/c180797cbbdf5ab4.jpg",
+    "data": "2026-12-22T12:15:55.282Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-adidas-adizero-drive-rc-confortavel-corrida/up/mlbu5560184279",
+    "titulo": "ADIZERO É O GOAT DA CORRIDA",
+    "loja": "Mercado Livre",
+    "preco": 552,
+    "precoAntigo": 899,
+    "cupom": "",
+    "link": "https://meli.la/2MYKUkR",
+    "produto": "https://www.mercadolivre.com.br/tenis-adidas-adizero-drive-rc-confortavel-corrida/up/mlbu5560184279",
+    "imagem": "img/f73234bf04364ffb.jpg",
+    "data": "2026-12-22T12:14:56.545Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/nivea-sun-protetor-solar-protect-hidrata-fps50-200ml-protetor-solar-facial-toque-seco-fps70-40ml/p/mlb40284242",
     "titulo": "NOVO CUPOM MERCADO LIVRE",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/revlon-uniq-one-tratamento-10-em-1-leave-in-150ml-selo/p/mlb33416906",
     "imagem": "img/86eac280f3972dd0.jpg",
     "data": "2026-12-20T14:50:03.090Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4625244931-short-fitness-feminino-2-em-1-bermuda-compresso-duplo-praia-_jm",
-    "titulo": "O BOLSO DO SHORT SEGURA O CELULAR",
-    "loja": "Mercado Livre",
-    "preco": 30,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/27nw8eh",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4625244931-short-fitness-feminino-2-em-1-bermuda-compresso-duplo-praia-_jm",
-    "imagem": "img/65de14d93977dd2a.jpg",
-    "data": "2026-12-20T14:43:17.830Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b00384ybe6",
-    "titulo": "O FRASCO DOURADO CHEGOU NO XET",
-    "loja": "Amazon",
-    "preco": 519,
-    "precoAntigo": 959,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00384YBE6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b00384ybe6",
-    "imagem": "img/5f4050b7b8a9ffcf.jpg",
-    "data": "2026-12-20T14:36:34.471Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mini-moto-infantil-bang-toys-verde-6v-ate-5-anos-30kg-5kmh/p/mlb54233878",
-    "titulo": "SE LIGA NO POSSANTE",
-    "loja": "Mercado Livre",
-    "preco": 347,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1gAoJUg",
-    "produto": "https://www.mercadolivre.com.br/mini-moto-infantil-bang-toys-verde-6v-ate-5-anos-30kg-5kmh/p/mlb54233878",
-    "imagem": "img/618c0449ba929dd2.jpg",
-    "data": "2026-12-20T14:33:33.020Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0djftj6lx",
-    "titulo": "HORA DE TROCAR O MOTOG COM TELA TRINCADA",
-    "loja": "Amazon",
-    "preco": 4049,
-    "precoAntigo": 6799,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DJFTJ6LX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0djftj6lx",
-    "imagem": "img/a8b736df0c93726a.jpg",
-    "data": "2026-12-20T14:26:48.932Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5393345993-kit-4-shorts-de-linho-bermuda-vero-mascuulino-_jm",
-    "titulo": "LINHO PRO CALOR, QUATRO DE UMA VEZ",
-    "loja": "Mercado Livre",
-    "preco": 23,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/33pAnNk",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5393345993-kit-4-shorts-de-linho-bermuda-vero-mascuulino-_jm",
-    "imagem": "img/ee39a757b86f5199.jpg",
-    "data": "2026-12-20T14:23:03.134Z"
   }
 ]
