@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d2rv7z3z",
+    "titulo": "ESSE É PERFEITO PRA QUEM TEM A PELE OLEOSA",
+    "loja": "Amazon",
+    "preco": 39.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D2RV7Z3Z?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d2rv7z3z",
+    "imagem": "img/debc6df53eef2128.jpg",
+    "data": "2026-12-22T14:18:41.599Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-banderas-the-secret-absolu-eau-de-parfum-100-ml/p/mlb38135756",
     "titulo": "DESPENCOU O PREÇO DESSE BANDERAS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/deo-parfum-feminino-una-elegance/p/mlb79764570",
     "imagem": "img/966be267d170a3d5.jpg",
     "data": "2026-12-20T17:40:19.036Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-de-toalhas-banho-velvet-4-pecas-barra-aveludada-toque-macio-alta-absorcao-antipiling-altenburg/p/mlb70105255",
-    "titulo": "MACIEZ DE HOTEL NO BANHO 🛁",
-    "loja": "Mercado Livre",
-    "preco": 97.42,
-    "precoAntigo": 199.9,
-    "cupom": "",
-    "link": "https://meli.la/1LmF1GV",
-    "produto": "https://www.mercadolivre.com.br/jogo-de-toalhas-banho-velvet-4-pecas-barra-aveludada-toque-macio-alta-absorcao-antipiling-altenburg/p/mlb70105255",
-    "imagem": "img/4784b62384c763e1.jpg",
-    "data": "2026-12-20T17:29:50.213Z"
   }
 ]
