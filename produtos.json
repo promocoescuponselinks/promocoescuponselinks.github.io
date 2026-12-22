@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cvclgv1w",
+    "titulo": "VOLTOU O FIT3 NO PREÇÃO",
+    "loja": "Amazon",
+    "preco": 189,
+    "precoAntigo": 499,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cvclgv1w",
+    "imagem": "img/b6697352cc481610.jpg",
+    "data": "2026-12-22T15:49:27.854Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/chinelo-de-dedo-cartago-sintra-cinza-e-marrom/up/mlbu6066853414",
     "titulo": "PRESENTÃO PRO PAI",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-body-splash-masculino-selvagem-misterious-vip-200ml/up/mlbu5055098480",
     "imagem": "img/f13cef1c2fdb94be.jpg",
     "data": "2026-12-20T20:18:34.364Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5419600456-oculos-de-sol-quadrado-blade-original-masculino-tendncia-_jm",
-    "titulo": "55 CONTO NESSE ÓCULOS DE SOL",
-    "loja": "Mercado Livre",
-    "preco": 55,
-    "precoAntigo": 113,
-    "cupom": "",
-    "link": "https://meli.la/1LnvysE",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5419600456-oculos-de-sol-quadrado-blade-original-masculino-tendncia-_jm",
-    "imagem": "img/4143d5830f7d01f7.jpg",
-    "data": "2026-12-20T20:14:03.921Z"
   }
 ]
