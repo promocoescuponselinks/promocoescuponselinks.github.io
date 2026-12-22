@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0ch1dkt6n",
+    "titulo": "A BIRITA DO REVEILLON TA GARANTIDA",
+    "loja": "Amazon",
+    "preco": 43.34,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CH1DKT6N?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0ch1dkt6n",
+    "imagem": "img/da0ce89534a9c23e.jpg",
+    "data": "2026-12-22T11:20:11.022Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07dz7jp87",
     "titulo": "PRA DAR UMA MORAL NO BANHEIRO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-9-pares-meias-kappa-sapatilha-soquete-invisivel-original/up/mlbu4518098674",
     "imagem": "img/2978fd0163e06c43.jpg",
     "data": "2026-12-20T14:07:18.952Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dxr6mkr8",
-    "titulo": "CORRE, DESPENCOU O IPHONE 16E",
-    "loja": "Amazon",
-    "preco": 3035,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DXR6MKR8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dxr6mkr8",
-    "imagem": "img/0a52496c7d9a3868.jpg",
-    "data": "2026-12-20T13:59:48.990Z"
   }
 ]
