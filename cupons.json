@@ -1,5 +1,27 @@
 [
   {
+    "codigo": "PRECOSPECIALML25",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 06.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/2wPdb1T",
+    "loja": "Mercado Livre",
+    "data": "2026-12-22T17:01:55.505Z"
+  },
+  {
+    "codigo": "OFERTAMELI30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 07.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/19Pivq1",
+    "loja": "Mercado Livre",
+    "data": "2026-12-22T17:01:55.505Z"
+  },
+  {
     "codigo": "OFERTASELECIONADA30",
     "desconto": "30% OFF",
     "info": [
@@ -831,26 +853,5 @@
     "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
     "data": "2026-12-10T13:05:36.078Z"
-  },
-  {
-    "codigo": "HORADAPROMO",
-    "desconto": "8% OFF",
-    "info": [
-      "Tech",
-      "Compra mínima: R$199 | Desconto máx: R$100"
-    ],
-    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-10T13:05:36.078Z"
-  },
-  {
-    "codigo": "CUPOMDEHOJE30",
-    "desconto": "30% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/1xhAvfF",
-    "loja": "Mercado Livre",
-    "data": "2026-12-09T17:04:42.916Z"
   }
 ]
