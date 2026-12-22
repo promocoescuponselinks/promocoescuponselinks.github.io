@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/desinfetante-geral-lavanda-lysoform-gal%c3%a3o/dp/b0cvsbkf4n",
+    "titulo": "QUASE TÃO LYSO QUANTO VOCÊ",
+    "loja": "Amazon",
+    "preco": 37.1,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CVSBKF4N?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/desinfetante-geral-lavanda-lysoform-gal%c3%a3o/dp/b0cvsbkf4n",
+    "imagem": "img/7491d2e3aa47ad48.jpg",
+    "data": "2026-12-22T19:50:57.426Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/camisa-termica-masculina-segunda-pele-manga-longa-com-ziper/up/mlbu4002690247",
     "titulo": "TÉRMICA COM ZÍPER",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/1597425469/58204620137",
     "imagem": "img/ecb270cb65ead502.jpg",
     "data": "2026-12-21T08:55:53.799Z"
-  },
-  {
-    "id": "ae:1005013255449327",
-    "titulo": "Conjunto de 6/10 peças de tesouras de unhas portáteis para uso doméstico, kit de manicure ",
-    "loja": "AliExpress",
-    "preco": 18.69,
-    "precoAntigo": 37.38,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3hRoPid",
-    "produto": "ae:1005013255449327",
-    "imagem": "img/50629a1b49e488b5.jpg",
-    "data": "2026-12-21T07:51:42.468Z"
   }
 ]
