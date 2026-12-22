@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cthrx5n7",
+    "titulo": "AGORA FICOU FÁCIL DE BATER A META DIÁRIA DE ÁGUA",
+    "loja": "Amazon",
+    "preco": 34.2,
+    "precoAntigo": null,
+    "cupom": "WOLFF20OFF",
+    "link": "https://www.amazon.com.br/dp/B0CTHRX5N7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cthrx5n7",
+    "imagem": "img/8929de997a38e653.jpg",
+    "data": "2026-12-22T01:19:24.552Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0chshn67g",
     "titulo": "AQUI É PRA QUEM GOSTA DE VERDADE",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3586935979-sapato-mocassim-masculino-couro-ecologico-premium-casual-_jm",
     "imagem": "img/739db171be1c9a4d.jpg",
     "data": "2026-12-20T13:44:02.699Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-3-bermuda-mauricinho-masculina-tactel-esportiva-verao/up/mlbu3275529759",
-    "titulo": "HOJE NINGUÉM FICA SEM BERMUDA",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 144,
-    "cupom": "",
-    "link": "https://meli.la/1gD1spe",
-    "produto": "https://www.mercadolivre.com.br/kit-3-bermuda-mauricinho-masculina-tactel-esportiva-verao/up/mlbu3275529759",
-    "imagem": "img/6fb462b72995dc54.jpg",
-    "data": "2026-12-20T13:41:47.833Z"
   }
 ]
