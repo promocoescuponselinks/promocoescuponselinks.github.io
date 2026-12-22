@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/suporte-fixo-universal-led-lcd/dp/b07x43htb5",
+    "titulo": "MENOR VALOR POSTADO NESSE SUPORTE",
+    "loja": "Amazon",
+    "preco": 8,
+    "precoAntigo": 17,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07X43HTB5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/suporte-fixo-universal-led-lcd/dp/b07x43htb5",
+    "imagem": "img/3794660b653dc7f6.jpg",
+    "data": "2026-12-22T21:36:43.016Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07y29xtvq",
+    "titulo": "MELHORE SEU AUTOCUIDADO",
+    "loja": "Amazon",
+    "preco": 11,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07Y29XTVQ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07y29xtvq",
+    "imagem": "img/23959f482b750a43.jpg",
+    "data": "2026-12-22T21:34:27.893Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cozedor-de-ovos-eletrico-micgeek-a-vapor-para-7-ovos-com-desligamento-automatico/p/mlb77835608",
     "titulo": "NUNCA MAIS VC ERRA O OVO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b09xjk1xs1",
     "imagem": "img/bf3b4f1f30ec64c9.jpg",
     "data": "2026-12-21T13:02:52.572Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1773403493/48358752217",
-    "titulo": "LARGA ESSA FACA E VEM PRA CÁ",
-    "loja": "Shopee",
-    "preco": 21.99,
-    "precoAntigo": 54.47,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1773403493/48358752217?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1773403493/48358752217",
-    "imagem": "img/2f054e50a5b3dc18.jpg",
-    "data": "2026-12-21T12:59:53.859Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hnl6tqs5",
-    "titulo": "URUBU TE LEMBRANDO DE PASSAR PROTETOR SOLAR...",
-    "loja": "Amazon",
-    "preco": 75.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HNL6TQS5?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hnl6tqs5",
-    "imagem": "img/36fbda4f125c541a.jpg",
-    "data": "2026-12-21T12:59:07.227Z"
   }
 ]
