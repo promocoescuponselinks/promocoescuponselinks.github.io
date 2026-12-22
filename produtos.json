@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0chshn67g",
+    "titulo": "AQUI É PRA QUEM GOSTA DE VERDADE",
+    "loja": "Amazon",
+    "preco": 102.76,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CHSHN67G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0chshn67g",
+    "imagem": "img/c814b4eb0a7664de.jpg",
+    "data": "2026-12-22T00:49:24.063Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-2-regata-camiseta-alcinha-fitness-feminino-poliamida/up/mlbu4126904986",
+    "titulo": "DUPLA PRA REVEZAR NO LOOK",
+    "loja": "Mercado Livre",
+    "preco": 66.4,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1yvvHTK",
+    "produto": "https://www.mercadolivre.com.br/kit-2-regata-camiseta-alcinha-fitness-feminino-poliamida/up/mlbu4126904986",
+    "imagem": "img/4eb2d70d3ba81f20.jpg",
+    "data": "2026-12-22T00:47:53.671Z"
+  },
+  {
     "id": "ae:1005010706966214",
     "titulo": "Espátula de silicone larga, pá viradora antiaderente para frituras, espátula para peixe, v",
     "loja": "AliExpress",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-3-bermuda-mauricinho-masculina-tactel-esportiva-verao/up/mlbu3275529759",
     "imagem": "img/6fb462b72995dc54.jpg",
     "data": "2026-12-20T13:41:47.833Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-maison-alhambra-yeah-parfum-masculino-100ml-aromatico-amadeirado/p/mlb27994804",
-    "titulo": "PERFUME DE QUEM NÃO PRESTA",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2jeVHGD",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-maison-alhambra-yeah-parfum-masculino-100ml-aromatico-amadeirado/p/mlb27994804",
-    "imagem": "img/57768c657ab73f55.jpg",
-    "data": "2026-12-20T13:38:47.815Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/adaptador-wi-fi-davely-para-computador-e-notebook-usb-30-dual-band-245-gigabit-com-2-antenas-sinal-potente/p/mlb80140406",
-    "titulo": "SEU PC VAI PEGAR WI-FI ENFIM",
-    "loja": "Mercado Livre",
-    "preco": 31,
-    "precoAntigo": 77,
-    "cupom": "",
-    "link": "https://meli.la/2896BkW",
-    "produto": "https://www.mercadolivre.com.br/adaptador-wi-fi-davely-para-computador-e-notebook-usb-30-dual-band-245-gigabit-com-2-antenas-sinal-potente/p/mlb80140406",
-    "imagem": "img/31df5e68d287e8d0.jpg",
-    "data": "2026-12-20T13:37:17.964Z"
   }
 ]
