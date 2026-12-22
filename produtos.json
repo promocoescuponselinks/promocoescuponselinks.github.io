@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b079vvy5fg",
+    "titulo": "POTÃO DE 200ML DA NEUTROGENA",
+    "loja": "Amazon",
+    "preco": 48,
+    "precoAntigo": 113,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B079VVY5FG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b079vvy5fg",
+    "imagem": "img/f76a5b2436ba27a8.jpg",
+    "data": "2026-12-22T20:44:12.830Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b09jvkrs42",
+    "titulo": "ALÔ URUPAIS E URUMÃES",
+    "loja": "Amazon",
+    "preco": 21.62,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09JVKRS42?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09jvkrs42",
+    "imagem": "img/8c0738fe477b44ca.jpg",
+    "data": "2026-12-22T20:42:42.782Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-12-meias-mash-esportiva-cano-medio-algodao/up/mlbu765584990",
     "titulo": "MEIA NUNCA É DEMAIS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005013684322299",
     "imagem": "img/615de37d7db6ab1a.jpg",
     "data": "2026-12-21T12:21:42.301Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4983153156-kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto-_jm",
-    "titulo": "AS MEIAS DA NEW BALANCE",
-    "loja": "Mercado Livre",
-    "preco": 41,
-    "precoAntigo": 74,
-    "cupom": "",
-    "link": "https://meli.la/1rcqMei",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4983153156-kit-3-meias-new-balance-cano-longo-39-ao-42-unissex-conforto-_jm",
-    "imagem": "img/3fcec3e365271e12.jpg",
-    "data": "2026-12-21T12:17:51.488Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/placa-mae-msi-pro-a620am-b-evo-amd-a620-ddr5-911-7e36-002-preto/p/mlb63638861",
-    "titulo": "NOVOS CUPONS MERCADO LIVRE",
-    "loja": "Mercado Livre",
-    "preco": null,
-    "precoAntigo": null,
-    "cupom": "MELI3E",
-    "link": "https://meli.la/2yfRNdk",
-    "produto": "https://www.mercadolivre.com.br/placa-mae-msi-pro-a620am-b-evo-amd-a620-ddr5-911-7e36-002-preto/p/mlb63638861",
-    "imagem": "img/29a07047ccbb0160.jpg",
-    "data": "2026-12-21T12:14:01.521Z"
   }
 ]
