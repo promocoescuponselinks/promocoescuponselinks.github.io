@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/serra-marmore-eletrica-wap-esm-1300-20mm/up/mlbu4867240261",
+    "titulo": "QUALIDADE WAP NÃO TEM ERRO",
+    "loja": "Mercado Livre",
+    "preco": 162,
+    "precoAntigo": 280,
+    "cupom": "",
+    "link": "https://meli.la/1ZFwoMK",
+    "produto": "https://www.mercadolivre.com.br/serra-marmore-eletrica-wap-esm-1300-20mm/up/mlbu4867240261",
+    "imagem": "img/c41f58534c94a130.jpg",
+    "data": "2026-12-22T22:17:57.967Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/massageador-pescoco-ombro-recarregavel-maozinha-deep-3d/up/mlbu3878583229",
+    "titulo": "CHEGA DE PEDIR MASSAGEM PRA VIZINHA",
+    "loja": "Mercado Livre",
+    "preco": 64.95,
+    "precoAntigo": 240,
+    "cupom": "",
+    "link": "https://meli.la/25TWjmy",
+    "produto": "https://www.mercadolivre.com.br/massageador-pescoco-ombro-recarregavel-maozinha-deep-3d/up/mlbu3878583229",
+    "imagem": "img/d7f9b40e21fa5ab5.jpg",
+    "data": "2026-12-22T22:17:55.165Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0drpmcbtd",
+    "titulo": "WHISKY PRO FINAL DE ANO",
+    "loja": "Amazon",
+    "preco": 54,
+    "precoAntigo": 105,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DRPMCBTD?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0drpmcbtd",
+    "imagem": "img/fa8243ddaf509576.jpg",
+    "data": "2026-12-22T22:11:58.698Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/extensao-eletrica-10-metros-3-tomadas-bivolt-reforcada/up/mlbu5198514749",
     "titulo": "NÃO PODE FALTAR NA SUA CASA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/nivea-protetor-solar-facial-fluido-uv-face-specialist-controle-da-acne-fps-70-40ml-muito-alta-protecao-uvauvb-reduz-oleosidade-pele-oleosa-e-propensa-a-acne/p/mlb40284929",
     "imagem": "img/7e517cfcda45f2bc.jpg",
     "data": "2026-12-21T14:14:52.118Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/deo-colonia-ekos-ryo-chuva-75-ml/p/mlb38279540",
-    "titulo": "CHEIRINHO DA FLORESTA DEPOIS DA CHUVA 🌿",
-    "loja": "Mercado Livre",
-    "preco": 106.2,
-    "precoAntigo": 159.9,
-    "cupom": "",
-    "link": "https://meli.la/1HaGJdq",
-    "produto": "https://www.mercadolivre.com.br/deo-colonia-ekos-ryo-chuva-75-ml/p/mlb38279540",
-    "imagem": "img/0def366f8e86e7d4.jpg",
-    "data": "2026-12-21T14:11:52.508Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0c2r9ddpj",
-    "titulo": "SUA CASA VAI FICAR UM BRINCO",
-    "loja": "Amazon",
-    "preco": 14.95,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C2R9DDPJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0c2r9ddpj",
-    "imagem": "img/4730b54f3c5e8741.jpg",
-    "data": "2026-12-21T14:11:52.265Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/penteadeira-suspensa-com-gaveta-para-espacos-pequenos-branco/p/mlb62241250",
-    "titulo": "ORGANIZAÇÃO QUE CABE EM QUALQUER CANTINHO",
-    "loja": "Mercado Livre",
-    "preco": 62.9,
-    "precoAntigo": 78.9,
-    "cupom": "",
-    "link": "https://meli.la/1FFEm28",
-    "produto": "https://www.mercadolivre.com.br/penteadeira-suspensa-com-gaveta-para-espacos-pequenos-branco/p/mlb62241250",
-    "imagem": "img/43c85a78334a3b44.jpg",
-    "data": "2026-12-21T13:59:51.793Z"
   }
 ]
