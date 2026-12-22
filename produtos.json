@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/chinelo-de-dedo-cartago-sintra-cinza-e-marrom/up/mlbu6066853414",
+    "titulo": "PRESENTÃO PRO PAI",
+    "loja": "Mercado Livre",
+    "preco": 63,
+    "precoAntigo": 69.99,
+    "cupom": "",
+    "link": "https://meli.la/21wENG6",
+    "produto": "https://www.mercadolivre.com.br/chinelo-de-dedo-cartago-sintra-cinza-e-marrom/up/mlbu6066853414",
+    "imagem": "img/54a83194c26d5d0b.jpg",
+    "data": "2026-12-22T15:35:54.792Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0ffbs8gs6",
+    "titulo": "120 GOMINHAS NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 69,
+    "precoAntigo": 100,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FFBS8GS6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0ffbs8gs6",
+    "imagem": "img/7cbc969215364851.jpg",
+    "data": "2026-12-22T15:34:28.230Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/barra-fixa-de-parede-pull-up-modelo-externo-interno-completa/up/mlbu1417690491",
+    "titulo": "PRA VOCÊ TREINAR EM CASA",
+    "loja": "Mercado Livre",
+    "preco": 119,
+    "precoAntigo": 235,
+    "cupom": "",
+    "link": "https://meli.la/2GW43Af",
+    "produto": "https://www.mercadolivre.com.br/barra-fixa-de-parede-pull-up-modelo-externo-interno-completa/up/mlbu1417690491",
+    "imagem": "img/499fa78f5124420d.jpg",
+    "data": "2026-12-22T15:34:25.670Z"
+  },
+  {
     "id": "https://www.amazon.com.br/desodorante-antitranspirante-gillette-hydra-aloe/dp/b0847kgpy5",
     "titulo": "DESODORANTES DA GILLETTE É BOM D+",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5419600456-oculos-de-sol-quadrado-blade-original-masculino-tendncia-_jm",
     "imagem": "img/4143d5830f7d01f7.jpg",
     "data": "2026-12-20T20:14:03.921Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-pulseiras-masculinas-prata-aco-inox-316l-grumet-baiano/up/mlbu3425641674",
-    "titulo": "O AÇO INOX NÃO ESCURECE NO BANHO",
-    "loja": "Mercado Livre",
-    "preco": 26,
-    "precoAntigo": 49,
-    "cupom": "",
-    "link": "https://meli.la/1ekURaR",
-    "produto": "https://www.mercadolivre.com.br/kit-2-pulseiras-masculinas-prata-aco-inox-316l-grumet-baiano/up/mlbu3425641674",
-    "imagem": "img/95c30a8218319d05.jpg",
-    "data": "2026-12-20T20:12:34.332Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5677475590-sunga-masculina-com-forro-boxer-praia-piscina-nataco-cordo-_jm",
-    "titulo": "BORA PRA PRAIA COM ESSA SUNGA?",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1WLrLE1",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5677475590-sunga-masculina-com-forro-boxer-praia-piscina-nataco-cordo-_jm",
-    "imagem": "img/7202060ce4845f99.jpg",
-    "data": "2026-12-20T20:10:19.058Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lava-e-seca-11kg-philco-inverter-plus-16-programas-pls10b/p/mlb41035561",
-    "titulo": "LAVA E SECA SEM DEPENDER DO SOL",
-    "loja": "Mercado Livre",
-    "preco": 2459,
-    "precoAntigo": 3611,
-    "cupom": "",
-    "link": "https://meli.la/2g5vZUQ",
-    "produto": "https://www.mercadolivre.com.br/lava-e-seca-11kg-philco-inverter-plus-16-programas-pls10b/p/mlb41035561",
-    "imagem": "img/09cb924da3c14045.jpg",
-    "data": "2026-12-20T20:08:49.221Z"
   }
 ]
