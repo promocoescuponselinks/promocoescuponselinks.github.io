@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07lbk41yg",
+    "titulo": "VINHO PRO SEU DATE",
+    "loja": "Amazon",
+    "preco": 40,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07LBK41YG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07lbk41yg",
+    "imagem": "img/81437a5781344596.jpg",
+    "data": "2026-12-22T14:46:28.736Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-3-t-shirts-oversized-intense-algodao-clea-store/up/mlbu4286899816",
     "titulo": "ESTILO OVERSIZED PRAS MENINAS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005007558411662",
     "imagem": "img/0c09682db28ef93a.jpg",
     "data": "2026-12-20T18:21:43.493Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b00c12tab0",
-    "titulo": "ESSE AQUI É DOCE DOCE COMO MEL",
-    "loja": "Amazon",
-    "preco": 109.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00C12TAB0?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b00c12tab0",
-    "imagem": "img/cef15788e9c64a0b.jpg",
-    "data": "2026-12-20T18:08:50.062Z"
   }
 ]
