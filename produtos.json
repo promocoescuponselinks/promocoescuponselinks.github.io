@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08ppkqtfb",
+    "titulo": "SEU CABELO LIGOU PEDINDO UM DESSE",
+    "loja": "Amazon",
+    "preco": 20.22,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08PPKQTFB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08ppkqtfb",
+    "imagem": "img/8b6b3e9f8fb1f2bc.jpg",
+    "data": "2026-12-22T18:57:42.247Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-le-male-elixir-absolu-parfum-intense-125-ml-masculino/p/mlb48881738",
+    "titulo": "CORRE, PREÇO ABSURDO NESSE SACUDO",
+    "loja": "Mercado Livre",
+    "preco": 430,
+    "precoAntigo": 1018,
+    "cupom": "MELHORNATAL",
+    "link": "https://meli.la/24aTLbV",
+    "produto": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-le-male-elixir-absolu-parfum-intense-125-ml-masculino/p/mlb48881738",
+    "imagem": "img/640d827811c20537.jpg",
+    "data": "2026-12-22T18:54:41.615Z"
+  },
+  {
     "id": "https://www.amazon.com.br/gp/product/b0h4t7t268",
     "titulo": "PRA QUEM TAMBEM ODEIA AMAR A NINTENDO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3999187823-kit-7-calcinhas-feminina-fio-sem-costura-no-marca-_jm",
     "imagem": "img/d065128f6af34646.jpg",
     "data": "2026-12-21T00:14:04.768Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/ventilador-portatil-dobravel-de-mao-turbo-5velocidades-mesa/up/mlbu5801661071",
-    "titulo": "PRA ENFRENTAR O CALOR NO ÔNIBUS",
-    "loja": "Mercado Livre",
-    "preco": 35,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/ventilador-portatil-dobravel-de-mao-turbo-5velocidades-mesa/up/MLBU5801661071?matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://www.mercadolivre.com.br/ventilador-portatil-dobravel-de-mao-turbo-5velocidades-mesa/up/mlbu5801661071",
-    "imagem": "img/9c06b1f44fcbda2d.jpg",
-    "data": "2026-12-21T00:11:04.849Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-jogo-de-ferramentas-aco-carbono-titanium-11-pecas/p/mlb78796303",
-    "titulo": "PRA QUEM NUNCA ACHA A CHAVE CERTA",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2AHyNvx",
-    "produto": "https://www.mercadolivre.com.br/kit-jogo-de-ferramentas-aco-carbono-titanium-11-pecas/p/mlb78796303",
-    "imagem": "img/dd45bd9b861eeb32.jpg",
-    "data": "2026-12-21T00:08:05.232Z"
   }
 ]
