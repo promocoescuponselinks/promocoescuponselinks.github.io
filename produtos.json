@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/product/b0bfy45v4j",
+    "titulo": "FECHADURA DA INTELBRAS VALE DEMAIS",
+    "loja": "Amazon",
+    "preco": 128,
+    "precoAntigo": 229,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BFY45V4J?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b0bfy45v4j",
+    "imagem": "img/f763a0727da7295b.jpg",
+    "data": "2026-12-23T14:48:08.497Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/832040275/23091546001",
+    "titulo": "ESSA LETRINHA MINÚSCULA NÃO TE VENCE MAIS",
+    "loja": "Shopee",
+    "preco": 16.59,
+    "precoAntigo": 30,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/832040275/23091546001?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/832040275/23091546001",
+    "imagem": "img/66fba097bc75eac0.jpg",
+    "data": "2026-12-23T14:47:59.538Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/parafusadeira-furadeira-impacto-kinetx-48vf-brushless-maleta/up/mlbu5713241430",
+    "titulo": "CHEGA DE PEDIR FURADEIRA EMPRESTADA",
+    "loja": "Mercado Livre",
+    "preco": 135,
+    "precoAntigo": 289,
+    "cupom": "",
+    "link": "https://meli.la/1jJ1zyS",
+    "produto": "https://www.mercadolivre.com.br/parafusadeira-furadeira-impacto-kinetx-48vf-brushless-maleta/up/mlbu5713241430",
+    "imagem": "img/953976d81d076f96.jpg",
+    "data": "2026-12-23T14:45:57.468Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/caderno-inteligente-grande-10-discos-fichario-80-folha-6-cor/up/mlbu4365925570",
+    "titulo": "ORGANIZA ESSA BAGUNÇA ANTES DA PROVA",
+    "loja": "Mercado Livre",
+    "preco": 36.9,
+    "precoAntigo": 69.9,
+    "cupom": "",
+    "link": "https://meli.la/31PPmZV",
+    "produto": "https://www.mercadolivre.com.br/caderno-inteligente-grande-10-discos-fichario-80-folha-6-cor/up/mlbu4365925570",
+    "imagem": "img/f4551e49c54ee77d.jpg",
+    "data": "2026-12-23T14:41:57.267Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/desodorante-gel-antitranspirante-secret-protecao-algodao-45g/p/mlb19466159",
     "titulo": "SOVACO EM PAZ O DIA INTEIRO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07dkptkx2",
     "imagem": "img/e7112177c9823680.jpg",
     "data": "2026-12-22T13:36:41.587Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/body-splash-masculino-vibration-200ml-primacial-perfume-bergamota-fresco/p/mlb70449712",
-    "titulo": "BRABO DEMAIS, simplesmente igual ao vibrato",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/1URptK6",
-    "produto": "https://www.mercadolivre.com.br/body-splash-masculino-vibration-200ml-primacial-perfume-bergamota-fresco/p/mlb70449712",
-    "imagem": "img/c6d079ae2db9d800.jpg",
-    "data": "2026-12-22T13:30:40.726Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lattafa-asad-eau-de-parfum-bourbon-masculino/p/mlb54494268",
-    "titulo": "PREÇO BIZZARO NESSE ÁRABE",
-    "loja": "Mercado Livre",
-    "preco": 159,
-    "precoAntigo": 399,
-    "cupom": "",
-    "link": "https://meli.la/15cENLr",
-    "produto": "https://www.mercadolivre.com.br/lattafa-asad-eau-de-parfum-bourbon-masculino/p/mlb54494268",
-    "imagem": "img/d449379a59333243.jpg",
-    "data": "2026-12-22T13:21:44.309Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cesto-para-roupas-bambu-dobravel-com-tampa-bege-60l-texfine/p/mlb59142788",
-    "titulo": "CESTO DE BAMBU POR MENOS DE 50",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 179,
-    "cupom": "",
-    "link": "https://meli.la/1eHMZ71",
-    "produto": "https://www.mercadolivre.com.br/cesto-para-roupas-bambu-dobravel-com-tampa-bege-60l-texfine/p/mlb59142788",
-    "imagem": "img/66eb5177e86dc9c7.jpg",
-    "data": "2026-12-22T13:21:42.443Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fgl1f9l4",
-    "titulo": "AQUELE TOQUE ESPECIAL NO SEU BANHO",
-    "loja": "Amazon",
-    "preco": 6,
-    "precoAntigo": 11,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FGL1F9L4?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fgl1f9l4",
-    "imagem": "img/4047f7d0643086c5.jpg",
-    "data": "2026-12-22T13:17:56.031Z"
   }
 ]
