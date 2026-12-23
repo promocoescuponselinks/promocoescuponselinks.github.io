@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/jaqueta-masculina-impermeavel-resistente-ao-frio-puffer/up/mlbu4283665408",
+    "titulo": "PRECINHO NESSE JACO IMPERMEÁVEL",
+    "loja": "Mercado Livre",
+    "preco": 34,
+    "precoAntigo": 140,
+    "cupom": "",
+    "link": "https://meli.la/2woJpoj",
+    "produto": "https://www.mercadolivre.com.br/jaqueta-masculina-impermeavel-resistente-ao-frio-puffer/up/mlbu4283665408",
+    "imagem": "img/e5d107269be67224.jpg",
+    "data": "2026-12-23T22:56:15.328Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-6-copos-oca-nadir-300ml-vidro-para-agua-e-suco/p/mlb32105423",
+    "titulo": "6 COPOS NADIR POR MENOS DE 4 CONTO CADA PRA MESA DA CEIA",
+    "loja": "Mercado Livre",
+    "preco": 24.99,
+    "precoAntigo": 27.41,
+    "cupom": "",
+    "link": "https://meli.la/2ThBkUF",
+    "produto": "https://www.mercadolivre.com.br/kit-6-copos-oca-nadir-300ml-vidro-para-agua-e-suco/p/mlb32105423",
+    "imagem": "img/19de7f2399e2255e.jpg",
+    "data": "2026-12-23T22:54:43.785Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/pre-treino-prohibido-360g-sabor-green-apple-formula-exclusiva-contendo-creatina-beta-alanina-taurina-l-tirosina-l-alanina-cafeina-arginina-e-palatinose/p/mlb85806594",
     "titulo": "PROHIBIDO FALTAR NO TREINO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/camisa-termica-masculina-segunda-pele-manga-longa-com-ziper/up/mlbu4015825584",
     "imagem": "img/d7d5d5f6bb5dc098.jpg",
     "data": "2026-12-22T23:23:13.331Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml/p/mlb1024693613",
-    "titulo": "PASSA NA FRENTE E DEIXA O RASTRO",
-    "loja": "Mercado Livre",
-    "preco": 189,
-    "precoAntigo": 359.99,
-    "cupom": "",
-    "link": "https://meli.la/1CgqY2P",
-    "produto": "https://www.mercadolivre.com.br/perfume-masculino-banderas-the-icon-eau-de-toilette-200-ml/p/mlb1024693613",
-    "imagem": "img/16cabb80dc00bf07.jpg",
-    "data": "2026-12-22T23:19:55.199Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/body-splash-masculino-natura-kaiak-urbe-200ml/p/mlb72103236",
-    "titulo": "CHEIRO DE QUEM SAIU DO BANHO AGORA",
-    "loja": "Mercado Livre",
-    "preco": 46,
-    "precoAntigo": 99.9,
-    "cupom": "",
-    "link": "https://meli.la/1u7LB62",
-    "produto": "https://www.mercadolivre.com.br/body-splash-masculino-natura-kaiak-urbe-200ml/p/mlb72103236",
-    "imagem": "img/140db411f5d3e657.jpg",
-    "data": "2026-12-22T23:15:55.391Z"
   }
 ]
