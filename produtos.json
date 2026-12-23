@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5408593708-tnis-casual-kappa-zenit-masculino-unissex-conforto-_jm",
+    "titulo": "O KAPPA MAIS VENDIDO DO ML",
+    "loja": "Mercado Livre",
+    "preco": 98,
+    "precoAntigo": 229,
+    "cupom": "MELILI",
+    "link": "https://meli.la/23GBTzt",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5408593708-tnis-casual-kappa-zenit-masculino-unissex-conforto-_jm",
+    "imagem": "img/cf746a70a47a7ded.jpg",
+    "data": "2026-12-23T12:21:07.046Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-le-beau-eau-de-toilette-125-ml-masculino/p/mlb25539351",
+    "titulo": "EU AMO O PERFUME SACUDO",
+    "loja": "Mercado Livre",
+    "preco": 528,
+    "precoAntigo": 846,
+    "cupom": "MELHORNATAL",
+    "link": "https://meli.la/2wFPUkT",
+    "produto": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-le-beau-eau-de-toilette-125-ml-masculino/p/mlb25539351",
+    "imagem": "img/a2322a165e42d97f.jpg",
+    "data": "2026-12-23T12:18:51.240Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-scandal-absolu-parfum-concentre-80-ml-feminino/p/mlb36971508",
+    "titulo": "SCANDAL ABSOLU VALENDO DEMAIS",
+    "loja": "Mercado Livre",
+    "preco": 565,
+    "precoAntigo": 1088,
+    "cupom": "MELHORNATAL",
+    "link": "https://meli.la/254VkRt",
+    "produto": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-scandal-absolu-parfum-concentre-80-ml-feminino/p/mlb36971508",
+    "imagem": "img/5e8b5c77721cda4e.jpg",
+    "data": "2026-12-23T12:16:36.071Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/guarda-sol-praia-gigante-2-metros-articulavel-protecao-uv-piscina-camping-jardim-verao-cor-verde/p/mlb64197031",
     "titulo": "SOMBRA BOA É SOMBRA SÓ SUA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0gyqrl5db",
     "imagem": "img/8df9babf87634a71.jpg",
     "data": "2026-12-21T22:52:23.518Z"
-  },
-  {
-    "id": "ae:1005013205496649",
-    "titulo": "Organizador de Cabos USB com 11/22 Compartimentos, Caixa de Gerenciamento de Fios, Acessór",
-    "loja": "AliExpress",
-    "preco": 30.89,
-    "precoAntigo": 61.74,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4VTCRuv",
-    "produto": "ae:1005013205496649",
-    "imagem": "img/c4419f5610f5b5b6.jpg",
-    "data": "2026-12-21T22:51:43.947Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gqjq2mff",
-    "titulo": "AINDA DA TEMPO DE TROCAR A SUA",
-    "loja": "Amazon",
-    "preco": 1794,
-    "precoAntigo": 2190,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GQJQ2MFF?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gqjq2mff",
-    "imagem": "img/a37b7e4c90755f11.jpg",
-    "data": "2026-12-21T22:47:10.682Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07qcvg94q",
-    "titulo": "ROUPA SUJA NUNCA MAIS",
-    "loja": "Amazon",
-    "preco": 13.29,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07QCVG94Q?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07qcvg94q",
-    "imagem": "img/ca1ef5e2514db0d8.jpg",
-    "data": "2026-12-21T22:47:08.688Z"
   }
 ]
