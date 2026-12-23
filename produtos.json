@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cqkb4vmg",
+    "titulo": "ESSE QUE DEIXA AS PENAS DO URUBU BRILHANDO",
+    "loja": "Amazon",
+    "preco": 26.01,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CQKB4VMG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cqkb4vmg",
+    "imagem": "img/4276c7a9847ff310.jpg",
+    "data": "2026-12-23T21:05:14.059Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jogo-de-facas-8-pecas-inox-cozinha-churrasco-tabua-bambu/up/mlbu5682405871",
+    "titulo": "PREPARADO PRO CHURRASCO DA VIRADA",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 92,
+    "cupom": "",
+    "link": "https://meli.la/1xWsaPi",
+    "produto": "https://www.mercadolivre.com.br/jogo-de-facas-8-pecas-inox-cozinha-churrasco-tabua-bambu/up/mlbu5682405871",
+    "imagem": "img/43cfb94d6d63ea10.jpg",
+    "data": "2026-12-23T21:04:28.717Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-brae-revival-shampoo-condicionador-250ml/p/mlb27593658",
     "titulo": "PRESENTEIE SUA MULHER, IRMÃO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0fhgdl31p",
     "imagem": "img/431d6d1f046df905.jpg",
     "data": "2026-12-22T21:56:59.579Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b00t5avd0c",
-    "titulo": "VIDA LONGA AO SEU ONEBLADE",
-    "loja": "Amazon",
-    "preco": 89,
-    "precoAntigo": 179,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00T5AVD0C?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b00t5avd0c",
-    "imagem": "img/4896938c6365ed18.jpg",
-    "data": "2026-12-22T21:56:57.613Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0c5pg37s3",
-    "titulo": "AINDA TÁ NO HORARIO DE TOMAR CAFÉ?",
-    "loja": "Amazon",
-    "preco": 97.45,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C5PG37S3?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0c5pg37s3",
-    "imagem": "img/2352499716e47dd8.jpg",
-    "data": "2026-12-22T21:49:27.521Z"
   }
 ]
