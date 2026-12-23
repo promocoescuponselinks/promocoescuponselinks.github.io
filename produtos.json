@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fvjwq3px",
+    "titulo": "CHEGA DE PANELA NA GELADEIRA",
+    "loja": "Amazon",
+    "preco": 106.56,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FVJWQ3PX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fvjwq3px",
+    "imagem": "img/3d856e8dc35db7bf.jpg",
+    "data": "2026-12-23T10:30:00.654Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jogo-broca-widia-concreto-5-pecas-4a10mm-makita-d03894/p/mlb37319762",
+    "titulo": "PAREDE DURA NÃO É MAIS DESCULPA",
+    "loja": "Mercado Livre",
+    "preco": 34.5,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/19Uevcx",
+    "produto": "https://www.mercadolivre.com.br/jogo-broca-widia-concreto-5-pecas-4a10mm-makita-d03894/p/mlb37319762",
+    "imagem": "img/9ff2da2f73be6f38.jpg",
+    "data": "2026-12-23T10:29:56.112Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-1148261697-assento-infantil-redutor-com-escada-confortavel-ohana-baby-_jm",
+    "titulo": "O TRONO DO SEU PEQUENO CHEGOU",
+    "loja": "Mercado Livre",
+    "preco": 72.99,
+    "precoAntigo": 149.99,
+    "cupom": "",
+    "link": "https://meli.la/26w6cfw",
+    "produto": "https://produto.mercadolivre.com.br/mlb-1148261697-assento-infantil-redutor-com-escada-confortavel-ohana-baby-_jm",
+    "imagem": "img/2e15631bbce63aec.jpg",
+    "data": "2026-12-23T10:21:56.084Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/capa-capinha-magnetica-protecao-compativel-com-iphone/up/mlbu3479878134",
     "titulo": "SEU CELULAR MERECE MAIS RESPEITO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/piscina-inflavel-redonda-1400-litros-pvc-183-x-183m-kit-reparo-valvula-drenagem-wiki-maxi-toys/p/mlb82682796",
     "imagem": "img/58bae4361b9d42d2.jpg",
     "data": "2026-12-21T20:31:23.286Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/scanner-automotivo-bluetooth-obd2-elm-327-android-ios-obdii/up/mlbu4191611783",
-    "titulo": "DESCUBRA OS SEGREDOS DO SEU CARRO",
-    "loja": "Mercado Livre",
-    "preco": 14,
-    "precoAntigo": null,
-    "cupom": "DESCONTOSML",
-    "link": "https://meli.la/1b1JRJ5",
-    "produto": "https://www.mercadolivre.com.br/scanner-automotivo-bluetooth-obd2-elm-327-android-ios-obdii/up/mlbu4191611783",
-    "imagem": "img/1a92ce4eb5c75860.jpg",
-    "data": "2026-12-21T20:24:38.177Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3168880833-regata-basic-hell-linha-fitness-3vs-_jm",
-    "titulo": "PRA MOSTRAR OS 40CM DE BRAÇO",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 61,
-    "cupom": "",
-    "link": "https://meli.la/2tetcZg",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3168880833-regata-basic-hell-linha-fitness-3vs-_jm",
-    "imagem": "img/6a1e0500095f8258.jpg",
-    "data": "2026-12-21T20:23:53.042Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bf822dbd",
-    "titulo": "PRESENTE PRO SEU AMIGO BOQUINHA DE ESGOTO",
-    "loja": "Amazon",
-    "preco": 18.14,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BF822DBD?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bf822dbd",
-    "imagem": "img/2a9493dbf721d38d.jpg",
-    "data": "2026-12-21T20:20:53.335Z"
   }
 ]
