@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/mesa-de-desenho-infantil-lousa-e-quadro-negro-com-banquinho-cor-rosa-atentu/p/mlb41634625",
+    "titulo": "SEU PEQUENO PICASSO PEDIU UM ATELIÊ",
+    "loja": "Mercado Livre",
+    "preco": 175,
+    "precoAntigo": 299,
+    "cupom": "",
+    "link": "https://meli.la/1Ctc4uX",
+    "produto": "https://www.mercadolivre.com.br/mesa-de-desenho-infantil-lousa-e-quadro-negro-com-banquinho-cor-rosa-atentu/p/mlb41634625",
+    "imagem": "img/835b7bef097b77aa.jpg",
+    "data": "2026-12-23T01:19:55.531Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/carregador-turbo-universal-35w-gan-2-portas-usb-c-geonav-cor-branco/p/mlb21993307",
+    "titulo": "PAREI DE ESPERAR ELE CARREGAR",
+    "loja": "Mercado Livre",
+    "preco": 79,
+    "precoAntigo": 189,
+    "cupom": "LIQUIDA",
+    "link": "https://meli.la/1psPW8F",
+    "produto": "https://www.mercadolivre.com.br/carregador-turbo-universal-35w-gan-2-portas-usb-c-geonav-cor-branco/p/mlb21993307",
+    "imagem": "img/d28091194ee033d0.jpg",
+    "data": "2026-12-23T01:17:55.423Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/hidratante-creamy-calming-cream-gel-creme-40ml/up/mlbu3404171322",
+    "titulo": "SUA CARA PEDIU UM CAFUNÉ",
+    "loja": "Mercado Livre",
+    "preco": 56.99,
+    "precoAntigo": 84.6,
+    "cupom": "",
+    "link": "https://meli.la/24ghi5W",
+    "produto": "https://www.mercadolivre.com.br/hidratante-creamy-calming-cream-gel-creme-40ml/up/mlbu3404171322",
+    "imagem": "img/8630d56c68eb7b83.jpg",
+    "data": "2026-12-23T01:13:55.445Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3896678839-kit-3-bermuda-masculina-importada-seda-secagem-rapida-_jm",
     "titulo": "TROCA ESSE SHORT VELHO AGORA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/807597901/23497309877",
     "imagem": "img/475294626223e42e.jpg",
     "data": "2026-12-21T18:28:24.667Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-presente-feminino-perfume-floratta-red-o-boticario/p/mlb80526552",
-    "titulo": "KIT PRESENTE FLORATTA RED: O CLÁSSICO QUE NUNCA ERRA NO PRESENTE DE NATAL",
-    "loja": "Mercado Livre",
-    "preco": 179,
-    "precoAntigo": 198,
-    "cupom": "ICMELI",
-    "link": "https://meli.la/1Xpj486",
-    "produto": "https://www.mercadolivre.com.br/kit-presente-feminino-perfume-floratta-red-o-boticario/p/mlb80526552",
-    "imagem": "img/178c9d7733e35cf2.jpg",
-    "data": "2026-12-21T18:27:52.220Z"
-  },
-  {
-    "id": "ae:1005012477719675",
-    "titulo": "Mochila de camping para o outono, com capacidade de 30L/42L/56L, isolada, impermeável, tát",
-    "loja": "AliExpress",
-    "preco": 87,
-    "precoAntigo": 222.4,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c2R7S0gV",
-    "produto": "ae:1005012477719675",
-    "imagem": "img/a4b91804577b58a5.jpg",
-    "data": "2026-12-21T18:21:42.320Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bolsa-phase-small-sports-puma/p/mlb46272361",
-    "titulo": "CABE UM HALTER CERTINHO AQUI 👀",
-    "loja": "Mercado Livre",
-    "preco": 157,
-    "precoAntigo": 229,
-    "cupom": "ICMELI",
-    "link": "https://meli.la/31pM3YE",
-    "produto": "https://www.mercadolivre.com.br/bolsa-phase-small-sports-puma/p/mlb46272361",
-    "imagem": "img/9df837a8c3667317.jpg",
-    "data": "2026-12-21T18:21:37.884Z"
   }
 ]
