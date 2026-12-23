@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5865985238-oculos-de-sol-steampunk-alok-quadrado-original-uv400-premium-_jm",
+    "titulo": "ESTILO STEAMPUNK PRA FICAR NO ESTILO",
+    "loja": "Mercado Livre",
+    "preco": 62,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://meli.la/2ZN8xTL",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5865985238-oculos-de-sol-steampunk-alok-quadrado-original-uv400-premium-_jm",
+    "imagem": "img/a4e283f948bca17e.jpg",
+    "data": "2026-12-23T13:00:51.252Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07dft2hnb",
+    "titulo": "PRECINHO PRA HIDRATAR A SUA PELE",
+    "loja": "Amazon",
+    "preco": 11,
+    "precoAntigo": 19,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DFT2HNB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07dft2hnb",
+    "imagem": "img/c2d2ce5d7b96bff1.jpg",
+    "data": "2026-12-23T12:52:36.920Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/pepinos-burgers-rodelas-hemmer-440g/dp/b08khpdmlc",
+    "titulo": "PRA FAZER AQUELE ESTOQUE DE PICLES",
+    "loja": "Amazon",
+    "preco": 17,
+    "precoAntigo": 25,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08KHPDMLC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/pepinos-burgers-rodelas-hemmer-440g/dp/b08khpdmlc",
+    "imagem": "img/be1010cde3bc1777.jpg",
+    "data": "2026-12-23T12:51:51.677Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0gjglndyx",
     "titulo": "DOCINHO FIT QUE ENCAIXA NA DIETA",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005010706708624",
     "imagem": "img/42e661a0267f65e1.jpg",
     "data": "2026-12-22T01:51:42.270Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cthrx5n7",
-    "titulo": "AGORA FICOU FÁCIL DE BATER A META DIÁRIA DE ÁGUA",
-    "loja": "Amazon",
-    "preco": 34.2,
-    "precoAntigo": null,
-    "cupom": "WOLFF20OFF",
-    "link": "https://www.amazon.com.br/dp/B0CTHRX5N7?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cthrx5n7",
-    "imagem": "img/8929de997a38e653.jpg",
-    "data": "2026-12-22T01:19:24.552Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0chshn67g",
-    "titulo": "AQUI É PRA QUEM GOSTA DE VERDADE",
-    "loja": "Amazon",
-    "preco": 102.76,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CHSHN67G?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0chshn67g",
-    "imagem": "img/c814b4eb0a7664de.jpg",
-    "data": "2026-12-22T00:49:24.063Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-regata-camiseta-alcinha-fitness-feminino-poliamida/up/mlbu4126904986",
-    "titulo": "DUPLA PRA REVEZAR NO LOOK",
-    "loja": "Mercado Livre",
-    "preco": 66.4,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1yvvHTK",
-    "produto": "https://www.mercadolivre.com.br/kit-2-regata-camiseta-alcinha-fitness-feminino-poliamida/up/mlbu4126904986",
-    "imagem": "img/4eb2d70d3ba81f20.jpg",
-    "data": "2026-12-22T00:47:53.671Z"
   }
 ]
