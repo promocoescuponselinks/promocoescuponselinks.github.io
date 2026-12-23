@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005010706768525",
+    "titulo": "1 unidade, caixa misteriosa surpresa com uma taxa vencedora de 100%, contendo aleatoriamen",
+    "loja": "AliExpress",
+    "preco": 11.8,
+    "precoAntigo": 23.59,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4F0lxQa",
+    "produto": "ae:1005010706768525",
+    "imagem": "img/1128f3c3cae12d8c.jpg",
+    "data": "2026-12-23T09:21:42.307Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jogo-de-toalhas-4-pecas-fio-cardado-100-algodao-provence-karsten-branco-argila-provence/p/mlb53925294",
     "titulo": "SUA VISITA MERECE TOALHA DE HOTEL",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/parafusadeira-furadeira-12v-sem-fio-24nm-10mm-bateria/up/mlbu5396804477",
     "imagem": "img/d1c73e1732d0f03b.jpg",
     "data": "2026-12-21T20:14:09.482Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/oculos-de-sol-moderno-hype-design-geometrico-uv400/up/mlbu4131363777",
-    "titulo": "DIFERENCIADO PRO VERÃO",
-    "loja": "Mercado Livre",
-    "preco": 55,
-    "precoAntigo": 113,
-    "cupom": "",
-    "link": "https://meli.la/1bY7qw8",
-    "produto": "https://www.mercadolivre.com.br/oculos-de-sol-moderno-hype-design-geometrico-uv400/up/mlbu4131363777",
-    "imagem": "img/d16cdaac76860ee5.jpg",
-    "data": "2026-12-21T20:14:07.770Z"
   }
 ]
