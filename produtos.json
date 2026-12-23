@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d3ndbhq7",
+    "titulo": "A PRATICIDADE DISSO AQUI É ABSURDO",
+    "loja": "Amazon",
+    "preco": 166,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D3NDBHQ7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d3ndbhq7",
+    "imagem": "img/d2f9f086be559ef7.jpg",
+    "data": "2026-12-23T00:35:14.111Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/body-splash-arabe-kit-c4un-200ml-masculino-feminino/up/mlbu2965094917",
+    "titulo": "CHEGA DE CHEIRO REPETIDO TODO DIA",
+    "loja": "Mercado Livre",
+    "preco": 69.29,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2ZcjpP7",
+    "produto": "https://www.mercadolivre.com.br/body-splash-arabe-kit-c4un-200ml-masculino-feminino/up/mlbu2965094917",
+    "imagem": "img/fb04de53f29233af.jpg",
+    "data": "2026-12-23T00:33:55.877Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-esteira-porta-copo-porta-controle-braco-sofa-preto-mdf/up/mlbu1739145765",
+    "titulo": "SEU CONTROLE MERECE UM LUGAR FIXO",
+    "loja": "Mercado Livre",
+    "preco": 29.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1aNvkmB",
+    "produto": "https://www.mercadolivre.com.br/kit-esteira-porta-copo-porta-controle-braco-sofa-preto-mdf/up/mlbu1739145765",
+    "imagem": "img/c847bb726b9f7863.jpg",
+    "data": "2026-12-23T00:31:55.295Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0gzwh9d3w",
     "titulo": "PRO SEU FIO QUE TÁ POR UM FIO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4190196371-kit-3-calcas-jeans-masculina-com-elastano-super-confortavel-_jm",
     "imagem": "img/a1cc1b9ba68551fe.jpg",
     "data": "2026-12-21T17:50:07.748Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0h59kzbfv",
-    "titulo": "ESSE PRO VERÃO É UMA DELICIA",
-    "loja": "Amazon",
-    "preco": 133,
-    "precoAntigo": 249,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H59KZBFV?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0h59kzbfv",
-    "imagem": "img/58c53e0bc26fa3c6.jpg",
-    "data": "2026-12-21T17:38:07.798Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/suporte-tv-fixo-universal-10-a-100-polegadas-forte-para-todas-as-marcas/p/mlb45862017",
-    "titulo": "VAI PENDURAR A TV NOVA AONDE?",
-    "loja": "Mercado Livre",
-    "preco": 15,
-    "precoAntigo": 49,
-    "cupom": "PAGUEMENOS",
-    "link": "https://meli.la/2AYmzQg",
-    "produto": "https://www.mercadolivre.com.br/suporte-tv-fixo-universal-10-a-100-polegadas-forte-para-todas-as-marcas/p/mlb45862017",
-    "imagem": "img/9cff0d2f9409da36.jpg",
-    "data": "2026-12-21T17:35:07.284Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-6-pares-meia-puma-cano-curto-soquete-masculina-academia/up/mlbu4320533375",
-    "titulo": "CANO CURTO DO TIGRINHO",
-    "loja": "Mercado Livre",
-    "preco": 44,
-    "precoAntigo": 149,
-    "cupom": "PRECOSPECIALML",
-    "link": "https://meli.la/2v8prZr",
-    "produto": "https://www.mercadolivre.com.br/kit-6-pares-meia-puma-cano-curto-soquete-masculina-academia/up/mlbu4320533375",
-    "imagem": "img/c8ee31833cb76487.jpg",
-    "data": "2026-12-21T17:33:37.706Z"
   }
 ]
