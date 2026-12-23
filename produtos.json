@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/copo-com-tampa-prickly-pear-gradient-gloss-473-amarelo/p/mlb79716028",
+    "titulo": "COPO DIFERENCIADO DA STANLEY",
+    "loja": "Mercado Livre",
+    "preco": 99,
+    "precoAntigo": 217,
+    "cupom": "",
+    "link": "https://meli.la/1VhvJiD",
+    "produto": "https://www.mercadolivre.com.br/copo-com-tampa-prickly-pear-gradient-gloss-473-amarelo/p/mlb79716028",
+    "imagem": "img/72ff958c1a68a74a.jpg",
+    "data": "2026-12-23T22:24:44.844Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0fpz92j4g",
+    "titulo": "AI É CAFÉ PRA DAR E VENDER",
+    "loja": "Amazon",
+    "preco": 172.97,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FPZ92J4G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fpz92j4g",
+    "imagem": "img/8f23026b74a30c55.jpg",
+    "data": "2026-12-23T22:23:15.260Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/growth-supplements-creatina-monohidratada-sabor/dp/b0h91sw8fw",
+    "titulo": "JÁ TOMOU A SUA HOJE?",
+    "loja": "Amazon",
+    "preco": 34.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H91SW8FW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/growth-supplements-creatina-monohidratada-sabor/dp/b0h91sw8fw",
+    "imagem": "img/a245e115c76998c8.jpg",
+    "data": "2026-12-23T22:18:00.321Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0h1f1vkjt",
     "titulo": "JBL GO 5 DE ÚLTIMA GERAÇÃO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4125132275-jogo-toalhas-banho-grossas-macias-algodo-4pc-absorventes-_jm",
     "imagem": "img/2212070cfc50f2c5.jpg",
     "data": "2026-12-22T22:57:55.139Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-toalhas-banho-e-rosto-grossas-macias-100-algodao-4pcs/up/mlbu5199929450",
-    "titulo": "ESSA TOALHA TA VALENDO D+",
-    "loja": "Mercado Livre",
-    "preco": 64,
-    "precoAntigo": 139,
-    "cupom": "",
-    "link": "https://meli.la/2xpjFJX",
-    "produto": "https://www.mercadolivre.com.br/jogo-toalhas-banho-e-rosto-grossas-macias-100-algodao-4pcs/up/mlbu5199929450",
-    "imagem": "img/76559b0709cc0895.jpg",
-    "data": "2026-12-22T22:55:28.427Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/porta-temperos-condimentos-9-unidades-potes-vidro-base-giratoria-preto-organizador-cozinha-dosador-solar/p/mlb66067381",
-    "titulo": "TEMPERO NO LUGAR CERTO, FINALMENTE",
-    "loja": "Mercado Livre",
-    "preco": 36.96,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1hf2iKZ",
-    "produto": "https://www.mercadolivre.com.br/porta-temperos-condimentos-9-unidades-potes-vidro-base-giratoria-preto-organizador-cozinha-dosador-solar/p/mlb66067381",
-    "imagem": "img/c237e753f1a13b9d.jpg",
-    "data": "2026-12-22T22:51:56.078Z"
-  },
-  {
-    "id": "ae:1005013266244080",
-    "titulo": "Lâmpada LED RGB de 16 Cores, Lâmpada Multicolorida E27 220V, Iluminação Doméstica Reguláve",
-    "loja": "AliExpress",
-    "preco": 15.71,
-    "precoAntigo": 31.4,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3jThdRc",
-    "produto": "ae:1005013266244080",
-    "imagem": "img/a5af0ad295a3ee08.jpg",
-    "data": "2026-12-22T22:51:42.298Z"
   }
 ]
