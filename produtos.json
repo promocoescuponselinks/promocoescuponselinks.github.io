@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/condicionado-janela-eletr%c3%b4nico-hisense-aw-10cwbrvgu02/dp/b0f19ck9pk",
+    "titulo": "AR-CONDICIONADO JANELA NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 1484,
+    "precoAntigo": 2239,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F19CK9PK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/condicionado-janela-eletr%c3%b4nico-hisense-aw-10cwbrvgu02/dp/b0f19ck9pk",
+    "imagem": "img/e7358013aa1e3ad7.jpg",
+    "data": "2026-12-23T12:40:36.307Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/vonixx-blend-500ml-protecao-e-brilho-pano-aplicador/up/mlbu5789385829",
+    "titulo": "SEU CARRO MERECE SAIR NA FOTO",
+    "loja": "Mercado Livre",
+    "preco": 58.2,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1UNhMYb",
+    "produto": "https://www.mercadolivre.com.br/vonixx-blend-500ml-protecao-e-brilho-pano-aplicador/up/mlbu5789385829",
+    "imagem": "img/4f77e0f96e4bd3d9.jpg",
+    "data": "2026-12-23T12:37:57.240Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0h4t7t268",
+    "titulo": "NINTENDO SWITCH 2 É PRESENTÃO DE NATAL",
+    "loja": "Amazon",
+    "preco": 3599,
+    "precoAntigo": 4799,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H4T7T268?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h4t7t268",
+    "imagem": "img/ccdf7c1c37604ed2.jpg",
+    "data": "2026-12-23T12:36:06.688Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/rabanne-lady-million-edp-80ml-para-feminino/p/mlb6093371",
     "titulo": "AQUELE PRESENTE DE NATAL ATRASADO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/escova-de-limpeza-eletrica-giratoria-12-em-1-potente-eps-4114-cor-preto/p/mlb80584531",
     "imagem": "img/b23c92831f81bd65.jpg",
     "data": "2026-12-21T23:54:38.647Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gwrpb2j9",
-    "titulo": "SÓ PRA COMEÇAR BEM A SEMANA",
-    "loja": "Amazon",
-    "preco": 109.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GWRPB2J9?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gwrpb2j9",
-    "imagem": "img/53406d89c37bc135.jpg",
-    "data": "2026-12-21T23:43:23.694Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5926156010-kit-6-regata-modelo-americano-canelada-premium-masculina-_jm",
-    "titulo": "6 REGATAS POR MENOS DE 19 CONTO IGUAL DO CIDINEI DO GTA:SA",
-    "loja": "Mercado Livre",
-    "preco": 236,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1NUzEQp",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5926156010-kit-6-regata-modelo-americano-canelada-premium-masculina-_jm",
-    "imagem": "img/2aa488ee28505528.jpg",
-    "data": "2026-12-21T23:37:53.502Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/inflavel-ortop-travesseiro-triangular-apoio-pernas-almofada/up/mlbu4669622780",
-    "titulo": "TRAVESSEIRO ORTOPÉDICO PRA DORMIR DE PERNA PRA CIMA",
-    "loja": "Mercado Livre",
-    "preco": 47,
-    "precoAntigo": 77,
-    "cupom": "",
-    "link": "https://meli.la/26gT36Y",
-    "produto": "https://www.mercadolivre.com.br/inflavel-ortop-travesseiro-triangular-apoio-pernas-almofada/up/mlbu4669622780",
-    "imagem": "img/2932766df04c52a6.jpg",
-    "data": "2026-12-21T23:35:53.638Z"
   }
 ]
