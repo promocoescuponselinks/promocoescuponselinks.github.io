@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d8dpt7zy",
+    "titulo": "PRECINHO NO MONITORZÃO 180HZ IPS",
+    "loja": "Amazon",
+    "preco": 664,
+    "precoAntigo": 1140,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D8DPT7ZY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d8dpt7zy",
+    "imagem": "img/8cb0190e307d6536.jpg",
+    "data": "2026-12-23T17:33:52.322Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-conjunto-feminino-fitness-top-nadador-legging-short/up/mlbu5348623130",
+    "titulo": "VAI TREINAR COM LOOK DE QUEM TREINA",
+    "loja": "Mercado Livre",
+    "preco": 76.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/21sqn8Z",
+    "produto": "https://www.mercadolivre.com.br/kit-conjunto-feminino-fitness-top-nadador-legging-short/up/mlbu5348623130",
+    "imagem": "img/b715fcf145d9a6b9.jpg",
+    "data": "2026-12-23T17:31:58.067Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5343667936-rasteirinha-moleca-feminina-tira-grossa-classica-linda-macia-_jm",
     "titulo": "PRAS MOLECAS DO XET",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5300413598-tnis-reserva-logan-masculino-basico-lancamento-macio-_jm",
     "imagem": "img/878a87e29f151751.jpg",
     "data": "2026-12-22T17:38:11.377Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5179411743-kit-3-camisetas-premium-masculinas-polo-wear-sortido-_jm",
-    "titulo": "3 CAMISETAS POLO WEAR NOVAS PRO GUARDA-ROUPA",
-    "loja": "Mercado Livre",
-    "preco": 96.03,
-    "precoAntigo": 189.99,
-    "cupom": "",
-    "link": "https://meli.la/1VeMEp1",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5179411743-kit-3-camisetas-premium-masculinas-polo-wear-sortido-_jm",
-    "imagem": "img/ef2804d1f45a1bf7.jpg",
-    "data": "2026-12-22T17:33:55.316Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/maquininha-3-em-1-kemei-km-1910-aparador-pelo-corpo-agua-resistente/p/mlb21835256",
-    "titulo": "MELHOR QUE SEU BARBEADOR DE 1 REAL",
-    "loja": "Mercado Livre",
-    "preco": 54,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/12wc33Y",
-    "produto": "https://www.mercadolivre.com.br/maquininha-3-em-1-kemei-km-1910-aparador-pelo-corpo-agua-resistente/p/mlb21835256",
-    "imagem": "img/c7c2899697413cff.jpg",
-    "data": "2026-12-22T17:32:11.713Z"
   }
 ]
