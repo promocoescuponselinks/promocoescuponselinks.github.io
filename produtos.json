@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/copo-e-caneca-de-mistura-automaticos-de-aco-inoxidavel-recar-cor-marrom-claro/p/mlb72993424",
+    "titulo": "APERTA O BOTÃO E O CAFÉ, O ACHOCOLATADO OU O WHEY SE MISTURAM SOZINHOS",
+    "loja": "Mercado Livre",
+    "preco": 37.88,
+    "precoAntigo": 59,
+    "cupom": "",
+    "link": "https://meli.la/18ZAAHr",
+    "produto": "https://www.mercadolivre.com.br/copo-e-caneca-de-mistura-automaticos-de-aco-inoxidavel-recar-cor-marrom-claro/p/mlb72993424",
+    "imagem": "img/f34baf4ff7665f67.jpg",
+    "data": "2026-12-23T23:10:47.264Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/3-manta-microfibra-coberta-casal-solf-200-x-180-macia-lisa/up/mlbu785823496",
+    "titulo": "3 MANTAS SOFT POR 23 CONTO CADA PRA DORMIR IGUAL ANJINHO",
+    "loja": "Mercado Livre",
+    "preco": 23.14,
+    "precoAntigo": 78.9,
+    "cupom": "",
+    "link": "https://meli.la/2reEoSR",
+    "produto": "https://www.mercadolivre.com.br/3-manta-microfibra-coberta-casal-solf-200-x-180-macia-lisa/up/mlbu785823496",
+    "imagem": "img/393401d9fa848453.jpg",
+    "data": "2026-12-23T23:10:45.558Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4155152773-camiseta-calvin-klein-masculina-piquet-orgnico-preta-_jm",
+    "titulo": "MINIMALISTA DA CK",
+    "loja": "Mercado Livre",
+    "preco": 114,
+    "precoAntigo": 299,
+    "cupom": "",
+    "link": "https://meli.la/1sftACN",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4155152773-camiseta-calvin-klein-masculina-piquet-orgnico-preta-_jm",
+    "imagem": "img/1040504caacd98a7.jpg",
+    "data": "2026-12-23T23:06:45.669Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cesto-de-roupa-suja-de-bambu-com-tampa-e-alcas-70-litros-bege-liso/p/mlb73826661",
     "titulo": "CHEGA DE ROUPA ESPALHADA PELO CHÃO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5270956447-kit-jogo-de-ferramentas-aco-carbono-titanium-11-pecas-amarelo-_jm",
     "imagem": "img/b5ad45fd7f117bd0.jpg",
     "data": "2026-12-22T23:49:55.564Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/parafusadeira-furadeira-sem-fio-2-baterias-340w-1550-rpm-cor-amarelo/p/mlb50283368",
-    "titulo": "FURADEIRA SEM FIO COM 2 BATERIAS PRA INSTALAR O VARAL, A PRATELEIRA E TV NOVA",
-    "loja": "Mercado Livre",
-    "preco": 114.9,
-    "precoAntigo": 199.99,
-    "cupom": "",
-    "link": "https://meli.la/2Kk51YN",
-    "produto": "https://www.mercadolivre.com.br/parafusadeira-furadeira-sem-fio-2-baterias-340w-1550-rpm-cor-amarelo/p/mlb50283368",
-    "imagem": "img/dcf68e2dc14f1fad.jpg",
-    "data": "2026-12-22T23:37:56.361Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/8595081530",
-    "titulo": "CLÁSSICO SOBRE EDUCAÇÃO FINANCEIRA",
-    "loja": "Amazon",
-    "preco": 15,
-    "precoAntigo": 37,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/8595081530?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/8595081530",
-    "imagem": "img/31d7a7cb570d9c1e.jpg",
-    "data": "2026-12-22T23:28:29.483Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/ketchup-heinz-tabasco-397g-picante/dp/b0hgcbk4f8",
-    "titulo": "PRA SALVAR AQUELE LANCHE SECO",
-    "loja": "Amazon",
-    "preco": 10.79,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HGCBK4F8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/ketchup-heinz-tabasco-397g-picante/dp/b0hgcbk4f8",
-    "imagem": "img/bbd8e78dd6e61227.jpg",
-    "data": "2026-12-22T23:26:13.743Z"
   }
 ]
