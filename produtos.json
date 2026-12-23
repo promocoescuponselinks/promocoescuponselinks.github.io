@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/bombom-nestl%c3%89-especialidades-caixa-220g/dp/b0gfgbvrlk",
+    "titulo": "NÃO DAR PRA COMER SÓ UM",
+    "loja": "Amazon",
+    "preco": 12.59,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GFGBVRLK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/bombom-nestl%c3%89-especialidades-caixa-220g/dp/b0gfgbvrlk",
+    "imagem": "img/f678b14119b0b22f.jpg",
+    "data": "2026-12-23T22:36:00.316Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5720730262-shorts-linho-masculino-premium-bermuda-mauricinho-praia-_jm",
+    "titulo": "BERMUDA DE LINHO POR MENOS DE 30 CONTO",
+    "loja": "Mercado Livre",
+    "preco": 27,
+    "precoAntigo": 45.9,
+    "cupom": "",
+    "link": "https://meli.la/1mEwQ5b",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5720730262-shorts-linho-masculino-premium-bermuda-mauricinho-praia-_jm",
+    "imagem": "img/b4a89c42a0817b18.jpg",
+    "data": "2026-12-23T22:34:43.822Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/chapinha-tripla-triondas-modelador-cabelo-ceramica-tri-onda-ondulador-bivolt-cor-rosa-haixia/p/mlb53990593",
+    "titulo": "NÃO SEI NEM PRA QUE SERVE, mas tá barato 👍",
+    "loja": "Mercado Livre",
+    "preco": 54,
+    "precoAntigo": 90,
+    "cupom": "",
+    "link": "https://meli.la/2xZLrYP",
+    "produto": "https://www.mercadolivre.com.br/chapinha-tripla-triondas-modelador-cabelo-ceramica-tri-onda-ondulador-bivolt-cor-rosa-haixia/p/mlb53990593",
+    "imagem": "img/360f4b7489757a8d.jpg",
+    "data": "2026-12-23T22:32:15.325Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/copo-com-tampa-prickly-pear-gradient-gloss-473-amarelo/p/mlb79716028",
     "titulo": "COPO DIFERENCIADO DA STANLEY",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4965327229-tapete-antiderrapante-emborrachado-para-banheiro-box-piscina-ideal-para-piso-molhado-criancas-e-idosos-1-metro-cinza-onda-_jm",
     "imagem": "img/3185237ef03df64d.jpg",
     "data": "2026-12-22T23:01:57.312Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/oculos-de-sol-hexagonal-flexivel-feminino-premium-cristal-e-preto/p/mlb67207355",
-    "titulo": "LINDO DEMAIS, pra ficar no estilo no verão",
-    "loja": "Mercado Livre",
-    "preco": 63,
-    "precoAntigo": 109,
-    "cupom": "FORTUNAVERAO20",
-    "link": "https://meli.la/1fwB86W",
-    "produto": "https://www.mercadolivre.com.br/oculos-de-sol-hexagonal-flexivel-feminino-premium-cristal-e-preto/p/mlb67207355",
-    "imagem": "img/a8cf46db63508891.jpg",
-    "data": "2026-12-22T23:01:29.988Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/rastreador-4g-gps-com-plataforma-chip-m2m-em-tempo-real-/up/mlbu1734350703",
-    "titulo": "PRA VC COLOCAR NO CARRO DO SEU AMOR",
-    "loja": "Mercado Livre",
-    "preco": 70,
-    "precoAntigo": 179,
-    "cupom": "",
-    "link": "https://meli.la/1un7hfZ",
-    "produto": "https://www.mercadolivre.com.br/rastreador-4g-gps-com-plataforma-chip-m2m-em-tempo-real-/up/mlbu1734350703",
-    "imagem": "img/62c5330dc9628e74.jpg",
-    "data": "2026-12-22T23:00:43.484Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4125132275-jogo-toalhas-banho-grossas-macias-algodo-4pc-absorventes-_jm",
-    "titulo": "TROCA ESSAS TOALHAS DA VERGONHA AGORA",
-    "loja": "Mercado Livre",
-    "preco": 89.9,
-    "precoAntigo": 139.9,
-    "cupom": "",
-    "link": "https://meli.la/2TDP1S1",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4125132275-jogo-toalhas-banho-grossas-macias-algodo-4pc-absorventes-_jm",
-    "imagem": "img/2212070cfc50f2c5.jpg",
-    "data": "2026-12-22T22:57:55.139Z"
   }
 ]
