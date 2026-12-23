@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/nivea-sabonete-barra-sensitive-promo/dp/b09nb8k4b9",
+    "titulo": "HORA DE FAZER ESTOQUE DE SABONETE",
+    "loja": "Amazon",
+    "preco": 24,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09NB8K4B9?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/nivea-sabonete-barra-sensitive-promo/dp/b09nb8k4b9",
+    "imagem": "img/906ba0aae170017d.jpg",
+    "data": "2026-12-23T20:26:13.930Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4013815933-bone-ogochi-adulto-masculino-modelo-premium-algodo-oferta-_jm",
+    "titulo": "BONÉ OGOCHI NO PRECINHO PRA ESCONDER A CALVÍCIE",
+    "loja": "Mercado Livre",
+    "preco": 43.39,
+    "precoAntigo": 78.9,
+    "cupom": "",
+    "link": "https://meli.la/18wNkA3",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4013815933-bone-ogochi-adulto-masculino-modelo-premium-algodo-oferta-_jm",
+    "imagem": "img/02d7cdf2ec3aad60.jpg",
+    "data": "2026-12-23T20:20:43.860Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/pacotes-especial-torrado-coffee-variedades/dp/b0cjt5fj97",
+    "titulo": "PRA QUEM FAZ AMOR COM O CAFÉ",
+    "loja": "Amazon",
+    "preco": 80.73,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CJT5FJ97?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/pacotes-especial-torrado-coffee-variedades/dp/b0cjt5fj97",
+    "imagem": "img/6b4eb1f94587ea9c.jpg",
+    "data": "2026-12-23T20:17:13.833Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4486290011-camiseta-masculina-basica-slim-algodo-varias-cores-ogochi-_jm",
+    "titulo": "CAMISA SLIM DA OGOCHI PRA FICAR BONITÃO NO NATAL",
+    "loja": "Mercado Livre",
+    "preco": 53.82,
+    "precoAntigo": 69.9,
+    "cupom": "",
+    "link": "https://meli.la/2hFtAts",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4486290011-camiseta-masculina-basica-slim-algodo-varias-cores-ogochi-_jm",
+    "imagem": "img/0dacfdc34302ff97.jpg",
+    "data": "2026-12-23T20:16:43.722Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4340888693-tnis-sandrini-aero-spark-corrida-academia-caminhada-leve-_jm",
     "titulo": "SANDRINI PRA CORRIDINHAS LEVES",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cozedor-de-ovos-eletrico-micgeek-a-vapor-para-7-ovos-com-desligamento-automatico/p/mlb77835608",
     "imagem": "img/15723620ad859bd8.jpg",
     "data": "2026-12-22T21:30:42.460Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cozedor-de-ovos-a-vapor-micgeek-com-desligamento-automatico-e-7-ovos/p/mlb79123586",
-    "titulo": "O SONHO DA GRACYANNE",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": 51,
-    "cupom": "",
-    "link": "https://meli.la/1B4dV6x",
-    "produto": "https://www.mercadolivre.com.br/cozedor-de-ovos-a-vapor-micgeek-com-desligamento-automatico-e-7-ovos/p/mlb79123586",
-    "imagem": "img/fd95faefda080fd6.jpg",
-    "data": "2026-12-22T21:23:12.511Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dh3plz6n",
-    "titulo": "PRA TER INTERNET NO MEIO DO MATO",
-    "loja": "Amazon",
-    "preco": 379,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DH3PLZ6N?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dh3plz6n",
-    "imagem": "img/5e1be3191915db9f.jpg",
-    "data": "2026-12-22T21:21:42.991Z"
-  },
-  {
-    "id": "ae:1005008557120999",
-    "titulo": "Conjunto de Ferramentas Manuais para Carro iLMH, Kit de Ferramentas para Desmontagem de Ca",
-    "loja": "AliExpress",
-    "preco": 11.47,
-    "precoAntigo": 26.57,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3vInpvs",
-    "produto": "ae:1005008557120999",
-    "imagem": "img/f77a2270638a0d02.jpg",
-    "data": "2026-12-22T21:21:42.047Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6229218216-babuche-sandalia-ortopedica-confortavel-antiderrapante-leve-_jm",
-    "titulo": "CROCS DO BAIXA RENDA",
-    "loja": "Mercado Livre",
-    "preco": 34,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/1rwv7Qk",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6229218216-babuche-sandalia-ortopedica-confortavel-antiderrapante-leve-_jm",
-    "imagem": "img/c38f1e1a7455adda.jpg",
-    "data": "2026-12-22T21:16:27.263Z"
   }
 ]
