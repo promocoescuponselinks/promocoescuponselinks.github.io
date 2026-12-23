@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3896678839-kit-3-bermuda-masculina-importada-seda-secagem-rapida-_jm",
+    "titulo": "TROCA ESSE SHORT VELHO AGORA",
+    "loja": "Mercado Livre",
+    "preco": 91,
+    "precoAntigo": 121.53,
+    "cupom": "",
+    "link": "https://meli.la/2rPEmpP",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3896678839-kit-3-bermuda-masculina-importada-seda-secagem-rapida-_jm",
+    "imagem": "img/6e1eb98c755df300.jpg",
+    "data": "2026-12-23T01:09:55.554Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-4-camiseta-regata-dry-fit-masculina-lisa-academia-casual/up/mlbu3890264294",
+    "titulo": "CHEGA DE TREINAR COM A CAMISA DO VASCO",
+    "loja": "Mercado Livre",
+    "preco": 76.62,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1EgZfJL",
+    "produto": "https://www.mercadolivre.com.br/kit-4-camiseta-regata-dry-fit-masculina-lisa-academia-casual/up/mlbu3890264294",
+    "imagem": "img/ecef8c528340d9a8.jpg",
+    "data": "2026-12-23T01:05:58.066Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4960344549-fone-gamer-bluetooth-it-blue-rgb-grave-potente-hd-le-2456-cor-preto-_jm",
+    "titulo": "OUVE ATÉ O PASSO DO ADVERSÁRIO",
+    "loja": "Mercado Livre",
+    "preco": 69.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://produto.mercadolivre.com.br/MLB-4960344549-fone-gamer-bluetooth-it-blue-rgb-grave-potente-hd-le-2456-cor-preto-_JM?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4960344549-fone-gamer-bluetooth-it-blue-rgb-grave-potente-hd-le-2456-cor-preto-_jm",
+    "imagem": "img/e2db5360f1cdabf3.jpg",
+    "data": "2026-12-23T01:05:55.616Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/bandeja-cafe-manha-na-cama-mesa-portatil-servir-almoco-jantar-pes-dobravel-alvix/p/mlb82586199",
     "titulo": "SUA PREGUIÇA MERECE UM UPGRADE",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/bolsa-phase-small-sports-puma/p/mlb46272361",
     "imagem": "img/9df837a8c3667317.jpg",
     "data": "2026-12-21T18:21:37.884Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/ketchup-sabor-bacon-cebola-caramelizada/dp/b07yn9m2mh",
-    "titulo": "SE DUVIDAR BOTO ATÉ NO ARROZ",
-    "loja": "Amazon",
-    "preco": 9.67,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07YN9M2MH?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/ketchup-sabor-bacon-cebola-caramelizada/dp/b07yn9m2mh",
-    "imagem": "img/3f00f2698e00ffea.jpg",
-    "data": "2026-12-21T18:20:53.148Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-break-start-adidas/up/mlbu3938379169",
-    "titulo": "CASUAL BREAK START DA ADIDAS",
-    "loja": "Mercado Livre",
-    "preco": 239,
-    "precoAntigo": 399,
-    "cupom": "ICMELI",
-    "link": "https://meli.la/2PEP26v",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-break-start-adidas/up/mlbu3938379169",
-    "imagem": "img/2f2096c0b5ee1fa4.jpg",
-    "data": "2026-12-21T18:20:07.324Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-cuecas-low-rise-trunk-cotton-calvin-klein-original/up/mlbu3902638405",
-    "titulo": "CUECA DA CK É PURO LUXO",
-    "loja": "Mercado Livre",
-    "preco": 67,
-    "precoAntigo": 249,
-    "cupom": "",
-    "link": "https://meli.la/2cwtLcj",
-    "produto": "https://www.mercadolivre.com.br/kit-2-cuecas-low-rise-trunk-cotton-calvin-klein-original/up/mlbu3902638405",
-    "imagem": "img/9ed3d766d8990328.jpg",
-    "data": "2026-12-21T18:14:53.426Z"
   }
 ]
