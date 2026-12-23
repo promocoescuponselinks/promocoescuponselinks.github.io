@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-new-balance-fresh-foam-arishiv4-escuro-azul/up/mlbu3967619161",
+    "titulo": "AZULZÃO PRA VOCÊ ESTREAR ESSA SEMANA",
+    "loja": "Mercado Livre",
+    "preco": 246.98,
+    "precoAntigo": 499.99,
+    "cupom": "",
+    "link": "https://meli.la/15BvkC1",
+    "produto": "https://www.mercadolivre.com.br/tenis-new-balance-fresh-foam-arishiv4-escuro-azul/up/mlbu3967619161",
+    "imagem": "img/c91d3826c30e3bd8.jpg",
+    "data": "2026-12-23T18:54:43.748Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/monitor-lg-ultrawide-tela-ips-de-29-219-hdr10-srgb-99-100hz-preto-29wq500b/p/mlb47137238",
+    "titulo": "SUA PLANILHA MERECE MAIS ESPAÇO",
+    "loja": "Mercado Livre",
+    "preco": 919.08,
+    "precoAntigo": 1549,
+    "cupom": "29WQ500B",
+    "link": "https://meli.la/241yRRB",
+    "produto": "https://www.mercadolivre.com.br/monitor-lg-ultrawide-tela-ips-de-29-219-hdr10-srgb-99-100hz-preto-29wq500b/p/mlb47137238",
+    "imagem": "img/7e9f6349b761fa28.jpg",
+    "data": "2026-12-23T18:52:43.803Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camisa-social-masculina-camiseta-com-botoes-trico-modal/up/mlbu5365515959",
+    "titulo": "CAMISA DE TRICÔ PRA CHEGAR ELEGANTE NA CEIA SEM PASSAR CALOR",
+    "loja": "Mercado Livre",
+    "preco": 79.69,
+    "precoAntigo": 93.99,
+    "cupom": "",
+    "link": "https://meli.la/1mfRd3N",
+    "produto": "https://www.mercadolivre.com.br/camisa-social-masculina-camiseta-com-botoes-trico-modal/up/mlbu5365515959",
+    "imagem": "img/e0948278ad28d282.jpg",
+    "data": "2026-12-23T18:48:44.775Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/blister-triplo-pokemon-reinado-delta-19-cartas-portugues/p/mlb81506699",
     "titulo": "TESTA SUA SORTE ANTES DO AMIGO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-15-pecas-tomada-interruptor-blux-finesse-casa-completa/up/mlbu757548765",
     "imagem": "img/b206916ebaf4a33b.jpg",
     "data": "2026-12-22T19:17:54.955Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/macaquinho-feminino-fitness-academia-zero-transparencia/up/mlbu5114577949",
-    "titulo": "CHAMANDO TODAS RATINHAS DE ACADEMIA",
-    "loja": "Mercado Livre",
-    "preco": 37,
-    "precoAntigo": 66,
-    "cupom": "",
-    "link": "https://meli.la/1nLPrxE",
-    "produto": "https://www.mercadolivre.com.br/macaquinho-feminino-fitness-academia-zero-transparencia/up/mlbu5114577949",
-    "imagem": "img/8931222d73bc54ff.jpg",
-    "data": "2026-12-22T19:17:11.725Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b0fg1qyl12",
-    "titulo": "AINDA DÁ TEMPO DE SALVAR SUA JUBA",
-    "loja": "Amazon",
-    "preco": 22.45,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FG1QYL12?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b0fg1qyl12",
-    "imagem": "img/38e0434e06846585.jpg",
-    "data": "2026-12-22T19:14:57.366Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/m%c3%a1quina-colormaq-lavagem-programas-lca13abranac/dp/b0hjthstwh",
-    "titulo": "CAIU O PREÇO DESSA LAVADORA",
-    "loja": "Amazon",
-    "preco": 1250,
-    "precoAntigo": 2199,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HJTHSTWH?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/m%c3%a1quina-colormaq-lavagem-programas-lca13abranac/dp/b0hjthstwh",
-    "imagem": "img/ff0b7cef22eb7611.jpg",
-    "data": "2026-12-22T19:11:12.171Z"
   }
 ]
