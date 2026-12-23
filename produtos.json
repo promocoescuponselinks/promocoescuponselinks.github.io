@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5396847010-tnis-moleca-napa-sardenha-casual-feminino-_jm",
+    "titulo": "CASUAL DA MOLECA NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 55,
+    "precoAntigo": 109,
+    "cupom": "",
+    "link": "https://meli.la/1PoLGpt",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5396847010-tnis-moleca-napa-sardenha-casual-feminino-_jm",
+    "imagem": "img/1b640e0a1d35fa6f.jpg",
+    "data": "2026-12-23T19:44:13.138Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mochila-masculina-bolsa-impermeavel-faculdade-executiva-alca-reforcada-preto-liso/p/mlb66176437",
+    "titulo": "MOCHILA BOA E BARATA",
+    "loja": "Mercado Livre",
+    "preco": 31,
+    "precoAntigo": 89,
+    "cupom": "MAISOFERTAS20",
+    "link": "https://meli.la/1wjq1ex",
+    "produto": "https://www.mercadolivre.com.br/mochila-masculina-bolsa-impermeavel-faculdade-executiva-alca-reforcada-preto-liso/p/mlb66176437",
+    "imagem": "img/5c029abe4b81f727.jpg",
+    "data": "2026-12-23T19:42:44.781Z"
+  },
+  {
+    "id": "ae:1005006678116483",
+    "titulo": "Lenovo LP40 Pro Fones de ouvido sem fio Bluetooth 5.3 com controle por toque, microfone em",
+    "loja": "AliExpress",
+    "preco": 38.99,
+    "precoAntigo": 77.99,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c37CElx4",
+    "produto": "ae:1005006678116483",
+    "imagem": "img/b41110a2441f5887.jpg",
+    "data": "2026-12-23T19:36:44.334Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/creatina-beta-alanina-formula-avancada-para-treinos-de-alta-intensidade-com-zero-carboidrato-150g/p/mlb25814237",
     "titulo": "CREATINA E OUTRAS PARADAS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/aparelho-de-fondue-completo-panela-ceramica-com-garfos-13pc/p/mlb36973611",
     "imagem": "img/d3d3daa48f5dcc71.jpg",
     "data": "2026-12-22T20:18:42.060Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3951803775-camisa-social-masculina-slim-premium-manga-longa-curta-_jm",
-    "titulo": "AGORA EU FICO NO ESTILO",
-    "loja": "Mercado Livre",
-    "preco": 56,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/1wKApAf",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3951803775-camisa-social-masculina-slim-premium-manga-longa-curta-_jm",
-    "imagem": "img/a2c32ee96f067013.jpg",
-    "data": "2026-12-22T20:14:57.273Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-wella-fusion-shampoo-250ml-condicionador-200ml/p/mlb51325627",
-    "titulo": "KIT FUSION WELLA NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 186,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/2SEMUS8",
-    "produto": "https://www.mercadolivre.com.br/kit-wella-fusion-shampoo-250ml-condicionador-200ml/p/mlb51325627",
-    "imagem": "img/b467d58fdbe9bb30.jpg",
-    "data": "2026-12-22T20:12:42.263Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/vittak-barra-fixa-para-porta-ajustavel-de-aco-prateado/p/mlb37965210",
-    "titulo": "NO MÍNIMO TEM QUE FAZER 10 BARRAS",
-    "loja": "Mercado Livre",
-    "preco": 45,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2NvwEE8",
-    "produto": "https://www.mercadolivre.com.br/vittak-barra-fixa-para-porta-ajustavel-de-aco-prateado/p/mlb37965210",
-    "imagem": "img/a3923121be71b366.jpg",
-    "data": "2026-12-22T20:03:42.413Z"
   }
 ]
