@@ -1,5 +1,15 @@
 [
   {
+    "codigo": "KERASTASE20",
+    "desconto": "R$20 OFF",
+    "info": [
+      "Compra mín.: R$229"
+    ],
+    "link": "https://www.mercadolivre.com.br/loja/kerastase?matt_word=guifariass&matt_tool=11659451",
+    "loja": "Mercado Livre",
+    "data": "2026-12-23T19:02:43.476Z"
+  },
+  {
     "codigo": "PRECOSPECIALML30",
     "desconto": "30% OFF",
     "info": [
@@ -841,16 +851,5 @@
     "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
     "data": "2026-12-11T11:01:36.295Z"
-  },
-  {
-    "codigo": "SEUFAVORITO30",
-    "desconto": "30% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500",
-      "Válido até 30.12, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://meli.la/1RMNBZ1",
-    "loja": "Mercado Livre",
-    "data": "2026-12-10T17:01:36.922Z"
   }
 ]
