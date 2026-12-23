@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0h1f1vkjt",
+    "titulo": "JBL GO 5 DE ÚLTIMA GERAÇÃO",
+    "loja": "Amazon",
+    "preco": 269,
+    "precoAntigo": 359,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H1F1VKJT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h1f1vkjt",
+    "imagem": "img/f13ebd941f7e3d3e.jpg",
+    "data": "2026-12-23T22:12:45.780Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/bota-massageadora-de-compressao-pneumatica/up/mlbu4331832760",
+    "titulo": "PRA RECUPERAR PÓS LONGÃO",
+    "loja": "Mercado Livre",
+    "preco": 789,
+    "precoAntigo": 1700,
+    "cupom": "",
+    "link": "https://meli.la/2EpfTgs",
+    "produto": "https://www.mercadolivre.com.br/bota-massageadora-de-compressao-pneumatica/up/mlbu4331832760",
+    "imagem": "img/89bccf04f30d1fd1.jpg",
+    "data": "2026-12-23T22:11:15.147Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/%c3%93leo-para-cuidado-pele-rosa/dp/b079vqtrm7",
+    "titulo": "SUA PELE TA PRECISANDO",
+    "loja": "Amazon",
+    "preco": 55.45,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B079VQTRM7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/%c3%93leo-para-cuidado-pele-rosa/dp/b079vqtrm7",
+    "imagem": "img/95379cb69466277f.jpg",
+    "data": "2026-12-23T22:09:00.443Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-3-camisetas-masculina-100-algodao-premium-verao-casual/up/mlbu3774956403",
     "titulo": "3 CAMISETAS DE ALGODÃO PRA SAIR BONITÃO NO ROLÊ",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005013266244080",
     "imagem": "img/a5af0ad295a3ee08.jpg",
     "data": "2026-12-22T22:51:42.298Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-morango-dark-lab/p/mlb40182325",
-    "titulo": "ACABOU O SHAKE AÍ EM CASA?",
-    "loja": "Mercado Livre",
-    "preco": 136.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2aJ5sj4",
-    "produto": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-morango-dark-lab/p/mlb40182325",
-    "imagem": "img/95adf9c145ad90f6.jpg",
-    "data": "2026-12-22T22:39:55.549Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/geladeira-electrolux-frost-free-380l-autosense-inverter-duplex-branca-if41/p/mlb66454860",
-    "titulo": "PRECINHO CANALHA NESSA GELADEIRA",
-    "loja": "Mercado Livre",
-    "preco": 2253,
-    "precoAntigo": 3419,
-    "cupom": "",
-    "link": "https://meli.la/2yfWkvy",
-    "produto": "https://www.mercadolivre.com.br/geladeira-electrolux-frost-free-380l-autosense-inverter-duplex-branca-if41/p/mlb66454860",
-    "imagem": "img/0f9acb89be92e8c5.jpg",
-    "data": "2026-12-22T22:37:28.365Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4219145499-camisa-masculina-para-vero-texturizada-calor-old-money-_jm",
-    "titulo": "PRA USAR NO REVEILLON EM BALNEÁRIO",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/2DzVREw",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4219145499-camisa-masculina-para-vero-texturizada-calor-old-money-_jm",
-    "imagem": "img/1af2797130bdef25.jpg",
-    "data": "2026-12-22T22:35:58.177Z"
   }
 ]
