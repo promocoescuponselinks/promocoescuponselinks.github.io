@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/brae-hair-protein-leave-in-80g-proteina-capilar-reconstrucao-e-protecao-termica/p/mlb28478826",
+    "titulo": "FIOS RECONSTRUÍDOS E PROTEGIDOS DO CALOR",
+    "loja": "Mercado Livre",
+    "preco": 59.99,
+    "precoAntigo": 136.18,
+    "cupom": "",
+    "link": "https://meli.la/1Lo5pcQ",
+    "produto": "https://www.mercadolivre.com.br/brae-hair-protein-leave-in-80g-proteina-capilar-reconstrucao-e-protecao-termica/p/mlb28478826",
+    "imagem": "img/7fa970d46649af88.jpg",
+    "data": "2026-12-23T11:47:56.688Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/pok%c3%a9mon-tcg-celebra%c3%a7%c3%a3o-30-anos/dp/b0hfnsm2t3",
+    "titulo": "PÓKEMON 30 ANOS, corre que acaba rápido demais",
+    "loja": "Amazon",
+    "preco": 57,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HFNSM2T3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/pok%c3%a9mon-tcg-celebra%c3%a7%c3%a3o-30-anos/dp/b0hfnsm2t3",
+    "imagem": "img/e36d9a794275c937.jpg",
+    "data": "2026-12-23T11:45:51.460Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0fcq3754r",
+    "titulo": "REFIL DE VANISH TIRA MANCHAS",
+    "loja": "Amazon",
+    "preco": 61,
+    "precoAntigo": 122,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FCQ3754R?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fcq3754r",
+    "imagem": "img/dba5af21d206ffd2.jpg",
+    "data": "2026-12-23T11:45:06.635Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-converse-all-star-sport-casual-pavement-tuff-preto/up/mlbu4177210433",
     "titulo": "ESSE CONVERSE RESOLVE SEU LOOK",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/oculos-de-sol-quadrado-doxa-bambu-com-protecao-uv-cinza-escuro/p/mlb23277147",
     "imagem": "img/5c1c100351f8e8e5.jpg",
     "data": "2026-12-21T21:44:53.537Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dpb55mcy",
-    "titulo": "VAMO HIDRATAR ESSA PELE",
-    "loja": "Amazon",
-    "preco": 29.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DPB55MCY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dpb55mcy",
-    "imagem": "img/a68c14f41dcf5881.jpg",
-    "data": "2026-12-21T21:41:53.589Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/maleta-de-ferramenta-infantil-3-em-1-mochila-bancada-22-peca/p/mlb2067507650",
-    "titulo": "SEU FILHO VAI VIRAR O BOB CONSTRUTOR",
-    "loja": "Mercado Livre",
-    "preco": 33,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/1hSwN5R",
-    "produto": "https://www.mercadolivre.com.br/maleta-de-ferramenta-infantil-3-em-1-mochila-bancada-22-peca/p/mlb2067507650",
-    "imagem": "img/8f0e5d9624f20170.jpg",
-    "data": "2026-12-21T21:31:23.370Z"
-  },
-  {
-    "id": "ae:1005011653863560",
-    "titulo": "X55 mini fones de ouvido sem fio bluetooth redução ruído esporte jogo sono bluetooth 50 fo",
-    "loja": "AliExpress",
-    "preco": 25.29,
-    "precoAntigo": 50.58,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3uyyRQd",
-    "produto": "ae:1005011653863560",
-    "imagem": "img/5d7339a05a943879.jpg",
-    "data": "2026-12-21T21:21:42.611Z"
   }
 ]
