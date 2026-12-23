@@ -1,5 +1,35 @@
 [
   {
+    "codigo": "ECONOMIZAMAIS25",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/277tXDu",
+    "loja": "Mercado Livre",
+    "data": "2026-12-23T13:01:58.064Z"
+  },
+  {
+    "codigo": "ECONOMIACOMMELI25",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/278fYCz",
+    "loja": "Mercado Livre",
+    "data": "2026-12-23T13:01:58.064Z"
+  },
+  {
+    "codigo": "AQUITEMCUPOM22",
+    "desconto": "22% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/1SEswQh",
+    "loja": "Mercado Livre",
+    "data": "2026-12-23T13:01:58.064Z"
+  },
+  {
     "codigo": "PRECOSPECIALML25",
     "desconto": "25% OFF",
     "info": [
@@ -822,36 +852,5 @@
     "link": "https://meli.la/2ygAXoA",
     "loja": "Mercado Livre",
     "data": "2026-12-10T17:01:36.922Z"
-  },
-  {
-    "codigo": "BENEFICIONOML",
-    "desconto": "30% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2cMjqr6",
-    "loja": "Mercado Livre",
-    "data": "2026-12-10T13:39:36.800Z"
-  },
-  {
-    "codigo": "ECONOMIANOAPP",
-    "desconto": "30% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2G3y9wR",
-    "loja": "Mercado Livre",
-    "data": "2026-12-10T13:39:36.800Z"
-  },
-  {
-    "codigo": "OFFHOJE",
-    "desconto": "10% OFF",
-    "info": [
-      "Eletrodoméstico",
-      "Compra mínima: R$199 | Desconto máx: R$150"
-    ],
-    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-10T13:05:36.078Z"
   }
 ]
