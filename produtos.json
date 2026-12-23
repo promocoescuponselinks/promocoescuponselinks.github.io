@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/robo-aspirador-wap-w96-30w-super-slim-varre-e-aspira-cor-preto/p/mlb39063027",
+    "titulo": "ESSE TRABALHA O DIA TODO SEM RECLAMAR",
+    "loja": "Mercado Livre",
+    "preco": 297,
+    "precoAntigo": 420,
+    "cupom": "",
+    "link": "https://meli.la/1HnBJqG",
+    "produto": "https://www.mercadolivre.com.br/robo-aspirador-wap-w96-30w-super-slim-varre-e-aspira-cor-preto/p/mlb39063027",
+    "imagem": "img/3caf08b5e08436cc.jpg",
+    "data": "2026-12-23T14:29:21.210Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0gnd6c4yj",
+    "titulo": "ATENÇÃO SOMMELIERS DE CAFÉ",
+    "loja": "Amazon",
+    "preco": 498,
+    "precoAntigo": 967,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GND6C4YJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gnd6c4yj",
+    "imagem": "img/244a982437317862.jpg",
+    "data": "2026-12-23T14:21:51.884Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/conjunto-de-5-tigelas-de-cozinha-tigela-de-inox-bowl-vasilha-inox/p/mlb80178853",
     "titulo": "VASILHAS DE INOX BOAS QUE NÃO FICAM ENGORDURADAS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0ds692qjr",
     "imagem": "img/a760a1fd19ee7733.jpg",
     "data": "2026-12-22T12:55:26.323Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3746504707-chinelo-havaianas-masculino-top-max-comfort-anatmica-macia-_jm",
-    "titulo": "CHINELO PRO RÉVEILLON",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/24sTTUD",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3746504707-chinelo-havaianas-masculino-top-max-comfort-anatmica-macia-_jm",
-    "imagem": "img/1b104c952a522f7a.jpg",
-    "data": "2026-12-22T12:53:10.641Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4033973680-kit-3-regata-macho-masculina-fitness-plus-size-dry-fit-_jm",
-    "titulo": "TREINO FRESCO E SEM APERTO",
-    "loja": "Mercado Livre",
-    "preco": 78.99,
-    "precoAntigo": 98.64,
-    "cupom": "",
-    "link": "https://meli.la/2AgJQ86",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4033973680-kit-3-regata-macho-masculina-fitness-plus-size-dry-fit-_jm",
-    "imagem": "img/17152ee46a7321e2.jpg",
-    "data": "2026-12-22T12:43:54.759Z"
   }
 ]
