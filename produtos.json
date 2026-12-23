@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0c3dmvvvz",
+    "titulo": "PARE DE OUVIR A PLAYLIST DA ACADEMIA",
+    "loja": "Amazon",
+    "preco": 89,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0C3DMVVVZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0c3dmvvvz",
+    "imagem": "img/05c227fb52d03354.jpg",
+    "data": "2026-12-23T19:25:28.867Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/macarico-profissional-universal-multiuso-gourmet-portatil-com-regulagem-de-chamas-kit-completo-com-4-refil-para-chef-de-cozinha-confeiteiro-flambar-solda-marca-lideranca-ferro-e-aco/p/mlb62519400",
+    "titulo": "SÓ QUERIA UM SALMÃOZINHO MAÇARICADO",
+    "loja": "Mercado Livre",
+    "preco": 58,
+    "precoAntigo": 109,
+    "cupom": "",
+    "link": "https://meli.la/2DgXqUd",
+    "produto": "https://www.mercadolivre.com.br/macarico-profissional-universal-multiuso-gourmet-portatil-com-regulagem-de-chamas-kit-completo-com-4-refil-para-chef-de-cozinha-confeiteiro-flambar-solda-marca-lideranca-ferro-e-aco/p/mlb62519400",
+    "imagem": "img/029dd4e7fd685065.jpg",
+    "data": "2026-12-23T19:23:58.177Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fones-de-ouvido-inova-bluetooth-60-esportivo-gancho-open-ear-ows-com-driver-de-12mm-som-em-alta-definicao-e-botao-toque-inteligente-rosa/p/mlb80322058",
+    "titulo": "PRA CORRIDA NÃO FICAR SEM TRILHA",
+    "loja": "Mercado Livre",
+    "preco": 65.87,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2QYb3si",
+    "produto": "https://www.mercadolivre.com.br/fones-de-ouvido-inova-bluetooth-60-esportivo-gancho-open-ear-ows-com-driver-de-12mm-som-em-alta-definicao-e-botao-toque-inteligente-rosa/p/mlb80322058",
+    "imagem": "img/a05aaeb63b26f242.jpg",
+    "data": "2026-12-23T19:22:43.749Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/geladeira-duplex-philco-inverter-prf45a/dp/b0gx6yj16j",
+    "titulo": "DUPLEX DE 458L DA PHILCO NO PREÇÃO",
+    "loja": "Amazon",
+    "preco": 2887,
+    "precoAntigo": 4450,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GX6YJ16J?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/geladeira-duplex-philco-inverter-prf45a/dp/b0gx6yj16j",
+    "imagem": "img/8ae71bb878aa6be1.jpg",
+    "data": "2026-12-23T19:18:45.411Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/extensao-paraiso-eletrica-com-5-tomadas-4-usb-e-2-tipo-c-cabo-de-2m/p/mlb77077788",
+    "titulo": "DEIXA A TROPA TODA CARREGAR JUNTO",
+    "loja": "Mercado Livre",
+    "preco": 37.89,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/25eDtTX",
+    "produto": "https://www.mercadolivre.com.br/extensao-paraiso-eletrica-com-5-tomadas-4-usb-e-2-tipo-c-cabo-de-2m/p/mlb77077788",
+    "imagem": "img/91cf06946fd38410.jpg",
+    "data": "2026-12-23T19:16:43.764Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/micro-ondas-philco-20l-branco-pintura-limpa-facil-1100w-pmo24b-127v/p/mlb75880612",
     "titulo": "ESQUENTA ESSA JANTA SEM ENROLAÇÃO",
     "loja": "Mercado Livre",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-feliz-ano-novo-cortina-metalizada-baloes-frase-decoracao/up/mlbu2808867526",
     "imagem": "img/559d942bc1134ea2.jpg",
     "data": "2026-12-22T19:59:56.998Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b079vpddbf",
-    "titulo": "SÓ ÁGUA NÃO BASTA MINHA CARNICINHA",
-    "loja": "Amazon",
-    "preco": 11.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B079VPDDBF?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b079vpddbf",
-    "imagem": "img/d2357a584af22f25.jpg",
-    "data": "2026-12-22T19:55:27.722Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/panela-eletrica-de-arroz-riso-pa6x-agratto-cor-branco-frequencia-60-hz/p/mlb68935558",
-    "titulo": "ARROZ EMPAPADO NUNCA MAIS",
-    "loja": "Mercado Livre",
-    "preco": 113,
-    "precoAntigo": 198,
-    "cupom": "",
-    "link": "https://meli.la/1GpgFW5",
-    "produto": "https://www.mercadolivre.com.br/panela-eletrica-de-arroz-riso-pa6x-agratto-cor-branco-frequencia-60-hz/p/mlb68935558",
-    "imagem": "img/61375bfd74f513ba.jpg",
-    "data": "2026-12-22T19:54:41.903Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/nivea-locao-deo-hidratante-soft-milk-400ml-hidratacao-profunda-72h-hialuronico-puro-corporal-pele-seca/p/mlb18391180",
-    "titulo": "SEGUIDOR COM A PELE SECA EU NÃO QUERO",
-    "loja": "Mercado Livre",
-    "preco": 15.52,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2ngpuMV",
-    "produto": "https://www.mercadolivre.com.br/nivea-locao-deo-hidratante-soft-milk-400ml-hidratacao-profunda-72h-hialuronico-puro-corporal-pele-seca/p/mlb18391180",
-    "imagem": "img/55a65ae7e1e118dd.jpg",
-    "data": "2026-12-22T19:53:56.869Z"
-  },
-  {
-    "id": "ae:1005010323716760",
-    "titulo": "Dispensador de Azeite em Garrafa Plástica para Utensílios de Cozinha, Acessórios para Frit",
-    "loja": "AliExpress",
-    "preco": 20.89,
-    "precoAntigo": 41.71,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3ieXPzY",
-    "produto": "ae:1005010323716760",
-    "imagem": "img/543095b3656eb1e7.jpg",
-    "data": "2026-12-22T19:51:42.339Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/desinfetante-geral-lavanda-lysoform-gal%c3%a3o/dp/b0cvsbkf4n",
-    "titulo": "QUASE TÃO LYSO QUANTO VOCÊ",
-    "loja": "Amazon",
-    "preco": 37.1,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CVSBKF4N?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/desinfetante-geral-lavanda-lysoform-gal%c3%a3o/dp/b0cvsbkf4n",
-    "imagem": "img/7491d2e3aa47ad48.jpg",
-    "data": "2026-12-22T19:50:57.426Z"
   }
 ]
