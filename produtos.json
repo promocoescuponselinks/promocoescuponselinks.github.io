@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4966374865-kit-3-camisas-camisetas-100-algodo-basicas-casual-premium-_jm",
+    "titulo": "Kit 3 Camisas Camisetas 100% Algodão Básicas Casual Premium",
+    "loja": "Mercado Livre",
+    "preco": 23,
+    "precoAntigo": 150,
+    "cupom": "",
+    "link": "https://meli.la/2D7vqSL",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4966374865-kit-3-camisas-camisetas-100-algodo-basicas-casual-premium-_jm",
+    "imagem": "img/3fe3bf22db988984.jpg",
+    "data": "2026-12-23T16:31:57.177Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/fran-by-franciny-ehlke-gloss-labial-choco-chilli/p/mlb26376162",
     "titulo": "TÁ COM CARA DE BOCA DE FAMOSA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-12v-sem-fio-epsilon-eps-8579-com-bateria-carregador/p/mlb79105879",
     "imagem": "img/c7c40cd87bc2cb79.jpg",
     "data": "2026-12-22T16:24:41.372Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-turbo-300g-black-skull-caveira-preta-sem-sabor/p/mlb18522997",
-    "titulo": "PREÇÃO NA CREATINA TURBO DA BLACK SKULL",
-    "loja": "Mercado Livre",
-    "preco": 24.6,
-    "precoAntigo": 49.9,
-    "cupom": "",
-    "link": "https://meli.la/2LrkSUu",
-    "produto": "https://www.mercadolivre.com.br/creatina-turbo-300g-black-skull-caveira-preta-sem-sabor/p/mlb18522997",
-    "imagem": "img/7ee6300671cc9f88.jpg",
-    "data": "2026-12-22T16:21:54.606Z"
   }
 ]
