@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/camiseta-vingadores-doomsday-avengers-unissex-herois-geek/up/mlbu5631417172",
+    "titulo": "PEITA DOS VINGADORES",
+    "loja": "Mercado Livre",
+    "preco": 42,
+    "precoAntigo": 72,
+    "cupom": "",
+    "link": "https://meli.la/1TxAZVi",
+    "produto": "https://www.mercadolivre.com.br/camiseta-vingadores-doomsday-avengers-unissex-herois-geek/up/mlbu5631417172",
+    "imagem": "img/93a8a7b5f5697048.jpg",
+    "data": "2026-12-23T15:29:22.641Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b004z99poe",
+    "titulo": "SEM UM DESSE PELA MANHÃ EU NÃO VIVO",
+    "loja": "Amazon",
+    "preco": 13.29,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B004Z99POE?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b004z99poe",
+    "imagem": "img/2abc8e9f4d086f8a.jpg",
+    "data": "2026-12-23T15:24:06.765Z"
+  },
+  {
+    "id": "ae:1005009045308370",
+    "titulo": "Conjunto de ferramentas manuais para automóveis, kit de ferramentas para desmontagem de au",
+    "loja": "AliExpress",
+    "preco": 12.13,
+    "precoAntigo": 24.27,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3V43kuw",
+    "produto": "ae:1005009045308370",
+    "imagem": "img/3c894878fd93a8ad.jpg",
+    "data": "2026-12-23T15:21:43.224Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-2-camisetas-oversized-masculina-texturizado-premium/up/mlbu3459179924",
     "titulo": "SEU GUARDA-ROUPA PEDINDO UM UPGRADE",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-3-t-shirts-oversized-intense-algodao-clea-store/up/mlbu4286899816",
     "imagem": "img/ee88c70749133285.jpg",
     "data": "2026-12-22T14:39:41.297Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1890119213/58272218651",
-    "titulo": "JOGA NA MOCHILA E RESOLVE TUDO",
-    "loja": "Shopee",
-    "preco": 23.99,
-    "precoAntigo": 39,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1890119213/58272218651?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1890119213/58272218651",
-    "imagem": "img/b65a147dff696084.jpg",
-    "data": "2026-12-22T14:38:06.438Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cb6jmkg5",
-    "titulo": "PRA DAR AQUELE PRESENTE DE NATAL ATRASADO",
-    "loja": "Amazon",
-    "preco": 66,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CB6JMKG5?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cb6jmkg5",
-    "imagem": "img/d0e56f9aa1db593f.jpg",
-    "data": "2026-12-22T14:26:11.450Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08h6v6xrh",
-    "titulo": "PRA CRIANÇADA FÃ DO MIRANHA",
-    "loja": "Amazon",
-    "preco": 39,
-    "precoAntigo": 79,
-    "cupom": "15MARVEL",
-    "link": "https://www.amazon.com.br/dp/B08H6V6XRH?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08h6v6xrh",
-    "imagem": "img/e7e6daf77c5ca53f.jpg",
-    "data": "2026-12-22T14:21:42.416Z"
   }
 ]
