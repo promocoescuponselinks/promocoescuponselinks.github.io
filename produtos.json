@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/m/cupom-de-desconto",
+    "titulo": "COMEÇOU ESQUENTA 1.1 SHOPEE",
+    "loja": "Shopee",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/cupom-de-desconto?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/cupom-de-desconto",
+    "imagem": "img/f3ae8291a7efea57.jpg",
+    "data": "2026-12-23T03:00:46.158Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1172822610/58204390490",
     "titulo": "LARGA O TECLADO E JOGA DIREITO",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-5-cueca-samba-cancao-short-masculino-pijama-conforto/up/mlbu5669545639",
     "imagem": "img/16012485094dc57f.jpg",
     "data": "2026-12-21T19:57:37.835Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5228870088-kit-3-camiseta-masculina-lisa-basica-100-algodo-_jm",
-    "titulo": "O BÁSICO NÃO TEM ERRO",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 117,
-    "cupom": "",
-    "link": "https://meli.la/2T6jaG7",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5228870088-kit-3-camiseta-masculina-lisa-basica-100-algodo-_jm",
-    "imagem": "img/8dfd84ab0fee716c.jpg",
-    "data": "2026-12-21T19:54:37.769Z"
   }
 ]
