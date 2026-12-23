@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/394731864/22598028291",
+    "titulo": "A VASSOURA MERECE UMA PARCEIRA",
+    "loja": "Shopee",
+    "preco": 15,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/394731864/22598028291?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/394731864/22598028291",
+    "imagem": "img/95a4a2fb63c3a4de.jpg",
+    "data": "2026-12-23T17:10:00.425Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b09xbt5dkt",
+    "titulo": "A FAMOSA ESCOVA DE PREGUIÇOSO",
+    "loja": "Amazon",
+    "preco": 147.6,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09XBT5DKT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09xbt5dkt",
+    "imagem": "img/96e0539d0854ecad.jpg",
+    "data": "2026-12-23T17:03:07.074Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/oral-b-el%c3%a9trica-vitality-100-unidades/dp/b09xbt5dkt",
+    "titulo": "TODO MUNDO ACHA QUE NÃO GOSTA ATÉ ENFIAR NA BOCA",
+    "loja": "Amazon",
+    "preco": 158,
+    "precoAntigo": 287,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09XBT5DKT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/oral-b-el%c3%a9trica-vitality-100-unidades/dp/b09xbt5dkt",
+    "imagem": "img/1d8b3f62f58e6d3f.jpg",
+    "data": "2026-12-23T17:02:22.651Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5120584956-apple-iphone-16-128-gb-branco-distribuidor-autorizado-_jm",
+    "titulo": "TROCA ESSE CELULAR VELHO AGORA",
+    "loja": "Mercado Livre",
+    "preco": 4787,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://produto.mercadolivre.com.br/MLB-5120584956-apple-iphone-16-128-gb-branco-distribuidor-autorizado-_JM?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5120584956-apple-iphone-16-128-gb-branco-distribuidor-autorizado-_jm",
+    "imagem": "img/3700be74e62dc93f.jpg",
+    "data": "2026-12-23T17:02:05.941Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-2-mini-traves-golzinhos-de-futebol-infantil-rede-e-bolas/up/mlbu3435230512",
     "titulo": "PRA PASSAR TEMPO COM O PEQUENO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/bolsa-de-academia-mala-grande-de-viagem-impermeavel-zaoqiu/up/mlbu4212199636",
     "imagem": "img/df5dc467e3844039.jpg",
     "data": "2026-12-22T17:17:55.210Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/copo-termico-gigante-12l-inox-com-tampa-inox-canudo-escova/up/mlbu4689539388",
-    "titulo": "ÚNICA STANLEY QUE CONSIGO COMPRAR",
-    "loja": "Mercado Livre",
-    "preco": 48,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/1jSh1md",
-    "produto": "https://www.mercadolivre.com.br/copo-termico-gigante-12l-inox-com-tampa-inox-canudo-escova/up/mlbu4689539388",
-    "imagem": "img/d024407a93c18456.jpg",
-    "data": "2026-12-22T17:16:26.566Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lixeira-sensor-inteligente-automatica-preto-de-proximidade-16-litros-cozinha-banheiro-escritorio/p/mlb66174675",
-    "titulo": "ESSA LIXEIRA É MAIS INTELIGENTE QUE VC",
-    "loja": "Mercado Livre",
-    "preco": 54,
-    "precoAntigo": 99,
-    "cupom": "LEVEAGORA18",
-    "link": "https://meli.la/28rFoHb",
-    "produto": "https://www.mercadolivre.com.br/lixeira-sensor-inteligente-automatica-preto-de-proximidade-16-litros-cozinha-banheiro-escritorio/p/mlb66174675",
-    "imagem": "img/d3af70f0158034a1.jpg",
-    "data": "2026-12-22T17:11:11.403Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mascara-wella-invigo-nutri-enrich-150ml/p/mlb19514357",
-    "titulo": "SEU CABELO ME FALOU QUE TAVA PRECISANDO",
-    "loja": "Mercado Livre",
-    "preco": 86,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2qFTD3V",
-    "produto": "https://www.mercadolivre.com.br/mascara-wella-invigo-nutri-enrich-150ml/p/mlb19514357",
-    "imagem": "img/9570d61e3aa35bfc.jpg",
-    "data": "2026-12-22T17:07:26.447Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/sapateira-organizador-de-calcados-com-9-prateleiras-tnt-preto/p/mlb81504124",
-    "titulo": "NOVO LAR PARA SEUS TENIS",
-    "loja": "Mercado Livre",
-    "preco": 55.29,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/16F3HcX",
-    "produto": "https://www.mercadolivre.com.br/sapateira-organizador-de-calcados-com-9-prateleiras-tnt-preto/p/mlb81504124",
-    "imagem": "img/c6b41de126ddcbd8.jpg",
-    "data": "2026-12-22T17:06:41.491Z"
   }
 ]
