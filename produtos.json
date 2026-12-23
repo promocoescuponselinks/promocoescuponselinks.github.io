@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/mixer-mallory-trikxer-pratic-1-220v/dp/b0bvsdxmqj",
+    "titulo": "A RECEITA FICA PRONTA ANTES DA VONTADE DE DESISTIR",
+    "loja": "Amazon",
+    "preco": 115.75,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BVSDXMQJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/mixer-mallory-trikxer-pratic-1-220v/dp/b0bvsdxmqj",
+    "imagem": "img/a08cd5debdd90db9.jpg",
+    "data": "2026-12-23T16:09:07.172Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07g7x5qc2",
+    "titulo": "ESSA BARRINHA É BOA DEMAIS",
+    "loja": "Amazon",
+    "preco": 44,
+    "precoAntigo": 61,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07G7X5QC2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07g7x5qc2",
+    "imagem": "img/31f69d778d06a106.jpg",
+    "data": "2026-12-23T16:06:52.242Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/creatina-reload-60-c%c3%a1psulas-integral/dp/b07l5vs2hj",
+    "titulo": "SO TOMAR E ESPERAR O SHAPE",
+    "loja": "Amazon",
+    "preco": 29,
+    "precoAntigo": 58,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07L5VS2HJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/creatina-reload-60-c%c3%a1psulas-integral/dp/b07l5vs2hj",
+    "imagem": "img/42d0dadf52700351.jpg",
+    "data": "2026-12-23T16:04:39.158Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-shampoo-limpeza-automotiva-v-mol-v-floc-vonixx-500ml/up/mlbu804343504",
     "titulo": "COMEÇAR O ANO COM O CARRO LIMPINHO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0cvclgv1w",
     "imagem": "img/b6697352cc481610.jpg",
     "data": "2026-12-22T15:49:27.854Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/chinelo-de-dedo-cartago-sintra-cinza-e-marrom/up/mlbu6066853414",
-    "titulo": "PRESENTÃO PRO PAI",
-    "loja": "Mercado Livre",
-    "preco": 63,
-    "precoAntigo": 69.99,
-    "cupom": "",
-    "link": "https://meli.la/21wENG6",
-    "produto": "https://www.mercadolivre.com.br/chinelo-de-dedo-cartago-sintra-cinza-e-marrom/up/mlbu6066853414",
-    "imagem": "img/54a83194c26d5d0b.jpg",
-    "data": "2026-12-22T15:35:54.792Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0ffbs8gs6",
-    "titulo": "120 GOMINHAS NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 69,
-    "precoAntigo": 100,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FFBS8GS6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0ffbs8gs6",
-    "imagem": "img/7cbc969215364851.jpg",
-    "data": "2026-12-22T15:34:28.230Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/barra-fixa-de-parede-pull-up-modelo-externo-interno-completa/up/mlbu1417690491",
-    "titulo": "PRA VOCÊ TREINAR EM CASA",
-    "loja": "Mercado Livre",
-    "preco": 119,
-    "precoAntigo": 235,
-    "cupom": "",
-    "link": "https://meli.la/2GW43Af",
-    "produto": "https://www.mercadolivre.com.br/barra-fixa-de-parede-pull-up-modelo-externo-interno-completa/up/mlbu1417690491",
-    "imagem": "img/499fa78f5124420d.jpg",
-    "data": "2026-12-22T15:34:25.670Z"
   }
 ]
