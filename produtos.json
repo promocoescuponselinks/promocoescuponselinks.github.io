@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1172822610/58204390490",
+    "titulo": "LARGA O TECLADO E JOGA DIREITO",
+    "loja": "Shopee",
+    "preco": 159,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1172822610/58204390490?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1172822610/58204390490",
+    "imagem": "img/0f0fec8a8f59bea7.jpg",
+    "data": "2026-12-23T02:21:57.929Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mala-duffel-linear-media-adidas/up/mlbu5211238652",
     "titulo": "JOGA TUDO AÍ E BORA VIAJAR",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5228870088-kit-3-camiseta-masculina-lisa-basica-100-algodo-_jm",
     "imagem": "img/8dfd84ab0fee716c.jpg",
     "data": "2026-12-21T19:54:37.769Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-5-cueca-samba-cancao-short-masculino-pijama-conforto/up/mlbu5669545641",
-    "titulo": "5 SAMBAS-CANÇÃO PRA FICAR À VONTADE EM CASA NO CALORÃO",
-    "loja": "Mercado Livre",
-    "preco": 69.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1CB9wQ9",
-    "produto": "https://www.mercadolivre.com.br/kit-5-cueca-samba-cancao-short-masculino-pijama-conforto/up/mlbu5669545641",
-    "imagem": "img/81730f7b5a422d35.jpg",
-    "data": "2026-12-21T19:51:51.945Z"
   }
 ]
