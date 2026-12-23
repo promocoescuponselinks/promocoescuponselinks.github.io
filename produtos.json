@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gzwh9d3w",
+    "titulo": "PRO SEU FIO QUE TÁ POR UM FIO",
+    "loja": "Amazon",
+    "preco": 50.84,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GZWH9D3W?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gzwh9d3w",
+    "imagem": "img/37fae4cffd481c01.jpg",
+    "data": "2026-12-23T00:29:58.925Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4819805316-kit-creatina-300g-pre-treino-evolution-300g-soldiers-nutr-_jm",
+    "titulo": "CREATINA + PRÉ-TREINO NUM KIT SÓ PRA COMEÇAR O ANO NO SHAPE",
+    "loja": "Mercado Livre",
+    "preco": 78.9,
+    "precoAntigo": 172,
+    "cupom": "",
+    "link": "https://meli.la/1S5caet",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4819805316-kit-creatina-300g-pre-treino-evolution-300g-soldiers-nutr-_jm",
+    "imagem": "img/9c40182b6712bc5e.jpg",
+    "data": "2026-12-23T00:29:55.415Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/inova-caixa-de-som-mini-bluetooth-tws-grave-potent-com-radio-preto/p/mlb63442390",
+    "titulo": "SEU BANHO MERECE UMA TRILHA SONORA",
+    "loja": "Mercado Livre",
+    "preco": 69,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2rqq9ra",
+    "produto": "https://www.mercadolivre.com.br/inova-caixa-de-som-mini-bluetooth-tws-grave-potent-com-radio-preto/p/mlb63442390",
+    "imagem": "img/71289a8c62ceefeb.jpg",
+    "data": "2026-12-23T00:27:55.580Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5703663140-kit-pijama-americano-3-pecas-camisa-botoes-calca-short-_jm",
+    "titulo": "CHEGA DE DORMIR COM CAMISETA FURADA",
+    "loja": "Mercado Livre",
+    "preco": 71,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2MkFRMu",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5703663140-kit-pijama-americano-3-pecas-camisa-botoes-calca-short-_jm",
+    "imagem": "img/213a1a9a90e0c6f8.jpg",
+    "data": "2026-12-23T00:23:55.493Z"
+  },
+  {
+    "id": "ae:1005009806648873",
+    "titulo": "Suporte de Celular para Porta-Copos de Carro, Bandeja de Armazenamento para Janela de Port",
+    "loja": "AliExpress",
+    "preco": 40.21,
+    "precoAntigo": 83.77,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3f78mt8",
+    "produto": "ae:1005009806648873",
+    "imagem": "img/80762efca10b9025.jpg",
+    "data": "2026-12-23T00:21:42.652Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/451332066/58213459364",
     "titulo": "APOSENTA AQUELA VELHA DA SUA COZINHA",
     "loja": "Shopee",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-6-pares-meia-puma-cano-curto-soquete-masculina-academia/up/mlbu4320533375",
     "imagem": "img/c8ee31833cb76487.jpg",
     "data": "2026-12-21T17:33:37.706Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-mormaii-masculino-digital-prova-dagua-100-metros-preto-cinza/p/mlb67166465",
-    "titulo": "NESSE EU SEI VER HORAS",
-    "loja": "Mercado Livre",
-    "preco": 97,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/1FAkry8",
-    "produto": "https://www.mercadolivre.com.br/relogio-mormaii-masculino-digital-prova-dagua-100-metros-preto-cinza/p/mlb67166465",
-    "imagem": "img/ec116c02750b918d.jpg",
-    "data": "2026-12-21T17:31:22.523Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/oculos-de-sol-siena-oval-tartaruga-para-mulher-com-lente-marrom-e-protecao-uv400/p/mlb57062474",
-    "titulo": "ATENÇÃO MULHERES ESTILOSAS",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 183,
-    "cupom": "",
-    "link": "https://meli.la/1iKQsVS",
-    "produto": "https://www.mercadolivre.com.br/oculos-de-sol-siena-oval-tartaruga-para-mulher-com-lente-marrom-e-protecao-uv400/p/mlb57062474",
-    "imagem": "img/4fa61bfe6e91a1aa.jpg",
-    "data": "2026-12-21T17:29:07.334Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1624346176-blusa-basica-feminina-em-algodo-com-decote-v-hering-_jm",
-    "titulo": "SIMPLESMENTE A GOLA V DA HERING",
-    "loja": "Mercado Livre",
-    "preco": 54,
-    "precoAntigo": 89,
-    "cupom": "",
-    "link": "https://meli.la/2nPGUns",
-    "produto": "https://produto.mercadolivre.com.br/mlb-1624346176-blusa-basica-feminina-em-algodo-com-decote-v-hering-_jm",
-    "imagem": "img/fd30ef30715d4522.jpg",
-    "data": "2026-12-21T17:26:07.843Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07g815mdj",
-    "titulo": "SOBREMESA DOS CAMPEÕES",
-    "loja": "Amazon",
-    "preco": 47,
-    "precoAntigo": 89,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07G815MDJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07g815mdj",
-    "imagem": "img/4c4b236babcf192a.jpg",
-    "data": "2026-12-21T17:23:53.082Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5933730066-kit-3-regata-dry-fit-lisa-masculina-sandrini-academia-treino-_jm",
-    "titulo": "PRA VC QUE SÓ TREINA BRAÇO",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 128,
-    "cupom": "",
-    "link": "https://meli.la/1DakVmX",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5933730066-kit-3-regata-dry-fit-lisa-masculina-sandrini-academia-treino-_jm",
-    "imagem": "img/a4319d083a84c0bb.jpg",
-    "data": "2026-12-21T17:09:38.619Z"
   }
 ]
