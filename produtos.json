@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5051079654-camisa-masculina-gola-polo-p-m-g-gg-de-alta-qualidade-robles-_jm",
+    "titulo": "GOLA POLO ROBLES DO P AO GG",
+    "loja": "Mercado Livre",
+    "preco": 43.12,
+    "precoAntigo": 49,
+    "cupom": "",
+    "link": "https://meli.la/1xGvz9J",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5051079654-camisa-masculina-gola-polo-p-m-g-gg-de-alta-qualidade-robles-_jm",
+    "imagem": "img/73e2f1dc2169c878.jpg",
+    "data": "2026-12-23T14:09:58.554Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b09sgpq2j7",
+    "titulo": "ESSA DESCE QUE NEM DANONE",
+    "loja": "Amazon",
+    "preco": 89,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09SGPQ2J7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09sgpq2j7",
+    "imagem": "img/2607a471b7269378.jpg",
+    "data": "2026-12-23T14:09:52.113Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/caixa-termica-26-litros-azul-com-alca-mor/p/mlb24829669",
     "titulo": "TUDO GELADO NO PASSEIO DE FÉRIAS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/multivitaminico-growth-supplements-em-capsula-sem-sabor-x-100g-de-120-un/p/mlb21555776",
     "imagem": "img/74a8461514ecabca.jpg",
     "data": "2026-12-22T12:30:40.510Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-travesseiro-pena-pluma-de-ganso-sintetica-siliconada-lavavel-toque-macio-70x50cm/p/mlb42976203",
-    "titulo": "PRA DORMIR MANSINHO",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 44,
-    "cupom": "",
-    "link": "https://meli.la/2mmgrSh",
-    "produto": "https://www.mercadolivre.com.br/kit-2-travesseiro-pena-pluma-de-ganso-sintetica-siliconada-lavavel-toque-macio-70x50cm/p/mlb42976203",
-    "imagem": "img/238704af250fc3aa.jpg",
-    "data": "2026-12-22T12:29:10.524Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/carolina-herrera-212-vip-black-ny-rodeo-100ml/p/mlb51335487",
-    "titulo": "212 VIP BLACK DIFERENCIADO",
-    "loja": "Mercado Livre",
-    "preco": 427,
-    "precoAntigo": 719,
-    "cupom": "MELI5L",
-    "link": "https://meli.la/2HJCvcy",
-    "produto": "https://www.mercadolivre.com.br/carolina-herrera-212-vip-black-ny-rodeo-100ml/p/mlb51335487",
-    "imagem": "img/27c7753c173f72d5.jpg",
-    "data": "2026-12-22T12:27:40.552Z"
   }
 ]
