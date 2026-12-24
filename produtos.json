@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/hidratante-corporal-natura-luna-coragem-300ml/up/mlbu3486025844",
+    "titulo": "PELE CHEIROSA DEPOIS DO BANHO",
+    "loja": "Mercado Livre",
+    "preco": 53,
+    "precoAntigo": 95,
+    "cupom": "",
+    "link": "https://meli.la/1f9Yao9",
+    "produto": "https://www.mercadolivre.com.br/hidratante-corporal-natura-luna-coragem-300ml/up/mlbu3486025844",
+    "imagem": "img/c562c54cb7474274.jpg",
+    "data": "2026-12-24T19:04:19.075Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-principia-para-rotina-de-skincare-pele-sensivel-com-protetor-solar-fps-60/p/mlb53618239",
+    "titulo": "BAIXOU AINDA MAIS",
+    "loja": "Mercado Livre",
+    "preco": 88,
+    "precoAntigo": 137,
+    "cupom": "MELIWE",
+    "link": "https://meli.la/2vyzr9R",
+    "produto": "https://www.mercadolivre.com.br/kit-principia-para-rotina-de-skincare-pele-sensivel-com-protetor-solar-fps-60/p/mlb53618239",
+    "imagem": "img/6821c64d57668f36.jpg",
+    "data": "2026-12-24T18:59:48.910Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/principia-kit-hidratacao-intensiva-facial-e-corporal/p/mlb70157586",
+    "titulo": "PELE RESSECADA NÃO SOBREVIVE A ESSE KIT",
+    "loja": "Mercado Livre",
+    "preco": 92,
+    "precoAntigo": 132,
+    "cupom": "MELIWE",
+    "link": "https://meli.la/13896z4",
+    "produto": "https://www.mercadolivre.com.br/principia-kit-hidratacao-intensiva-facial-e-corporal/p/mlb70157586",
+    "imagem": "img/b93a34dc672ccce8.jpg",
+    "data": "2026-12-24T18:58:19.315Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-the-black-tools-profissional-tb-21px-2-baterias-com-maleta-60hz-amarelo/p/mlb30144703",
     "titulo": "CHEGA DE PEDIR EMPRESTADO AO VIZINHO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07g7x5qc2",
     "imagem": "img/31f69d778d06a106.jpg",
     "data": "2026-12-23T16:06:52.242Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/creatina-reload-60-c%c3%a1psulas-integral/dp/b07l5vs2hj",
-    "titulo": "SO TOMAR E ESPERAR O SHAPE",
-    "loja": "Amazon",
-    "preco": 29,
-    "precoAntigo": 58,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07L5VS2HJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/creatina-reload-60-c%c3%a1psulas-integral/dp/b07l5vs2hj",
-    "imagem": "img/42d0dadf52700351.jpg",
-    "data": "2026-12-23T16:04:39.158Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-shampoo-limpeza-automotiva-v-mol-v-floc-vonixx-500ml/up/mlbu804343504",
-    "titulo": "COMEÇAR O ANO COM O CARRO LIMPINHO",
-    "loja": "Mercado Livre",
-    "preco": 46.89,
-    "precoAntigo": 55.17,
-    "cupom": "",
-    "link": "https://meli.la/1NCE3nB",
-    "produto": "https://www.mercadolivre.com.br/kit-shampoo-limpeza-automotiva-v-mol-v-floc-vonixx-500ml/up/mlbu804343504",
-    "imagem": "img/99d2bf3c33ec20b0.jpg",
-    "data": "2026-12-23T15:57:57.797Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/ar-condicionado-inverter-elgin-18-000-quente/dp/b0gyskxv5v",
-    "titulo": "AR 18K QUENTE E FRIO É MUITA COISA",
-    "loja": "Amazon",
-    "preco": 2584,
-    "precoAntigo": 5817,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GYSKXV5V?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/ar-condicionado-inverter-elgin-18-000-quente/dp/b0gyskxv5v",
-    "imagem": "img/276c8ee136d744a6.jpg",
-    "data": "2026-12-23T15:55:37.040Z"
   }
 ]
