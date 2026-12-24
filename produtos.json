@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-flyer-runner-mesh-feminino-puma/p/mlb65637634",
+    "titulo": "MEIA HORA E VOCÊ JÁ TÁ PRONTA",
+    "loja": "Mercado Livre",
+    "preco": 179,
+    "precoAntigo": 249.99,
+    "cupom": "MELIWE",
+    "link": "https://meli.la/2wm92bS",
+    "produto": "https://www.mercadolivre.com.br/tenis-flyer-runner-mesh-feminino-puma/p/mlb65637634",
+    "imagem": "img/2ba69d850815a1be.jpg",
+    "data": "2026-12-24T19:34:33.328Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-10-boxer-mash-masculino-microfibra-sin-costura-71118/up/mlbu1650869241",
     "titulo": "CHEGA DE USAR AS CUECAS DO AVESSO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fran-by-franciny-ehlke-gloss-labial-choco-chilli/p/mlb26376162",
     "imagem": "img/c352baea8030d5cd.jpg",
     "data": "2026-12-23T16:29:56.754Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/poco-x8-pro-512gb-12gb-ram-original-lancamento-global-c-nfc/up/mlbu3891250867",
-    "titulo": "ESPAÇO DE SOBRA E DESEMPENHO DE PONTA",
-    "loja": "Mercado Livre",
-    "preco": 3229,
-    "precoAntigo": 4999,
-    "cupom": "",
-    "link": "https://meli.la/2kG66eU",
-    "produto": "https://www.mercadolivre.com.br/poco-x8-pro-512gb-12gb-ram-original-lancamento-global-c-nfc/up/mlbu3891250867",
-    "imagem": "img/e4233ddbe4ec5fd1.jpg",
-    "data": "2026-12-23T16:25:57.457Z"
   }
 ]
