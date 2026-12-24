@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0f3k8rj7r",
+    "titulo": "AQUI NINGUÉM TEM CECÊ",
+    "loja": "Amazon",
+    "preco": 29,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F3K8RJ7R?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f3k8rj7r",
+    "imagem": "img/b6a079d86458ebc9.jpg",
+    "data": "2026-12-24T21:08:05.676Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3892292553-arandela-slim-preto-lmpada-led-inclusa-externa-friso-foco-_jm",
+    "titulo": "PRA ILUMINAR A FACHADA DE CASA",
+    "loja": "Mercado Livre",
+    "preco": 26,
+    "precoAntigo": 44,
+    "cupom": "",
+    "link": "https://meli.la/1yrwJyZ",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3892292553-arandela-slim-preto-lmpada-led-inclusa-externa-friso-foco-_jm",
+    "imagem": "img/1e570131c2177cc6.jpg",
+    "data": "2026-12-24T21:06:35.708Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5709835758-calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf-_jm",
+    "titulo": "ESSA CALÇA É TENDÊNCIA",
+    "loja": "Mercado Livre",
+    "preco": 41,
+    "precoAntigo": 67,
+    "cupom": "",
+    "link": "https://meli.la/23EuW7J",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5709835758-calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf-_jm",
+    "imagem": "img/af51fa4d0d3ec9cb.jpg",
+    "data": "2026-12-24T21:05:04.623Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-mini-umidificador-de-ar-egg-ultrassonico-difusor-aromatizador-de-ambientes-5-essencias-20ml-branco/p/mlb83855804",
     "titulo": "DEIXA O QUARTO CHEIRANDO BEM",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0d8dpt7zy",
     "imagem": "img/8cb0190e307d6536.jpg",
     "data": "2026-12-23T17:33:52.322Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-conjunto-feminino-fitness-top-nadador-legging-short/up/mlbu5348623130",
-    "titulo": "VAI TREINAR COM LOOK DE QUEM TREINA",
-    "loja": "Mercado Livre",
-    "preco": 76.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/21sqn8Z",
-    "produto": "https://www.mercadolivre.com.br/kit-conjunto-feminino-fitness-top-nadador-legging-short/up/mlbu5348623130",
-    "imagem": "img/b715fcf145d9a6b9.jpg",
-    "data": "2026-12-23T17:31:58.067Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5343667936-rasteirinha-moleca-feminina-tira-grossa-classica-linda-macia-_jm",
-    "titulo": "PRAS MOLECAS DO XET",
-    "loja": "Mercado Livre",
-    "preco": 37,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://meli.la/25bjSgq",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5343667936-rasteirinha-moleca-feminina-tira-grossa-classica-linda-macia-_jm",
-    "imagem": "img/daafc71e174bdaa3.jpg",
-    "data": "2026-12-23T17:30:52.093Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-sabor-cookies-ftw/p/mlb60959546",
-    "titulo": "SÓ PRA QUEM QUER CRESCER",
-    "loja": "Mercado Livre",
-    "preco": 75,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/23rqnxs",
-    "produto": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-sabor-cookies-ftw/p/mlb60959546",
-    "imagem": "img/8ad30d338812c45d.jpg",
-    "data": "2026-12-23T17:29:22.009Z"
   }
 ]
