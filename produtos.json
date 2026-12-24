@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4592320910-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-_jm",
+    "titulo": "4 CAMISAS DRY-FIT DA SANDRINI POR MENOS DE 20 REAIS CADA",
+    "loja": "Mercado Livre",
+    "preco": 135.41,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/14YrUd1",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4592320910-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-_jm",
+    "imagem": "img/e2752ab7688b6fe4.jpg",
+    "data": "2026-12-24T00:24:44.224Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07dz8vxqn",
+    "titulo": "ALIMENTE SUA LAVA LOUÇAS",
+    "loja": "Amazon",
+    "preco": 40.1,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DZ8VXQN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07dz8vxqn",
+    "imagem": "img/0b93e25857cbf9a0.jpg",
+    "data": "2026-12-24T00:20:15.813Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/filtro-de-linha-com-8-tomadas-2-usb-e-2-pd-cabo-de-2-metros-para-protecao-de-sobrecarga-2500w/p/mlb53997058",
+    "titulo": "MAIS ENTRADA QUE SUA CABEÇA",
+    "loja": "Mercado Livre",
+    "preco": 31.98,
+    "precoAntigo": null,
+    "cupom": "VALEAGORA18",
+    "link": "https://meli.la/1TEVCBd",
+    "produto": "https://www.mercadolivre.com.br/filtro-de-linha-com-8-tomadas-2-usb-e-2-pd-cabo-de-2-metros-para-protecao-de-sobrecarga-2500w/p/mlb53997058",
+    "imagem": "img/c7461cc81ff45f95.jpg",
+    "data": "2026-12-24T00:18:45.332Z"
+  },
+  {
     "id": "https://www.amazon.com.br/desodorizador-adesivo-aplicador-marine-pato/dp/b07fq3f9mh",
     "titulo": "SÓ PRA QUEM GOSTA DE BANHEIRO CHEIROSO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3965059663-jogo-de-lencol-400-fios-ponto-palito-cama-queen-3-pcs-saldo-_jm",
     "imagem": "img/f3df4a7939afd933.jpg",
     "data": "2026-12-23T00:07:57.507Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/torneira-cozinha-gourmet-alpha-hidrometais-flexivel-preta-de-mesa/p/mlb28343829",
-    "titulo": "SUA PIA MERECIA ESSE UPGRADE",
-    "loja": "Mercado Livre",
-    "preco": 24,
-    "precoAntigo": 63.92,
-    "cupom": "",
-    "link": "https://meli.la/2JJwoAa",
-    "produto": "https://www.mercadolivre.com.br/torneira-cozinha-gourmet-alpha-hidrometais-flexivel-preta-de-mesa/p/mlb28343829",
-    "imagem": "img/86bbffe654a24579.jpg",
-    "data": "2026-12-23T00:07:56.060Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/shampoo-anticaspa-cabelos-normais-a-oleosos-dercos-ds-vichy-200g/p/mlb38919855",
-    "titulo": "MAIOR INIMIGO DA CASPA",
-    "loja": "Mercado Livre",
-    "preco": 71,
-    "precoAntigo": 98,
-    "cupom": "",
-    "link": "https://meli.la/2Mvvkjo",
-    "produto": "https://www.mercadolivre.com.br/shampoo-anticaspa-cabelos-normais-a-oleosos-dercos-ds-vichy-200g/p/mlb38919855",
-    "imagem": "img/440d2d8364140df0.jpg",
-    "data": "2026-12-23T00:05:58.334Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5698060538-calca-balo-jeans-masculina-baggy-larga-streetwear-estonada-_jm",
-    "titulo": "CALÇA BAGGY PRA QUEM ESTILO STREETWEAR",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/2cCXvNU",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5698060538-calca-balo-jeans-masculina-baggy-larga-streetwear-estonada-_jm",
-    "imagem": "img/2555a41527637305.jpg",
-    "data": "2026-12-23T00:01:59.066Z"
   }
 ]
