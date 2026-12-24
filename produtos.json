@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/isofort-beauty-whey-isolado-450g-vitafor-whey-protein-sabor-cacau/p/mlb73064109",
+    "titulo": "SEU SHAKE MERECE UM UPGRADE",
+    "loja": "Mercado Livre",
+    "preco": 131.17,
+    "precoAntigo": 242,
+    "cupom": "",
+    "link": "https://meli.la/1hHhR42",
+    "produto": "https://www.mercadolivre.com.br/isofort-beauty-whey-isolado-450g-vitafor-whey-protein-sabor-cacau/p/mlb73064109",
+    "imagem": "img/72a0752b69e448b1.jpg",
+    "data": "2026-12-24T11:46:33.234Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/chinelo-havaianas-collor-essential-original-promocao-nf/up/mlbu4561406305",
     "titulo": "TROCA ESSE CHINELO GASTO AGORA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/aparelho-medidor-profissional-pressao-arterial-braco/up/mlbu3411193349",
     "imagem": "img/ecb7be0b51a5adda.jpg",
     "data": "2026-12-23T01:49:28.651Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08cl3jq26",
-    "titulo": "JOGO DE TALHERES NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 29,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08CL3JQ26?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08cl3jq26",
-    "imagem": "img/678a561ff746f3c2.jpg",
-    "data": "2026-12-23T01:44:59.148Z"
   }
 ]
