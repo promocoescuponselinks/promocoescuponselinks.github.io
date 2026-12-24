@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4150499457-camisa-texturizada-masculina-casual-old-money-com-botoes-_jm",
+    "titulo": "OLD MONEY TEXTURIZADA",
+    "loja": "Mercado Livre",
+    "preco": 50,
+    "precoAntigo": 99,
+    "cupom": "EXCLUSIVONOMELI",
+    "link": "https://meli.la/1sKW6Fp",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4150499457-camisa-texturizada-masculina-casual-old-money-com-botoes-_jm",
+    "imagem": "img/4b3cc390b9df3622.jpg",
+    "data": "2026-12-24T13:58:17.846Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/multivitaminico-growth-supplements-clinical-series-em-capsula-sem-sabor-de-60-un/p/mlb67352286",
+    "titulo": "PRA DAR UM SUPORTE NA CARCAÇA",
+    "loja": "Mercado Livre",
+    "preco": 23,
+    "precoAntigo": 49,
+    "cupom": "",
+    "link": "https://meli.la/2Q1nQyc",
+    "produto": "https://www.mercadolivre.com.br/multivitaminico-growth-supplements-clinical-series-em-capsula-sem-sabor-de-60-un/p/mlb67352286",
+    "imagem": "img/9fa75073d9a3522d.jpg",
+    "data": "2026-12-24T13:54:35.301Z"
+  },
+  {
+    "id": "ae:1005006967381610",
+    "titulo": "Fitas de luzes LED RGB com 24 teclas, controlo infravermelho, mudança de cor, intensidade ",
+    "loja": "AliExpress",
+    "preco": 16.21,
+    "precoAntigo": 33.77,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4CiCvEa",
+    "produto": "ae:1005006967381610",
+    "imagem": "img/5844d3585b310850.jpg",
+    "data": "2026-12-24T13:54:34.966Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0b72d88dk",
+    "titulo": "VASOURA DA GERAÇÃO Z",
+    "loja": "Amazon",
+    "preco": 145.25,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0B72D88DK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0b72d88dk",
+    "imagem": "img/9ab49212fc2edef6.jpg",
+    "data": "2026-12-24T13:54:33.242Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/suplemento-em-po-dark-lab-carboidratos-dark-mass-3kg-sabor-baunilha-x-3kg/p/mlb19451614",
     "titulo": "3KG DE BAUNILHA PRO SHAKE DO TREINO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/jogo-de-5-panelas-pecas-ceramica-antiaderente-inducao-e-gas/up/mlbu4683049961",
     "imagem": "img/deba09dcb1fd30e3.jpg",
     "data": "2026-12-23T11:51:56.916Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/brae-hair-protein-leave-in-80g-proteina-capilar-reconstrucao-e-protecao-termica/p/mlb28478826",
-    "titulo": "FIOS RECONSTRUÍDOS E PROTEGIDOS DO CALOR",
-    "loja": "Mercado Livre",
-    "preco": 59.99,
-    "precoAntigo": 136.18,
-    "cupom": "",
-    "link": "https://meli.la/1Lo5pcQ",
-    "produto": "https://www.mercadolivre.com.br/brae-hair-protein-leave-in-80g-proteina-capilar-reconstrucao-e-protecao-termica/p/mlb28478826",
-    "imagem": "img/7fa970d46649af88.jpg",
-    "data": "2026-12-23T11:47:56.688Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/pok%c3%a9mon-tcg-celebra%c3%a7%c3%a3o-30-anos/dp/b0hfnsm2t3",
-    "titulo": "PÓKEMON 30 ANOS, corre que acaba rápido demais",
-    "loja": "Amazon",
-    "preco": 57,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HFNSM2T3?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/pok%c3%a9mon-tcg-celebra%c3%a7%c3%a3o-30-anos/dp/b0hfnsm2t3",
-    "imagem": "img/e36d9a794275c937.jpg",
-    "data": "2026-12-23T11:45:51.460Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fcq3754r",
-    "titulo": "REFIL DE VANISH TIRA MANCHAS",
-    "loja": "Amazon",
-    "preco": 61,
-    "precoAntigo": 122,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FCQ3754R?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fcq3754r",
-    "imagem": "img/dba5af21d206ffd2.jpg",
-    "data": "2026-12-23T11:45:06.635Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-converse-all-star-sport-casual-pavement-tuff-preto/up/mlbu4177210433",
-    "titulo": "ESSE CONVERSE RESOLVE SEU LOOK",
-    "loja": "Mercado Livre",
-    "preco": 149,
-    "precoAntigo": 345,
-    "cupom": "",
-    "link": "https://meli.la/1wmbza6",
-    "produto": "https://www.mercadolivre.com.br/tenis-converse-all-star-sport-casual-pavement-tuff-preto/up/mlbu4177210433",
-    "imagem": "img/3b90aff0932bb572.jpg",
-    "data": "2026-12-23T11:37:56.688Z"
   }
 ]
