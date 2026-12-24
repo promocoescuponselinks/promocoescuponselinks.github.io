@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1017026155/58268673029",
+    "titulo": "CHEGA DE PACOTE ABERTO NA DESPENSA",
+    "loja": "Shopee",
+    "preco": 39.99,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1017026155/58268673029?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1017026155/58268673029",
+    "imagem": "img/a7f9c91c5d88c762.jpg",
+    "data": "2026-12-24T23:16:44.022Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-858045907-luva-anti-estatica-para-manutenco-celular-pc-eletronicos-pu-_jm",
     "titulo": "VAI FUÇAR NO PC? VAI PROTEGIDO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-presente-natal-malbec-gold-3-itens-2026-o-boticario/p/mlb80548897",
     "imagem": "img/2f6858120df27392.jpg",
     "data": "2026-12-23T18:34:44.201Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/vitamina-d-ultra-120-caps-growth-supplements-sem-sabor/p/mlb73071892",
-    "titulo": "VIDA DE VAMPIRO NO HOME OFFICE",
-    "loja": "Mercado Livre",
-    "preco": 41.5,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1rcxbMf",
-    "produto": "https://www.mercadolivre.com.br/vitamina-d-ultra-120-caps-growth-supplements-sem-sabor/p/mlb73071892",
-    "imagem": "img/ce6f390042aea073.jpg",
-    "data": "2026-12-23T18:32:44.913Z"
   }
 ]
