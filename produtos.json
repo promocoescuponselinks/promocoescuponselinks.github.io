@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4802234711-torneira-cozinha-preta-fria-tubo-flex-bancadaparede-12-pol-_jm",
+    "titulo": "PARE DE LAVAR A LOUÇA DIRETO NA BICA",
+    "loja": "Mercado Livre",
+    "preco": 25,
+    "precoAntigo": 47,
+    "cupom": "",
+    "link": "https://meli.la/2nWB8cE",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4802234711-torneira-cozinha-preta-fria-tubo-flex-bancadaparede-12-pol-_jm",
+    "imagem": "img/9b0ec1f76f464eee.jpg",
+    "data": "2026-12-24T01:59:15.795Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/bolsa-portatil-puma-phase-portable-puma/up/mlbu5430944464",
     "titulo": "ESSA É PRA CARREGAR SÓ O BÁSICO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0gzwh9d3w",
     "imagem": "img/37fae4cffd481c01.jpg",
     "data": "2026-12-23T00:29:58.925Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4819805316-kit-creatina-300g-pre-treino-evolution-300g-soldiers-nutr-_jm",
-    "titulo": "CREATINA + PRÉ-TREINO NUM KIT SÓ PRA COMEÇAR O ANO NO SHAPE",
-    "loja": "Mercado Livre",
-    "preco": 78.9,
-    "precoAntigo": 172,
-    "cupom": "",
-    "link": "https://meli.la/1S5caet",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4819805316-kit-creatina-300g-pre-treino-evolution-300g-soldiers-nutr-_jm",
-    "imagem": "img/9c40182b6712bc5e.jpg",
-    "data": "2026-12-23T00:29:55.415Z"
   }
 ]
