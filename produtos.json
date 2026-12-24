@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005007247038480",
+    "titulo": "Mouse Sem Fio VXE Dragonfly R1 com Sensor PAW3395, Nordic 52840, Mouse para Jogos 2KHz FPS",
+    "loja": "AliExpress",
+    "preco": 93.82,
+    "precoAntigo": 221.7,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4oJlJ50",
+    "produto": "ae:1005007247038480",
+    "imagem": "img/cb6d72675b40b0dc.jpg",
+    "data": "2026-12-24T06:06:45.292Z"
+  },
+  {
     "id": "ae:1005012613833998",
     "titulo": "Novo Suporte de Celular para Carro, Suporte de Celular GPS Universal Dobrável e Rotativo p",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0d3ndbhq7",
     "imagem": "img/d2f9f086be559ef7.jpg",
     "data": "2026-12-23T00:35:14.111Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/body-splash-arabe-kit-c4un-200ml-masculino-feminino/up/mlbu2965094917",
-    "titulo": "CHEGA DE CHEIRO REPETIDO TODO DIA",
-    "loja": "Mercado Livre",
-    "preco": 69.29,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2ZcjpP7",
-    "produto": "https://www.mercadolivre.com.br/body-splash-arabe-kit-c4un-200ml-masculino-feminino/up/mlbu2965094917",
-    "imagem": "img/fb04de53f29233af.jpg",
-    "data": "2026-12-23T00:33:55.877Z"
   }
 ]
