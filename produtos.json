@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b091v73rf5",
+    "titulo": "CHEGA DE WHEY EMPELOTADO",
+    "loja": "Amazon",
+    "preco": 53,
+    "precoAntigo": 88,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B091V73RF5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b091v73rf5",
+    "imagem": "img/82fb1637982794d7.jpg",
+    "data": "2026-12-24T13:01:18.737Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/smart-tv-hisense-4k-50-polegadas-50qd6sf-hi-qled/p/mlb2122463891",
+    "titulo": "SEU SOFÁ MERECE UMA TELA DESSAS",
+    "loja": "Mercado Livre",
+    "preco": 1889,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2rL5YmD",
+    "produto": "https://www.mercadolivre.com.br/smart-tv-hisense-4k-50-polegadas-50qd6sf-hi-qled/p/mlb2122463891",
+    "imagem": "img/8bb7d7ed0f27ecfd.jpg",
+    "data": "2026-12-24T13:00:33.354Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/proteina-dark-lab-one-whey-em-po-sabor-baunilha-x-900g/p/mlb26212139",
+    "titulo": "DARK LAB DE ÓTIMO CxB",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/2j3TNLn",
+    "produto": "https://www.mercadolivre.com.br/proteina-dark-lab-one-whey-em-po-sabor-baunilha-x-900g/p/mlb26212139",
+    "imagem": "img/0524ebe54e28cc88.jpg",
+    "data": "2026-12-24T12:56:02.756Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/camisa-termica-masculina-segunda-pele-protecao-solar-uv50-/up/mlbu5630698250",
     "titulo": "TÁ BARATO SE PROTEGER DO SOL",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005007392056451",
     "imagem": "img/fcb5a028102f08d4.jpg",
     "data": "2026-12-23T10:51:43.202Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fechadura-externa-colonial-mgm-40mm-para-porta-de-madeira/p/mlb22313539",
-    "titulo": "TRANCA ESSA PORTA E DORME TRANQUILO",
-    "loja": "Mercado Livre",
-    "preco": 52,
-    "precoAntigo": 61,
-    "cupom": "",
-    "link": "https://meli.la/1ip5T1w",
-    "produto": "https://www.mercadolivre.com.br/fechadura-externa-colonial-mgm-40mm-para-porta-de-madeira/p/mlb22313539",
-    "imagem": "img/3c578a4446b8d6ba.jpg",
-    "data": "2026-12-23T10:41:55.691Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/escova-ceramica-tourmaline-rotativa-rose-erb-01-mondial-preto-com-rosa-127220v/p/mlb40161724",
-    "titulo": "SEU CABELO PEDIU UMA FOLGA DO SALÃO",
-    "loja": "Mercado Livre",
-    "preco": 135,
-    "precoAntigo": 220,
-    "cupom": "",
-    "link": "https://meli.la/2uTJa7Q",
-    "produto": "https://www.mercadolivre.com.br/escova-ceramica-tourmaline-rotativa-rose-erb-01-mondial-preto-com-rosa-127220v/p/mlb40161724",
-    "imagem": "img/7e131c5f21c23b85.jpg",
-    "data": "2026-12-23T10:35:55.826Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fvjwq3px",
-    "titulo": "CHEGA DE PANELA NA GELADEIRA",
-    "loja": "Amazon",
-    "preco": 106.56,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FVJWQ3PX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fvjwq3px",
-    "imagem": "img/3d856e8dc35db7bf.jpg",
-    "data": "2026-12-23T10:30:00.654Z"
   }
 ]
