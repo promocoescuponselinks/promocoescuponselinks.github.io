@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fp4722yt",
+    "titulo": "PRA CAMINHADA DE DOMINGO DE MANHÃ",
+    "loja": "Amazon",
+    "preco": 180,
+    "precoAntigo": 329,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FP4722YT?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fp4722yt",
+    "imagem": "img/ff0f4916cc94b7e5.jpg",
+    "data": "2026-12-24T20:43:20.610Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/creatine-turbo-500g-refil-black-skull-usa-sem-sabor/p/mlb18617509",
     "titulo": "MEIO QUILO DE CREATINA POR 25 CONTO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/394731864/22598028291",
     "imagem": "img/95a4a2fb63c3a4de.jpg",
     "data": "2026-12-23T17:10:00.425Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09xbt5dkt",
-    "titulo": "A FAMOSA ESCOVA DE PREGUIÇOSO",
-    "loja": "Amazon",
-    "preco": 147.6,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09XBT5DKT?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09xbt5dkt",
-    "imagem": "img/96e0539d0854ecad.jpg",
-    "data": "2026-12-23T17:03:07.074Z"
   }
 ]
