@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1495626487/22393835081",
+    "titulo": "PISO RISCADO NÃO É DECORAÇÃO, VC SABE",
+    "loja": "Shopee",
+    "preco": 29.99,
+    "precoAntigo": 69.74,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1495626487/22393835081?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1495626487/22393835081",
+    "imagem": "img/640a5f25f110469f.jpg",
+    "data": "2026-12-24T21:20:36.585Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/limpador-facial-gel-espuma-com-niacinamida-extrato-de-moringa-e-livre-de-sulfatos-300ml-sallve/p/mlb24309853",
+    "titulo": "NADA DE DORMIR DE MAKE",
+    "loja": "Mercado Livre",
+    "preco": 41.4,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1FL92NC",
+    "produto": "https://www.mercadolivre.com.br/limpador-facial-gel-espuma-com-niacinamida-extrato-de-moringa-e-livre-de-sulfatos-300ml-sallve/p/mlb24309853",
+    "imagem": "img/9a7f4f304d955ea3.jpg",
+    "data": "2026-12-24T21:16:19.640Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/barra-de-proteina-integralmedica-protein-crisp-bar-sabor-leite-em-po-com-creme-de-avela-kit-com-12/p/mlb18563013",
+    "titulo": "LANCHE DA TARDE COM GOSTINHO DE DOCE",
+    "loja": "Mercado Livre",
+    "preco": 154,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2ngdZbU",
+    "produto": "https://www.mercadolivre.com.br/barra-de-proteina-integralmedica-protein-crisp-bar-sabor-leite-em-po-com-creme-de-avela-kit-com-12/p/mlb18563013",
+    "imagem": "img/dc3bf5a914b73943.jpg",
+    "data": "2026-12-24T21:14:49.622Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0f3k8rj7r",
     "titulo": "AQUI NINGUÉM TEM CECÊ",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5164088858-lustre-plafon-quadrado-pik-tik-220v-led-3-tons-branco-_jm",
     "imagem": "img/cab94eee52439643.jpg",
     "data": "2026-12-23T17:47:21.998Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3788244966-tnis-feminino-fila-acd-classic-casual-_jm",
-    "titulo": "ESSE AQUI VAI EM QUALQUER ROLÊ",
-    "loja": "Mercado Livre",
-    "preco": 224,
-    "precoAntigo": 417,
-    "cupom": "",
-    "link": "https://meli.la/2FkvBgG",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3788244966-tnis-feminino-fila-acd-classic-casual-_jm",
-    "imagem": "img/3bfa3d64b0e50df6.jpg",
-    "data": "2026-12-23T17:45:58.430Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1099320327-kit-5-toalhas-de-banho-gigante-banho-80-x-150-brinde-_jm",
-    "titulo": "SAIA DO BANHO E SE ENROLE INTEIRINHO",
-    "loja": "Mercado Livre",
-    "preco": 87,
-    "precoAntigo": 164.41,
-    "cupom": "CLIENTETOP",
-    "link": "https://meli.la/1WMJtJP",
-    "produto": "https://produto.mercadolivre.com.br/mlb-1099320327-kit-5-toalhas-de-banho-gigante-banho-80-x-150-brinde-_jm",
-    "imagem": "img/e3c03e201e236394.jpg",
-    "data": "2026-12-23T17:41:58.868Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0d8dpt7zy",
-    "titulo": "PRECINHO NO MONITORZÃO 180HZ IPS",
-    "loja": "Amazon",
-    "preco": 664,
-    "precoAntigo": 1140,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0D8DPT7ZY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0d8dpt7zy",
-    "imagem": "img/8cb0190e307d6536.jpg",
-    "data": "2026-12-23T17:33:52.322Z"
   }
 ]
