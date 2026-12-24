@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0h91sw8fw",
+    "titulo": "SEM CREATINA VOCÊ NÃO FICA",
+    "loja": "Amazon",
+    "preco": 34,
+    "precoAntigo": 64,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H91SW8FW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h91sw8fw",
+    "imagem": "img/dac07b806bf71d79.jpg",
+    "data": "2026-12-24T17:04:20.225Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/luminaria-emergencia-2-farol-pro-20w-luz-fria-40-leds/p/mlb72876058",
+    "titulo": "ACABOU A LUZ E NINGUÉM SE ASSUSTA",
+    "loja": "Mercado Livre",
+    "preco": 42,
+    "precoAntigo": 65,
+    "cupom": "",
+    "link": "https://meli.la/2MbTuTJ",
+    "produto": "https://www.mercadolivre.com.br/luminaria-emergencia-2-farol-pro-20w-luz-fria-40-leds/p/mlb72876058",
+    "imagem": "img/44aae01f4db50ed4.jpg",
+    "data": "2026-12-24T17:01:20.899Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0h3c6gbtw",
+    "titulo": "HORA DE DAR UM TRATO NO MATAGAL",
+    "loja": "Amazon",
+    "preco": 67.6,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H3C6GBTW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h3c6gbtw",
+    "imagem": "img/64bccfacb62eaddf.jpg",
+    "data": "2026-12-24T17:01:19.160Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/pasta-de-amendoim-integral-torrado-1kg-growth-supplements-natural/p/mlb79160404",
+    "titulo": "NÃO DURA 20 MINUTOS NA MINHA MÃO",
+    "loja": "Mercado Livre",
+    "preco": 42.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2mDrnAe",
+    "produto": "https://www.mercadolivre.com.br/pasta-de-amendoim-integral-torrado-1kg-growth-supplements-natural/p/mlb79160404",
+    "imagem": "img/885dac4757263e37.jpg",
+    "data": "2026-12-24T16:58:19.099Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/body-splash-feminino-natura-luna-tradicional-200ml/p/mlb19789486",
+    "titulo": "SEU CHEIRINHO CHEGA ANTES DE VOCÊ",
+    "loja": "Mercado Livre",
+    "preco": 54,
+    "precoAntigo": 92,
+    "cupom": "",
+    "link": "https://meli.la/2QirMf8",
+    "produto": "https://www.mercadolivre.com.br/body-splash-feminino-natura-luna-tradicional-200ml/p/mlb19789486",
+    "imagem": "img/bee712273b0ac16d.jpg",
+    "data": "2026-12-24T16:56:32.876Z"
+  },
+  {
+    "id": "ae:1005008706702583",
+    "titulo": "ATK VXE Dragonfly R1 Mouse do jogo E-Sports Bateria de longa duração Paw3395 Mouse Bluetoo",
+    "loja": "AliExpress",
+    "preco": 117.87,
+    "precoAntigo": 283.86,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3yAActc",
+    "produto": "ae:1005008706702583",
+    "imagem": "img/699886b4222cc0ae.jpg",
+    "data": "2026-12-24T16:54:34.217Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1774623537/58259749592",
     "titulo": "PARA DE VIVER NA TOMADA O DIA INTEIRO",
     "loja": "Shopee",
@@ -3526,77 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-inova-bluetooth-sem-fio-esportivo-gancho-flex-led-resistente-agua-longa-duracao-corrida-e-trabalhopredo/p/mlb83797583",
     "imagem": "img/7d9be29ed4844577.jpg",
     "data": "2026-12-23T13:45:51.423Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-in-ear-inova-com-cancelamento-de-ruido-e-microfone-para-chamadas/p/mlb81312616",
-    "titulo": "CHEGA DE OUVIR A OBRA DO VIZINHO",
-    "loja": "Mercado Livre",
-    "preco": 53,
-    "precoAntigo": 123.25,
-    "cupom": "",
-    "link": "https://meli.la/2WHMC1D",
-    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-in-ear-inova-com-cancelamento-de-ruido-e-microfone-para-chamadas/p/mlb81312616",
-    "imagem": "img/cd1708e30b9b73bd.jpg",
-    "data": "2026-12-23T13:43:57.099Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/filtro-de-agua-para-purificadores-electrolux-pe12-pc02-compativel-com-modelos-pc02b-pc02x-pe12a-pe12b-pe12g-pe12p-e-pe12v/p/mlb60239158",
-    "titulo": "FILTRO REFIL PRO SEU PURIFICADOR",
-    "loja": "Mercado Livre",
-    "preco": 58,
-    "precoAntigo": 80,
-    "cupom": "",
-    "link": "https://meli.la/1YWij2J",
-    "produto": "https://www.mercadolivre.com.br/filtro-de-agua-para-purificadores-electrolux-pe12-pc02-compativel-com-modelos-pc02b-pc02x-pe12a-pe12b-pe12g-pe12p-e-pe12v/p/mlb60239158",
-    "imagem": "img/2dcab62096d5e128.jpg",
-    "data": "2026-12-23T13:42:08.369Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09gsqmj5t",
-    "titulo": "TODOS SABEMOS QUE SEU CABELO PRECISA...",
-    "loja": "Amazon",
-    "preco": 139,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09GSQMJ5T?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09gsqmj5t",
-    "imagem": "img/2509a7c2b2a0fa5f.jpg",
-    "data": "2026-12-23T13:42:06.727Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/proteina-max-titanium-whey-pro-concentrado-em-po-sabor-baunilha-x-1kg/p/mlb6087974",
-    "titulo": "COQUETELEIRA TÁ SENTINDO SUA FALTA",
-    "loja": "Mercado Livre",
-    "preco": 77,
-    "precoAntigo": 179,
-    "cupom": "",
-    "link": "https://meli.la/2LrY6ew",
-    "produto": "https://www.mercadolivre.com.br/proteina-max-titanium-whey-pro-concentrado-em-po-sabor-baunilha-x-1kg/p/mlb6087974",
-    "imagem": "img/57c0145700a713e0.jpg",
-    "data": "2026-12-23T13:41:57.144Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-masculino-original-prata-prova-dagua-6010/up/mlbu3716849748",
-    "titulo": "OPK POR MENOS DE 70 VALE MUITO",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 225,
-    "cupom": "",
-    "link": "https://meli.la/1YaavMt",
-    "produto": "https://www.mercadolivre.com.br/relogio-masculino-original-prata-prova-dagua-6010/up/mlbu3716849748",
-    "imagem": "img/4f5e90454cba8b9f.jpg",
-    "data": "2026-12-23T13:40:37.566Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/higienizante-blue-500ml-giovanna-baby/dp/b07dt71p9h",
-    "titulo": "CABRA MACHO SÓ LAVA A MÃO COM ESSE",
-    "loja": "Amazon",
-    "preco": 14.39,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07DT71P9H?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/higienizante-blue-500ml-giovanna-baby/dp/b07dt71p9h",
-    "imagem": "img/78e686bde70abb9a.jpg",
-    "data": "2026-12-23T13:37:37.011Z"
   }
 ]
