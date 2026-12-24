@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08vcp7gmd",
+    "titulo": "MUNIÇÃO PRA SUA GILETTE",
+    "loja": "Amazon",
+    "preco": 80.01,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08VCP7GMD?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08vcp7gmd",
+    "imagem": "img/56e4082c696f544d.jpg",
+    "data": "2026-12-24T11:14:06.643Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/conjunto-infantil-short-e-camiseta-new-york-street-estiloso/up/mlbu4669013547",
     "titulo": "SEU PEQUENO NA PISTA COM ESTILO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/carregador-turbo-universal-35w-gan-2-portas-usb-c-geonav-cor-branco/p/mlb21993307",
     "imagem": "img/d28091194ee033d0.jpg",
     "data": "2026-12-23T01:17:55.423Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/hidratante-creamy-calming-cream-gel-creme-40ml/up/mlbu3404171322",
-    "titulo": "SUA CARA PEDIU UM CAFUNÉ",
-    "loja": "Mercado Livre",
-    "preco": 56.99,
-    "precoAntigo": 84.6,
-    "cupom": "",
-    "link": "https://meli.la/24ghi5W",
-    "produto": "https://www.mercadolivre.com.br/hidratante-creamy-calming-cream-gel-creme-40ml/up/mlbu3404171322",
-    "imagem": "img/8630d56c68eb7b83.jpg",
-    "data": "2026-12-23T01:13:55.445Z"
   }
 ]
