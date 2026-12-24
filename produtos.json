@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/bolsa-portatil-puma-phase-portable-puma/up/mlbu5430944464",
+    "titulo": "ESSA É PRA CARREGAR SÓ O BÁSICO",
+    "loja": "Mercado Livre",
+    "preco": 69,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1cJsKLL",
+    "produto": "https://www.mercadolivre.com.br/bolsa-portatil-puma-phase-portable-puma/up/mlbu5430944464",
+    "imagem": "img/20e99d3073dc7f9d.jpg",
+    "data": "2026-12-24T01:49:31.317Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4671173212-meia-de-compresso-corrida-ciclismo-esportiva-cano-alto-34-_jm",
     "titulo": "ESSA SALVA D+ NA CORRIDA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4819805316-kit-creatina-300g-pre-treino-evolution-300g-soldiers-nutr-_jm",
     "imagem": "img/9c40182b6712bc5e.jpg",
     "data": "2026-12-23T00:29:55.415Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/inova-caixa-de-som-mini-bluetooth-tws-grave-potent-com-radio-preto/p/mlb63442390",
-    "titulo": "SEU BANHO MERECE UMA TRILHA SONORA",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2rqq9ra",
-    "produto": "https://www.mercadolivre.com.br/inova-caixa-de-som-mini-bluetooth-tws-grave-potent-com-radio-preto/p/mlb63442390",
-    "imagem": "img/71289a8c62ceefeb.jpg",
-    "data": "2026-12-23T00:27:55.580Z"
   }
 ]
