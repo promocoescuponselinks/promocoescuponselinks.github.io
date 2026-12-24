@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1623156119/22594403130",
+    "titulo": "SEU LOOK DO ROLÊ TÁ RESOLVIDO",
+    "loja": "Shopee",
+    "preco": 38.66,
+    "precoAntigo": 89.91,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1623156119/22594403130?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1623156119/22594403130",
+    "imagem": "img/242a2db61737b9c9.jpg",
+    "data": "2026-12-24T11:20:35.966Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-7711348766-escorredor-de-louca-grande-cozinha-prato-copo-talheres-preto-_jm",
+    "titulo": "CHEGA DE EMPILHAR PRATO NA PIA",
+    "loja": "Mercado Livre",
+    "preco": 74.71,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://produto.mercadolivre.com.br/MLB-7711348766-escorredor-de-louca-grande-cozinha-prato-copo-talheres-preto-_JM?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://produto.mercadolivre.com.br/mlb-7711348766-escorredor-de-louca-grande-cozinha-prato-copo-talheres-preto-_jm",
+    "imagem": "img/d37c669efa33e481.jpg",
+    "data": "2026-12-24T11:16:33.181Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b08vcp7gmd",
     "titulo": "MUNIÇÃO PRA SUA GILETTE",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/chinelo-slide-feminino-lightshift-adidas/up/mlbu5240500579",
     "imagem": "img/5dfc9915631bc22e.jpg",
     "data": "2026-12-23T01:23:55.277Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mesa-de-desenho-infantil-lousa-e-quadro-negro-com-banquinho-cor-rosa-atentu/p/mlb41634625",
-    "titulo": "SEU PEQUENO PICASSO PEDIU UM ATELIÊ",
-    "loja": "Mercado Livre",
-    "preco": 175,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/1Ctc4uX",
-    "produto": "https://www.mercadolivre.com.br/mesa-de-desenho-infantil-lousa-e-quadro-negro-com-banquinho-cor-rosa-atentu/p/mlb41634625",
-    "imagem": "img/835b7bef097b77aa.jpg",
-    "data": "2026-12-23T01:19:55.531Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/carregador-turbo-universal-35w-gan-2-portas-usb-c-geonav-cor-branco/p/mlb21993307",
-    "titulo": "PAREI DE ESPERAR ELE CARREGAR",
-    "loja": "Mercado Livre",
-    "preco": 79,
-    "precoAntigo": 189,
-    "cupom": "LIQUIDA",
-    "link": "https://meli.la/1psPW8F",
-    "produto": "https://www.mercadolivre.com.br/carregador-turbo-universal-35w-gan-2-portas-usb-c-geonav-cor-branco/p/mlb21993307",
-    "imagem": "img/d28091194ee033d0.jpg",
-    "data": "2026-12-23T01:17:55.423Z"
   }
 ]
