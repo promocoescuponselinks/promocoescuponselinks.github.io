@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/desodorizador-adesivo-aplicador-marine-pato/dp/b07fq3f9mh",
+    "titulo": "SÓ PRA QUEM GOSTA DE BANHEIRO CHEIROSO",
+    "loja": "Amazon",
+    "preco": 10.95,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07FQ3F9MH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/desodorizador-adesivo-aplicador-marine-pato/dp/b07fq3f9mh",
+    "imagem": "img/2e55cddd47da4458.jpg",
+    "data": "2026-12-24T00:14:15.622Z"
+  },
+  {
+    "id": "ae:1005012967948310",
+    "titulo": "Suporte para Tampa de Panela em Aço Inoxidável, Organizador Multifuncional para Bancada de",
+    "loja": "AliExpress",
+    "preco": 37.59,
+    "precoAntigo": 75.11,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4l92Kgi",
+    "produto": "ae:1005012967948310",
+    "imagem": "img/bfd7b4289061ed84.jpg",
+    "data": "2026-12-24T00:06:45.220Z"
+  },
+  {
     "id": "https://www.amazon.com.br/stanley-cooler-t%c3%a9rmico-bebidas-geladas/dp/b0f5yvhtwg",
     "titulo": "JÁ GARANTE O PRESENTE DO AMIGO SECRETO 👍",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5698060538-calca-balo-jeans-masculina-baggy-larga-streetwear-estonada-_jm",
     "imagem": "img/2555a41527637305.jpg",
     "data": "2026-12-23T00:01:59.066Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-max-titanium-em-po-sem-sabor-x-300g-2-un/p/mlb24081502",
-    "titulo": "NÃO DEIXA O POTE ACABAR DE NOVO",
-    "loja": "Mercado Livre",
-    "preco": 78.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2vTWvSb",
-    "produto": "https://www.mercadolivre.com.br/creatina-max-titanium-em-po-sem-sabor-x-300g-2-un/p/mlb24081502",
-    "imagem": "img/a3832f0148bb14cf.jpg",
-    "data": "2026-12-22T23:57:55.499Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/smart-tv-samsung-50-crystal-uhd-4k-tizen-crystal-processor-4k-hdr10-bluetooth-wi-fi-lh50behhvggxzd/p/mlb81504518",
-    "titulo": "PRA VC ASSISTIR O BBB 27 EM QUALIDADE",
-    "loja": "Mercado Livre",
-    "preco": 2429,
-    "precoAntigo": 3499,
-    "cupom": "",
-    "link": "https://www.mercadolivre.com.br/smart-tv-samsung-50-crystal-uhd-4k-tizen-crystal-processor-4k-hdr10-bluetooth-wi-fi-lh50behhvggxzd/p/MLB81504518?pdp_filters=item_id%3AMLB5515346273&matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://www.mercadolivre.com.br/smart-tv-samsung-50-crystal-uhd-4k-tizen-crystal-processor-4k-hdr10-bluetooth-wi-fi-lh50behhvggxzd/p/mlb81504518",
-    "imagem": "img/411c7f5e227ababc.jpg",
-    "data": "2026-12-22T23:54:43.203Z"
   }
 ]
