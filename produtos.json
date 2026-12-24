@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/camiseta-rip-curl-easy-marinho/up/mlbu5309248169",
+    "titulo": "CAMISETA LISA RESOLVE QUALQUER ROLÊ",
+    "loja": "Mercado Livre",
+    "preco": 76,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/2uZ9AJv",
+    "produto": "https://www.mercadolivre.com.br/camiseta-rip-curl-easy-marinho/up/mlbu5309248169",
+    "imagem": "img/3fa42f635ee99c31.jpg",
+    "data": "2026-12-24T14:35:49.351Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/suplemento-em-po-darkness-pre-treino-evora-sabor-laranjaorange-storm-x-300g/p/mlb52963289",
+    "titulo": "AGORA VC BATE O SEU PR",
+    "loja": "Mercado Livre",
+    "preco": 79.58,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/33119KN",
+    "produto": "https://www.mercadolivre.com.br/suplemento-em-po-darkness-pre-treino-evora-sabor-laranjaorange-storm-x-300g/p/mlb52963289",
+    "imagem": "img/5df5230d6cd516f4.jpg",
+    "data": "2026-12-24T14:35:47.848Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-masculino-alta-fixacao-the-most-wanted-azzaro-parfum-50ml/p/mlb24547919",
     "titulo": "MOST WANTED VERSÃO PARFUM",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-jean-paul-gaultier-scandal-absolu-parfum-concentre-80-ml-feminino/p/mlb36971508",
     "imagem": "img/5e8b5c77721cda4e.jpg",
     "data": "2026-12-23T12:16:36.071Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/guarda-sol-praia-gigante-2-metros-articulavel-protecao-uv-piscina-camping-jardim-verao-cor-verde/p/mlb64197031",
-    "titulo": "SOMBRA BOA É SOMBRA SÓ SUA",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 149.9,
-    "cupom": "",
-    "link": "https://meli.la/2hWCQqH",
-    "produto": "https://www.mercadolivre.com.br/guarda-sol-praia-gigante-2-metros-articulavel-protecao-uv-piscina-camping-jardim-verao-cor-verde/p/mlb64197031",
-    "imagem": "img/ce7fc2c5ea59e8b5.jpg",
-    "data": "2026-12-23T12:07:57.200Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/zaad-infinity-eau-de-parfum-o-boticario-95ml/up/mlbu4787299123",
-    "titulo": "DIFERENCIADO DO BOTICÁRIO",
-    "loja": "Mercado Livre",
-    "preco": 319,
-    "precoAntigo": 419,
-    "cupom": "MELILI",
-    "link": "https://meli.la/2dLotDT",
-    "produto": "https://www.mercadolivre.com.br/zaad-infinity-eau-de-parfum-o-boticario-95ml/up/mlbu4787299123",
-    "imagem": "img/e39070898b3d8108.jpg",
-    "data": "2026-12-23T12:07:36.278Z"
   }
 ]
