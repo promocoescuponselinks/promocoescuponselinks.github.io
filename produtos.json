@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/conjunto-infantil-short-e-camiseta-new-york-street-estiloso/up/mlbu4669013547",
+    "titulo": "SEU PEQUENO NA PISTA COM ESTILO",
+    "loja": "Mercado Livre",
+    "preco": 54,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/1oC3LGc",
+    "produto": "https://www.mercadolivre.com.br/conjunto-infantil-short-e-camiseta-new-york-street-estiloso/up/mlbu4669013547",
+    "imagem": "img/603f7c325c285b84.jpg",
+    "data": "2026-12-24T11:02:33.038Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b002bsjle0",
+    "titulo": "JÁ TO COMEÇANDO A ESTOCAR PRO ANO NOVO",
+    "loja": "Amazon",
+    "preco": 98,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B002BSJLE0?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b002bsjle0",
+    "imagem": "img/0b68d22b2d3f8b8a.jpg",
+    "data": "2026-12-24T10:59:47.676Z"
+  },
+  {
+    "id": "ae:1005007278531074",
+    "titulo": "Afiador de Facas de 4 Segmentos, Afiadores para Facas de Cozinha, Pedra de Afiar de Aço In",
+    "loja": "AliExpress",
+    "preco": 14.43,
+    "precoAntigo": 30.7,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3pzWENG",
+    "produto": "ae:1005007278531074",
+    "imagem": "img/42e99dd73bab97c7.jpg",
+    "data": "2026-12-24T10:54:36.736Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tomada-inteligente-wi-fi-neo-smart-home-avant-20a-alexa-google/p/mlb63044222",
     "titulo": "DEIXA A CASA OBEDECER SEU COMANDO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/hidratante-creamy-calming-cream-gel-creme-40ml/up/mlbu3404171322",
     "imagem": "img/8630d56c68eb7b83.jpg",
     "data": "2026-12-23T01:13:55.445Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3896678839-kit-3-bermuda-masculina-importada-seda-secagem-rapida-_jm",
-    "titulo": "TROCA ESSE SHORT VELHO AGORA",
-    "loja": "Mercado Livre",
-    "preco": 91,
-    "precoAntigo": 121.53,
-    "cupom": "",
-    "link": "https://meli.la/2rPEmpP",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3896678839-kit-3-bermuda-masculina-importada-seda-secagem-rapida-_jm",
-    "imagem": "img/6e1eb98c755df300.jpg",
-    "data": "2026-12-23T01:09:55.554Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-4-camiseta-regata-dry-fit-masculina-lisa-academia-casual/up/mlbu3890264294",
-    "titulo": "CHEGA DE TREINAR COM A CAMISA DO VASCO",
-    "loja": "Mercado Livre",
-    "preco": 76.62,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1EgZfJL",
-    "produto": "https://www.mercadolivre.com.br/kit-4-camiseta-regata-dry-fit-masculina-lisa-academia-casual/up/mlbu3890264294",
-    "imagem": "img/ecef8c528340d9a8.jpg",
-    "data": "2026-12-23T01:05:58.066Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4960344549-fone-gamer-bluetooth-it-blue-rgb-grave-potente-hd-le-2456-cor-preto-_jm",
-    "titulo": "OUVE ATÉ O PASSO DO ADVERSÁRIO",
-    "loja": "Mercado Livre",
-    "preco": 69.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://produto.mercadolivre.com.br/MLB-4960344549-fone-gamer-bluetooth-it-blue-rgb-grave-potente-hd-le-2456-cor-preto-_JM?matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4960344549-fone-gamer-bluetooth-it-blue-rgb-grave-potente-hd-le-2456-cor-preto-_jm",
-    "imagem": "img/e2db5360f1cdabf3.jpg",
-    "data": "2026-12-23T01:05:55.616Z"
   }
 ]
