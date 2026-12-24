@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0bt4yzzkk",
+    "titulo": "PRA VC NÃO DERRETER NESSE CALOR",
+    "loja": "Amazon",
+    "preco": 189.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BT4YZZKK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0bt4yzzkk",
+    "imagem": "img/878ca1a4ff28faf5.jpg",
+    "data": "2026-12-24T13:34:17.920Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0d71hd612",
+    "titulo": "O PROJETINHO NÃO PODE PARAR",
+    "loja": "Amazon",
+    "preco": 42.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D71HD612?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d71hd612",
+    "imagem": "img/3f8a69cb1d8a7730.jpg",
+    "data": "2026-12-24T13:32:03.052Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cj9z5v7l",
+    "titulo": "CAFÉ DA MANHÃ COM BARULHINHO BOM",
+    "loja": "Amazon",
+    "preco": 18,
+    "precoAntigo": 26,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CJ9Z5V7L?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cj9z5v7l",
+    "imagem": "img/f873c975f701aa3e.jpg",
+    "data": "2026-12-24T13:25:18.989Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-2-refletores-led-600w-quantacore-branco-frio-ip67-aluminio/p/mlb62415028",
     "titulo": "PRA DEIXAR O QUINTAL CLARO DE NOITE",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-2-camisetas-femininas-cropped-hering/up/mlbu5897432764",
     "imagem": "img/668fbc90294b1984.jpg",
     "data": "2026-12-23T11:29:56.934Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/escova-secadora-philco-pes19sg-bivolt/p/mlb25327723",
-    "titulo": "CABELO NO PONTO SEM SAIR DE CASA",
-    "loja": "Mercado Livre",
-    "preco": 159.27,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1Vt35zP",
-    "produto": "https://www.mercadolivre.com.br/escova-secadora-philco-pes19sg-bivolt/p/mlb25327723",
-    "imagem": "img/974e46dc06b60479.jpg",
-    "data": "2026-12-23T11:23:58.033Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fones-de-ouvido-para-jogos-sem-fio-redragon-h510-pro-h510-pro-pretos-com-luz-led/p/mlb49653023",
-    "titulo": "SUA MÃE CHAMANDO E VC NEM OUVE",
-    "loja": "Mercado Livre",
-    "preco": 281.44,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1W85UmZ",
-    "produto": "https://www.mercadolivre.com.br/fones-de-ouvido-para-jogos-sem-fio-redragon-h510-pro-h510-pro-pretos-com-luz-led/p/mlb49653023",
-    "imagem": "img/90e936d6030074b3.jpg",
-    "data": "2026-12-23T11:08:07.171Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/peneira-dupla-camada-inox-apicultura-filtro-remove-impurezas/up/mlbu4550849971",
-    "titulo": "COLHEU O MEL? CAPRICHA NESSA PARTE",
-    "loja": "Mercado Livre",
-    "preco": 77,
-    "precoAntigo": 123.77,
-    "cupom": "",
-    "link": "https://meli.la/2waPQZg",
-    "produto": "https://www.mercadolivre.com.br/peneira-dupla-camada-inox-apicultura-filtro-remove-impurezas/up/mlbu4550849971",
-    "imagem": "img/c5c671ec0d6cf90f.jpg",
-    "data": "2026-12-23T11:05:57.264Z"
   }
 ]
