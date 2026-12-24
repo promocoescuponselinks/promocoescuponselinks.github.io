@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0d19pzcsz",
+    "titulo": "SEGUIRDOR FEDIDO NGM QUER",
+    "loja": "Amazon",
+    "preco": 13.46,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0D19PZCSZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0d19pzcsz",
+    "imagem": "img/0ff266ad081588ba.jpg",
+    "data": "2026-12-24T17:32:04.602Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-bolsas-feminina-sacola-transversal-tira-colo-carteira-caramelo/p/mlb75662227",
+    "titulo": "SUA BOLSA VELHA PEDIU DEMISSÃO",
+    "loja": "Mercado Livre",
+    "preco": 82.45,
+    "precoAntigo": 179.99,
+    "cupom": "COMPRAS",
+    "link": "https://meli.la/1yVJwuq",
+    "produto": "https://www.mercadolivre.com.br/kit-bolsas-feminina-sacola-transversal-tira-colo-carteira-caramelo/p/mlb75662227",
+    "imagem": "img/5873b1d34aece3ab.jpg",
+    "data": "2026-12-24T17:26:32.908Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/baianca-smart-180kg-bluetooth-imc-app-android-pacotinho-decor/p/mlb78711517",
+    "titulo": "SUBIU NA BALANÇA HOJE? CORAGEM",
+    "loja": "Mercado Livre",
+    "preco": 24,
+    "precoAntigo": 84,
+    "cupom": "",
+    "link": "https://meli.la/1RbSLmU",
+    "produto": "https://www.mercadolivre.com.br/baianca-smart-180kg-bluetooth-imc-app-android-pacotinho-decor/p/mlb78711517",
+    "imagem": "img/307863c657038f62.jpg",
+    "data": "2026-12-24T17:26:04.274Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tinta-latex-acrilica-pintura-parede-economica-36-qualyvinil/up/mlbu5514683996",
+    "titulo": "BORA PINTAR A PAREDE DA SALA?",
+    "loja": "Mercado Livre",
+    "preco": 38,
+    "precoAntigo": 89,
+    "cupom": "COMPRAS",
+    "link": "https://meli.la/2ficoCC",
+    "produto": "https://www.mercadolivre.com.br/tinta-latex-acrilica-pintura-parede-economica-36-qualyvinil/up/mlbu5514683996",
+    "imagem": "img/d9e908ff7699589a.jpg",
+    "data": "2026-12-24T17:24:33.873Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/nac-600mg-formula-exclusiva-com-maxima-concentracao-e-pureza-n-acetil-l-cisteina-60-capsulas/p/mlb58579835",
     "titulo": "SEU FÍGADO AGRADECE ESSE CUIDADO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/robo-aspirador-wap-w96-30w-super-slim-varre-e-aspira-cor-preto/p/mlb39063027",
     "imagem": "img/3caf08b5e08436cc.jpg",
     "data": "2026-12-23T14:29:21.210Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0gnd6c4yj",
-    "titulo": "ATENÇÃO SOMMELIERS DE CAFÉ",
-    "loja": "Amazon",
-    "preco": 498,
-    "precoAntigo": 967,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GND6C4YJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0gnd6c4yj",
-    "imagem": "img/244a982437317862.jpg",
-    "data": "2026-12-23T14:21:51.884Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/conjunto-de-5-tigelas-de-cozinha-tigela-de-inox-bowl-vasilha-inox/p/mlb80178853",
-    "titulo": "VASILHAS DE INOX BOAS QUE NÃO FICAM ENGORDURADAS",
-    "loja": "Mercado Livre",
-    "preco": 30.5,
-    "precoAntigo": 49.9,
-    "cupom": "",
-    "link": "https://meli.la/33vWSHe",
-    "produto": "https://www.mercadolivre.com.br/conjunto-de-5-tigelas-de-cozinha-tigela-de-inox-bowl-vasilha-inox/p/mlb80178853",
-    "imagem": "img/e5902752c3c4b7f7.jpg",
-    "data": "2026-12-23T14:19:57.420Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0f9z3d8tz",
-    "titulo": "PREÇÃO NO KIT DA VONIXX",
-    "loja": "Amazon",
-    "preco": 82,
-    "precoAntigo": 116,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F9Z3D8TZ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0f9z3d8tz",
-    "imagem": "img/31f34282274770b9.jpg",
-    "data": "2026-12-23T14:18:07.510Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5051079654-camisa-masculina-gola-polo-p-m-g-gg-de-alta-qualidade-robles-_jm",
-    "titulo": "GOLA POLO ROBLES DO P AO GG",
-    "loja": "Mercado Livre",
-    "preco": 43.12,
-    "precoAntigo": 49,
-    "cupom": "",
-    "link": "https://meli.la/1xGvz9J",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5051079654-camisa-masculina-gola-polo-p-m-g-gg-de-alta-qualidade-robles-_jm",
-    "imagem": "img/73e2f1dc2169c878.jpg",
-    "data": "2026-12-23T14:09:58.554Z"
   }
 ]
