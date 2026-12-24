@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1774623537/58259749592",
+    "titulo": "PARA DE VIVER NA TOMADA O DIA INTEIRO",
+    "loja": "Shopee",
+    "preco": 29,
+    "precoAntigo": 50.02,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1774623537/58259749592?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1774623537/58259749592",
+    "imagem": "img/d525b54525ddeff3.jpg",
+    "data": "2026-12-24T16:50:35.848Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4265384389-chuteira-umbro-futsal-masculina-controle-bola-toque-preciso-_jm",
+    "titulo": "QUADRA DE CIMENTO E O TORNOZELO AGRADECE",
+    "loja": "Mercado Livre",
+    "preco": 78,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://meli.la/1WqY8QH",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4265384389-chuteira-umbro-futsal-masculina-controle-bola-toque-preciso-_jm",
+    "imagem": "img/9ccc9dc6f34a58ce.jpg",
+    "data": "2026-12-24T16:49:18.957Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/monitor-samsung-viewfinity-s5-34-uwqhd-va-ls34c500galmzd-100hz-5gtg-hdmi-headphone-display-port/p/mlb58364282",
     "titulo": "ABRE TODAS AS ABAS SEM MEDO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/higienizante-blue-500ml-giovanna-baby/dp/b07dt71p9h",
     "imagem": "img/78e686bde70abb9a.jpg",
     "data": "2026-12-23T13:37:37.011Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-40ml/p/mlb24326256",
-    "titulo": "SOCORRO RÁPIDO PRA PELE SENSÍVEL 🩹",
-    "loja": "Mercado Livre",
-    "preco": 73.81,
-    "precoAntigo": 109.9,
-    "cupom": "",
-    "link": "https://meli.la/1ASG6Dm",
-    "produto": "https://www.mercadolivre.com.br/creme-multirreparador-pele-sensivel-cicaplast-baume-b5-la-roche-posay-40ml/p/mlb24326256",
-    "imagem": "img/01b6e72bdddc5421.jpg",
-    "data": "2026-12-23T13:31:57.352Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/lor%c3%a9al-professionnel-multi-benef%c3%adcios-danificados-prote%c3%adnas/dp/b0918fhy6p",
-    "titulo": "SÓ ESSE PRA DAR UM JEITO NESSA JUBA",
-    "loja": "Amazon",
-    "preco": 138.6,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0918FHY6P?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/lor%c3%a9al-professionnel-multi-benef%c3%adcios-danificados-prote%c3%adnas/dp/b0918fhy6p",
-    "imagem": "img/b6111c3d725e7dd7.jpg",
-    "data": "2026-12-23T13:31:36.646Z"
   }
 ]
