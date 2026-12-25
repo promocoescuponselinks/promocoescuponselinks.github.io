@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08sy4sx66",
+    "titulo": "AQUI É CAFÉ QUENTINHO O DIA INTEIRO",
+    "loja": "Amazon",
+    "preco": 71.16,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08SY4SX66?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08sy4sx66",
+    "imagem": "img/c2ee28ef59fa97d7.jpg",
+    "data": "2026-12-25T01:39:35.502Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-3-coolers-rgb-hayom-120mm-controladora-preto-fc1308/p/mlb36237546",
     "titulo": "TÁ DADO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/monitor-lg-ultrawide-tela-ips-de-29-219-hdr10-srgb-99-100hz-preto-29wq500b/p/mlb47137238",
     "imagem": "img/7e9f6349b761fa28.jpg",
     "data": "2026-12-23T18:52:43.803Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camisa-social-masculina-camiseta-com-botoes-trico-modal/up/mlbu5365515959",
-    "titulo": "CAMISA DE TRICÔ PRA CHEGAR ELEGANTE NA CEIA SEM PASSAR CALOR",
-    "loja": "Mercado Livre",
-    "preco": 79.69,
-    "precoAntigo": 93.99,
-    "cupom": "",
-    "link": "https://meli.la/1mfRd3N",
-    "produto": "https://www.mercadolivre.com.br/camisa-social-masculina-camiseta-com-botoes-trico-modal/up/mlbu5365515959",
-    "imagem": "img/e0948278ad28d282.jpg",
-    "data": "2026-12-23T18:48:44.775Z"
   }
 ]
