@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/principia-hidratante-manteiga-glicerina-niacinamida/dp/b0fbdlylsz",
+    "titulo": "DEIXA QUE O URUBU CUIDA DA SUA PELE",
+    "loja": "Amazon",
+    "preco": 31.47,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FBDLYLSZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/principia-hidratante-manteiga-glicerina-niacinamida/dp/b0fbdlylsz",
+    "imagem": "img/544865016166a93d.jpg",
+    "data": "2026-12-25T23:47:53.898Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5242634806-kit-3-camisetas-masculina-dry-alpha-lobo-geometrico-_jm",
     "titulo": "CAMISETAS PROS MANOS ALPHA 🔥",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3829128793-bermuda-masculina-2-em-1-dry-fit-academia-slim-_jm",
     "imagem": "img/62de16d708991e8d.jpg",
     "data": "2026-12-24T12:41:47.806Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3653509739-jaqueta-forrada-frio-intenso-masculina-reforcada-promoco-_jm",
-    "titulo": "PRONTO PRA ENFRENTAR O INVERNO DE FRENTE",
-    "loja": "Mercado Livre",
-    "preco": 137,
-    "precoAntigo": 399,
-    "cupom": "",
-    "link": "https://meli.la/1QE4Lfi",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3653509739-jaqueta-forrada-frio-intenso-masculina-reforcada-promoco-_jm",
-    "imagem": "img/a05c7ea4da4c12fa.jpg",
-    "data": "2026-12-24T12:40:33.410Z"
   }
 ]
