@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fqgtt4v7",
+    "titulo": "TEM RICO NO GRUPO?",
+    "loja": "Amazon",
+    "preco": 10169,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FQGTT4V7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fqgtt4v7",
+    "imagem": "img/390429a496ab0c10.jpg",
+    "data": "2026-12-25T22:56:54.325Z"
+  },
+  {
+    "id": "ae:1005007170263930",
+    "titulo": "Luzes led para tv rgb luz de tira led controle bluetooth 5v usb fita flexível para tv back",
+    "loja": "AliExpress",
+    "preco": 14.5,
+    "precoAntigo": 30.2,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4mY8tjM",
+    "produto": "ae:1005007170263930",
+    "imagem": "img/0b47c06aec70f30c.jpg",
+    "data": "2026-12-25T22:54:34.897Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5755227986-tnis-new-balance-fuelcell-rebel-v5-masculino-_jm",
     "titulo": "PARA OS CORREDORES DO GRUPO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3791287707-camiseta-nike-sportswear-futura-infantil-_jm",
     "imagem": "img/215595bc9d1026ab.jpg",
     "data": "2026-12-24T12:35:47.684Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cadeira-de-escritorio-ergonomica-nr17-glorious-marqs-home-presidente-giratoria-reclinavel-mesh-resistente-180kg-confortave-para-escritorio-computador-home-office-cinza/p/mlb67278066",
-    "titulo": "VC MERECE UM TRONO NO HOME OFFICE",
-    "loja": "Mercado Livre",
-    "preco": 341,
-    "precoAntigo": 580,
-    "cupom": "MELI8W",
-    "link": "https://meli.la/1pD8y2V",
-    "produto": "https://www.mercadolivre.com.br/cadeira-de-escritorio-ergonomica-nr17-glorious-marqs-home-presidente-giratoria-reclinavel-mesh-resistente-180kg-confortave-para-escritorio-computador-home-office-cinza/p/mlb67278066",
-    "imagem": "img/45396741e1cec355.jpg",
-    "data": "2026-12-24T12:34:33.039Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/piscina-inflavel-redonda-2500-litros-pvc-244-x-244m-kit-reparo-valvula-drenagem-wiki-maxi-toys/p/mlb82683586",
-    "titulo": "QUEM VAI ENCHER ESSA PISCINA?",
-    "loja": "Mercado Livre",
-    "preco": 175,
-    "precoAntigo": 249,
-    "cupom": "PLANETA12",
-    "link": "https://meli.la/2P7xmpi",
-    "produto": "https://www.mercadolivre.com.br/piscina-inflavel-redonda-2500-litros-pvc-244-x-244m-kit-reparo-valvula-drenagem-wiki-maxi-toys/p/mlb82683586",
-    "imagem": "img/e611f0792358a072.jpg",
-    "data": "2026-12-24T12:32:47.678Z"
   }
 ]
