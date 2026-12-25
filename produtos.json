@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4213497563-kit-9-pares-meias-puma-sapatilha-cano-baixo-algodo-original-_jm",
+    "titulo": "CHEGA DE PROCURAR PAR NA GAVETA",
+    "loja": "Mercado Livre",
+    "preco": 65,
+    "precoAntigo": 109.9,
+    "cupom": "",
+    "link": "https://meli.la/27YtBcW",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4213497563-kit-9-pares-meias-puma-sapatilha-cano-baixo-algodo-original-_jm",
+    "imagem": "img/ce7787d2fd99de26.jpg",
+    "data": "2026-12-25T00:18:34.196Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/aparelho-jogo-de-jantar-nhame-florido-rosa-20-pecas-em-opalina-para-4-pessoas-com-xicaras-e-pires/p/mlb81040247",
     "titulo": "RECEBE A SOGRA COM ESTILO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/toalha-banho-gigante-algodao-banhao-grande-luxo-macia-01-pc/up/mlbu3420786332",
     "imagem": "img/5898ecca73bb1b1c.jpg",
     "data": "2026-12-23T18:40:43.947Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07dhrptpb",
-    "titulo": "SHAMPOO DE CABRA MACHO",
-    "loja": "Amazon",
-    "preco": 17.98,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07DHRPTPB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07dhrptpb",
-    "imagem": "img/6112d686e2533418.jpg",
-    "data": "2026-12-23T18:39:43.846Z"
   }
 ]
