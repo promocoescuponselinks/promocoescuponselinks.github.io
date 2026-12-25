@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1827648380/58212968577",
+    "titulo": "ESSE PREÇO TÁ CERTO",
+    "loja": "Shopee",
+    "preco": 21.99,
+    "precoAntigo": 50,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1827648380/58212968577?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1827648380/58212968577",
+    "imagem": "img/a3626e3de16af0f2.jpg",
+    "data": "2026-12-25T12:42:35.830Z"
+  },
+  {
     "id": "ae:1005011667770571",
     "titulo": "Mouse Gamer Sem Fio Rapoo VT0 Air MAX com Taxa de Polling Verdadeira de 8K, Leve (39g), Gr",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/suplemento-em-po-darkness-pre-treino-evora-sabor-bloody-berry-x-300g/p/mlb52932080",
     "imagem": "img/f12b5f060b236efc.jpg",
     "data": "2026-12-23T19:29:13.185Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/air-fryer-bella-cuccina-12l-2-grelhas-1700w-bcfr05/p/mlb33326974",
-    "titulo": "FRITA SEM PRECISAR DE ÓLEO NENHUM",
-    "loja": "Mercado Livre",
-    "preco": 289.12,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2MYbfbD",
-    "produto": "https://www.mercadolivre.com.br/air-fryer-bella-cuccina-12l-2-grelhas-1700w-bcfr05/p/mlb33326974",
-    "imagem": "img/0eedaaedc22e08c1.jpg",
-    "data": "2026-12-23T19:26:43.726Z"
   }
 ]
