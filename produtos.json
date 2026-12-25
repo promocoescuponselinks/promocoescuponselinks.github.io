@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5205067645-bolsa-feminina-baguete-verniz-ombro-e-mo-alca-ajustavel-_jm",
+    "titulo": "CABE MUITA COISA AQUI DENTRO",
+    "loja": "Mercado Livre",
+    "preco": 37,
+    "precoAntigo": 78.99,
+    "cupom": "",
+    "link": "https://meli.la/1epbbgh",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5205067645-bolsa-feminina-baguete-verniz-ombro-e-mo-alca-ajustavel-_jm",
+    "imagem": "img/3d9e0bd3707a57e9.jpg",
+    "data": "2026-12-25T21:30:34.007Z"
+  },
+  {
+    "id": "ae:1005008248160242",
+    "titulo": "Fatiador de queijo creme de algodão, gaze, utensílios de cozinha, pano de filtro para tofu",
+    "loja": "AliExpress",
+    "preco": 14.21,
+    "precoAntigo": 29.6,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c41DCJcW",
+    "produto": "ae:1005008248160242",
+    "imagem": "img/a000c07c0d8e3272.jpg",
+    "data": "2026-12-25T21:24:36.601Z"
+  },
+  {
     "id": "https://www.amazon.com.br/manchas-vanish-crystal-white-refil/dp/b07fgxx22h",
     "titulo": "SÓ NAO TIRA AS MANCHAS DO SEU PASSADO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/celular-smartphone-realme-c73-256gb-8gb-ram-dual-sim-120hz-6000mah-verde/p/mlb62149637",
     "imagem": "img/fcfd35dcfcb172ce.jpg",
     "data": "2026-12-24T11:58:33.238Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b01ht60gu6",
-    "titulo": "O ESPORTIVO DA NAUTICA",
-    "loja": "Amazon",
-    "preco": 86,
-    "precoAntigo": 153,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B01HT60GU6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b01ht60gu6",
-    "imagem": "img/9fc839f99b663539.jpg",
-    "data": "2026-12-24T11:56:48.879Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/saca-areia-mor-suporte-para-guarda-sol-praia-resistente-43cm/up/mlbu3418644654",
-    "titulo": "PRA FINCAR O GUARDA-SOL NA AREIA",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 39,
-    "cupom": "",
-    "link": "https://meli.la/1WJ4s4S",
-    "produto": "https://www.mercadolivre.com.br/saca-areia-mor-suporte-para-guarda-sol-praia-resistente-43cm/up/mlbu3418644654",
-    "imagem": "img/9ac5a27b7cd44ae4.jpg",
-    "data": "2026-12-24T11:55:17.479Z"
   }
 ]
