@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1633658056/58266166128",
+    "titulo": "BAIXOU DE VERDADE",
+    "loja": "Shopee",
+    "preco": 184.9,
+    "precoAntigo": 402,
+    "cupom": "20D3Z99UP",
+    "link": "https://shopee.com.br/opaanlp/1633658056/58266166128?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1633658056/58266166128",
+    "imagem": "img/eec56e0cbaab59a9.jpg",
+    "data": "2026-12-25T11:24:45.258Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/lustre-led-sala-moderno-60w-3-arcos-pendente-luminaria-teto/up/mlbu3320959149",
     "titulo": "BAIXOU DE VERDADE",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/geladeira-duplex-philco-inverter-prf45a/dp/b0gx6yj16j",
     "imagem": "img/8ae71bb878aa6be1.jpg",
     "data": "2026-12-23T19:18:45.411Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/extensao-paraiso-eletrica-com-5-tomadas-4-usb-e-2-tipo-c-cabo-de-2m/p/mlb77077788",
-    "titulo": "DEIXA A TROPA TODA CARREGAR JUNTO",
-    "loja": "Mercado Livre",
-    "preco": 37.89,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/25eDtTX",
-    "produto": "https://www.mercadolivre.com.br/extensao-paraiso-eletrica-com-5-tomadas-4-usb-e-2-tipo-c-cabo-de-2m/p/mlb77077788",
-    "imagem": "img/91cf06946fd38410.jpg",
-    "data": "2026-12-23T19:16:43.764Z"
   }
 ]
