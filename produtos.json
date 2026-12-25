@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-mizuno-esportivo-inspire-18-macio-corrida/up/mlbu5911206742",
+    "titulo": "CORRIDA VAI RENDER DMS DE MIZUNO",
+    "loja": "Mercado Livre",
+    "preco": 140,
+    "precoAntigo": 440,
+    "cupom": "",
+    "link": "https://meli.la/143LjYG",
+    "produto": "https://www.mercadolivre.com.br/tenis-mizuno-esportivo-inspire-18-macio-corrida/up/mlbu5911206742",
+    "imagem": "img/a2a24bcce376ed4f.jpg",
+    "data": "2026-12-25T20:08:34.258Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-fila-racer-skytrail-masculino-trilha-corrida-original/up/mlbu5269179243",
     "titulo": "PRA CORRER NA TRILHA SEM MEDO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-7711348766-escorredor-de-louca-grande-cozinha-prato-copo-talheres-preto-_jm",
     "imagem": "img/d37c669efa33e481.jpg",
     "data": "2026-12-24T11:16:33.181Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08vcp7gmd",
-    "titulo": "MUNIÇÃO PRA SUA GILETTE",
-    "loja": "Amazon",
-    "preco": 80.01,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08VCP7GMD?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08vcp7gmd",
-    "imagem": "img/56e4082c696f544d.jpg",
-    "data": "2026-12-24T11:14:06.643Z"
   }
 ]
