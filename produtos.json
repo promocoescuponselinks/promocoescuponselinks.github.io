@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/451332066/23793414141",
+    "titulo": "PREÇO DE HOJE",
+    "loja": "Shopee",
+    "preco": 13.89,
+    "precoAntigo": 53.42,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/451332066/23793414141?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/451332066/23793414141",
+    "imagem": "img/d343e21c45ba1780.jpg",
+    "data": "2026-12-25T12:16:36.306Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1650362368/58212638441",
     "titulo": "TÁ DADO",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0c3dmvvvz",
     "imagem": "img/05c227fb52d03354.jpg",
     "data": "2026-12-23T19:25:28.867Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/macarico-profissional-universal-multiuso-gourmet-portatil-com-regulagem-de-chamas-kit-completo-com-4-refil-para-chef-de-cozinha-confeiteiro-flambar-solda-marca-lideranca-ferro-e-aco/p/mlb62519400",
-    "titulo": "SÓ QUERIA UM SALMÃOZINHO MAÇARICADO",
-    "loja": "Mercado Livre",
-    "preco": 58,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/2DgXqUd",
-    "produto": "https://www.mercadolivre.com.br/macarico-profissional-universal-multiuso-gourmet-portatil-com-regulagem-de-chamas-kit-completo-com-4-refil-para-chef-de-cozinha-confeiteiro-flambar-solda-marca-lideranca-ferro-e-aco/p/mlb62519400",
-    "imagem": "img/029dd4e7fd685065.jpg",
-    "data": "2026-12-23T19:23:58.177Z"
   }
 ]
