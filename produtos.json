@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/manchas-vanish-crystal-white-refil/dp/b07fgxx22h",
+    "titulo": "SÓ NAO TIRA AS MANCHAS DO SEU PASSADO",
+    "loja": "Amazon",
+    "preco": 13.91,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07FGXX22H?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/manchas-vanish-crystal-white-refil/dp/b07fgxx22h",
+    "imagem": "img/9befbfef2a5d03e5.jpg",
+    "data": "2026-12-25T21:20:53.576Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/gp/product/b01erttv5o",
+    "titulo": "JÁ SE PREPARA PRO REVEION",
+    "loja": "Amazon",
+    "preco": 64.24,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B01ERTTV5O?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b01erttv5o",
+    "imagem": "img/58e027259a41c689.jpg",
+    "data": "2026-12-25T21:14:53.690Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/vestido-feminino-casual-balone-balse/up/mlbu4936953146",
     "titulo": "VESTIDO PRA SAIR SEM PENSAR MUITO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/saca-areia-mor-suporte-para-guarda-sol-praia-resistente-43cm/up/mlbu3418644654",
     "imagem": "img/9ac5a27b7cd44ae4.jpg",
     "data": "2026-12-24T11:55:17.479Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4212353409-mochila-grande-alca-reforcada-resistente-faculdade-trabalho-_jm",
-    "titulo": "VOLTA ÀS AULAS COM ESSA AQUI",
-    "loja": "Mercado Livre",
-    "preco": 32,
-    "precoAntigo": 78.9,
-    "cupom": "MELIPROMOJA",
-    "link": "https://meli.la/1Cyvica",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4212353409-mochila-grande-alca-reforcada-resistente-faculdade-trabalho-_jm",
-    "imagem": "img/867b16071cdb819c.jpg",
-    "data": "2026-12-24T11:54:33.035Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/isofort-beauty-whey-isolado-450g-vitafor-whey-protein-sabor-cacau/p/mlb73064109",
-    "titulo": "SEU SHAKE MERECE UM UPGRADE",
-    "loja": "Mercado Livre",
-    "preco": 131.17,
-    "precoAntigo": 242,
-    "cupom": "",
-    "link": "https://meli.la/1hHhR42",
-    "produto": "https://www.mercadolivre.com.br/isofort-beauty-whey-isolado-450g-vitafor-whey-protein-sabor-cacau/p/mlb73064109",
-    "imagem": "img/72a0752b69e448b1.jpg",
-    "data": "2026-12-24T11:46:33.234Z"
   }
 ]
