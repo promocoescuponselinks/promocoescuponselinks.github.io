@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/esmerilhadeira-lixadeira-angular-850w-5060hz-110220v-115mm/up/mlbu3974999899",
+    "titulo": "CORTA FERRO COMO SE FOSSE MANTEIGA",
+    "loja": "Mercado Livre",
+    "preco": 89,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://meli.la/2U1DH7A",
+    "produto": "https://www.mercadolivre.com.br/esmerilhadeira-lixadeira-angular-850w-5060hz-110220v-115mm/up/mlbu3974999899",
+    "imagem": "img/d767ce19963a5c38.jpg",
+    "data": "2026-12-25T16:02:07.543Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1150948213/58254575483",
+    "titulo": "BOA SORTE PRA TIRAR O ANTIGO GRUDADO NA MESA 👍",
+    "loja": "Shopee",
+    "preco": 18.9,
+    "precoAntigo": 27,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1150948213/58254575483?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1150948213/58254575483",
+    "imagem": "img/3ad61807208ba1f8.jpg",
+    "data": "2026-12-25T15:58:45.352Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0gkpxszr6",
     "titulo": "TÁ BARATO DIZER QUE TEM MOTO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/growth-supplements-creatina-monohidratada-sabor/dp/b0h91sw8fw",
     "imagem": "img/a245e115c76998c8.jpg",
     "data": "2026-12-23T22:18:00.321Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0h1f1vkjt",
-    "titulo": "JBL GO 5 DE ÚLTIMA GERAÇÃO",
-    "loja": "Amazon",
-    "preco": 269,
-    "precoAntigo": 359,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H1F1VKJT?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0h1f1vkjt",
-    "imagem": "img/f13ebd941f7e3d3e.jpg",
-    "data": "2026-12-23T22:12:45.780Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bota-massageadora-de-compressao-pneumatica/up/mlbu4331832760",
-    "titulo": "PRA RECUPERAR PÓS LONGÃO",
-    "loja": "Mercado Livre",
-    "preco": 789,
-    "precoAntigo": 1700,
-    "cupom": "",
-    "link": "https://meli.la/2EpfTgs",
-    "produto": "https://www.mercadolivre.com.br/bota-massageadora-de-compressao-pneumatica/up/mlbu4331832760",
-    "imagem": "img/89bccf04f30d1fd1.jpg",
-    "data": "2026-12-23T22:11:15.147Z"
   }
 ]
