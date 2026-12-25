@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/caixa-de-som-portatil-eletro-mex-bluetooth-com-led-rgb-e-resistencia-ipx5/p/mlb79599629",
+    "titulo": "CAIXINHA QUE AGUENTA CHUVA E CHURRASCO",
+    "loja": "Mercado Livre",
+    "preco": 44,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/2atLUAo",
+    "produto": "https://www.mercadolivre.com.br/caixa-de-som-portatil-eletro-mex-bluetooth-com-led-rgb-e-resistencia-ipx5/p/mlb79599629",
+    "imagem": "img/e6b900af768cc993.jpg",
+    "data": "2026-12-25T16:11:52.938Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4178458015-tnis-masculino-vili-urban-sportstyle-sapatenis-casual-_jm",
+    "titulo": "TODO SOGRO PIRA NUM DESSES",
+    "loja": "Mercado Livre",
+    "preco": 124,
+    "precoAntigo": 199.87,
+    "cupom": "",
+    "link": "https://meli.la/1EVaQgt",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4178458015-tnis-masculino-vili-urban-sportstyle-sapatenis-casual-_jm",
+    "imagem": "img/b31f65117a3d1098.jpg",
+    "data": "2026-12-25T16:08:33.657Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/olevs-relogio-masculino-prata-aco-quartzo-luminoso-5657-prateado-azul-vermelho-preto/p/mlb73522003",
+    "titulo": "RELÓGIO DE PULSO PESADO POR 99 CONTO",
+    "loja": "Mercado Livre",
+    "preco": 99,
+    "precoAntigo": 258,
+    "cupom": "",
+    "link": "https://meli.la/2FMebdP",
+    "produto": "https://www.mercadolivre.com.br/olevs-relogio-masculino-prata-aco-quartzo-luminoso-5657-prateado-azul-vermelho-preto/p/mlb73522003",
+    "imagem": "img/7288a64ab887424d.jpg",
+    "data": "2026-12-25T16:05:53.552Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/esmerilhadeira-lixadeira-angular-850w-5060hz-110220v-115mm/up/mlbu3974999899",
     "titulo": "CORTA FERRO COMO SE FOSSE MANTEIGA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/chapinha-tripla-triondas-modelador-cabelo-ceramica-tri-onda-ondulador-bivolt-cor-rosa-haixia/p/mlb53990593",
     "imagem": "img/360f4b7489757a8d.jpg",
     "data": "2026-12-23T22:32:15.325Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/copo-com-tampa-prickly-pear-gradient-gloss-473-amarelo/p/mlb79716028",
-    "titulo": "COPO DIFERENCIADO DA STANLEY",
-    "loja": "Mercado Livre",
-    "preco": 99,
-    "precoAntigo": 217,
-    "cupom": "",
-    "link": "https://meli.la/1VhvJiD",
-    "produto": "https://www.mercadolivre.com.br/copo-com-tampa-prickly-pear-gradient-gloss-473-amarelo/p/mlb79716028",
-    "imagem": "img/72ff958c1a68a74a.jpg",
-    "data": "2026-12-23T22:24:44.844Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0fpz92j4g",
-    "titulo": "AI É CAFÉ PRA DAR E VENDER",
-    "loja": "Amazon",
-    "preco": 172.97,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FPZ92J4G?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0fpz92j4g",
-    "imagem": "img/8f23026b74a30c55.jpg",
-    "data": "2026-12-23T22:23:15.260Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/growth-supplements-creatina-monohidratada-sabor/dp/b0h91sw8fw",
-    "titulo": "JÁ TOMOU A SUA HOJE?",
-    "loja": "Amazon",
-    "preco": 34.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0H91SW8FW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/growth-supplements-creatina-monohidratada-sabor/dp/b0h91sw8fw",
-    "imagem": "img/a245e115c76998c8.jpg",
-    "data": "2026-12-23T22:18:00.321Z"
   }
 ]
