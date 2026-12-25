@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gkpxszr6",
+    "titulo": "TÁ BARATO DIZER QUE TEM MOTO",
+    "loja": "Amazon",
+    "preco": 1109,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GKPXSZR6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gkpxszr6",
+    "imagem": "img/58f210f379c3ff89.jpg",
+    "data": "2026-12-25T15:50:08.586Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5826372818-camiseta-masculina-dry-fit-academia-treino-antiodor-koenig-_jm",
+    "titulo": "MENOS DE 20 CONTO A CAMISETA",
+    "loja": "Mercado Livre",
+    "preco": 19,
+    "precoAntigo": 49,
+    "cupom": "MELIPROMOJA",
+    "link": "https://meli.la/2YB9DXE",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5826372818-camiseta-masculina-dry-fit-academia-treino-antiodor-koenig-_jm",
+    "imagem": "img/ed24fa2ec90ea318.jpg",
+    "data": "2026-12-25T15:48:37.271Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creatina-300g-monohidratada-dark-lab-refil-sem-sabor/p/mlb79071289",
+    "titulo": "REFILZIN PRO MÊS FOR THE WIN",
+    "loja": "Mercado Livre",
+    "preco": 34.39,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/32dUCbb",
+    "produto": "https://www.mercadolivre.com.br/creatina-300g-monohidratada-dark-lab-refil-sem-sabor/p/mlb79071289",
+    "imagem": "img/c773768c0421318c.jpg",
+    "data": "2026-12-25T15:46:33.367Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camisa-masculina-do-flamengo-fanshirt-202627-adidas/up/mlbu3958826525",
+    "titulo": "DOMINGO TEM JOGO, VAI DE MANTO",
+    "loja": "Mercado Livre",
+    "preco": 131,
+    "precoAntigo": 229,
+    "cupom": "",
+    "link": "https://meli.la/167nBw4",
+    "produto": "https://www.mercadolivre.com.br/camisa-masculina-do-flamengo-fanshirt-202627-adidas/up/mlbu3958826525",
+    "imagem": "img/7a3b18dc41c5487c.jpg",
+    "data": "2026-12-25T15:44:52.201Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-masculino-zenboost-boost-adidas/up/mlbu3938344883",
     "titulo": "PRA CAMINHAR O DIA TODO SEM RECLAMAR",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/bota-massageadora-de-compressao-pneumatica/up/mlbu4331832760",
     "imagem": "img/89bccf04f30d1fd1.jpg",
     "data": "2026-12-23T22:11:15.147Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/%c3%93leo-para-cuidado-pele-rosa/dp/b079vqtrm7",
-    "titulo": "SUA PELE TA PRECISANDO",
-    "loja": "Amazon",
-    "preco": 55.45,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B079VQTRM7?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/%c3%93leo-para-cuidado-pele-rosa/dp/b079vqtrm7",
-    "imagem": "img/95379cb69466277f.jpg",
-    "data": "2026-12-23T22:09:00.443Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-3-camisetas-masculina-100-algodao-premium-verao-casual/up/mlbu3774956403",
-    "titulo": "3 CAMISETAS DE ALGODÃO PRA SAIR BONITÃO NO ROLÊ",
-    "loja": "Mercado Livre",
-    "preco": 21.05,
-    "precoAntigo": 78.99,
-    "cupom": "",
-    "link": "https://meli.la/1iFqFFm",
-    "produto": "https://www.mercadolivre.com.br/kit-3-camisetas-masculina-100-algodao-premium-verao-casual/up/mlbu3774956403",
-    "imagem": "img/69579bbaeb1146fe.jpg",
-    "data": "2026-12-23T22:04:44.975Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bolsa-termica-porta-marmita-everbags-fit-para-refeicao-de-7-litros-e-unissex/p/mlb36255722",
-    "titulo": "LANCHEIRA DO CLT",
-    "loja": "Mercado Livre",
-    "preco": 41,
-    "precoAntigo": 75,
-    "cupom": "MELHORCUPOMML",
-    "link": "https://meli.la/2df5Y7E",
-    "produto": "https://www.mercadolivre.com.br/bolsa-termica-porta-marmita-everbags-fit-para-refeicao-de-7-litros-e-unissex/p/mlb36255722",
-    "imagem": "img/1e80ca1a62aff235.jpg",
-    "data": "2026-12-23T21:40:28.635Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09zltrjwn",
-    "titulo": "O SORRISO AGRADECE",
-    "loja": "Amazon",
-    "preco": 14.25,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09ZLTRJWN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09zltrjwn",
-    "imagem": "img/1d9d8883d69fe950.jpg",
-    "data": "2026-12-23T21:38:58.958Z"
   }
 ]
