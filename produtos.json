@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/m/natal",
+    "titulo": "NOVO CUPOM SHOPEE",
+    "loja": "Shopee",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/natal?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/natal",
+    "imagem": "img/c0aeb4c49d5627cd.jpg",
+    "data": "2026-12-25T03:02:54.959Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/chave-de-impacto-brushless-780nm-21v-2-bateria/p/mlb80138673",
     "titulo": "OLHA O PREÇO DISSO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/detergente-ype-neutro-5-litros/p/mlb23958420",
     "imagem": "img/0865bda3fef8c5b8.jpg",
     "data": "2026-12-23T19:02:44.922Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/parafusadeira-furadeira-sem-fio-com-2-baterias-cor-amarelo-e-preto-frequencia-60-the-black-tools/p/mlb51115075",
-    "titulo": "PARAFUSADEIRA THE BLACK TOOLS COM 2 BATERIAS",
-    "loja": "Mercado Livre",
-    "preco": 189,
-    "precoAntigo": 289.9,
-    "cupom": "",
-    "link": "https://meli.la/2hQn3bK",
-    "produto": "https://www.mercadolivre.com.br/parafusadeira-furadeira-sem-fio-com-2-baterias-cor-amarelo-e-preto-frequencia-60-the-black-tools/p/mlb51115075",
-    "imagem": "img/057a9f554c2c8209.jpg",
-    "data": "2026-12-23T19:00:43.866Z"
   }
 ]
