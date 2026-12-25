@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dxr7gnwj",
+    "titulo": "CORRE, DESPENCOU O IPHONE 16E",
+    "loja": "Amazon",
+    "preco": 3039,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dxr7gnwj",
+    "imagem": "img/a0be0587bcdf2c86.jpg",
+    "data": "2026-12-25T23:05:54.578Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0fqgtt4v7",
     "titulo": "TEM RICO NO GRUPO?",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-versace-dylan-blue-pour-homme-100ml-masculino/up/mlbu2816936193",
     "imagem": "img/b4639ea3d6b23069.jpg",
     "data": "2026-12-24T12:37:17.249Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3791287707-camiseta-nike-sportswear-futura-infantil-_jm",
-    "titulo": "O SWOOSH QUE A CRIANÇADA AMA",
-    "loja": "Mercado Livre",
-    "preco": 63,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/2L7AqEV",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3791287707-camiseta-nike-sportswear-futura-infantil-_jm",
-    "imagem": "img/215595bc9d1026ab.jpg",
-    "data": "2026-12-24T12:35:47.684Z"
   }
 ]
