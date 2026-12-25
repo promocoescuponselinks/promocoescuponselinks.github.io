@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1337492431/22994690246",
+    "titulo": "NUNCA SE SABE QUANDO VAI PRECISAR",
+    "loja": "Shopee",
+    "preco": 14.99,
+    "precoAntigo": 65.17,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1337492431/22994690246?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1337492431/22994690246",
+    "imagem": "img/4c4a0e3fb1240388.jpg",
+    "data": "2026-12-25T16:32:36.793Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/relogio-technos-masculino-6p25cc1p-46-milimetros-aco-inoxidavel-preto-black-multifuncao-com-calendario-prova-dagua-50m/p/mlb40872256",
     "titulo": "AGUENTA ATÉ O MERGULHO NA PISCINA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/bombom-nestl%c3%89-especialidades-caixa-220g/dp/b0gfgbvrlk",
     "imagem": "img/f678b14119b0b22f.jpg",
     "data": "2026-12-23T22:36:00.316Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5720730262-shorts-linho-masculino-premium-bermuda-mauricinho-praia-_jm",
-    "titulo": "BERMUDA DE LINHO POR MENOS DE 30 CONTO",
-    "loja": "Mercado Livre",
-    "preco": 27,
-    "precoAntigo": 45.9,
-    "cupom": "",
-    "link": "https://meli.la/1mEwQ5b",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5720730262-shorts-linho-masculino-premium-bermuda-mauricinho-praia-_jm",
-    "imagem": "img/b4a89c42a0817b18.jpg",
-    "data": "2026-12-23T22:34:43.822Z"
   }
 ]
