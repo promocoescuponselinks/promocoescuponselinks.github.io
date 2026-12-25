@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08vrp737y",
+    "titulo": "AQUELE UPGRADE NA COZINHA",
+    "loja": "Amazon",
+    "preco": 80.77,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08VRP737Y?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08vrp737y",
+    "imagem": "img/e4e729a784b1eb7b.jpg",
+    "data": "2026-12-25T23:23:53.838Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0dxr7gnwj",
     "titulo": "CORRE, DESPENCOU O IPHONE 16E",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/camiseta-masculina-ess-logo-tee-puma/up/mlbu3448275084",
     "imagem": "img/5958c1df7a14882c.jpg",
     "data": "2026-12-24T12:38:47.245Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-versace-dylan-blue-pour-homme-100ml-masculino/up/mlbu2816936193",
-    "titulo": "DYLAN BLUE É ABSURDO",
-    "loja": "Mercado Livre",
-    "preco": 434,
-    "precoAntigo": 739,
-    "cupom": "MELI8W",
-    "link": "https://meli.la/2SEcG1B",
-    "produto": "https://www.mercadolivre.com.br/perfume-versace-dylan-blue-pour-homme-100ml-masculino/up/mlbu2816936193",
-    "imagem": "img/b4639ea3d6b23069.jpg",
-    "data": "2026-12-24T12:37:17.249Z"
   }
 ]
