@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1420388291/22894207402",
+    "titulo": "VAI CABER TUDINHO NA BOLSA",
+    "loja": "Shopee",
+    "preco": 20.98,
+    "precoAntigo": 59.99,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1420388291/22894207402?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1420388291/22894207402",
+    "imagem": "img/20044154e72aff77.jpg",
+    "data": "2026-12-25T18:56:36.488Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-3-recipientes-vedacao-hermetica-empilhaveis-conservar/up/mlbu4174191113",
     "titulo": "MUITO NECESSÁRIO TÁ?",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005007247038480",
     "imagem": "img/cb6d72675b40b0dc.jpg",
     "data": "2026-12-24T06:06:45.292Z"
-  },
-  {
-    "id": "ae:1005012613833998",
-    "titulo": "Novo Suporte de Celular para Carro, Suporte de Celular GPS Universal Dobrável e Rotativo p",
-    "loja": "AliExpress",
-    "preco": 17.62,
-    "precoAntigo": 35.23,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3xNdMc6",
-    "produto": "ae:1005012613833998",
-    "imagem": "img/1d06e52017deaaf5.jpg",
-    "data": "2026-12-24T04:36:44.246Z"
   }
 ]
