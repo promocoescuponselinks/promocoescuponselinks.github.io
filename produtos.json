@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5431784832-bracelete-prata-de-lei-corrente-de-links-_jm",
+    "titulo": "CORRENTE DA PANDORA MUITO CHAVE",
+    "loja": "Mercado Livre",
+    "preco": 354,
+    "precoAntigo": 709,
+    "cupom": "",
+    "link": "https://meli.la/1tJMUxu",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5431784832-bracelete-prata-de-lei-corrente-de-links-_jm",
+    "imagem": "img/9a74254517ddbd1d.jpg",
+    "data": "2026-12-25T13:50:06.932Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mochila-para-notebook-feminina-expansivel-de-25l-a-40l-com-usb-e-impermeavel/p/mlb75521100",
+    "titulo": "EXPANDE A MOCHILA E LEVA TUDO",
+    "loja": "Mercado Livre",
+    "preco": 63,
+    "precoAntigo": 249,
+    "cupom": "PAGUEMENOS",
+    "link": "https://meli.la/14zax86",
+    "produto": "https://www.mercadolivre.com.br/mochila-para-notebook-feminina-expansivel-de-25l-a-40l-com-usb-e-impermeavel/p/mlb75521100",
+    "imagem": "img/3d7d7656baed9aba.jpg",
+    "data": "2026-12-25T13:47:52.273Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/parafusadeira-furadeira-potente-sem-fio-12v-com-bateria/up/mlbu5860125246",
     "titulo": "TEM PRATELEIRA TORTA NA SUA CASA?",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/vittak-conjunto-3-bowls-de-inox-com-tampas-plasticas-utensilios-de-cozinha-tamanhos-variados/p/mlb41344552",
     "imagem": "img/cb7059245c45056a.jpg",
     "data": "2026-12-23T19:53:58.318Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-feminino-technos-elegance-boutique-2036mlws4p/up/mlbu2911432083",
-    "titulo": "PRESENTE PRA VOCÊ MESMA, SEM CULPA",
-    "loja": "Mercado Livre",
-    "preco": 299,
-    "precoAntigo": 455,
-    "cupom": "",
-    "link": "https://meli.la/2aH8nw4",
-    "produto": "https://www.mercadolivre.com.br/relogio-feminino-technos-elegance-boutique-2036mlws4p/up/mlbu2911432083",
-    "imagem": "img/d879e6226c05cafb.jpg",
-    "data": "2026-12-23T19:52:44.871Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/base-carregamento-do-dualsense-playstation/dp/b09jh4pd8q",
-    "titulo": "SÓ FALTA O PS5 AGORA",
-    "loja": "Amazon",
-    "preco": 179,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09JH4PD8Q?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/base-carregamento-do-dualsense-playstation/dp/b09jh4pd8q",
-    "imagem": "img/d9e7179beecdaec2.jpg",
-    "data": "2026-12-23T19:52:28.843Z"
   }
 ]
