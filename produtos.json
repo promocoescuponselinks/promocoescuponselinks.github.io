@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5755227986-tnis-new-balance-fuelcell-rebel-v5-masculino-_jm",
+    "titulo": "PARA OS CORREDORES DO GRUPO",
+    "loja": "Mercado Livre",
+    "preco": 583,
+    "precoAntigo": 1099,
+    "cupom": "",
+    "link": "https://meli.la/2gQ2Bdc",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5755227986-tnis-new-balance-fuelcell-rebel-v5-masculino-_jm",
+    "imagem": "img/a5b7c1976539fb7c.jpg",
+    "data": "2026-12-25T22:45:38.344Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-4503618635-teclado-mecnico-redragon-fizz-rgb-qwerty-blue-k617-preto-portugus-brasil-_jm",
     "titulo": "TECLADO ESTILOSO PRA DISCUTIR NO CHAT",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/piscina-inflavel-redonda-2500-litros-pvc-244-x-244m-kit-reparo-valvula-drenagem-wiki-maxi-toys/p/mlb82683586",
     "imagem": "img/e611f0792358a072.jpg",
     "data": "2026-12-24T12:32:47.678Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08czw8h1l",
-    "titulo": "DÁ PRA IMPRIMIR MUITO COMPROVANTE DE RESIDÊNCIA",
-    "loja": "Amazon",
-    "preco": 18,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08CZW8H1L?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08czw8h1l",
-    "imagem": "img/45237566e8c30867.jpg",
-    "data": "2026-12-24T12:31:18.564Z"
   }
 ]
