@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/extensao-eletrica-30mts-3-tomadas-20a-10a-bivolt-reforcada-preto-127220v/p/mlb68929894",
+    "titulo": "SALVA DEMAIS QUEM TEM POUCA TOMADA",
+    "loja": "Mercado Livre",
+    "preco": 44.98,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1TMWdWM",
+    "produto": "https://www.mercadolivre.com.br/extensao-eletrica-30mts-3-tomadas-20a-10a-bivolt-reforcada-preto-127220v/p/mlb68929894",
+    "imagem": "img/979cdf8bd6678191.jpg",
+    "data": "2026-12-25T18:02:34.007Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/oculos-de-sol-redondo-masculino-feminino-premium-luxo-old-uv/up/mlbu4847076445",
+    "titulo": "OLD MONEY PRA FICAR NO ESTILO",
+    "loja": "Mercado Livre",
+    "preco": 63,
+    "precoAntigo": 109,
+    "cupom": "FORTUNAPRAIA",
+    "link": "https://meli.la/2Zy7zBe",
+    "produto": "https://www.mercadolivre.com.br/oculos-de-sol-redondo-masculino-feminino-premium-luxo-old-uv/up/mlbu4847076445",
+    "imagem": "img/89ebbb10a3884916.jpg",
+    "data": "2026-12-25T18:01:22.468Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07xqr2wnz",
+    "titulo": "CALOR TÁ INSUPORTÁVEL, ALGUÉM CONCORDA?",
+    "loja": "Amazon",
+    "preco": 318,
+    "precoAntigo": 599,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07XQR2WNZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07xqr2wnz",
+    "imagem": "img/47d3614fc0448c0e.jpg",
+    "data": "2026-12-25T17:56:08.807Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tomada-dupla-de-parede-com-usb-e-usb-c-10a-bivolt-branca-duxecom/p/mlb70039008",
     "titulo": "PRA QUEM COMPRA CELULAR SEM CARREGADOR",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/torneira-de-cozinha-de-parede-flexivel-gourmet-pia-metal/up/mlbu1410396115",
     "imagem": "img/cc61776d286b9697.jpg",
     "data": "2026-12-24T00:44:44.213Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5147251938-kit-9-pares-meias-puma-soquete-cano-curto-sapatilha-original-_jm",
-    "titulo": "KIT 9 MEIAS PUMA INVISÍVEIS PRA NÃO ANDAR COM MEIA CHULÉZENTA",
-    "loja": "Mercado Livre",
-    "preco": 124,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/12HJsnW",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5147251938-kit-9-pares-meias-puma-soquete-cano-curto-sapatilha-original-_jm",
-    "imagem": "img/1f27b0c17f60dab2.jpg",
-    "data": "2026-12-24T00:34:44.149Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/conjunto-kit-6-organizadores-geladeira-transparente-hermetico-escorredor-cesto-frutas-alimentos-verduras-legumes-dasv/p/mlb70368513",
-    "titulo": "GELADEIRA BAGUNÇADA NÃO PODE",
-    "loja": "Mercado Livre",
-    "preco": 62.79,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1dMHG76",
-    "produto": "https://www.mercadolivre.com.br/conjunto-kit-6-organizadores-geladeira-transparente-hermetico-escorredor-cesto-frutas-alimentos-verduras-legumes-dasv/p/mlb70368513",
-    "imagem": "img/3ab69177937a4158.jpg",
-    "data": "2026-12-24T00:27:45.359Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4592320910-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-_jm",
-    "titulo": "4 CAMISAS DRY-FIT DA SANDRINI POR MENOS DE 20 REAIS CADA",
-    "loja": "Mercado Livre",
-    "preco": 135.41,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/14YrUd1",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4592320910-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada-_jm",
-    "imagem": "img/e2752ab7688b6fe4.jpg",
-    "data": "2026-12-24T00:24:44.224Z"
   }
 ]
