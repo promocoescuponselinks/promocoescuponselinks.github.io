@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b097kqwjkz",
+    "titulo": "DE UM DESCANSO PRA COLHER DE PAU",
+    "loja": "Amazon",
+    "preco": 119.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B097KQWJKZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b097kqwjkz",
+    "imagem": "img/58a2ec11ecb2c1bd.jpg",
+    "data": "2026-12-25T19:10:23.690Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1420388291/22894207402",
     "titulo": "VAI CABER TUDINHO NA BOLSA",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005012058461660",
     "imagem": "img/f72aa5446d8c4728.jpg",
     "data": "2026-12-24T07:36:44.772Z"
-  },
-  {
-    "id": "ae:1005007247038480",
-    "titulo": "Mouse Sem Fio VXE Dragonfly R1 com Sensor PAW3395, Nordic 52840, Mouse para Jogos 2KHz FPS",
-    "loja": "AliExpress",
-    "preco": 93.82,
-    "precoAntigo": 221.7,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4oJlJ50",
-    "produto": "ae:1005007247038480",
-    "imagem": "img/cb6d72675b40b0dc.jpg",
-    "data": "2026-12-24T06:06:45.292Z"
   }
 ]
