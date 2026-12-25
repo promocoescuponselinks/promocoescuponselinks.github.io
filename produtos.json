@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/maquina-de-corte-black-titanium-t923-9-em-1-gama-full/p/mlb44808921",
+    "titulo": "APARA A BARBA E O CABELO EM CASA",
+    "loja": "Mercado Livre",
+    "preco": 99,
+    "precoAntigo": 189,
+    "cupom": "",
+    "link": "https://meli.la/2jJw8dk",
+    "produto": "https://www.mercadolivre.com.br/maquina-de-corte-black-titanium-t923-9-em-1-gama-full/p/mlb44808921",
+    "imagem": "img/11ed635d8af1ebad.jpg",
+    "data": "2026-12-25T19:38:08.060Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/gp/product/b07g56xf47",
+    "titulo": "CUIDADO COM AS ESFERAS DO DRAGÃO",
+    "loja": "Amazon",
+    "preco": 76,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07G56XF47?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b07g56xf47",
+    "imagem": "img/898101846dc2b076.jpg",
+    "data": "2026-12-25T19:37:23.254Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5471819554-kit-3-camisa-proteco-uv-masculina-segunda-pele-sol-_jm",
     "titulo": "PRA NÃO TORRAR NO SOL",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/collagen-renew-sabor-maca-verde-nutrify-300g/p/mlb23059265",
     "imagem": "img/dd73f1f9e5ffff22.jpg",
     "data": "2026-12-24T10:34:33.041Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/852104093/18299731173",
-    "titulo": "SEU LOIRO MERECE MAIS RESPEITO",
-    "loja": "Shopee",
-    "preco": 19.99,
-    "precoAntigo": 39.98,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/852104093/18299731173?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/852104093/18299731173",
-    "imagem": "img/628e46af19ca83fc.jpg",
-    "data": "2026-12-24T10:10:44.085Z"
-  },
-  {
-    "id": "ae:1005011827502455",
-    "titulo": "Óculos Inteligentes 4K 8MP 2026 para Homens e Mulheres com Câmera HD, Tradução em Mais de ",
-    "loja": "AliExpress",
-    "preco": 277.99,
-    "precoAntigo": 684.51,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3JU0MIQ",
-    "produto": "ae:1005011827502455",
-    "imagem": "img/adc3f9d97e2115e4.jpg",
-    "data": "2026-12-24T09:06:45.079Z"
   }
 ]
