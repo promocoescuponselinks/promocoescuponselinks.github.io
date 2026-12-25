@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1257468988/23793067162",
+    "titulo": "BAIXOU DE VERDADE",
+    "loja": "Shopee",
+    "preco": 9.99,
+    "precoAntigo": 27,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1257468988/23793067162?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1257468988/23793067162",
+    "imagem": "img/0ab6b907f8c4f8dc.jpg",
+    "data": "2026-12-25T13:10:37.374Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1304513381/58212701044",
     "titulo": "TÁ DADO",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005006678116483",
     "imagem": "img/b41110a2441f5887.jpg",
     "data": "2026-12-23T19:36:44.334Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-beta-alanina-formula-avancada-para-treinos-de-alta-intensidade-com-zero-carboidrato-150g/p/mlb25814237",
-    "titulo": "CREATINA E OUTRAS PARADAS",
-    "loja": "Mercado Livre",
-    "preco": 23,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/1x7arx3",
-    "produto": "https://www.mercadolivre.com.br/creatina-beta-alanina-formula-avancada-para-treinos-de-alta-intensidade-com-zero-carboidrato-150g/p/mlb25814237",
-    "imagem": "img/e3bbba96d202c997.jpg",
-    "data": "2026-12-23T19:32:13.218Z"
   }
 ]
