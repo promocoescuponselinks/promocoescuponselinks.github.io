@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/product/b08khr5b5y",
+    "titulo": "QUASE UM KG DE FELICIDADE",
+    "loja": "Amazon",
+    "preco": 16.1,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08KHR5B5Y?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b08khr5b5y",
+    "imagem": "img/9443f28f0ff05398.jpg",
+    "data": "2026-12-25T21:53:08.515Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/balanca-digital-de-vidro-good-deals-ate-180kg-portatil-corporal/p/mlb62060315",
+    "titulo": "PRA VC VER O ESTRAGO QUE A CEIA FEZ",
+    "loja": "Mercado Livre",
+    "preco": 32.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2uV675o",
+    "produto": "https://www.mercadolivre.com.br/balanca-digital-de-vidro-good-deals-ate-180kg-portatil-corporal/p/mlb62060315",
+    "imagem": "img/21e565e4b1c08f7d.jpg",
+    "data": "2026-12-25T21:47:08.373Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5205067645-bolsa-feminina-baguete-verniz-ombro-e-mo-alca-ajustavel-_jm",
     "titulo": "CABE MUITA COISA AQUI DENTRO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/2-body-splash-ayra-amber-royale-100ml-by-primacial/p/mlb79510878",
     "imagem": "img/3270d1c39328a9f5.jpg",
     "data": "2026-12-24T12:09:32.915Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-qix-combat-3-rts-vulcan-original-todas-as-cores-nf/up/mlbu5035563621",
-    "titulo": "PISA FORTE QUE O ROLÊ É LONGO",
-    "loja": "Mercado Livre",
-    "preco": 154,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1M1Sg5i",
-    "produto": "https://www.mercadolivre.com.br/tenis-qix-combat-3-rts-vulcan-original-todas-as-cores-nf/up/mlbu5035563621",
-    "imagem": "img/a93d4db013785f83.jpg",
-    "data": "2026-12-24T12:04:33.137Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/celular-smartphone-realme-c73-256gb-8gb-ram-dual-sim-120hz-6000mah-verde/p/mlb62149637",
-    "titulo": "AINDA APAGA FOTO PRA TIRAR OUTRA?",
-    "loja": "Mercado Livre",
-    "preco": 1139.05,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2fnsBzA",
-    "produto": "https://www.mercadolivre.com.br/celular-smartphone-realme-c73-256gb-8gb-ram-dual-sim-120hz-6000mah-verde/p/mlb62149637",
-    "imagem": "img/fcfd35dcfcb172ce.jpg",
-    "data": "2026-12-24T11:58:33.238Z"
   }
 ]
