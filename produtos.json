@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1304513381/58212701044",
+    "titulo": "TÁ DADO",
+    "loja": "Shopee",
+    "preco": 94.91,
+    "precoAntigo": 126,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1304513381/58212701044?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1304513381/58212701044",
+    "imagem": "img/9001330da0d52a8c.jpg",
+    "data": "2026-12-25T13:02:37.006Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1827648380/58212968577",
     "titulo": "ESSE PREÇO TÁ CERTO",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/creatina-beta-alanina-formula-avancada-para-treinos-de-alta-intensidade-com-zero-carboidrato-150g/p/mlb25814237",
     "imagem": "img/e3bbba96d202c997.jpg",
     "data": "2026-12-23T19:32:13.218Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/suplemento-em-po-darkness-pre-treino-evora-sabor-bloody-berry-x-300g/p/mlb52932080",
-    "titulo": "PRA CHEGAR NO TREINO EXALANDO ENERGIA",
-    "loja": "Mercado Livre",
-    "preco": 75,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/15nXNxA",
-    "produto": "https://www.mercadolivre.com.br/suplemento-em-po-darkness-pre-treino-evora-sabor-bloody-berry-x-300g/p/mlb52932080",
-    "imagem": "img/f12b5f060b236efc.jpg",
-    "data": "2026-12-23T19:29:13.185Z"
   }
 ]
