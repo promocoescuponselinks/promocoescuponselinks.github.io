@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1608214292/58220942487",
+    "titulo": "ESSE TÁ VALENDO",
+    "loja": "Shopee",
+    "preco": 113,
+    "precoAntigo": 150,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1608214292/58220942487?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1608214292/58220942487",
+    "imagem": "img/aa3cc8081097a101.jpg",
+    "data": "2026-12-25T11:36:37.240Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1633658056/58266166128",
     "titulo": "BAIXOU DE VERDADE",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fones-de-ouvido-inova-bluetooth-60-esportivo-gancho-open-ear-ows-com-driver-de-12mm-som-em-alta-definicao-e-botao-toque-inteligente-rosa/p/mlb80322058",
     "imagem": "img/a05aaeb63b26f242.jpg",
     "data": "2026-12-23T19:22:43.749Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/geladeira-duplex-philco-inverter-prf45a/dp/b0gx6yj16j",
-    "titulo": "DUPLEX DE 458L DA PHILCO NO PREÇÃO",
-    "loja": "Amazon",
-    "preco": 2887,
-    "precoAntigo": 4450,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GX6YJ16J?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/geladeira-duplex-philco-inverter-prf45a/dp/b0gx6yj16j",
-    "imagem": "img/8ae71bb878aa6be1.jpg",
-    "data": "2026-12-23T19:18:45.411Z"
   }
 ]
