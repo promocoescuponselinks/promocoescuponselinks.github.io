@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005006863847501",
+    "titulo": "Suporte de Anel MagSafe para Celular, Compatível com Ímãs MagSafe, Acessórios para iPhone ",
+    "loja": "AliExpress",
+    "preco": 44.89,
+    "precoAntigo": 93.52,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3JVbti2",
+    "produto": "ae:1005006863847501",
+    "imagem": "img/c36c78da9833e42e.jpg",
+    "data": "2026-12-26T00:24:33.905Z"
+  },
+  {
     "id": "https://www.amazon.com.br/chiclete-trident-xgamers-framboesa-lim%c3%a3o/dp/b0dxr1m87b",
     "titulo": "APENAS PARA GAMERS",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-mulher-mizuno-wave-creation-20-envio-rapido-macio/up/mlbu6109879893",
     "imagem": "img/b7bc8d546d7905bc.jpg",
     "data": "2026-12-24T12:44:33.383Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/guarda-sol-gigante-180m-uv-praia-piscina-sallumshop-verao/up/mlbu3773622194",
-    "titulo": "PRA NÃO PRECISAR ALUGAR NA PRAIA",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/17LvUzc",
-    "produto": "https://www.mercadolivre.com.br/guarda-sol-gigante-180m-uv-praia-piscina-sallumshop-verao/up/mlbu3773622194",
-    "imagem": "img/34e553eeba2fbbe9.jpg",
-    "data": "2026-12-24T12:43:17.527Z"
   }
 ]
