@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/chiclete-trident-xgamers-framboesa-lim%c3%a3o/dp/b0dxr1m87b",
+    "titulo": "APENAS PARA GAMERS",
+    "loja": "Amazon",
+    "preco": 46.22,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DXR1M87B?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/chiclete-trident-xgamers-framboesa-lim%c3%a3o/dp/b0dxr1m87b",
+    "imagem": "img/e1f2aab239b2df18.jpg",
+    "data": "2026-12-26T00:11:54.221Z"
+  },
+  {
     "id": "https://www.amazon.com.br/principia-hidratante-manteiga-glicerina-niacinamida/dp/b0fbdlylsz",
     "titulo": "DEIXA QUE O URUBU CUIDA DA SUA PELE",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/guarda-sol-gigante-180m-uv-praia-piscina-sallumshop-verao/up/mlbu3773622194",
     "imagem": "img/34e553eeba2fbbe9.jpg",
     "data": "2026-12-24T12:43:17.527Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3829128793-bermuda-masculina-2-em-1-dry-fit-academia-slim-_jm",
-    "titulo": "BERMA PROS CORREDORES",
-    "loja": "Mercado Livre",
-    "preco": 32,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/2Bvk3iL",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3829128793-bermuda-masculina-2-em-1-dry-fit-academia-slim-_jm",
-    "imagem": "img/62de16d708991e8d.jpg",
-    "data": "2026-12-24T12:41:47.806Z"
   }
 ]
