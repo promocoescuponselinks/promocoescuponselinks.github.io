@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gvpby2hm",
+    "titulo": "NOTEBOOK PRA TRABALHAR E ASSISTIR SÉRIE",
+    "loja": "Amazon",
+    "preco": 3291,
+    "precoAntigo": 4899,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GVPBY2HM?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gvpby2hm",
+    "imagem": "img/0870f0865d3d46e5.jpg",
+    "data": "2026-12-26T13:52:27.357Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-2178289241-camisa-termica-voker-academia-proteco-solar-uv-dry-fit-_jm",
+    "titulo": "BÁSICA DA VOKER PRA ACADEMIA",
+    "loja": "Mercado Livre",
+    "preco": 33,
+    "precoAntigo": 49,
+    "cupom": "",
+    "link": "https://meli.la/1S3CD4w",
+    "produto": "https://produto.mercadolivre.com.br/mlb-2178289241-camisa-termica-voker-academia-proteco-solar-uv-dry-fit-_jm",
+    "imagem": "img/e878fd38e5c48157.jpg",
+    "data": "2026-12-26T13:44:55.796Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3903949625-macaquinho-short-saia-curto-vestido-vero-soltinho-duna-moda-_jm",
     "titulo": "MACAQUINHO SOLTINHO PRO CALOR, SAIU 47",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-rasasi-hawas-kobra-masculino-edp-100ml/up/mlbu3906904820",
     "imagem": "img/bbe24863d8dd0603.jpg",
     "data": "2026-12-24T15:14:02.903Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1473758753-kit-10-cuecas-boxer-lupo-algodo-confortavel-box-original-_jm",
-    "titulo": "LUPO É QUALIDADE SUPREMA",
-    "loja": "Mercado Livre",
-    "preco": 149,
-    "precoAntigo": 449,
-    "cupom": "MELI8J",
-    "link": "https://meli.la/2HHHc95",
-    "produto": "https://produto.mercadolivre.com.br/mlb-1473758753-kit-10-cuecas-boxer-lupo-algodo-confortavel-box-original-_jm",
-    "imagem": "img/830b6a88587990f0.jpg",
-    "data": "2026-12-24T15:12:33.044Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-body-splash-masculino-barbarius-enigma-midtown-200ml/up/mlbu3900232147",
-    "titulo": "BORRIFA E SAI DE CASA PRONTO",
-    "loja": "Mercado Livre",
-    "preco": 100,
-    "precoAntigo": 140,
-    "cupom": "",
-    "link": "https://meli.la/2uCb3Wh",
-    "produto": "https://www.mercadolivre.com.br/kit-body-splash-masculino-barbarius-enigma-midtown-200ml/up/mlbu3900232147",
-    "imagem": "img/dd8ac1953b47e9c4.jpg",
-    "data": "2026-12-24T15:10:33.158Z"
   }
 ]
