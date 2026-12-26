@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005013255475752",
+    "titulo": "Luz de LED Neon para Interior de Carro, Iluminação Ambiente para os Pés, para Tesla, Contr",
+    "loja": "AliExpress",
+    "preco": 39.69,
+    "precoAntigo": 79.32,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4aycagE",
+    "produto": "ae:1005013255475752",
+    "imagem": "img/ed1a3e637b0f3646.jpg",
+    "data": "2026-12-26T09:24:36.642Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/756505357/23792358483",
     "titulo": "HABEMUS LUZ",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0bt4yzzkk",
     "imagem": "img/878ca1a4ff28faf5.jpg",
     "data": "2026-12-24T13:34:17.920Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0d71hd612",
-    "titulo": "O PROJETINHO NÃO PODE PARAR",
-    "loja": "Amazon",
-    "preco": 42.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0D71HD612?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0d71hd612",
-    "imagem": "img/3f8a69cb1d8a7730.jpg",
-    "data": "2026-12-24T13:32:03.052Z"
   }
 ]
