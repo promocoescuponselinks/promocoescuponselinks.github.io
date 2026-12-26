@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/756505357/23792358483",
+    "titulo": "HABEMUS LUZ",
+    "loja": "Shopee",
+    "preco": 21.99,
+    "precoAntigo": 49.98,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/756505357/23792358483?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/756505357/23792358483",
+    "imagem": "img/2530fcde89f9fa50.jpg",
+    "data": "2026-12-26T08:56:37.994Z"
+  },
+  {
     "id": "ae:1005007306738110",
     "titulo": "Pulseira esportiva para apple watch band 45mm 49mm 44mm 40mm 41mm 42mm pulseira de silicon",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0d71hd612",
     "imagem": "img/3f8a69cb1d8a7730.jpg",
     "data": "2026-12-24T13:32:03.052Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cj9z5v7l",
-    "titulo": "CAFÉ DA MANHÃ COM BARULHINHO BOM",
-    "loja": "Amazon",
-    "preco": 18,
-    "precoAntigo": 26,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CJ9Z5V7L?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cj9z5v7l",
-    "imagem": "img/f873c975f701aa3e.jpg",
-    "data": "2026-12-24T13:25:18.989Z"
   }
 ]
