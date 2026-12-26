@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3903949625-macaquinho-short-saia-curto-vestido-vero-soltinho-duna-moda-_jm",
+    "titulo": "MACAQUINHO SOLTINHO PRO CALOR, SAIU 47",
+    "loja": "Mercado Livre",
+    "preco": 47,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/1jVkZyL",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3903949625-macaquinho-short-saia-curto-vestido-vero-soltinho-duna-moda-_jm",
+    "imagem": "img/16b072ff42d9e099.jpg",
+    "data": "2026-12-26T13:41:10.964Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/amaciante-concentrado-puro-cuidado-comfort/dp/b07dvm8yhq",
+    "titulo": "TEM QUE SER MALUCO PRA COMPRAR NO MERCADO",
+    "loja": "Amazon",
+    "preco": 16.14,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DVM8YHQ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/amaciante-concentrado-puro-cuidado-comfort/dp/b07dvm8yhq",
+    "imagem": "img/cee01bbe91c34574.jpg",
+    "data": "2026-12-26T13:40:26.500Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/colonia-club-6-fever-95ml-eudora/p/mlb38429728",
+    "titulo": "PERFUME DE RESPEITO",
+    "loja": "Mercado Livre",
+    "preco": 98,
+    "precoAntigo": 131,
+    "cupom": "",
+    "link": "https://meli.la/1JMXLn9",
+    "produto": "https://www.mercadolivre.com.br/colonia-club-6-fever-95ml-eudora/p/mlb38429728",
+    "imagem": "img/f95634f38b2cc041.jpg",
+    "data": "2026-12-26T13:36:34.994Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tabua-em-bambu-grande-para-churrasco-cozinha-carnes-e-legumes-com-alca-inox/p/mlb73897284",
     "titulo": "PEGA LOGO CARA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-body-splash-masculino-barbarius-enigma-midtown-200ml/up/mlbu3900232147",
     "imagem": "img/dd8ac1953b47e9c4.jpg",
     "data": "2026-12-24T15:10:33.158Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/eudora-lyra-colonia-75ml/p/mlb63689591",
-    "titulo": "BORRIFA ANTES DE SAIR DE CASA",
-    "loja": "Mercado Livre",
-    "preco": 107,
-    "precoAntigo": 169,
-    "cupom": "",
-    "link": "https://meli.la/1WuVpnY",
-    "produto": "https://www.mercadolivre.com.br/eudora-lyra-colonia-75ml/p/mlb63689591",
-    "imagem": "img/49e1f91a31d76497.jpg",
-    "data": "2026-12-24T15:04:33.032Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pulverizador-eletrico-recarregavel-alta-pressao-ideal-para-lavagem-automotiva-limpeza-jardim-hibrido-cor-preto/p/mlb75662195",
-    "titulo": "SUA PLANTA MERECE ESSE CARINHO",
-    "loja": "Mercado Livre",
-    "preco": 110,
-    "precoAntigo": 299.98,
-    "cupom": "",
-    "link": "https://meli.la/23ThcAS",
-    "produto": "https://www.mercadolivre.com.br/pulverizador-eletrico-recarregavel-alta-pressao-ideal-para-lavagem-automotiva-limpeza-jardim-hibrido-cor-preto/p/mlb75662195",
-    "imagem": "img/66d2c49aef8692a8.jpg",
-    "data": "2026-12-24T15:02:33.408Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-copos-termicos-inox-display-digital-temperatura-agua/up/mlbu5959861284",
-    "titulo": "O COPO AVISA SE TÁ MUITO QUENTE",
-    "loja": "Mercado Livre",
-    "preco": 68,
-    "precoAntigo": 120,
-    "cupom": "",
-    "link": "https://meli.la/279vrcq",
-    "produto": "https://www.mercadolivre.com.br/kit-2-copos-termicos-inox-display-digital-temperatura-agua/up/mlbu5959861284",
-    "imagem": "img/27c2260fc1c56165.jpg",
-    "data": "2026-12-24T15:01:20.378Z"
   }
 ]
