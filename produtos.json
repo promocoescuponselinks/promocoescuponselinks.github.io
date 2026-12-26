@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/gp/product/b09b14nmhs",
+    "titulo": "SEU MELHOR AMIGO NO VERÃO",
+    "loja": "Amazon",
+    "preco": 173.29,
+    "precoAntigo": null,
+    "cupom": "VENTILAR10",
+    "link": "https://www.amazon.com.br/dp/B09B14NMHS?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b09b14nmhs",
+    "imagem": "img/35bb22851a9b051d.jpg",
+    "data": "2026-12-26T17:29:57.072Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-10-refletor-led-300w-holofote-bivolt-ip67-externas-6500k/up/mlbu3326919070",
     "titulo": "ESSA É PRA ILUMINAR A RUA TODA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-casual-street-polo-wear/up/mlbu3967531600",
     "imagem": "img/56332b94a76e89a8.jpg",
     "data": "2026-12-24T18:43:19.001Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/philips-barbeador-eletrico-serie-1000-com-cabecas-flutuantes-3d-barbear-rapido-e-confortavel-laminas-powercut-uso-seco-e-molhado-35-min-sem-fio-s188200/p/mlb61086590",
-    "titulo": "PRECINHO NESSE PHILIPS",
-    "loja": "Mercado Livre",
-    "preco": 158,
-    "precoAntigo": null,
-    "cupom": "MELIWE",
-    "link": "https://meli.la/2L79Gs8",
-    "produto": "https://www.mercadolivre.com.br/philips-barbeador-eletrico-serie-1000-com-cabecas-flutuantes-3d-barbear-rapido-e-confortavel-laminas-powercut-uso-seco-e-molhado-35-min-sem-fio-s188200/p/mlb61086590",
-    "imagem": "img/c57a4d273957a7b0.jpg",
-    "data": "2026-12-24T18:41:04.129Z"
   }
 ]
