@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/lg-xboom-go-xg8t-ilumina%c3%a7%c3%a3o/dp/b0ctrxp4vh",
+    "titulo": "SÓ CUIDADO COM A MULTA",
+    "loja": "Amazon",
+    "preco": 597.65,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CTRXP4VH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/lg-xboom-go-xg8t-ilumina%c3%a7%c3%a3o/dp/b0ctrxp4vh",
+    "imagem": "img/7f703d9a0c45e759.jpg",
+    "data": "2026-12-26T20:37:27.986Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/micro-ondas-20l-prata-porta-espelhada-mastercook-midea/p/mlb53782017",
+    "titulo": "O ELETRO-DOMÉSTICO MAIS IMPORTANTE DA COZINHA",
+    "loja": "Mercado Livre",
+    "preco": 464.55,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1XQoXuv",
+    "produto": "https://www.mercadolivre.com.br/micro-ondas-20l-prata-porta-espelhada-mastercook-midea/p/mlb53782017",
+    "imagem": "img/3916a56bad92c821.jpg",
+    "data": "2026-12-26T20:35:12.004Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/conjunto-6-copos-370ml-e-1-jarra-15l-daisy-cristal-wolff-incolor/p/mlb69612141",
     "titulo": "VAI FICAR ATÉ MAIS GOSTOSO DE TOMAR SUCO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3892292553-arandela-slim-preto-lmpada-led-inclusa-externa-friso-foco-_jm",
     "imagem": "img/1e570131c2177cc6.jpg",
     "data": "2026-12-24T21:06:35.708Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5709835758-calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf-_jm",
-    "titulo": "ESSA CALÇA É TENDÊNCIA",
-    "loja": "Mercado Livre",
-    "preco": 41,
-    "precoAntigo": 67,
-    "cupom": "",
-    "link": "https://meli.la/23EuW7J",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5709835758-calca-jeans-cargo-masculina-streetwear-cinza-grafite-nf-_jm",
-    "imagem": "img/af51fa4d0d3ec9cb.jpg",
-    "data": "2026-12-24T21:05:04.623Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-mini-umidificador-de-ar-egg-ultrassonico-difusor-aromatizador-de-ambientes-5-essencias-20ml-branco/p/mlb83855804",
-    "titulo": "DEIXA O QUARTO CHEIRANDO BEM",
-    "loja": "Mercado Livre",
-    "preco": 33,
-    "precoAntigo": 62,
-    "cupom": "",
-    "link": "https://meli.la/2whakjU",
-    "produto": "https://www.mercadolivre.com.br/kit-mini-umidificador-de-ar-egg-ultrassonico-difusor-aromatizador-de-ambientes-5-essencias-20ml-branco/p/mlb83855804",
-    "imagem": "img/682cf0790dce7fe4.jpg",
-    "data": "2026-12-24T20:55:19.838Z"
   }
 ]
