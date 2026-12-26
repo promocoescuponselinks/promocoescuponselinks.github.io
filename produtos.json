@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1045085918/23798710869",
+    "titulo": "PRA FICAR GATÍSSIMA PRO ROLÊ",
+    "loja": "Shopee",
+    "preco": 10.99,
+    "precoAntigo": 22.43,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1045085918/23798710869?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1045085918/23798710869",
+    "imagem": "img/5c1efb240a09ba89.jpg",
+    "data": "2026-12-26T02:02:44.608Z"
+  },
+  {
+    "id": "ae:1005012524162015",
+    "titulo": "Mouse Gamer Sem Fio KYSONA Jupiter X Ultra PAW3950 8000Hz 54L15 MCU Fibra de Carbono Compo",
+    "loja": "AliExpress",
+    "preco": 259.66,
+    "precoAntigo": 597.96,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c2QwYNVo",
+    "produto": "ae:1005012524162015",
+    "imagem": "img/68f5282bae0c2277.jpg",
+    "data": "2026-12-26T01:54:34.253Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cafeteira-eletrica-15-xicaras-elgin-coffee-break-preta/p/mlb40210437",
     "titulo": "NÃO DA PRA VIVER A VIDA ADULTA SEM CAFÉ",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/smart-tv-hisense-4k-50-polegadas-50qd6sf-hi-qled/p/mlb2122463891",
     "imagem": "img/8bb7d7ed0f27ecfd.jpg",
     "data": "2026-12-24T13:00:33.354Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/proteina-dark-lab-one-whey-em-po-sabor-baunilha-x-900g/p/mlb26212139",
-    "titulo": "DARK LAB DE ÓTIMO CxB",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/2j3TNLn",
-    "produto": "https://www.mercadolivre.com.br/proteina-dark-lab-one-whey-em-po-sabor-baunilha-x-900g/p/mlb26212139",
-    "imagem": "img/0524ebe54e28cc88.jpg",
-    "data": "2026-12-24T12:56:02.756Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camisa-termica-masculina-segunda-pele-protecao-solar-uv50-/up/mlbu5630698250",
-    "titulo": "TÁ BARATO SE PROTEGER DO SOL",
-    "loja": "Mercado Livre",
-    "preco": 22,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://meli.la/1Awp5ed",
-    "produto": "https://www.mercadolivre.com.br/camisa-termica-masculina-segunda-pele-protecao-solar-uv50-/up/mlbu5630698250",
-    "imagem": "img/0e05949d9e32443c.jpg",
-    "data": "2026-12-24T12:52:17.563Z"
   }
 ]
