@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/412425678/18199392788",
+    "titulo": "DEU ATÉ VONTADE DE LAVAR LOUÇA AGR",
+    "loja": "Shopee",
+    "preco": 69.89,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/412425678/18199392788?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/412425678/18199392788",
+    "imagem": "img/5b0a802cfad0a1f8.jpg",
+    "data": "2026-12-26T10:26:36.277Z"
+  },
+  {
     "id": "ae:1005013255475752",
     "titulo": "Luz de LED Neon para Interior de Carro, Iluminação Ambiente para os Pés, para Tesla, Contr",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5877188254-kit-3-shorts-2-em-1-masculino-de-compresso-corrida-academia-_jm",
     "imagem": "img/878cadff1e4b7b1f.jpg",
     "data": "2026-12-24T13:35:47.742Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bt4yzzkk",
-    "titulo": "PRA VC NÃO DERRETER NESSE CALOR",
-    "loja": "Amazon",
-    "preco": 189.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BT4YZZKK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bt4yzzkk",
-    "imagem": "img/878ca1a4ff28faf5.jpg",
-    "data": "2026-12-24T13:34:17.920Z"
   }
 ]
