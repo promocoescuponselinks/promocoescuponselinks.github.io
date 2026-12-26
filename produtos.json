@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gvgn7jvj",
+    "titulo": "MARMITA GELADA NO ALMOÇO NUNCA MAIS",
+    "loja": "Amazon",
+    "preco": 25,
+    "precoAntigo": 47,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GVGN7JVJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gvgn7jvj",
+    "imagem": "img/8ec375f68b314770.jpg",
+    "data": "2026-12-26T22:05:15.066Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3609126319-edredom-casal-queen-400-fios-dupla-face-grosso-hotel-oferta-_jm",
     "titulo": "EDREDOM QUEEN PRA DORMIR E RONCAR A NOITE TODA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005007805694170",
     "imagem": "img/7433e1602763d523.jpg",
     "data": "2026-12-24T21:24:33.723Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1495626487/22393835081",
-    "titulo": "PISO RISCADO NÃO É DECORAÇÃO, VC SABE",
-    "loja": "Shopee",
-    "preco": 29.99,
-    "precoAntigo": 69.74,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1495626487/22393835081?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1495626487/22393835081",
-    "imagem": "img/640a5f25f110469f.jpg",
-    "data": "2026-12-24T21:20:36.585Z"
   }
 ]
