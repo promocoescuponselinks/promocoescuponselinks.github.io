@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tinta-acrilica-economica-36l-qualyvinil-galao-cores-branco-fosco/p/mlb76155549",
+    "titulo": "FIM DE SEMANA DE PINTAR PAREDE",
+    "loja": "Mercado Livre",
+    "preco": 36,
+    "precoAntigo": 52,
+    "cupom": "",
+    "link": "https://meli.la/1emx5c6",
+    "produto": "https://www.mercadolivre.com.br/tinta-acrilica-economica-36l-qualyvinil-galao-cores-branco-fosco/p/mlb76155549",
+    "imagem": "img/45905b0d9d13b462.jpg",
+    "data": "2026-12-26T19:39:42.187Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/ballantines-whisky-finest-1l/dp/b01erttv5o",
+    "titulo": "PRA FECHAR O ANO COM CHAVE DE OURO",
+    "loja": "Amazon",
+    "preco": 64.24,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B01ERTTV5O?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/ballantines-whisky-finest-1l/dp/b01erttv5o",
+    "imagem": "img/f8f7c5a14fc03ee2.jpg",
+    "data": "2026-12-26T19:37:27.357Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-3-bermudas-dry-fit-de-alto-padrao-para-academia-premium/up/mlbu5442786804",
     "titulo": "ESSAS BERMAS SÃO BOAS D+",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/climatizador-de-ar-akap-midea-cor-preto/p/mlb21004006",
     "imagem": "img/dc573fbd722ff4f4.jpg",
     "data": "2026-12-24T20:31:20.453Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b000rm5rvi",
-    "titulo": "HAVAIANAS PRA ELAS",
-    "loja": "Amazon",
-    "preco": 37,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B000RM5RVI?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b000rm5rvi",
-    "imagem": "img/2af8e7dd357ca0a9.jpg",
-    "data": "2026-12-24T20:28:20.936Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-mad-potion-katy-perry-edp-100ml-feminino/p/mlb26043679",
-    "titulo": "SUA AMIGA VAI PERGUNTAR QUAL É",
-    "loja": "Mercado Livre",
-    "preco": 84,
-    "precoAntigo": 187,
-    "cupom": "",
-    "link": "https://meli.la/1HG6VNp",
-    "produto": "https://www.mercadolivre.com.br/perfume-mad-potion-katy-perry-edp-100ml-feminino/p/mlb26043679",
-    "imagem": "img/146573bbc513278f.jpg",
-    "data": "2026-12-24T20:26:33.550Z"
   }
 ]
