@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b005j9cjr4",
+    "titulo": "GIN PRA ANIMAR O FIM DE SEMANA",
+    "loja": "Amazon",
+    "preco": 84,
+    "precoAntigo": 156,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B005J9CJR4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b005j9cjr4",
+    "imagem": "img/f08ad5efab861ca3.jpg",
+    "data": "2026-12-26T16:18:42.726Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0f8c2b31p",
+    "titulo": "AR CONDICIONADO DO CLT",
+    "loja": "Amazon",
+    "preco": 99.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F8C2B31P?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f8c2b31p",
+    "imagem": "img/f379b3e2215eb4db.jpg",
+    "data": "2026-12-26T16:14:35.496Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-2718664560-kit-5-camiseta-100-agodo-premium-lisas-esporte-treino-dzm-_jm",
     "titulo": "BLUSA PRA SEMANA TODA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/power-bank-10000-mah-turbo-225w-carregador-portatil-display-digital-usb-c-universal-iphone-samsung-xiaomi-motorola-audiophile/p/mlb69628935",
     "imagem": "img/ebc55db22381b622.jpg",
     "data": "2026-12-24T17:53:03.847Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/varal-de-chao-kontuz-portatil-com-3-andares-dobravel-para-roupas/p/mlb39340139",
-    "titulo": "SUA ROUPA MERECE TOMAR SOL",
-    "loja": "Mercado Livre",
-    "preco": 74.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2HF2xqo",
-    "produto": "https://www.mercadolivre.com.br/varal-de-chao-kontuz-portatil-com-3-andares-dobravel-para-roupas/p/mlb39340139",
-    "imagem": "img/04bbef06fbee3918.jpg",
-    "data": "2026-12-24T17:48:33.469Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/barra-fixa-de-porta-para-exercicios-ajustavel-63-a-96-cm/p/mlb28014788",
-    "titulo": "NO MÍNIMO TEM QUE FAZER 10 BARRAS",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 139,
-    "cupom": "",
-    "link": "https://meli.la/2e4rwGu",
-    "produto": "https://www.mercadolivre.com.br/barra-fixa-de-porta-para-exercicios-ajustavel-63-a-96-cm/p/mlb28014788",
-    "imagem": "img/4ea7c0b39c4711db.jpg",
-    "data": "2026-12-24T17:44:48.789Z"
   }
 ]
