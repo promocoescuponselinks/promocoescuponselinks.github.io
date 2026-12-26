@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1660170092/58210223299",
+    "titulo": "UMA BOA PRA VC",
+    "loja": "Shopee",
+    "preco": 14.95,
+    "precoAntigo": 34.77,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1660170092/58210223299?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1660170092/58210223299",
+    "imagem": "img/55d77205b0b3abaa.jpg",
+    "data": "2026-12-26T11:10:41.772Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1265262682/22399874708",
+    "titulo": "EU TÔ MUITO HYPADO",
+    "loja": "Shopee",
+    "preco": 14.39,
+    "precoAntigo": 49.62,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1265262682/22399874708?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1265262682/22399874708",
+    "imagem": "img/63de259174b5c304.jpg",
+    "data": "2026-12-26T11:04:37.270Z"
+  },
+  {
     "id": "ae:1005006996396465",
     "titulo": "Rato de jogos sem fios Logitech G304 LIGHTSPEED de alta qualidade, com design ergonómico p",
     "loja": "AliExpress",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/multivitaminico-growth-supplements-clinical-series-em-capsula-sem-sabor-de-60-un/p/mlb67352286",
     "imagem": "img/9fa75073d9a3522d.jpg",
     "data": "2026-12-24T13:54:35.301Z"
-  },
-  {
-    "id": "ae:1005006967381610",
-    "titulo": "Fitas de luzes LED RGB com 24 teclas, controlo infravermelho, mudança de cor, intensidade ",
-    "loja": "AliExpress",
-    "preco": 16.21,
-    "precoAntigo": 33.77,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4CiCvEa",
-    "produto": "ae:1005006967381610",
-    "imagem": "img/5844d3585b310850.jpg",
-    "data": "2026-12-24T13:54:34.966Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0b72d88dk",
-    "titulo": "VASOURA DA GERAÇÃO Z",
-    "loja": "Amazon",
-    "preco": 145.25,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0B72D88DK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0b72d88dk",
-    "imagem": "img/9ab49212fc2edef6.jpg",
-    "data": "2026-12-24T13:54:33.242Z"
   }
 ]
