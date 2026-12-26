@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dmtqyww8",
+    "titulo": "SENHOR, POR OBSÉQUIO, POSSO-LHE PASSAR O FERRO?",
+    "loja": "Amazon",
+    "preco": 159,
+    "precoAntigo": 299,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DMTQYWW8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dmtqyww8",
+    "imagem": "img/adcb4a9a316ae656.jpg",
+    "data": "2026-12-26T14:44:12.456Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4582996670-4-camisetas-masculina-dry-fit-premium-camisa-academia-kit-_jm",
+    "titulo": "AS MELHORES PRO TEU TREINO 🤝🤝",
+    "loja": "Mercado Livre",
+    "preco": 69.66,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/16uLiv4",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4582996670-4-camisetas-masculina-dry-fit-premium-camisa-academia-kit-_jm",
+    "imagem": "img/b273badcbf723daf.jpg",
+    "data": "2026-12-26T14:38:35.358Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07l5wfhxw",
+    "titulo": "A COLHERADA DIÁRIA FICOU MAIS BARATA",
+    "loja": "Amazon",
+    "preco": 35,
+    "precoAntigo": 41,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07L5WFHXW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07l5wfhxw",
+    "imagem": "img/3198012b32e380bd.jpg",
+    "data": "2026-12-26T14:35:57.813Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-10-pecas-de-roupa-conjunto-infantil-menino-dia-a-dia/up/mlbu3268756503",
     "titulo": "ATENÇÃO PAIS DE MENINOS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4265384389-chuteira-umbro-futsal-masculina-controle-bola-toque-preciso-_jm",
     "imagem": "img/9ccc9dc6f34a58ce.jpg",
     "data": "2026-12-24T16:49:18.957Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/monitor-samsung-viewfinity-s5-34-uwqhd-va-ls34c500galmzd-100hz-5gtg-hdmi-headphone-display-port/p/mlb58364282",
-    "titulo": "ABRE TODAS AS ABAS SEM MEDO",
-    "loja": "Mercado Livre",
-    "preco": 1354,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1vz8T95",
-    "produto": "https://www.mercadolivre.com.br/monitor-samsung-viewfinity-s5-34-uwqhd-va-ls34c500galmzd-100hz-5gtg-hdmi-headphone-display-port/p/mlb58364282",
-    "imagem": "img/f826746e444c2dee.jpg",
-    "data": "2026-12-24T16:42:33.444Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/jogo-lencol-casal-3pc-400-fios-hipercal-conforto-macio-cor-bordo-desenho-do-tecido-liso/p/mlb43797034",
-    "titulo": "SUA CAMA TÁ PEDINDO UM UP",
-    "loja": "Mercado Livre",
-    "preco": 35,
-    "precoAntigo": 51.9,
-    "cupom": "",
-    "link": "https://meli.la/2nL5kWQ",
-    "produto": "https://www.mercadolivre.com.br/jogo-lencol-casal-3pc-400-fios-hipercal-conforto-macio-cor-bordo-desenho-do-tecido-liso/p/mlb43797034",
-    "imagem": "img/f77a04597be6cb38.jpg",
-    "data": "2026-12-24T16:20:33.676Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2611468410-colcha-premium-queen-3-pecas-percal-400-fios-toque-macio-_jm",
-    "titulo": "A SOGRA VAI ELOGIAR SUA CAMA",
-    "loja": "Mercado Livre",
-    "preco": 57.04,
-    "precoAntigo": 78.9,
-    "cupom": "",
-    "link": "https://meli.la/2GrctaA",
-    "produto": "https://produto.mercadolivre.com.br/mlb-2611468410-colcha-premium-queen-3-pecas-percal-400-fios-toque-macio-_jm",
-    "imagem": "img/afec089f2f648a9f.jpg",
-    "data": "2026-12-24T16:12:33.638Z"
   }
 ]
