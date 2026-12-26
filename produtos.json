@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-6819756190-saida-de-praia-vestido-longo-regata-em-tule-estilo-gringa-_jm",
+    "titulo": "PRA QUEM TÁ CONTANDO OS DIAS PRA PRAIA",
+    "loja": "Mercado Livre",
+    "preco": 33,
+    "precoAntigo": 54,
+    "cupom": "",
+    "link": "https://meli.la/1pquPBq",
+    "produto": "https://produto.mercadolivre.com.br/mlb-6819756190-saida-de-praia-vestido-longo-regata-em-tule-estilo-gringa-_jm",
+    "imagem": "img/37fb910d94e46f48.jpg",
+    "data": "2026-12-26T14:03:41.132Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-feminino-lancome-la-vie-est-belle-lelixir-eau-de-parfum-100ml/p/mlb42081528",
+    "titulo": "NOVO LA VIE VERSÃO ELIXIR",
+    "loja": "Mercado Livre",
+    "preco": 572,
+    "precoAntigo": 1439,
+    "cupom": "BOASFESTAS",
+    "link": "https://meli.la/2vaSm64",
+    "produto": "https://www.mercadolivre.com.br/perfume-feminino-lancome-la-vie-est-belle-lelixir-eau-de-parfum-100ml/p/mlb42081528",
+    "imagem": "img/d0beb4d8da7c33c7.jpg",
+    "data": "2026-12-26T14:02:11.137Z"
+  },
+  {
+    "id": "ae:1005007476806400",
+    "titulo": "Câmera de painel para carro, frontal, 4K, com Wi-Fi, visão noturna, sensor G, gravação em ",
+    "loja": "AliExpress",
+    "preco": 193.59,
+    "precoAntigo": 403.31,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3waFHiK",
+    "produto": "ae:1005007476806400",
+    "imagem": "img/89a63e70ce02cc7c.jpg",
+    "data": "2026-12-26T13:54:33.388Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0gvpby2hm",
     "titulo": "NOTEBOOK PRA TRABALHAR E ASSISTIR SÉRIE",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/creatina-100-pura-60-capsulas-integralmedica/p/mlb19533185",
     "imagem": "img/ff1cf544beac357c.jpg",
     "data": "2026-12-24T15:24:33.310Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cadeira-de-escritorio-presidente-travis-healer-preto/p/mlb50911781",
-    "titulo": "CADEIRA DE PATRÃO NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 328,
-    "precoAntigo": 1290,
-    "cupom": "7WMELI",
-    "link": "https://meli.la/1NqSfz6",
-    "produto": "https://www.mercadolivre.com.br/cadeira-de-escritorio-presidente-travis-healer-preto/p/mlb50911781",
-    "imagem": "img/f01873cc5477b259.jpg",
-    "data": "2026-12-24T15:18:32.870Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-casio-masculino-g-shock-digital-preto-dw-5600bb-1dr/up/mlbu1431955641",
-    "titulo": "G-SHOCK ALL BLACK LINDO",
-    "loja": "Mercado Livre",
-    "preco": 249,
-    "precoAntigo": 599,
-    "cupom": "MELI8J",
-    "link": "https://meli.la/26CTXH3",
-    "produto": "https://www.mercadolivre.com.br/relogio-casio-masculino-g-shock-digital-preto-dw-5600bb-1dr/up/mlbu1431955641",
-    "imagem": "img/498f854099491988.jpg",
-    "data": "2026-12-24T15:15:33.696Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-rasasi-hawas-kobra-masculino-edp-100ml/up/mlbu3906904820",
-    "titulo": "ÁRABE ABSURDO DEMAIS",
-    "loja": "Mercado Livre",
-    "preco": 191,
-    "precoAntigo": 268,
-    "cupom": "MELI8J",
-    "link": "https://meli.la/2R8m28h",
-    "produto": "https://www.mercadolivre.com.br/perfume-rasasi-hawas-kobra-masculino-edp-100ml/up/mlbu3906904820",
-    "imagem": "img/bbe24863d8dd0603.jpg",
-    "data": "2026-12-24T15:14:02.903Z"
   }
 ]
