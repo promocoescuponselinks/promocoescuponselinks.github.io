@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/heinz-maionese-heinz-400g/dp/b07yn9zy51",
+    "titulo": "CHEGA DE COMER LANCHE SECO",
+    "loja": "Amazon",
+    "preco": 11.61,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07YN9ZY51?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/heinz-maionese-heinz-400g/dp/b07yn9zy51",
+    "imagem": "img/b2f26ad9d2551e3c.jpg",
+    "data": "2026-12-26T16:30:41.867Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b09nhw7bmr",
+    "titulo": "PIZZA REQUENTADA FICA MUITO MELHOR",
+    "loja": "Amazon",
+    "preco": 380.37,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09NHW7BMR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09nhw7bmr",
+    "imagem": "img/fded76d9ebba34fa.jpg",
+    "data": "2026-12-26T16:29:11.980Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b005j9cjr4",
     "titulo": "GIN PRA ANIMAR O FIM DE SEMANA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/lapiseira-labial-niina-secrets-soft-petals-eudora-12g/up/mlbu4191953904",
     "imagem": "img/c1246cbeb213c568.jpg",
     "data": "2026-12-24T18:06:33.252Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/liquidificador-daily-hr2155-philips-walita-preto-800w/p/mlb79262042",
-    "titulo": "CHEGA DE VITAMINA COM PEDAÇO",
-    "loja": "Mercado Livre",
-    "preco": 99,
-    "precoAntigo": 301.9,
-    "cupom": "",
-    "link": "https://meli.la/2dkYzrH",
-    "produto": "https://www.mercadolivre.com.br/liquidificador-daily-hr2155-philips-walita-preto-800w/p/mlb79262042",
-    "imagem": "img/11748e5958cc1a76.jpg",
-    "data": "2026-12-24T17:58:33.210Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/power-bank-10000-mah-turbo-225w-carregador-portatil-display-digital-usb-c-universal-iphone-samsung-xiaomi-motorola-audiophile/p/mlb69628935",
-    "titulo": "CELULAR NA MÃO O DIA INTEIRO",
-    "loja": "Mercado Livre",
-    "preco": 64,
-    "precoAntigo": 139,
-    "cupom": "",
-    "link": "https://meli.la/25GtASD",
-    "produto": "https://www.mercadolivre.com.br/power-bank-10000-mah-turbo-225w-carregador-portatil-display-digital-usb-c-universal-iphone-samsung-xiaomi-motorola-audiophile/p/mlb69628935",
-    "imagem": "img/ebc55db22381b622.jpg",
-    "data": "2026-12-24T17:53:03.847Z"
   }
 ]
