@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1171546418/58253321471",
+    "titulo": "ISSO AQUI FAZ QUALQUER UM FELIZ",
+    "loja": "Shopee",
+    "preco": 9.49,
+    "precoAntigo": 25.65,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1171546418/58253321471?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1171546418/58253321471",
+    "imagem": "img/89ae9c8488353cd1.jpg",
+    "data": "2026-12-27T11:18:39.162Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/753139334/23494438971",
     "titulo": "AR SECO 🤚🏻 LICENÇA",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b08sy4sx66",
     "imagem": "img/c2ee28ef59fa97d7.jpg",
     "data": "2026-12-25T01:39:35.502Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-3-coolers-rgb-hayom-120mm-controladora-preto-fc1308/p/mlb36237546",
-    "titulo": "TÁ DADO",
-    "loja": "Mercado Livre",
-    "preco": 97.2,
-    "precoAntigo": 180,
-    "cupom": "",
-    "link": "https://meli.la/2kbpbjx",
-    "produto": "https://www.mercadolivre.com.br/kit-3-coolers-rgb-hayom-120mm-controladora-preto-fc1308/p/mlb36237546",
-    "imagem": "img/cf487908195cce2d.jpg",
-    "data": "2026-12-25T01:22:33.991Z"
   }
 ]
