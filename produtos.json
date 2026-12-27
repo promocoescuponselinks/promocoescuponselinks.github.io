@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1509822171/58269002597",
+    "titulo": "VENTINHO VINDO LÁ DO ALTO",
+    "loja": "Shopee",
+    "preco": 42.83,
+    "precoAntigo": 89.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1509822171/58269002597?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1509822171/58269002597",
+    "imagem": "img/788890f621e674e4.jpg",
+    "data": "2026-12-27T10:28:39.196Z"
+  },
+  {
     "id": "ae:1005006783027299",
     "titulo": "Organizador doméstico de parede em silicone para cozinha suporte para plugues e enrolador ",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4213497563-kit-9-pares-meias-puma-sapatilha-cano-baixo-algodo-original-_jm",
     "imagem": "img/ce7787d2fd99de26.jpg",
     "data": "2026-12-25T00:18:34.196Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/aparelho-jogo-de-jantar-nhame-florido-rosa-20-pecas-em-opalina-para-4-pessoas-com-xicaras-e-pires/p/mlb81040247",
-    "titulo": "RECEBE A SOGRA COM ESTILO",
-    "loja": "Mercado Livre",
-    "preco": 282,
-    "precoAntigo": 459,
-    "cupom": "",
-    "link": "https://meli.la/2ZRVHKU",
-    "produto": "https://www.mercadolivre.com.br/aparelho-jogo-de-jantar-nhame-florido-rosa-20-pecas-em-opalina-para-4-pessoas-com-xicaras-e-pires/p/mlb81040247",
-    "imagem": "img/678ea453e69c86e2.jpg",
-    "data": "2026-12-24T23:42:33.848Z"
   }
 ]
