@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/ventilador-mesa-30cm-ultra-branco/dp/b08n1b3chg",
+    "titulo": "SEU MELHOR AMIGO NO VERÃO",
+    "loja": "Amazon",
+    "preco": 89.91,
+    "precoAntigo": null,
+    "cupom": "VENTILAR10",
+    "link": "https://www.amazon.com.br/dp/B08N1B3CHG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/ventilador-mesa-30cm-ultra-branco/dp/b08n1b3chg",
+    "imagem": "img/1e78a5c600739ab5.jpg",
+    "data": "2026-12-27T20:23:19.642Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4150820817-conjunto-fitness-top-short-roupa-academia-feminino-treino-_jm",
+    "titulo": "PRA TREINAR BONITA NA ACADEMIA",
+    "loja": "Mercado Livre",
+    "preco": 78,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1QhwoGX",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4150820817-conjunto-fitness-top-short-roupa-academia-feminino-treino-_jm",
+    "imagem": "img/36da3ce94a620393.jpg",
+    "data": "2026-12-27T20:18:04.551Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b004cyz7zi",
     "titulo": "ESSE DESCE IGUAL ÁGUA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-6-bowls-vidro-branco-300ml-tigela-canelada-cumbuca-para-sopa-caldo-cereal-sobremesa-salada-frutas-acai-iogurte-ramen-molho-jogo-6-unidades-mesa-posta-cozinha-moderna-elegante-dia-a-dia/p/mlb85546929",
     "imagem": "img/50cc465712dfeada.jpg",
     "data": "2026-12-25T17:32:34.184Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/melatonina-fini-gomas-para-com-sabor-morango-veganas-e-sem-gluten-120-unidades/p/mlb64907951",
-    "titulo": "VOCÊ MERECE UM SONINHO DE BELEZA",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 94,
-    "cupom": "",
-    "link": "https://meli.la/2gcSopX",
-    "produto": "https://www.mercadolivre.com.br/melatonina-fini-gomas-para-com-sabor-morango-veganas-e-sem-gluten-120-unidades/p/mlb64907951",
-    "imagem": "img/f44044676109d6e6.jpg",
-    "data": "2026-12-25T17:29:52.509Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-feminino-skechers-go-walk-massage-fit-caminhada/up/mlbu4369109045",
-    "titulo": "VC ANDA PISANDO NAS NUVENS",
-    "loja": "Mercado Livre",
-    "preco": 288,
-    "precoAntigo": 900,
-    "cupom": "",
-    "link": "https://meli.la/1hHDSFo",
-    "produto": "https://www.mercadolivre.com.br/tenis-feminino-skechers-go-walk-massage-fit-caminhada/up/mlbu4369109045",
-    "imagem": "img/027150396a9206b0.jpg",
-    "data": "2026-12-25T17:28:33.653Z"
   }
 ]
