@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1829383821/22699879224",
+    "titulo": "IMAGINA RECEBER AS VISITAS COM ESSAS AQUI",
+    "loja": "Shopee",
+    "preco": 31.99,
+    "precoAntigo": 59.99,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1829383821/22699879224?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1829383821/22699879224",
+    "imagem": "img/366233eb28aaf567.jpg",
+    "data": "2026-12-27T14:30:37.958Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/faqueiro-cabo-de-madeira-aco-inox-24-pecas-porta-talher-wood/up/mlbu5278927168",
+    "titulo": "BORA PADRONIZAR OS TALHERES DA CASA NÉ",
+    "loja": "Mercado Livre",
+    "preco": 77.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1nkWHV1",
+    "produto": "https://www.mercadolivre.com.br/faqueiro-cabo-de-madeira-aco-inox-24-pecas-porta-talher-wood/up/mlbu5278927168",
+    "imagem": "img/d6fde0d6f273a29d.jpg",
+    "data": "2026-12-27T14:28:35.893Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/anabolic-mass-28500-3kg-profit-labs-sabor-chocolate/p/mlb12406685",
     "titulo": "BAIXOU DE VERDADE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0789m146b",
     "imagem": "img/4f3e09f3b2be3bb0.jpg",
     "data": "2026-12-25T13:19:22.912Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/parafusadeira-e-furadeira-de-impacto-38-wap-k21-id02-2000-mah/p/mlb28765604",
-    "titulo": "PREÇO DE HOJE",
-    "loja": "Mercado Livre",
-    "preco": 190,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1HUhPZn",
-    "produto": "https://www.mercadolivre.com.br/parafusadeira-e-furadeira-de-impacto-38-wap-k21-id02-2000-mah/p/mlb28765604",
-    "imagem": "img/55bcf36324b04637.jpg",
-    "data": "2026-12-25T13:14:34.223Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1257468988/23793067162",
-    "titulo": "BAIXOU DE VERDADE",
-    "loja": "Shopee",
-    "preco": 9.99,
-    "precoAntigo": 27,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1257468988/23793067162?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1257468988/23793067162",
-    "imagem": "img/0ab6b907f8c4f8dc.jpg",
-    "data": "2026-12-25T13:10:37.374Z"
   }
 ]
