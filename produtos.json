@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/haskell-cavalo-forte-kit-shampcondmasc-1l/p/mlb29399542",
+    "titulo": "TÁ DADO",
+    "loja": "Mercado Livre",
+    "preco": 237,
+    "precoAntigo": 396,
+    "cupom": "",
+    "link": "https://meli.la/1FkJvQB",
+    "produto": "https://www.mercadolivre.com.br/haskell-cavalo-forte-kit-shampcondmasc-1l/p/mlb29399542",
+    "imagem": "img/738ca67b9d3bed13.jpg",
+    "data": "2026-12-27T14:54:35.685Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/enssu-aparador-de-pelos-com-lamina-de-ceramica-e-recarga-rapida/p/mlb61910691",
     "titulo": "SAI DAE O LOBISOME",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/parafusadeira-furadeira-potente-sem-fio-12v-com-bateria/up/mlbu5860125246",
     "imagem": "img/767c3389e93c589b.jpg",
     "data": "2026-12-25T13:39:37.325Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1501374495/22693895539",
-    "titulo": "PREÇO BOM DEMAIS",
-    "loja": "Shopee",
-    "preco": 9.8,
-    "precoAntigo": 20,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1501374495/22693895539?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1501374495/22693895539",
-    "imagem": "img/673cc2c198f756a1.jpg",
-    "data": "2026-12-25T13:34:35.941Z"
   }
 ]
