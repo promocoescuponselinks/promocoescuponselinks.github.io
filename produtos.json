@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3914041841-maquina-de-gelo-tomate-ice-maker-13l-12kg-dia-110v-ou-220v-_jm",
+    "titulo": "CUPOM MERCADO LIVRE",
+    "loja": "Mercado Livre",
+    "preco": 60,
+    "precoAntigo": null,
+    "cupom": "MELIL9",
+    "link": "https://meli.la/2pXk1Xw",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3914041841-maquina-de-gelo-tomate-ice-maker-13l-12kg-dia-110v-ou-220v-_jm",
+    "imagem": "img/2f919309a76bbf67.jpg",
+    "data": "2026-12-27T12:00:48.205Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1171546418/58253321471",
     "titulo": "ISSO AQUI FAZ QUALQUER UM FELIZ",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005009508910625",
     "imagem": "img/939e03dc43a76fe7.jpg",
     "data": "2026-12-25T01:54:33.316Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08sy4sx66",
-    "titulo": "AQUI É CAFÉ QUENTINHO O DIA INTEIRO",
-    "loja": "Amazon",
-    "preco": 71.16,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08SY4SX66?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08sy4sx66",
-    "imagem": "img/c2ee28ef59fa97d7.jpg",
-    "data": "2026-12-25T01:39:35.502Z"
   }
 ]
