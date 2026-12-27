@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/878761598/58255004496",
+    "titulo": "VC SÓ SABE QUE PRECISA QUANDO TEM",
+    "loja": "Shopee",
+    "preco": 38.8,
+    "precoAntigo": 78.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/878761598/58255004496?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/878761598/58255004496",
+    "imagem": "img/b8464e18713da4b5.jpg",
+    "data": "2026-12-27T08:44:46.094Z"
+  },
+  {
     "id": "ae:1005007010457279",
     "titulo": "Carregador de Cabo USB Tipo C Xiaomi 6A 120W Turbo Tipo Carregamento Rápido para Redmi 13 ",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/1017026155/58268673029",
     "imagem": "img/a7f9c91c5d88c762.jpg",
     "data": "2026-12-24T23:16:44.022Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-858045907-luva-anti-estatica-para-manutenco-celular-pc-eletronicos-pu-_jm",
-    "titulo": "VAI FUÇAR NO PC? VAI PROTEGIDO",
-    "loja": "Mercado Livre",
-    "preco": 19,
-    "precoAntigo": 38,
-    "cupom": "MELHORESPRECOS",
-    "link": "https://meli.la/1CzUTjv",
-    "produto": "https://produto.mercadolivre.com.br/mlb-858045907-luva-anti-estatica-para-manutenco-celular-pc-eletronicos-pu-_jm",
-    "imagem": "img/30dea05d8b4ebb82.jpg",
-    "data": "2026-12-24T23:10:33.794Z"
   }
 ]
