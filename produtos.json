@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-1865760002-camiseta-feminina-termica-manga-longa-proteco-solar-uv-_jm",
+    "titulo": "TÉRMICA PRA ELAS",
+    "loja": "Mercado Livre",
+    "preco": 30,
+    "precoAntigo": 43,
+    "cupom": "",
+    "link": "https://meli.la/2idDUts",
+    "produto": "https://produto.mercadolivre.com.br/mlb-1865760002-camiseta-feminina-termica-manga-longa-proteco-solar-uv-_jm",
+    "imagem": "img/d37c6e6aef10d7b6.jpg",
+    "data": "2026-12-27T19:40:33.931Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/gamesir-bluetooth-mobile-game-controller/dp/b0d8jjrcjn",
+    "titulo": "USAR ISSO NO FF É INSANO",
+    "loja": "Amazon",
+    "preco": 260.03,
+    "precoAntigo": null,
+    "cupom": "15OFF",
+    "link": "https://www.amazon.com.br/dp/B0D8JJRCJN?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gamesir-bluetooth-mobile-game-controller/dp/b0d8jjrcjn",
+    "imagem": "img/ed354e7d5e682655.jpg",
+    "data": "2026-12-27T19:34:34.190Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-masculino-alta-fixacao-the-most-wanted-azzaro-parfum-100ml/p/mlb27096041",
     "titulo": "MOST WANTED VERSÃO PARFUM",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-new-balance-sem-genero-bb80/up/mlbu765501413",
     "imagem": "img/65c040c36f9c4e45.jpg",
     "data": "2026-12-25T17:08:52.974Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-brae-stages-nutrition-shampoocondmasc-essential-60ml/p/mlb50949075",
-    "titulo": "NUTRE ESSE CABELO AÍ",
-    "loja": "Mercado Livre",
-    "preco": 118,
-    "precoAntigo": 149.9,
-    "cupom": "",
-    "link": "https://meli.la/2ToZofK",
-    "produto": "https://www.mercadolivre.com.br/kit-brae-stages-nutrition-shampoocondmasc-essential-60ml/p/mlb50949075",
-    "imagem": "img/9b63a760f68119d1.jpg",
-    "data": "2026-12-25T17:04:33.707Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4408174713-carretilha-de-pesca181-rolamentos-721-pescaria-black-_jm",
-    "titulo": "TEM PESCADOR DE PLANTÃO NO XET?",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/2rGWfmw",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4408174713-carretilha-de-pesca181-rolamentos-721-pescaria-black-_jm",
-    "imagem": "img/2df001e4ded223b1.jpg",
-    "data": "2026-12-25T16:54:37.533Z"
   }
 ]
