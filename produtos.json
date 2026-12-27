@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/322432427/23293614835",
+    "titulo": "O GLOSS QUERIDINHO DO TIKTOK 💋",
+    "loja": "Shopee",
+    "preco": 20.99,
+    "precoAntigo": 67.71,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/322432427/23293614835?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/322432427/23293614835",
+    "imagem": "img/778d219cd62aeeee.jpg",
+    "data": "2026-12-27T15:10:38.960Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/haskell-cavalo-forte-kit-shampcondmasc-1l/p/mlb29399542",
     "titulo": "TÁ DADO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mochila-para-notebook-feminina-expansivel-de-25l-a-40l-com-usb-e-impermeavel/p/mlb75521100",
     "imagem": "img/3d7d7656baed9aba.jpg",
     "data": "2026-12-25T13:47:52.273Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/parafusadeira-furadeira-potente-sem-fio-12v-com-bateria/up/mlbu5860125246",
-    "titulo": "TEM PRATELEIRA TORTA NA SUA CASA?",
-    "loja": "Mercado Livre",
-    "preco": 74,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/2DaJUbs",
-    "produto": "https://www.mercadolivre.com.br/parafusadeira-furadeira-potente-sem-fio-12v-com-bateria/up/mlbu5860125246",
-    "imagem": "img/767c3389e93c589b.jpg",
-    "data": "2026-12-25T13:39:37.325Z"
   }
 ]
