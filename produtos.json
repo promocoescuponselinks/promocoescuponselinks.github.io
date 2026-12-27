@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-camisetas-aramis-basic-lisa-brancaazul/up/mlbu5314992245",
+    "titulo": "DUAS BÁSICAS PRA RODAR A SEMANA",
+    "loja": "Mercado Livre",
+    "preco": 92,
+    "precoAntigo": 499,
+    "cupom": "MILIKBS",
+    "link": "https://meli.la/1RW6SmC",
+    "produto": "https://www.mercadolivre.com.br/kit-camisetas-aramis-basic-lisa-brancaazul/up/mlbu5314992245",
+    "imagem": "img/51ac80d0d9d8e1a0.jpg",
+    "data": "2026-12-27T23:03:04.311Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/relogio-casio-g-shock-masculino-carbon-ga-2100-1a1dr-preto/p/mlb17822926",
+    "titulo": "G-SHOCK BRABÍSSIMO DEMAIS",
+    "loja": "Mercado Livre",
+    "preco": 374,
+    "precoAntigo": 899,
+    "cupom": "VADSJYE",
+    "link": "https://meli.la/2rpEJe5",
+    "produto": "https://www.mercadolivre.com.br/relogio-casio-g-shock-masculino-carbon-ga-2100-1a1dr-preto/p/mlb17822926",
+    "imagem": "img/2e95d1f759b013a4.jpg",
+    "data": "2026-12-27T22:56:19.456Z"
+  },
+  {
+    "id": "ae:1005010706574985",
+    "titulo": "Baseus Bass EP10 NC -43dB com cancelamento de ruído ANC True Wireless Fones de ouvido Blue",
+    "loja": "AliExpress",
+    "preco": 77.99,
+    "precoAntigo": 162.48,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4anhSXO",
+    "produto": "ae:1005010706574985",
+    "imagem": "img/0bd3b16b74c8e17e.jpg",
+    "data": "2026-12-27T22:54:34.003Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-presente-clash-o-boticario-masculino-original/up/mlbu3267899130",
     "titulo": "KIT CLASH PRA PAGAR AQUELE PRESENTE ATRASADO COM ESTILO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5471819554-kit-3-camisa-proteco-uv-masculina-segunda-pele-sol-_jm",
     "imagem": "img/97e45ce61f1ee47e.jpg",
     "data": "2026-12-25T19:26:34.083Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/conjunto-3-bowls-de-inox-com-tampas-plasticas-cozinha-tigela/up/mlbu5374588197",
-    "titulo": "CUMBUCA INOX COM TAMPA VALENDO MUITO",
-    "loja": "Mercado Livre",
-    "preco": 54,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/24LHsra",
-    "produto": "https://www.mercadolivre.com.br/conjunto-3-bowls-de-inox-com-tampas-plasticas-cozinha-tigela/up/mlbu5374588197",
-    "imagem": "img/fceac8d524063389.jpg",
-    "data": "2026-12-25T19:23:53.191Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5181768624-camiseta-john-john-relaxed-fit-stole-my-soul-off-white-_jm",
-    "titulo": "CAMISA DE MARCA POR MENOS DE 100",
-    "loja": "Mercado Livre",
-    "preco": 96,
-    "precoAntigo": 259,
-    "cupom": "",
-    "link": "https://meli.la/2Lq3ro1",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5181768624-camiseta-john-john-relaxed-fit-stole-my-soul-off-white-_jm",
-    "imagem": "img/cd5e182cfa7f5faa.jpg",
-    "data": "2026-12-25T19:14:53.037Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b097kqwjkz",
-    "titulo": "DE UM DESCANSO PRA COLHER DE PAU",
-    "loja": "Amazon",
-    "preco": 119.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B097KQWJKZ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b097kqwjkz",
-    "imagem": "img/58a2ec11ecb2c1bd.jpg",
-    "data": "2026-12-25T19:10:23.690Z"
   }
 ]
