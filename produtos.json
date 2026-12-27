@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/908041635/56768774958",
+    "titulo": "HAVAIANAS NO PÉ É QUASE UM CPF",
+    "loja": "Shopee",
+    "preco": 34.99,
+    "precoAntigo": 78.99,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/908041635/56768774958?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/908041635/56768774958",
+    "imagem": "img/a2ff3effe7de716d.jpg",
+    "data": "2026-12-27T14:38:38.986Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1829383821/22699879224",
     "titulo": "IMAGINA RECEBER AS VISITAS COM ESSAS AQUI",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/creamass-hipercalorico-pouch-baunilha-3kg-integralmedica/p/mlb44910038",
     "imagem": "img/69670eed9a61a39e.jpg",
     "data": "2026-12-25T13:19:24.824Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0789m146b",
-    "titulo": "A COZINHA MERECIA ESSE UPGRADE",
-    "loja": "Amazon",
-    "preco": 63.05,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0789M146B?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0789m146b",
-    "imagem": "img/4f3e09f3b2be3bb0.jpg",
-    "data": "2026-12-25T13:19:22.912Z"
   }
 ]
