@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b009uaa60u",
+    "titulo": "QUEM NÃO GOSTA DE AMANDITA",
+    "loja": "Amazon",
+    "preco": 10,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B009UAA60U?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b009uaa60u",
+    "imagem": "img/33e31ec49497f55d.jpg",
+    "data": "2026-12-27T12:15:04.711Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3914041841-maquina-de-gelo-tomate-ice-maker-13l-12kg-dia-110v-ou-220v-_jm",
     "titulo": "CUPOM MERCADO LIVRE",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-65-portatil-com-karaoke-e-led-rgb/up/mlbu5965674459",
     "imagem": "img/64793eb81dbcbb03.jpg",
     "data": "2026-12-25T01:58:34.069Z"
-  },
-  {
-    "id": "ae:1005009508910625",
-    "titulo": "Fone de ouvido MCHOSE V9 Pro 2 com microfone, três modos, Bluetooth, sem fio, para computa",
-    "loja": "AliExpress",
-    "preco": 262.81,
-    "precoAntigo": 525.61,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3eN2lMA",
-    "produto": "ae:1005009508910625",
-    "imagem": "img/939e03dc43a76fe7.jpg",
-    "data": "2026-12-25T01:54:33.316Z"
   }
 ]
