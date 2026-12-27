@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-5-refletor-led-300w-holofote-bivolt-ip67-externas-6500k-carcaca-preto-luz-branco-frio/p/mlb65326721",
+    "titulo": "PRA ILUMINAR O QUINTAL INTEIRO",
+    "loja": "Mercado Livre",
+    "preco": 22,
+    "precoAntigo": 110,
+    "cupom": "ESQUENTA",
+    "link": "https://meli.la/2La5EXm",
+    "produto": "https://www.mercadolivre.com.br/kit-5-refletor-led-300w-holofote-bivolt-ip67-externas-6500k-carcaca-preto-luz-branco-frio/p/mlb65326721",
+    "imagem": "img/1a29449de33da4f6.jpg",
+    "data": "2026-12-27T17:24:03.631Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0djcfn5d9",
+    "titulo": "ISSO AQUI NO PÃO FICA UMA DELICIA",
+    "loja": "Amazon",
+    "preco": 17.91,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DJCFN5D9?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0djcfn5d9",
+    "imagem": "img/f29a1a46b9dde3d9.jpg",
+    "data": "2026-12-27T17:18:04.217Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/garrafa-termica-950ml-com-alca-aco-inox-304-boca-larga/up/mlbu3047437654",
+    "titulo": "GELADA ATÉ O FIM DO EXPEDIENTE",
+    "loja": "Mercado Livre",
+    "preco": 69,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1ZCfg5V",
+    "produto": "https://www.mercadolivre.com.br/garrafa-termica-950ml-com-alca-aco-inox-304-boca-larga/up/mlbu3047437654",
+    "imagem": "img/a1c9a58597eeefb4.jpg",
+    "data": "2026-12-27T17:15:48.714Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jogo-de-pratos-sobremesa-biona-ceramica-folk-19cm-6-pc-cor-branco-e-preto-geometrico/p/mlb29368990",
     "titulo": "DEIXA QUE O URUBU COMPLETA SUA COZINHA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5826372818-camiseta-masculina-dry-fit-academia-treino-antiodor-koenig-_jm",
     "imagem": "img/ed24fa2ec90ea318.jpg",
     "data": "2026-12-25T15:48:37.271Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/creatina-300g-monohidratada-dark-lab-refil-sem-sabor/p/mlb79071289",
-    "titulo": "REFILZIN PRO MÊS FOR THE WIN",
-    "loja": "Mercado Livre",
-    "preco": 34.39,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/32dUCbb",
-    "produto": "https://www.mercadolivre.com.br/creatina-300g-monohidratada-dark-lab-refil-sem-sabor/p/mlb79071289",
-    "imagem": "img/c773768c0421318c.jpg",
-    "data": "2026-12-25T15:46:33.367Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camisa-masculina-do-flamengo-fanshirt-202627-adidas/up/mlbu3958826525",
-    "titulo": "DOMINGO TEM JOGO, VAI DE MANTO",
-    "loja": "Mercado Livre",
-    "preco": 131,
-    "precoAntigo": 229,
-    "cupom": "",
-    "link": "https://meli.la/167nBw4",
-    "produto": "https://www.mercadolivre.com.br/camisa-masculina-do-flamengo-fanshirt-202627-adidas/up/mlbu3958826525",
-    "imagem": "img/7a3b18dc41c5487c.jpg",
-    "data": "2026-12-25T15:44:52.201Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-zenboost-boost-adidas/up/mlbu3938344883",
-    "titulo": "PRA CAMINHAR O DIA TODO SEM RECLAMAR",
-    "loja": "Mercado Livre",
-    "preco": 326,
-    "precoAntigo": 699,
-    "cupom": "",
-    "link": "https://meli.la/1VJ81GF",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-zenboost-boost-adidas/up/mlbu3938344883",
-    "imagem": "img/d43bd1a739fc1a33.jpg",
-    "data": "2026-12-25T15:37:22.489Z"
   }
 ]
