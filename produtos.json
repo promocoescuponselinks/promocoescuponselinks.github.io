@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/624228750/58215575159",
+    "titulo": "TODA CASA PRECISA DE UM!",
+    "loja": "Shopee",
+    "preco": 99.9,
+    "precoAntigo": 178.39,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/624228750/58215575159?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/624228750/58215575159",
+    "imagem": "img/543b0d54c9806973.jpg",
+    "data": "2026-12-27T13:40:46.255Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/gabinete-armario-banheiro-50cm-branco-cuba-redonda-suspenso-lavabo-lavatorio-pia/p/mlb44897487",
+    "titulo": "BANHEIRO ORGANIZADO DEIXA A VIDA MAIS LEVE",
+    "loja": "Mercado Livre",
+    "preco": 126,
+    "precoAntigo": 234,
+    "cupom": "",
+    "link": "https://meli.la/2EBLTdP",
+    "produto": "https://www.mercadolivre.com.br/gabinete-armario-banheiro-50cm-branco-cuba-redonda-suspenso-lavabo-lavatorio-pia/p/mlb44897487",
+    "imagem": "img/477b22f3da6cdd68.jpg",
+    "data": "2026-12-27T13:36:35.943Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mesa-de-cabeceira-nicho-de-mdp-mesinha-quarto-sala-decoracao-brovalia-marrom/p/mlb22753557",
     "titulo": "MESINHA DE CABECEIRA PROS SEUS TRECOS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/1633658056/58266166128",
     "imagem": "img/eec56e0cbaab59a9.jpg",
     "data": "2026-12-25T11:24:45.258Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/lustre-led-sala-moderno-60w-3-arcos-pendente-luminaria-teto/up/mlbu3320959149",
-    "titulo": "BAIXOU DE VERDADE",
-    "loja": "Mercado Livre",
-    "preco": 149.99,
-    "precoAntigo": 299.99,
-    "cupom": "",
-    "link": "https://meli.la/2uKBz9Z",
-    "produto": "https://www.mercadolivre.com.br/lustre-led-sala-moderno-60w-3-arcos-pendente-luminaria-teto/up/mlbu3320959149",
-    "imagem": "img/2814d25d5ec0b678.jpg",
-    "data": "2026-12-25T11:10:37.495Z"
-  },
-  {
-    "id": "ae:1005007334674047",
-    "titulo": "Suporte de Celular de Mesa em Formato de Coelho Fofo: Ajustável e Elevável para Acessórios",
-    "loja": "AliExpress",
-    "preco": 14.35,
-    "precoAntigo": 29.28,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c2uqVRFc",
-    "produto": "ae:1005007334674047",
-    "imagem": "img/e4f0e2349a0dfa57.jpg",
-    "data": "2026-12-25T10:54:34.158Z"
   }
 ]
