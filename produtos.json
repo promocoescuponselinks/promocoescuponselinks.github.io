@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b004cyz7zi",
+    "titulo": "ESSE DESCE IGUAL ÁGUA",
+    "loja": "Amazon",
+    "preco": 74.04,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B004CYZ7ZI?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b004cyz7zi",
+    "imagem": "img/1336495e83c2fc77.jpg",
+    "data": "2026-12-27T19:59:19.089Z"
+  },
+  {
+    "id": "ae:1005012959257669",
+    "titulo": "BT21 Chimmy Cooky Koya Shooky Tata chaveiro criativo de anime e desenho animado enfeite fo",
+    "loja": "AliExpress",
+    "preco": 21.69,
+    "precoAntigo": 43.36,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3SX5UlS",
+    "produto": "ae:1005012959257669",
+    "imagem": "img/4d836dd0110f9cf3.jpg",
+    "data": "2026-12-27T19:54:33.938Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-1865760002-camiseta-feminina-termica-manga-longa-proteco-solar-uv-_jm",
     "titulo": "TÉRMICA PRA ELAS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-feminino-skechers-go-walk-massage-fit-caminhada/up/mlbu4369109045",
     "imagem": "img/027150396a9206b0.jpg",
     "data": "2026-12-25T17:28:33.653Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/1200ml-garrafa-termica-isolada-a-vacuo-agua-gelada-e-cafe/up/mlbu694057962",
-    "titulo": "GELADA ATE O FIM DO EXPEDIENTE",
-    "loja": "Mercado Livre",
-    "preco": 55,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://meli.la/1nnh6Rf",
-    "produto": "https://www.mercadolivre.com.br/1200ml-garrafa-termica-isolada-a-vacuo-agua-gelada-e-cafe/up/mlbu694057962",
-    "imagem": "img/d842ae5ea2581c09.jpg",
-    "data": "2026-12-25T17:28:22.872Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-new-balance-sem-genero-bb80/up/mlbu765501413",
-    "titulo": "O FAMOSO TÊNIS DA NETSHOES",
-    "loja": "Mercado Livre",
-    "preco": 183,
-    "precoAntigo": 399,
-    "cupom": "",
-    "link": "https://meli.la/2QP83Mx",
-    "produto": "https://www.mercadolivre.com.br/tenis-new-balance-sem-genero-bb80/up/mlbu765501413",
-    "imagem": "img/65c040c36f9c4e45.jpg",
-    "data": "2026-12-25T17:08:52.974Z"
   }
 ]
