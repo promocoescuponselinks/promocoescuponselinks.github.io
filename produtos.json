@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/mala-de-viagem-media-18kg-sweet-studio-com-ziper-dupla-expansivel-e-rodas-giro-360-removiveis-preto-m285-media-m285/p/mlb81076248",
+    "titulo": "ESSA RODINHA GIRA 360 NO AEROPORTO",
+    "loja": "Mercado Livre",
+    "preco": 182,
+    "precoAntigo": 395,
+    "cupom": "MILIKBS",
+    "link": "https://meli.la/26cph6a",
+    "produto": "https://www.mercadolivre.com.br/mala-de-viagem-media-18kg-sweet-studio-com-ziper-dupla-expansivel-e-rodas-giro-360-removiveis-preto-m285-media-m285/p/mlb81076248",
+    "imagem": "img/29bb269b87b415e1.jpg",
+    "data": "2026-12-27T22:23:19.761Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jaqueta-corta-vento-feminina-fitness-esportiva-ziper-leve/up/mlbu6073337617",
+    "titulo": "TÁ DADO ESSE CORTA VENTO",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 60,
+    "cupom": "OFERTAS35",
+    "link": "https://meli.la/1Eu5s4k",
+    "produto": "https://www.mercadolivre.com.br/jaqueta-corta-vento-feminina-fitness-esportiva-ziper-leve/up/mlbu6073337617",
+    "imagem": "img/0eb6cb4ab9497023.jpg",
+    "data": "2026-12-27T22:15:49.540Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/monitor-gamer-aoc-serie-b30-215-full-hd-gaming-120hz-1ms-22b30hm23-cor-preto/p/mlb50200257",
     "titulo": "TELA DE 120HZ PRA COMEÇAR 2027 SEM CULPAR O MONITOR PELA DERROTA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fritadeira-sem-oleo-42l-cadence-delicook-fryer-cor-preto/p/mlb43353591",
     "imagem": "img/2f1359d897ff5a51.jpg",
     "data": "2026-12-25T18:38:33.997Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dove-sabonete-l%c3%adquido-banho-glicerina/dp/b0dc74428b",
-    "titulo": "PRO TAL DO BANHO PREMIUM",
-    "loja": "Amazon",
-    "preco": 28.4,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DC74428B?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dove-sabonete-l%c3%adquido-banho-glicerina/dp/b0dc74428b",
-    "imagem": "img/0aded74a51eb6377.jpg",
-    "data": "2026-12-25T18:32:08.202Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hgbzh7dm",
-    "titulo": "CINEMA EM CASA NO FIM DE SEMANA",
-    "loja": "Amazon",
-    "preco": 2699,
-    "precoAntigo": 3999,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HGBZH7DM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hgbzh7dm",
-    "imagem": "img/15c5ceb6ec47dcbc.jpg",
-    "data": "2026-12-25T18:27:38.894Z"
   }
 ]
