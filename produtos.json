@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-kappa-kontroll-20-masculino-feminino-corrida-academia/up/mlbu5291470688",
+    "titulo": "SELOCO (VOCÊ É LOUCO) QUE LINDO",
+    "loja": "Mercado Livre",
+    "preco": 185,
+    "precoAntigo": 399,
+    "cupom": "MELIOI",
+    "link": "https://meli.la/32taoRK",
+    "produto": "https://www.mercadolivre.com.br/tenis-kappa-kontroll-20-masculino-feminino-corrida-academia/up/mlbu5291470688",
+    "imagem": "img/f3d2308e06a15d44.jpg",
+    "data": "2026-12-27T15:36:36.004Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b09yvvh7j1",
+    "titulo": "MALA HYPADA MUITO BARATA",
+    "loja": "Amazon",
+    "preco": 60,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09YVVH7J1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09yvvh7j1",
+    "imagem": "img/da3b98f72769d80a.jpg",
+    "data": "2026-12-27T15:34:34.435Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/822103155/58212180064",
     "titulo": "CARDÁPIO DE LUXO PRO BRABO DA CASA",
     "loja": "Shopee",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/jogo-de-brocas-madeira-metal-concreto-completo-com-buchas/up/mlbu5244278118",
     "imagem": "img/b00bc010980a7a7d.jpg",
     "data": "2026-12-25T14:39:37.595Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-inova-tws-clip-ear-gamer-baixa-latencia-modo-jogo-estereo-com-display-compativel-android-e-ios-cor-preto/p/mlb80089469",
-    "titulo": "O FONE QUE NÃO CAI NO TREINO",
-    "loja": "Mercado Livre",
-    "preco": 54,
-    "precoAntigo": 169,
-    "cupom": "",
-    "link": "https://meli.la/2WrEZCq",
-    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-inova-tws-clip-ear-gamer-baixa-latencia-modo-jogo-estereo-com-display-compativel-android-e-ios-cor-preto/p/mlb80089469",
-    "imagem": "img/0d977fb07b8c3657.jpg",
-    "data": "2026-12-25T14:38:07.648Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cd4scm33",
-    "titulo": "FEIJÃO DE DOMINGO FICA PRONTO RÁPIDO",
-    "loja": "Amazon",
-    "preco": 156,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CD4SCM33?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cd4scm33",
-    "imagem": "img/2ff41df3246e30ec.jpg",
-    "data": "2026-12-25T14:35:08.645Z"
   }
 ]
