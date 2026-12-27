@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-7-camisetas-basica-masculinas-lisa-tradicional-dry-fit/up/mlbu6071997115",
+    "titulo": "UMA PRA CADA DIA DA SEMANA",
+    "loja": "Mercado Livre",
+    "preco": 99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1vpPsnF",
+    "produto": "https://www.mercadolivre.com.br/kit-7-camisetas-basica-masculinas-lisa-tradicional-dry-fit/up/mlbu6071997115",
+    "imagem": "img/b0161a993ab7870d.jpg",
+    "data": "2026-12-27T23:19:34.537Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-4-cinta-catraca-de-amarracao-carga-800kg-25mm-46-metros/up/mlbu1461687363",
     "titulo": "PRA AMARRAR A MUDANÇA NA CARROCERIA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/maquina-de-corte-black-titanium-t923-9-em-1-gama-full/p/mlb44808921",
     "imagem": "img/11ed635d8af1ebad.jpg",
     "data": "2026-12-25T19:38:08.060Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b07g56xf47",
-    "titulo": "CUIDADO COM AS ESFERAS DO DRAGÃO",
-    "loja": "Amazon",
-    "preco": 76,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07G56XF47?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b07g56xf47",
-    "imagem": "img/898101846dc2b076.jpg",
-    "data": "2026-12-25T19:37:23.254Z"
   }
 ]
