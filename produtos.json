@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta/p/mlb75625924",
+    "titulo": "MAIOR MOCHILÃO FILHO",
+    "loja": "Mercado Livre",
+    "preco": 65.6,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2YsdZw9",
+    "produto": "https://www.mercadolivre.com.br/mochila-sem-genero-impermeavel-reforcada-com-capacidade-ampliada-de-30-42l-adequada-para-portatil-viagens-diarias-cor-preta/p/mlb75625924",
+    "imagem": "img/33e68182bfd81fb4.jpg",
+    "data": "2026-12-27T14:02:35.745Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3880685037-pisca-pisca-natal-100-leds-10m-prova-dagua-8-funcoes-cores-_jm",
+    "titulo": "A COMPETIÇÃO DE VIZINHOS JÁ COMEÇOU",
+    "loja": "Mercado Livre",
+    "preco": 19.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2ungp7X",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3880685037-pisca-pisca-natal-100-leds-10m-prova-dagua-8-funcoes-cores-_jm",
+    "imagem": "img/f9428c40724947c5.jpg",
+    "data": "2026-12-27T13:58:36.029Z"
+  },
+  {
+    "id": "ae:1005007171097536",
+    "titulo": "Luz Noturna RGB com 13 Cores Mutáveis, Controle Remoto, Lâmpada Táctil Regulável, Lâmpadas",
+    "loja": "AliExpress",
+    "preco": 46.69,
+    "precoAntigo": 93.37,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3qJTTF2",
+    "produto": "ae:1005007171097536",
+    "imagem": "img/b307b513b3d2c1b2.jpg",
+    "data": "2026-12-27T13:54:33.642Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1045133925/22792443235",
     "titulo": "JÁ TÁ NA HORA, NÉ?",
     "loja": "Shopee",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005011667770571",
     "imagem": "img/4fe3431cbd8c7e3a.jpg",
     "data": "2026-12-25T12:24:34.711Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/451332066/23793414141",
-    "titulo": "PREÇO DE HOJE",
-    "loja": "Shopee",
-    "preco": 13.89,
-    "precoAntigo": 53.42,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/451332066/23793414141?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/451332066/23793414141",
-    "imagem": "img/d343e21c45ba1780.jpg",
-    "data": "2026-12-25T12:16:36.306Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1650362368/58212638441",
-    "titulo": "TÁ DADO",
-    "loja": "Shopee",
-    "preco": 15.78,
-    "precoAntigo": 32,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1650362368/58212638441?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1650362368/58212638441",
-    "imagem": "img/acdc1a2bc5b145bb.jpg",
-    "data": "2026-12-25T11:50:36.024Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1608214292/58220942487",
-    "titulo": "ESSE TÁ VALENDO",
-    "loja": "Shopee",
-    "preco": 113,
-    "precoAntigo": 150,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1608214292/58220942487?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1608214292/58220942487",
-    "imagem": "img/aa3cc8081097a101.jpg",
-    "data": "2026-12-25T11:36:37.240Z"
   }
 ]
