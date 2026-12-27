@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-masculino-alta-fixacao-the-most-wanted-azzaro-parfum-100ml/p/mlb27096041",
+    "titulo": "MOST WANTED VERSÃO PARFUM",
+    "loja": "Mercado Livre",
+    "preco": 524,
+    "precoAntigo": 899,
+    "cupom": "BOASFESTAS",
+    "link": "https://meli.la/1RoUAEd",
+    "produto": "https://www.mercadolivre.com.br/perfume-masculino-alta-fixacao-the-most-wanted-azzaro-parfum-100ml/p/mlb27096041",
+    "imagem": "img/c4e290865d9b17ce.jpg",
+    "data": "2026-12-27T19:22:33.662Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hln2q6f2",
+    "titulo": "EU SEI QUE VOCE TA SE SECANDO COM PANO DE CHAO",
+    "loja": "Amazon",
+    "preco": 161.4,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HLN2Q6F2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hln2q6f2",
+    "imagem": "img/5b78fc226dae0bdb.jpg",
+    "data": "2026-12-27T19:21:49.297Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/medicube-collagen-lifting-mask-triplo-colageno-efeito-lifting-normal-a-sensivel/p/mlb49334812",
     "titulo": "VAI QUE VOCÊ TÁ PRECISANDO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4408174713-carretilha-de-pesca181-rolamentos-721-pescaria-black-_jm",
     "imagem": "img/2df001e4ded223b1.jpg",
     "data": "2026-12-25T16:54:37.533Z"
-  },
-  {
-    "id": "ae:1005006995231269",
-    "titulo": "Aspirador de pó para motor de carregamento usb atv carro aspirador doméstico para carro co",
-    "loja": "AliExpress",
-    "preco": 43.19,
-    "precoAntigo": 86.32,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c320h8XY",
-    "produto": "ae:1005006995231269",
-    "imagem": "img/ba4dc16a0090752f.jpg",
-    "data": "2026-12-25T16:54:33.548Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/humidificador-500ml-haromatizador-difusor-ultrassonico-grande/p/mlb28258604",
-    "titulo": "COLOCA UM CHEIRINHO BOM NO QUARTO",
-    "loja": "Mercado Livre",
-    "preco": 49,
-    "precoAntigo": 80,
-    "cupom": "",
-    "link": "https://meli.la/1BQErZb",
-    "produto": "https://www.mercadolivre.com.br/humidificador-500ml-haromatizador-difusor-ultrassonico-grande/p/mlb28258604",
-    "imagem": "img/a503aa320b50dede.jpg",
-    "data": "2026-12-25T16:50:07.469Z"
   }
 ]
