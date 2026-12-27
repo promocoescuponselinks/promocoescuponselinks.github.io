@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/mala-de-viagem-abs-rodas-duplas-360o-tokio-swiss-move/up/mlbu3918090480",
+    "titulo": "PARTIU ACAPULCO",
+    "loja": "Mercado Livre",
+    "preco": 130.5,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/26QMzSV",
+    "produto": "https://www.mercadolivre.com.br/mala-de-viagem-abs-rodas-duplas-360o-tokio-swiss-move/up/mlbu3918090480",
+    "imagem": "img/2d5c0b0aaa5ae4cd.jpg",
+    "data": "2026-12-27T13:12:02.912Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b09sjt773x",
+    "titulo": "AGORA VC BATE O SEU PR",
+    "loja": "Amazon",
+    "preco": 54.11,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09SJT773X?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09sjt773x",
+    "imagem": "img/d3858b0a5e4cdff2.jpg",
+    "data": "2026-12-27T13:06:48.888Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/whey-protein-xpro-nutrition-iso-blend-complex-em-po-sabor-baunilha-x-2kg/p/mlb53177203",
     "titulo": "MAIOR POTAÇO DE WHEY MEU FI",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "ae:1005007805613268",
     "imagem": "img/46089320ffb783a0.jpg",
     "data": "2026-12-25T06:24:34.375Z"
-  },
-  {
-    "id": "ae:1005009916313017",
-    "titulo": "Suporte magnético do cabo do grampo do cabo, organizador adesivo do cabo do keeper do fio,",
-    "loja": "AliExpress",
-    "preco": 15.21,
-    "precoAntigo": 30.41,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3P2IPLc",
-    "produto": "ae:1005009916313017",
-    "imagem": "img/14c6c8060e6f8cff.jpg",
-    "data": "2026-12-25T04:54:34.470Z"
-  },
-  {
-    "id": "ae:1005008940491816",
-    "titulo": "1 unidade de estojo para relógios com 5 compartimentos | Organizador de Viagem com Capa Rí",
-    "loja": "AliExpress",
-    "preco": 44.79,
-    "precoAntigo": 95.3,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3e4CUxo",
-    "produto": "ae:1005008940491816",
-    "imagem": "img/46d93120ab6d90b3.jpg",
-    "data": "2026-12-25T03:24:34.876Z"
   }
 ]
