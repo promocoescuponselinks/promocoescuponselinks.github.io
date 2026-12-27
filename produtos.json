@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-banderas-the-golden-secret-eau-de-toilette-100-ml/p/mlb38497638",
+    "titulo": "PRECINHO DEMAIS",
+    "loja": "Mercado Livre",
+    "preco": 119,
+    "precoAntigo": 249,
+    "cupom": "",
+    "link": "https://meli.la/2JJbsM6",
+    "produto": "https://www.mercadolivre.com.br/perfume-banderas-the-golden-secret-eau-de-toilette-100-ml/p/mlb38497638",
+    "imagem": "img/ad99a2c6be5ac4c0.jpg",
+    "data": "2026-12-27T16:24:03.782Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-boost-run-adidas/up/mlbu5461430290",
+    "titulo": "3 LISTRAS PROS AMADORES",
+    "loja": "Mercado Livre",
+    "preco": 344,
+    "precoAntigo": 499,
+    "cupom": "",
+    "link": "https://meli.la/2dEDsLD",
+    "produto": "https://www.mercadolivre.com.br/tenis-boost-run-adidas/up/mlbu5461430290",
+    "imagem": "img/c14d560d302a3636.jpg",
+    "data": "2026-12-27T16:22:33.549Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3912368661-furadeira-de-impacto-eletrica-hanabi-500w-mandril-13mm-_jm",
+    "titulo": "UM HOMEM SEM UMA DESSA É UM HOMEM INDEFESO",
+    "loja": "Mercado Livre",
+    "preco": 125.21,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2VERzdP",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3912368661-furadeira-de-impacto-eletrica-hanabi-500w-mandril-13mm-_jm",
+    "imagem": "img/10dcb21fc2aa5be9.jpg",
+    "data": "2026-12-27T16:21:03.671Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mala-de-pequena-miami-frasqueira-com-alca-cor-bege-listras/p/mlb36766767",
     "titulo": "DEVOLVE MINHAS MALAS AÍ",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5799805038-oculos-de-sol-hexagonal-uv400-masculino-premium-original-_jm",
     "imagem": "img/5378ca359577f6d8.jpg",
     "data": "2026-12-25T15:02:07.174Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/carregador-controle-para-ps4-base-dupla-compativel-playstation-4-slim-pro-suporte-2-controles-simultaneos-visor-digital-estacao-dock-carga-rapida-cabo-usb-voreon/p/mlb39135034",
-    "titulo": "DEIXA SEU CONTROLE DORMINDO AQUI TODA NOITE",
-    "loja": "Mercado Livre",
-    "preco": 51.99,
-    "precoAntigo": 77.99,
-    "cupom": "MELHORESPRECOS",
-    "link": "https://meli.la/2xZap2E",
-    "produto": "https://www.mercadolivre.com.br/carregador-controle-para-ps4-base-dupla-compativel-playstation-4-slim-pro-suporte-2-controles-simultaneos-visor-digital-estacao-dock-carga-rapida-cabo-usb-voreon/p/mlb39135034",
-    "imagem": "img/623156229837b932.jpg",
-    "data": "2026-12-25T15:00:33.961Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4187709431-camisa-polo-tric-texturizada-masculina-manga-curta-classica-_jm",
-    "titulo": "DESPENCOU O PREÇO DA POLO",
-    "loja": "Mercado Livre",
-    "preco": 43,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/2jcqHPs",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4187709431-camisa-polo-tric-texturizada-masculina-manga-curta-classica-_jm",
-    "imagem": "img/e870d3a829df5dde.jpg",
-    "data": "2026-12-25T14:53:52.197Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-masculino-aco-visor-metalizado-dourado-32735gpmvda3/p/mlb52285585",
-    "titulo": "RELÓGIO DOURADO PRA CHEGAR CHEGANDO",
-    "loja": "Mercado Livre",
-    "preco": 152,
-    "precoAntigo": 334,
-    "cupom": "",
-    "link": "https://meli.la/1t5cCt8",
-    "produto": "https://www.mercadolivre.com.br/relogio-masculino-aco-visor-metalizado-dourado-32735gpmvda3/p/mlb52285585",
-    "imagem": "img/45cbb198eaba9379.jpg",
-    "data": "2026-12-25T14:52:22.302Z"
   }
 ]
