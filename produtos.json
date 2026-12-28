@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/ar-condicionado-g-side-inverter-gree-12-000/dp/b081dk4y9s",
+    "titulo": "CHEGA DE PASSAR CALOR, gree é uma das melhores marcas",
+    "loja": "Amazon",
+    "preco": 2279,
+    "precoAntigo": 2754,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B081DK4Y9S?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/ar-condicionado-g-side-inverter-gree-12-000/dp/b081dk4y9s",
+    "imagem": "img/7898440ef6568493.jpg",
+    "data": "2026-12-28T15:03:52.032Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07rgqz799",
+    "titulo": "GOSTAM OU PREFEREM FERRO?",
+    "loja": "Amazon",
+    "preco": 18,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07RGQZ799?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07rgqz799",
+    "imagem": "img/b9f80a5be37d56b3.jpg",
+    "data": "2026-12-28T15:03:08.974Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mesa-de-canto-pe-palito-2-mesas-tripe-redonda-fosca-cor-branco/p/mlb50732147",
+    "titulo": "SE JUNTAR DUAS FAZ UM QUADRADINHO",
+    "loja": "Mercado Livre",
+    "preco": 60.9,
+    "precoAntigo": 157.9,
+    "cupom": "",
+    "link": "https://meli.la/1LUzNEg",
+    "produto": "https://www.mercadolivre.com.br/mesa-de-canto-pe-palito-2-mesas-tripe-redonda-fosca-cor-branco/p/mlb50732147",
+    "imagem": "img/5c929eb871aa2dc4.jpg",
+    "data": "2026-12-28T15:00:37.786Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/al-wataniah-attar-al-wesal-gold-100ml/up/mlbu4097128556",
     "titulo": "O BODY SPLASH HYPADO DO MOMENTO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/chinelo-kivah-line-kenner/up/mlbu3968052144",
     "imagem": "img/65e474b355d3a0b2.jpg",
     "data": "2026-12-26T15:14:34.700Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/aparador-de-pelos-intimos-cabelo-corpo-e-barba-pro/up/mlbu2754412735",
-    "titulo": "O MAIOR INIMIGO DO TONY RAMOS",
-    "loja": "Mercado Livre",
-    "preco": 120.98,
-    "precoAntigo": null,
-    "cupom": "BOASOFERTAS",
-    "link": "https://meli.la/1qAfSSf",
-    "produto": "https://www.mercadolivre.com.br/aparador-de-pelos-intimos-cabelo-corpo-e-barba-pro/up/mlbu2754412735",
-    "imagem": "img/dde012889b041ed2.jpg",
-    "data": "2026-12-26T15:12:41.441Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5857442960-tnis-kappa-pulse-supra-unissex-de-corrida-conforto-_jm",
-    "titulo": "SUPRA SUMO DOS KAPPAS",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": 259,
-    "cupom": "",
-    "link": "https://meli.la/28FBTW3",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5857442960-tnis-kappa-pulse-supra-unissex-de-corrida-conforto-_jm",
-    "imagem": "img/550b8995a6c3afa9.jpg",
-    "data": "2026-12-26T15:08:56.434Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-basike-bluetooth-tws-esportivo-com-cancelamento-de-ruido-e-bateria-de-30h-na-cor-bege/p/mlb51438244",
-    "titulo": "BOM PRA IGNORAR O POVO DO TRABALHO",
-    "loja": "Mercado Livre",
-    "preco": 76,
-    "precoAntigo": 219.99,
-    "cupom": "",
-    "link": "https://meli.la/2VFEyLB",
-    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-basike-bluetooth-tws-esportivo-com-cancelamento-de-ruido-e-bateria-de-30h-na-cor-bege/p/mlb51438244",
-    "imagem": "img/300d1f90a900a92d.jpg",
-    "data": "2026-12-26T15:08:35.382Z"
   }
 ]
