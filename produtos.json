@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hky7z1p2",
+    "titulo": "MEIA DE TREINO POR DOZE CONTO",
+    "loja": "Amazon",
+    "preco": 12,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HKY7Z1P2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hky7z1p2",
+    "imagem": "img/91c9204e2e6b69a8.jpg",
+    "data": "2026-12-28T01:51:06.166Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/100-whey-concentrado-900g-growth-supplements-baunilha/p/mlb70374358",
+    "titulo": "WHEY CONCENTRADO DA GROUFI",
+    "loja": "Mercado Livre",
+    "preco": 179,
+    "precoAntigo": 269,
+    "cupom": "",
+    "link": "https://meli.la/2q9MWtp",
+    "produto": "https://www.mercadolivre.com.br/100-whey-concentrado-900g-growth-supplements-baunilha/p/mlb70374358",
+    "imagem": "img/b4905cc96e072f13.jpg",
+    "data": "2026-12-28T01:47:20.103Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/regata-dri-fit-nike-flex-masculina/up/mlbu4314004996",
     "titulo": "PRA MOSTRAR OS 40CM DE BRAÇO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/manchas-vanish-crystal-white-refil/dp/b07fgxx22h",
     "imagem": "img/9befbfef2a5d03e5.jpg",
     "data": "2026-12-25T21:20:53.576Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b01erttv5o",
-    "titulo": "JÁ SE PREPARA PRO REVEION",
-    "loja": "Amazon",
-    "preco": 64.24,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B01ERTTV5O?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b01erttv5o",
-    "imagem": "img/58e027259a41c689.jpg",
-    "data": "2026-12-25T21:14:53.690Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/vestido-feminino-casual-balone-balse/up/mlbu4936953146",
-    "titulo": "VESTIDO PRA SAIR SEM PENSAR MUITO",
-    "loja": "Mercado Livre",
-    "preco": 50,
-    "precoAntigo": 135,
-    "cupom": "",
-    "link": "https://meli.la/2gurhhW",
-    "produto": "https://www.mercadolivre.com.br/vestido-feminino-casual-balone-balse/up/mlbu4936953146",
-    "imagem": "img/a8f77777963f3436.jpg",
-    "data": "2026-12-25T20:54:38.173Z"
   }
 ]
