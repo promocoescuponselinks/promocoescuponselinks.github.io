@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-mizuno-neo-pryzma-envio-full/up/mlbu6432402138",
+    "titulo": "O ESTILO DOS CABA MEO",
+    "loja": "Mercado Livre",
+    "preco": 150,
+    "precoAntigo": 560,
+    "cupom": "",
+    "link": "https://meli.la/1dWZzz1",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-mizuno-neo-pryzma-envio-full/up/mlbu6432402138",
+    "imagem": "img/9bee77bb92b35405.jpg",
+    "data": "2026-12-28T17:40:37.286Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cp6cvjsg",
+    "titulo": "PRA COMEÇAR 2027 COM CELULAR NOVO",
+    "loja": "Amazon",
+    "preco": 3499,
+    "precoAntigo": 5999,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cp6cvjsg",
+    "imagem": "img/d3250c54d93712ee.jpg",
+    "data": "2026-12-28T17:39:54.172Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0dxqyhd2f",
     "titulo": "PRA QUEM NÃO VIVE SEM UM CHICLETE",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-6198134930-conjunto-fitness-bicolor-suplex-premium-feminino-academia-_jm",
     "imagem": "img/05bd2866233439e8.jpg",
     "data": "2026-12-26T18:20:36.439Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/carrinho-controle-remoto-rally-jipe-max-carro-grande-bateria-recarregavel-off-road-com-amortecedores-4x4-brinquedo-kizumba/p/mlb61884199",
-    "titulo": "CARRINHO DE CONTROLE PRA SALVAR AS FÉRIAS DA CRIANÇADA (E A DO PAI TAMBÉM)",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/1V5RkW8",
-    "produto": "https://www.mercadolivre.com.br/carrinho-controle-remoto-rally-jipe-max-carro-grande-bateria-recarregavel-off-road-com-amortecedores-4x4-brinquedo-kizumba/p/mlb61884199",
-    "imagem": "img/937e154c7c7f0122.jpg",
-    "data": "2026-12-26T18:16:36.238Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-7770915106-perfume-granado-esplendor-75ml-_jm",
-    "titulo": "CHEIRO DE “SÓ PASSEI PRA DEIXAR SAUDADE”",
-    "loja": "Mercado Livre",
-    "preco": 189,
-    "precoAntigo": 364.9,
-    "cupom": "",
-    "link": "https://meli.la/1mb29RW",
-    "produto": "https://produto.mercadolivre.com.br/mlb-7770915106-perfume-granado-esplendor-75ml-_jm",
-    "imagem": "img/3b78f03159fff703.jpg",
-    "data": "2026-12-26T18:02:34.903Z"
   }
 ]
