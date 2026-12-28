@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/260115067/19297985006",
+    "titulo": "COMPRA E ME AGRADECE DPS",
+    "loja": "Shopee",
+    "preco": 17.9,
+    "precoAntigo": 30.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/260115067/19297985006?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/260115067/19297985006",
+    "imagem": "img/21dbd598e13006f7.jpg",
+    "data": "2026-12-28T00:18:47.807Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-2143107913-tnis-nike-sb-chron-2-masculino-_jm",
+    "titulo": "O FAMOSO CORINGA DA NIKE",
+    "loja": "Mercado Livre",
+    "preco": 315,
+    "precoAntigo": 449,
+    "cupom": "",
+    "link": "https://meli.la/2xJ2JJW",
+    "produto": "https://produto.mercadolivre.com.br/mlb-2143107913-tnis-nike-sb-chron-2-masculino-_jm",
+    "imagem": "img/8b09b9f690f2d580.jpg",
+    "data": "2026-12-28T00:18:04.716Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0gq3l63y3",
+    "titulo": "CHINELO DE DEDO COM A BANDEIRINHA",
+    "loja": "Amazon",
+    "preco": 45,
+    "precoAntigo": 94,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GQ3L63Y3?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gq3l63y3",
+    "imagem": "img/d292ec7902aca2e9.jpg",
+    "data": "2026-12-28T00:15:06.044Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/bolsa-de-cintura-tatica-militar-compacta-duravel-p-celu/up/mlbu5270223695",
     "titulo": "CABE CELULAR, CHAVE E CARTEIRA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/ferro-passar-antiaderente-oster-gcstbs5002/dp/b09lnkqynd",
     "imagem": "img/92ad4ea4c238730e.jpg",
     "data": "2026-12-25T20:20:08.310Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bvzy7bm6",
-    "titulo": "SE DURAR 20 MINUTOS NA MINHA MÃO É MUITO",
-    "loja": "Amazon",
-    "preco": 38.1,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BVZY7BM6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bvzy7bm6",
-    "imagem": "img/220b19d992ec4594.jpg",
-    "data": "2026-12-25T20:18:38.708Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dental-colgate-luminous-ativado-especial/dp/b09zltrjwn",
-    "titulo": "O SORRISO AGRADECE",
-    "loja": "Amazon",
-    "preco": 14.25,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09ZLTRJWN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dental-colgate-luminous-ativado-especial/dp/b09zltrjwn",
-    "imagem": "img/a4be739b4bea714c.jpg",
-    "data": "2026-12-25T20:17:53.412Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-mizuno-esportivo-inspire-18-macio-corrida/up/mlbu5911206742",
-    "titulo": "CORRIDA VAI RENDER DMS DE MIZUNO",
-    "loja": "Mercado Livre",
-    "preco": 140,
-    "precoAntigo": 440,
-    "cupom": "",
-    "link": "https://meli.la/143LjYG",
-    "produto": "https://www.mercadolivre.com.br/tenis-mizuno-esportivo-inspire-18-macio-corrida/up/mlbu5911206742",
-    "imagem": "img/a2a24bcce376ed4f.jpg",
-    "data": "2026-12-25T20:08:34.258Z"
   }
 ]
