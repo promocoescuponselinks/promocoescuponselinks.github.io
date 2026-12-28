@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3396120483-calca-mom-jeans-feminina-cintura-alta-marmorizada-_jm",
+    "titulo": "57 CONTO NA CALÇA CINTURA ALTA MOM JEANS",
+    "loja": "Mercado Livre",
+    "preco": 57,
+    "precoAntigo": 110,
+    "cupom": "",
+    "link": "https://meli.la/2dd3JBw",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3396120483-calca-mom-jeans-feminina-cintura-alta-marmorizada-_jm",
+    "imagem": "img/1c2b0762b14d6cf0.jpg",
+    "data": "2026-12-28T11:12:38.393Z"
+  },
+  {
     "id": "ae:1005008498427863",
     "titulo": "Cabo de teclado enrolado tipo c para USB-A cabo de teclado mecânico destacável metal aviad",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5242634806-kit-3-camisetas-masculina-dry-alpha-lobo-geometrico-_jm",
     "imagem": "img/b592c8ec1b2d9a74.jpg",
     "data": "2026-12-25T23:32:34.107Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08vrp737y",
-    "titulo": "AQUELE UPGRADE NA COZINHA",
-    "loja": "Amazon",
-    "preco": 80.77,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08VRP737Y?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08vrp737y",
-    "imagem": "img/e4e729a784b1eb7b.jpg",
-    "data": "2026-12-25T23:23:53.838Z"
   }
 ]
