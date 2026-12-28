@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005006782917496",
+    "titulo": "Rato ótico com fio USB para jogos, com iluminação RGB, 3 botões, design ergonómico, ideal ",
+    "loja": "AliExpress",
+    "preco": 18.5,
+    "precoAntigo": 38.54,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c44WRnjK",
+    "produto": "ae:1005006782917496",
+    "imagem": "img/f80bfec6decdd361.jpg",
+    "data": "2026-12-28T09:24:34.542Z"
+  },
+  {
     "id": "ae:1005008248103251",
     "titulo": "Umidificador de ar USB com difusor de aromas e luzes LED, ideal para secretária, que produ",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/perfume-dolce-gabbana-devotion-edp-100ml-masculino/up/mlbu5795826850",
     "imagem": "img/7fae1b3ebbc085c6.jpg",
     "data": "2026-12-25T22:23:53.198Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-de-corrida-masculino-questar-4-adidas/up/mlbu3938422461",
-    "titulo": "ADIDAS PRA CORRER",
-    "loja": "Mercado Livre",
-    "preco": 393,
-    "precoAntigo": 599,
-    "cupom": "",
-    "link": "https://meli.la/2KcwByS",
-    "produto": "https://www.mercadolivre.com.br/tenis-de-corrida-masculino-questar-4-adidas/up/mlbu3938422461",
-    "imagem": "img/f745aa8ee1cb7c55.jpg",
-    "data": "2026-12-25T22:22:23.164Z"
   }
 ]
