@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/comfort-3-regular-bic-azul/dp/b07cvxtbnw",
+    "titulo": "SÓ JARDINEIRO GOSTA DE MATO ALTO",
+    "loja": "Amazon",
+    "preco": 13.5,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07CVXTBNW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/comfort-3-regular-bic-azul/dp/b07cvxtbnw",
+    "imagem": "img/841bc9213bc470ca.jpg",
+    "data": "2026-12-28T21:12:07.957Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0cfvy9n6c",
+    "titulo": "MONTE A CASA 100% INTELIGENTE",
+    "loja": "Amazon",
+    "preco": 49,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CFVY9N6C?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cfvy9n6c",
+    "imagem": "img/c75beaed5d029a6e.jpg",
+    "data": "2026-12-28T21:10:38.135Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-1886834300-kit-3-camisetas-termicas-masculina-segunda-pele-camisa-uv50--_jm",
     "titulo": "PRA NÃO VIRAR UM CAMARÃO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-chocolate-dark-lab/p/mlb40182826",
     "imagem": "img/cadc00f77019a8c0.jpg",
     "data": "2026-12-27T13:16:35.807Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mala-de-viagem-abs-rodas-duplas-360o-tokio-swiss-move/up/mlbu3918090480",
-    "titulo": "PARTIU ACAPULCO",
-    "loja": "Mercado Livre",
-    "preco": 130.5,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/26QMzSV",
-    "produto": "https://www.mercadolivre.com.br/mala-de-viagem-abs-rodas-duplas-360o-tokio-swiss-move/up/mlbu3918090480",
-    "imagem": "img/2d5c0b0aaa5ae4cd.jpg",
-    "data": "2026-12-27T13:12:02.912Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09sjt773x",
-    "titulo": "AGORA VC BATE O SEU PR",
-    "loja": "Amazon",
-    "preco": 54.11,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09SJT773X?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09sjt773x",
-    "imagem": "img/d3858b0a5e4cdff2.jpg",
-    "data": "2026-12-27T13:06:48.888Z"
   }
 ]
