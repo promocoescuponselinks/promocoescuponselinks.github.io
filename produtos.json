@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/m/espaco-tecnologia",
+    "titulo": "CUPOM SHOPEE TECNOLOGIA",
+    "loja": "Shopee",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/espaco-tecnologia?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/espaco-tecnologia",
+    "imagem": "img/2e647c4cae07b3f5.jpg",
+    "data": "2026-12-28T03:00:53.713Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cafeina-100-pura-200mg-por-capsula-60-capsulas-softgel-formula-concentrada-para-a-maxima-absorcao/p/mlb43057126",
     "titulo": "PRÉ-TREINO DE CABRA MACHO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/gp/product/b08khr5b5y",
     "imagem": "img/9443f28f0ff05398.jpg",
     "data": "2026-12-25T21:53:08.515Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/balanca-digital-de-vidro-good-deals-ate-180kg-portatil-corporal/p/mlb62060315",
-    "titulo": "PRA VC VER O ESTRAGO QUE A CEIA FEZ",
-    "loja": "Mercado Livre",
-    "preco": 32.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2uV675o",
-    "produto": "https://www.mercadolivre.com.br/balanca-digital-de-vidro-good-deals-ate-180kg-portatil-corporal/p/mlb62060315",
-    "imagem": "img/21e565e4b1c08f7d.jpg",
-    "data": "2026-12-25T21:47:08.373Z"
   }
 ]
