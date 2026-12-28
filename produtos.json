@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0089e2oje",
+    "titulo": "ESSE É O FAMOSO MELZINHO DO AMOR?",
+    "loja": "Amazon",
+    "preco": 88,
+    "precoAntigo": 132,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0089E2OJE?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0089e2oje",
+    "imagem": "img/89decbcbda014821.jpg",
+    "data": "2026-12-28T14:32:22.190Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07m6lyl65",
+    "titulo": "PRA PASSAR NA SUA TATUAGEM DE LEÃO",
+    "loja": "Amazon",
+    "preco": 32,
+    "precoAntigo": 63,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07M6LYL65?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07m6lyl65",
+    "imagem": "img/ad7008ed66d0808c.jpg",
+    "data": "2026-12-28T14:30:07.197Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0fb3ztl5g",
+    "titulo": "A ESPERANÇA É A ÚLTIMA QUE MORRE",
+    "loja": "Amazon",
+    "preco": 68,
+    "precoAntigo": 109,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FB3ZTL5G?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fb3ztl5g",
+    "imagem": "img/f37968d83937f0f9.jpg",
+    "data": "2026-12-28T14:29:22.448Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/eietrico-vlx-maozinha-deep-3d-recarregavel-ombros-com-calor/p/mlb76020441",
+    "titulo": "OLHA O PREÇO DISSO",
+    "loja": "Mercado Livre",
+    "preco": 66.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1cvfJS6",
+    "produto": "https://www.mercadolivre.com.br/eietrico-vlx-maozinha-deep-3d-recarregavel-ombros-com-calor/p/mlb76020441",
+    "imagem": "img/e86152cd50c52d0a.jpg",
+    "data": "2026-12-28T14:26:37.549Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/massageador-pistola-eletrica-profissional-muscular-portatil/up/mlbu3906385947",
     "titulo": "MASSAGEADOR POR MENOS DE 30 REAIS",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4286391324-sunga-boxer-masculina-poliamida-moda-praia-vero-voker-_jm",
     "imagem": "img/2d7ba9a940c41f5b.jpg",
     "data": "2026-12-26T14:55:26.373Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-dri-fit-nike-flex-masculina/up/mlbu4159757882",
-    "titulo": "PEITA DA NIKE PRO SEU TREINO",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/1nZHX3d",
-    "produto": "https://www.mercadolivre.com.br/camiseta-dri-fit-nike-flex-masculina/up/mlbu4159757882",
-    "imagem": "img/a6f65448a6c60479.jpg",
-    "data": "2026-12-26T14:51:41.690Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/porta-ovos-suporte-organizador-dispenser-rolante-4-andares/p/mlb67446596",
-    "titulo": "MANEIRO DEMAIS ISSO AQUI",
-    "loja": "Mercado Livre",
-    "preco": 19,
-    "precoAntigo": 125,
-    "cupom": "",
-    "link": "https://meli.la/2Ptp1H3",
-    "produto": "https://www.mercadolivre.com.br/porta-ovos-suporte-organizador-dispenser-rolante-4-andares/p/mlb67446596",
-    "imagem": "img/31132131f7beacff.jpg",
-    "data": "2026-12-26T14:50:34.908Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-lacoste-12-12-feminino-em-borracha-roxa-2001447/up/mlbu3919859413",
-    "titulo": "RELÓGIO ROXO PRA FECHAR O LOOK",
-    "loja": "Mercado Livre",
-    "preco": 483,
-    "precoAntigo": 690,
-    "cupom": "",
-    "link": "https://meli.la/1Yp7ev3",
-    "produto": "https://www.mercadolivre.com.br/relogio-lacoste-12-12-feminino-em-borracha-roxa-2001447/up/mlbu3919859413",
-    "imagem": "img/6591cc41c1f4aa4e.jpg",
-    "data": "2026-12-26T14:50:12.855Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-travesseiros-antialergico-50x70-suporte-macio-fibra-siliconada/p/mlb41535480",
-    "titulo": "Kit 2 Travesseiros Antialérgico",
-    "loja": "Mercado Livre",
-    "preco": 67.42,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2WZfXrR",
-    "produto": "https://www.mercadolivre.com.br/kit-2-travesseiros-antialergico-50x70-suporte-macio-fibra-siliconada/p/mlb41535480",
-    "imagem": "img/1ce240b9d58c0d85.jpg",
-    "data": "2026-12-26T14:50:11.311Z"
   }
 ]
