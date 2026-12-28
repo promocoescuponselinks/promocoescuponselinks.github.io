@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005008557835849",
+    "titulo": "HTMCK Y68 D20 Smartwatch Pulseira Inteligente, Smartwatch Esportivo e de Fitness, Monitor ",
+    "loja": "AliExpress",
+    "preco": 20.35,
+    "precoAntigo": 42.39,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3Go3Mgs",
+    "produto": "ae:1005008557835849",
+    "imagem": "img/fbc6d92bd99e7434.jpg",
+    "data": "2026-12-28T00:24:35.202Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/260115067/19297985006",
     "titulo": "COMPRA E ME AGRADECE DPS",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-2672784724-conjunto-feminino-de-frio-2-pecas-moderno-confortavel-_jm",
     "imagem": "img/f67cc7fc34541362.jpg",
     "data": "2026-12-25T20:20:52.811Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/ferro-passar-antiaderente-oster-gcstbs5002/dp/b09lnkqynd",
-    "titulo": "CHEGA DE ROUPA MASTIGADA",
-    "loja": "Amazon",
-    "preco": 70.39,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09LNKQYND?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/ferro-passar-antiaderente-oster-gcstbs5002/dp/b09lnkqynd",
-    "imagem": "img/92ad4ea4c238730e.jpg",
-    "data": "2026-12-25T20:20:08.310Z"
   }
 ]
