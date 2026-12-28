@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/cadeira-de-praia-dobravel-luvinco-em-aco-para-lazer/p/mlb66758882",
+    "titulo": "QUEM ALUGA NA PRAIA É MALUCO",
+    "loja": "Mercado Livre",
+    "preco": 69,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/1Ycrj4n",
+    "produto": "https://www.mercadolivre.com.br/cadeira-de-praia-dobravel-luvinco-em-aco-para-lazer/p/mlb66758882",
+    "imagem": "img/465c2f49613b63cb.jpg",
+    "data": "2026-12-28T22:14:23.289Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3901417667-camiseta-esportiva-lupo-masculina-dry-academia-confortavel-_jm",
+    "titulo": "PEITA DA LUPO PRO SEU TREINO",
+    "loja": "Mercado Livre",
+    "preco": 69,
+    "precoAntigo": 118,
+    "cupom": "",
+    "link": "https://meli.la/1uw5fZW",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3901417667-camiseta-esportiva-lupo-masculina-dry-academia-confortavel-_jm",
+    "imagem": "img/9665e72db039c45f.jpg",
+    "data": "2026-12-28T22:12:08.092Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5680000054-macaquinho-curto-short-fitness-feminino-estampado-forrado-_jm",
     "titulo": "TÁ DADO ESSE MACAQUINHO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/carregador-portatil-power-bank-turbo-inova-10000mah-225w-com-display-digital-usb-c-usb-a-carga-rapida-preto/p/mlb77700936",
     "imagem": "img/291f1c8ef3b928b2.jpg",
     "data": "2026-12-27T14:46:35.674Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/908041635/56768774958",
-    "titulo": "HAVAIANAS NO PÉ É QUASE UM CPF",
-    "loja": "Shopee",
-    "preco": 34.99,
-    "precoAntigo": 78.99,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/908041635/56768774958?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/908041635/56768774958",
-    "imagem": "img/a2ff3effe7de716d.jpg",
-    "data": "2026-12-27T14:38:38.986Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1829383821/22699879224",
-    "titulo": "IMAGINA RECEBER AS VISITAS COM ESSAS AQUI",
-    "loja": "Shopee",
-    "preco": 31.99,
-    "precoAntigo": 59.99,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1829383821/22699879224?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1829383821/22699879224",
-    "imagem": "img/366233eb28aaf567.jpg",
-    "data": "2026-12-27T14:30:37.958Z"
   }
 ]
