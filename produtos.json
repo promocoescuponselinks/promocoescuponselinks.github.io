@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5302017482-chinelo-sandalia-coca-cola-slide-coke-bold-original-_jm",
+    "titulo": "SLIDE DIFERENCIADO DA COCA",
+    "loja": "Mercado Livre",
+    "preco": 79,
+    "precoAntigo": 145,
+    "cupom": "",
+    "link": "https://meli.la/2vFphKi",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5302017482-chinelo-sandalia-coca-cola-slide-coke-bold-original-_jm",
+    "imagem": "img/8d13e4d4ffbb019b.jpg",
+    "data": "2026-12-28T21:21:53.057Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/regua-extensao-eletrica-6-tomadas-filtro-linha-10a-cabo-1-metro/p/mlb48564616",
+    "titulo": "PRECINHO NESSE FILTRO DE LINHA",
+    "loja": "Mercado Livre",
+    "preco": 21,
+    "precoAntigo": 59,
+    "cupom": "MEGADESCONTO",
+    "link": "https://meli.la/2W53rDf",
+    "produto": "https://www.mercadolivre.com.br/regua-extensao-eletrica-6-tomadas-filtro-linha-10a-cabo-1-metro/p/mlb48564616",
+    "imagem": "img/fc4a90478c87ef93.jpg",
+    "data": "2026-12-28T21:18:52.459Z"
+  },
+  {
     "id": "https://www.amazon.com.br/comfort-3-regular-bic-azul/dp/b07cvxtbnw",
     "titulo": "SÓ JARDINEIRO GOSTA DE MATO ALTO",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/parafusadeira-e-furadeira-inova-21v-de-impacto-sem-fio-com-2-baterias-e-maleta/p/mlb69968669",
     "imagem": "img/b74fe0768eb2a7fc.jpg",
     "data": "2026-12-27T13:28:36.139Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-54-tws-com-ear-clip-e-gancho-som-hifi-graves-potentes-e-3d-50h-bateria-e-carga-rapida-enc-cancelamento-de-ruido-ipx6-prova-dagua-ideal-para-academia-e-corrida-basike/p/mlb67629955",
-    "titulo": "RESISTE RESPINGO, NÃO RESISTE SUA PLAYLIST",
-    "loja": "Mercado Livre",
-    "preco": 97,
-    "precoAntigo": 150.62,
-    "cupom": "",
-    "link": "https://meli.la/2geTygA",
-    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-54-tws-com-ear-clip-e-gancho-som-hifi-graves-potentes-e-3d-50h-bateria-e-carga-rapida-enc-cancelamento-de-ruido-ipx6-prova-dagua-ideal-para-academia-e-corrida-basike/p/mlb67629955",
-    "imagem": "img/2971bb64a891643b.jpg",
-    "data": "2026-12-27T13:20:35.864Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-chocolate-dark-lab/p/mlb40182826",
-    "titulo": "PROTEÍNA QUE PARECE SOBREMESA",
-    "loja": "Mercado Livre",
-    "preco": 136.9,
-    "precoAntigo": 349.9,
-    "cupom": "",
-    "link": "https://meli.la/28fg8oZ",
-    "produto": "https://www.mercadolivre.com.br/whey-protein-concentrado-1kg-chocolate-dark-lab/p/mlb40182826",
-    "imagem": "img/cadc00f77019a8c0.jpg",
-    "data": "2026-12-27T13:16:35.807Z"
   }
 ]
