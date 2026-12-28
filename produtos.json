@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-la-rive-charisme-feminino-90ml-eau-de-parfum-floral-mbar/p/mlb45010238",
+    "titulo": "PERFUME DE PATRICINHA",
+    "loja": "Mercado Livre",
+    "preco": 65,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/31NysnF",
+    "produto": "https://www.mercadolivre.com.br/perfume-la-rive-charisme-feminino-90ml-eau-de-parfum-floral-mbar/p/mlb45010238",
+    "imagem": "img/7e164836972de854.jpg",
+    "data": "2026-12-28T23:26:37.734Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/chave-combinada-catraca-jogo-de-chaves-com-15-pecas-dobevi/up/mlbu3067050597",
     "titulo": "ESSE TÁ VALENDO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b09yvvh7j1",
     "imagem": "img/da3b98f72769d80a.jpg",
     "data": "2026-12-27T15:34:34.435Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/822103155/58212180064",
-    "titulo": "CARDÁPIO DE LUXO PRO BRABO DA CASA",
-    "loja": "Shopee",
-    "preco": 17.9,
-    "precoAntigo": 29.34,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/822103155/58212180064?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/822103155/58212180064",
-    "imagem": "img/176acf196bed5f93.jpg",
-    "data": "2026-12-27T15:30:39.260Z"
   }
 ]
