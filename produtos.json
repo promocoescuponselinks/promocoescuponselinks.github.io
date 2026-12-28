@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dxq86jzg",
+    "titulo": "DIVERSÃO PRA TODA FAMÍLIA",
+    "loja": "Amazon",
+    "preco": 67,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DXQ86JZG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dxq86jzg",
+    "imagem": "img/22f899996287a734.jpg",
+    "data": "2026-12-28T16:23:24.147Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/micro-ondas-20l-preto-mastercook-midea/p/mlb61378955",
+    "titulo": "O ITEM MAIS NECESSÁRIO DA COZINHA",
+    "loja": "Mercado Livre",
+    "preco": 459,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1cqYTko",
+    "produto": "https://www.mercadolivre.com.br/micro-ondas-20l-preto-mastercook-midea/p/mlb61378955",
+    "imagem": "img/5146ddd8584dd0e7.jpg",
+    "data": "2026-12-28T16:23:21.795Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-new-balance-fresh-foam-arishiv4-casual-confortavel/up/mlbu4969095106",
+    "titulo": "NEW BALANCE NO PRECINHO",
+    "loja": "Mercado Livre",
+    "preco": 229,
+    "precoAntigo": 439,
+    "cupom": "",
+    "link": "https://meli.la/1WR4WRk",
+    "produto": "https://www.mercadolivre.com.br/tenis-new-balance-fresh-foam-arishiv4-casual-confortavel/up/mlbu4969095106",
+    "imagem": "img/3964a83c31cc9aee.jpg",
+    "data": "2026-12-28T16:22:37.316Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/o-boticario-zaad-kit-presente-3-itens/up/mlbu3350510580",
+    "titulo": "O PRESENTE PERFEITO EXISTE, eu posso provar",
+    "loja": "Mercado Livre",
+    "preco": 217,
+    "precoAntigo": 279,
+    "cupom": "",
+    "link": "https://meli.la/1tb2xDd",
+    "produto": "https://www.mercadolivre.com.br/o-boticario-zaad-kit-presente-3-itens/up/mlbu3350510580",
+    "imagem": "img/6049615326a39363.jpg",
+    "data": "2026-12-28T16:21:07.128Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1628808691/58207818265",
+    "titulo": "SE ENCARAR NA HORA DA REFLEXÃO (BA DUM TSS)",
+    "loja": "Shopee",
+    "preco": 77,
+    "precoAntigo": 139,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1628808691/58207818265?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1628808691/58207818265",
+    "imagem": "img/4d53cf6294290945.jpg",
+    "data": "2026-12-28T16:18:40.765Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/taiff-modelador-curves-ondas-perfeitas-210c-25mm-bivolt/p/mlb24097567",
+    "titulo": "ONDAS PERFEITAS QUE ATÉ O MAR TEM INVEJA",
+    "loja": "Mercado Livre",
+    "preco": 178,
+    "precoAntigo": 376,
+    "cupom": "",
+    "link": "https://meli.la/1c9w9Mn",
+    "produto": "https://www.mercadolivre.com.br/taiff-modelador-curves-ondas-perfeitas-210c-25mm-bivolt/p/mlb24097567",
+    "imagem": "img/129a73feac834514.jpg",
+    "data": "2026-12-28T16:16:37.533Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mesa-l-home-escritorio-cairo-escrivaninha-office-moderna/up/mlbu5165197941",
     "titulo": "PODE TIRANDO TEU PC DA MESA DA COZINHA",
     "loja": "Mercado Livre",
@@ -3526,77 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/creatina-dux-monohidratada-100-em-po-300g-sem-sabor/p/mlb19698479",
     "imagem": "img/4b28814a00d6664a.jpg",
     "data": "2026-12-26T16:37:27.088Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3690432876-tnis-casual-academia-feminino-e-masculino-estiloso-unissex-_jm",
-    "titulo": "PISA LEVE, MAS PISA COM ESTILO 😎",
-    "loja": "Mercado Livre",
-    "preco": 43.92,
-    "precoAntigo": 119.9,
-    "cupom": "MELISUPERCLUB",
-    "link": "https://meli.la/2wExhwW",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3690432876-tnis-casual-academia-feminino-e-masculino-estiloso-unissex-_jm",
-    "imagem": "img/85287e03d74e5d91.jpg",
-    "data": "2026-12-26T16:36:34.992Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4020565935-short-praia-vero-masculino-bermuda-tactel-elastano-academia-_jm",
-    "titulo": "TACTEL QUE SECA RÁPIDO NA PRAIA",
-    "loja": "Mercado Livre",
-    "preco": 20,
-    "precoAntigo": 59,
-    "cupom": "PEGUEISEU",
-    "link": "https://meli.la/1wGw8Ny",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4020565935-short-praia-vero-masculino-bermuda-tactel-elastano-academia-_jm",
-    "imagem": "img/1c6e102b4ffba948.jpg",
-    "data": "2026-12-26T16:35:56.915Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/heinz-maionese-heinz-400g/dp/b07yn9zy51",
-    "titulo": "CHEGA DE COMER LANCHE SECO",
-    "loja": "Amazon",
-    "preco": 11.61,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07YN9ZY51?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/heinz-maionese-heinz-400g/dp/b07yn9zy51",
-    "imagem": "img/b2f26ad9d2551e3c.jpg",
-    "data": "2026-12-26T16:30:41.867Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09nhw7bmr",
-    "titulo": "PIZZA REQUENTADA FICA MUITO MELHOR",
-    "loja": "Amazon",
-    "preco": 380.37,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09NHW7BMR?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09nhw7bmr",
-    "imagem": "img/fded76d9ebba34fa.jpg",
-    "data": "2026-12-26T16:29:11.980Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b005j9cjr4",
-    "titulo": "GIN PRA ANIMAR O FIM DE SEMANA",
-    "loja": "Amazon",
-    "preco": 84,
-    "precoAntigo": 156,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B005J9CJR4?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b005j9cjr4",
-    "imagem": "img/f08ad5efab861ca3.jpg",
-    "data": "2026-12-26T16:18:42.726Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0f8c2b31p",
-    "titulo": "AR CONDICIONADO DO CLT",
-    "loja": "Amazon",
-    "preco": 99.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F8C2B31P?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0f8c2b31p",
-    "imagem": "img/f379b3e2215eb4db.jpg",
-    "data": "2026-12-26T16:14:35.496Z"
   }
 ]
