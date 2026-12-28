@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07rhkqjbp",
+    "titulo": "CHEGA DE LEVAR PICADURA",
+    "loja": "Amazon",
+    "preco": 25,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07RHKQJBP?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07rhkqjbp",
+    "imagem": "img/007c4752f162ec0c.jpg",
+    "data": "2026-12-28T15:39:08.790Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0f5yvhtwg",
+    "titulo": "STANLEY DE CANUDINHO 💅",
+    "loja": "Amazon",
+    "preco": 98,
+    "precoAntigo": 219,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F5YVHTWG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f5yvhtwg",
+    "imagem": "img/b69c7c237da7abb1.jpg",
+    "data": "2026-12-28T15:38:22.165Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creatina-max-titanium-7-belo-300g-em-po-sabor-framboesa/p/mlb68826578",
+    "titulo": "QUEM NÃO TOMA NÃO CRESCE",
+    "loja": "Mercado Livre",
+    "preco": 48,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2ZBhN82",
+    "produto": "https://www.mercadolivre.com.br/creatina-max-titanium-7-belo-300g-em-po-sabor-framboesa/p/mlb68826578",
+    "imagem": "img/cef61a58b1cb61bd.jpg",
+    "data": "2026-12-28T15:37:37.047Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/oculos-de-sol-quadrado-premium-masculino-protecao-uv400-moda/up/mlbu3679312175",
     "titulo": "SÓ COM ESSE PRA AGUENTAR O SOL",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/pistola-fixacao-finca-pino-acao-direta-pregos-epi-maleta-pinador-pregador-grampeador-rebitador-de-prego-pressao-manual-ferramenta-para-drywal-gesso-concreto-aco-parede-forro-pvc-grampo-smarter-tools/p/mlb55824605",
     "imagem": "img/fb4fb4ec4c1047d4.jpg",
     "data": "2026-12-26T15:38:56.491Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/serra-marmore-bosch-1500w-gdc-150-titan-220v-06015486e0/p/mlb19583515",
-    "titulo": "O SONHO DE QUALQUER HOMEM QUE SE PREZE",
-    "loja": "Mercado Livre",
-    "preco": 367.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1Wby3hv",
-    "produto": "https://www.mercadolivre.com.br/serra-marmore-bosch-1500w-gdc-150-titan-220v-06015486e0/p/mlb19583515",
-    "imagem": "img/a54533d17c1b0057.jpg",
-    "data": "2026-12-26T15:37:26.494Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-dc-shoes-new-flash-2tx-unissex-preto-branco-original/up/mlbu4075404176",
-    "titulo": "LEVINHO NO PÉ, PESADO NO ESTILO",
-    "loja": "Mercado Livre",
-    "preco": 142,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2DDrVnf",
-    "produto": "https://www.mercadolivre.com.br/tenis-dc-shoes-new-flash-2tx-unissex-preto-branco-original/up/mlbu4075404176",
-    "imagem": "img/c0dc943e8e075faf.jpg",
-    "data": "2026-12-26T15:34:34.480Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/coffee-man-spicy-desodorante-colonia-100ml-o-boticario/up/mlbu6051256404",
-    "titulo": "PERFUME DE HOMEM FEITO PRA SAIR HOJE",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": 239,
-    "cupom": "",
-    "link": "https://meli.la/1MMj4fR",
-    "produto": "https://www.mercadolivre.com.br/coffee-man-spicy-desodorante-colonia-100ml-o-boticario/up/mlbu6051256404",
-    "imagem": "img/91325e3f3c2d6aac.jpg",
-    "data": "2026-12-26T15:32:56.482Z"
   }
 ]
