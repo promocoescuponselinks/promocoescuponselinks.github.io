@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/cafeina-100-pura-200mg-por-capsula-60-capsulas-softgel-formula-concentrada-para-a-maxima-absorcao/p/mlb43057126",
+    "titulo": "PRÉ-TREINO DE CABRA MACHO",
+    "loja": "Mercado Livre",
+    "preco": 27,
+    "precoAntigo": 71,
+    "cupom": "OFERTAS35",
+    "link": "https://meli.la/2Z3d6Hv",
+    "produto": "https://www.mercadolivre.com.br/cafeina-100-pura-200mg-por-capsula-60-capsulas-softgel-formula-concentrada-para-a-maxima-absorcao/p/mlb43057126",
+    "imagem": "img/427c0790d8c26b26.jpg",
+    "data": "2026-12-28T01:57:50.089Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-2660542976-havaianas-brasil-original-mod-light-varias-cores-_jm",
+    "titulo": "PRA ARRASTAR O PÉ NO CALÇADÃO",
+    "loja": "Mercado Livre",
+    "preco": 54,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/2ffsKKW",
+    "produto": "https://produto.mercadolivre.com.br/mlb-2660542976-havaianas-brasil-original-mod-light-varias-cores-_jm",
+    "imagem": "img/42ac42c3b3c70be0.jpg",
+    "data": "2026-12-28T01:55:35.285Z"
+  },
+  {
+    "id": "ae:1005012650227040",
+    "titulo": "Cabo Carregador Rápido Turbo USB Tipo C 120W 6A para Xiaomi 14 13 12 11 Redmi Note 14 Pro ",
+    "loja": "AliExpress",
+    "preco": 26.39,
+    "precoAntigo": 54.98,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4rYHdy4",
+    "produto": "ae:1005012650227040",
+    "imagem": "img/190d7422425ec780.jpg",
+    "data": "2026-12-28T01:54:34.825Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0hky7z1p2",
     "titulo": "MEIA DE TREINO POR DOZE CONTO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/balanca-digital-de-vidro-good-deals-ate-180kg-portatil-corporal/p/mlb62060315",
     "imagem": "img/21e565e4b1c08f7d.jpg",
     "data": "2026-12-25T21:47:08.373Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5205067645-bolsa-feminina-baguete-verniz-ombro-e-mo-alca-ajustavel-_jm",
-    "titulo": "CABE MUITA COISA AQUI DENTRO",
-    "loja": "Mercado Livre",
-    "preco": 37,
-    "precoAntigo": 78.99,
-    "cupom": "",
-    "link": "https://meli.la/1epbbgh",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5205067645-bolsa-feminina-baguete-verniz-ombro-e-mo-alca-ajustavel-_jm",
-    "imagem": "img/3d9e0bd3707a57e9.jpg",
-    "data": "2026-12-25T21:30:34.007Z"
-  },
-  {
-    "id": "ae:1005008248160242",
-    "titulo": "Fatiador de queijo creme de algodão, gaze, utensílios de cozinha, pano de filtro para tofu",
-    "loja": "AliExpress",
-    "preco": 14.21,
-    "precoAntigo": 29.6,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c41DCJcW",
-    "produto": "ae:1005008248160242",
-    "imagem": "img/a000c07c0d8e3272.jpg",
-    "data": "2026-12-25T21:24:36.601Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/manchas-vanish-crystal-white-refil/dp/b07fgxx22h",
-    "titulo": "SÓ NAO TIRA AS MANCHAS DO SEU PASSADO",
-    "loja": "Amazon",
-    "preco": 13.91,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07FGXX22H?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/manchas-vanish-crystal-white-refil/dp/b07fgxx22h",
-    "imagem": "img/9befbfef2a5d03e5.jpg",
-    "data": "2026-12-25T21:20:53.576Z"
   }
 ]
