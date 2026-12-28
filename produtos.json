@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07wmqgdmg",
+    "titulo": "O FAMOSO PERFUME DE MERDA",
+    "loja": "Amazon",
+    "preco": 13,
+    "precoAntigo": 19,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07WMQGDMG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07wmqgdmg",
+    "imagem": "img/6e52049c965d2717.jpg",
+    "data": "2026-12-28T15:51:52.562Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mouse-gamer-m711-cobra-chroma-redragon-com-fio-para-jogos-12400-dpi-com-led-rgb-preto/p/mlb45160657",
+    "titulo": "IMAGINA AS FLICKADAS COM ESSE AQUI",
+    "loja": "Mercado Livre",
+    "preco": 72,
+    "precoAntigo": 143.43,
+    "cupom": "",
+    "link": "https://meli.la/1ADyAvb",
+    "produto": "https://www.mercadolivre.com.br/mouse-gamer-m711-cobra-chroma-redragon-com-fio-para-jogos-12400-dpi-com-led-rgb-preto/p/mlb45160657",
+    "imagem": "img/9acf1a7c0d5dd959.jpg",
+    "data": "2026-12-28T15:50:37.238Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1226189783/22297782498",
+    "titulo": "SEI QUE TU TÁ PRECISANDO",
+    "loja": "Shopee",
+    "preco": 41.9,
+    "precoAntigo": 59.97,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1226189783/22297782498?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1226189783/22297782498",
+    "imagem": "img/a66f9bd9b47f92fa.jpg",
+    "data": "2026-12-28T15:48:40.471Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-com-fio-usb-entrada-tipo-c-compativel-com-iphone-15-16-17-18-samsung-s25-s26-android-xioami-c-microfone-estereo-anti-ruido-integrado-de-conexao-profissional-direta-controle-de-volume/p/mlb77714402",
+    "titulo": "FONE COM FIO BARATINHO",
+    "loja": "Mercado Livre",
+    "preco": 13,
+    "precoAntigo": 49,
+    "cupom": "MELICOMPRAS",
+    "link": "https://meli.la/1mRFnDR",
+    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-com-fio-usb-entrada-tipo-c-compativel-com-iphone-15-16-17-18-samsung-s25-s26-android-xioami-c-microfone-estereo-anti-ruido-integrado-de-conexao-profissional-direta-controle-de-volume/p/mlb77714402",
+    "imagem": "img/60032ea8315b2001.jpg",
+    "data": "2026-12-28T15:46:37.097Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07rhkqjbp",
     "titulo": "CHEGA DE LEVAR PICADURA",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mini-aspirador-de-po-portatil-recarregavel-soprador-usb-automotivo-3em1-sem-fio-premium-vacuo-limpeza-carro-multifuncional-casa-dr-hank/p/mlb73198354",
     "imagem": "img/f31e1216ebc0011c.jpg",
     "data": "2026-12-26T16:02:11.810Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/nvsp-30-w2-ventilador-super-power-mondial/dp/b0f8c2b31p",
-    "titulo": "AR CONDICIONADO DO CLT",
-    "loja": "Amazon",
-    "preco": 99.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F8C2B31P?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/nvsp-30-w2-ventilador-super-power-mondial/dp/b0f8c2b31p",
-    "imagem": "img/60bfca5b73624af5.jpg",
-    "data": "2026-12-26T16:00:41.783Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/caixa-de-som-philco-pcx6700-amplificada-650w-ex-bass/p/mlb25748650",
-    "titulo": "ASSIM EU PHILCO DOIDO 😆",
-    "loja": "Mercado Livre",
-    "preco": 599,
-    "precoAntigo": 899,
-    "cupom": "",
-    "link": "https://meli.la/12P9GJx",
-    "produto": "https://www.mercadolivre.com.br/caixa-de-som-philco-pcx6700-amplificada-650w-ex-bass/p/mlb25748650",
-    "imagem": "img/c8f0db4ead9ad67e.jpg",
-    "data": "2026-12-26T15:52:35.058Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/carrinho-escavadeira-controle-remoto-brinquedo-amarelo-para-presente-menino-menina-trator-carro-caminhao-solta-fumaca-recarregavel-articulada-infantil/p/mlb83910513",
-    "titulo": "PRA QUEM ESQUECEU DO FILHO NO NATAL",
-    "loja": "Mercado Livre",
-    "preco": 90.3,
-    "precoAntigo": null,
-    "cupom": "CLIENTEVIP",
-    "link": "https://meli.la/1o7ykPf",
-    "produto": "https://www.mercadolivre.com.br/carrinho-escavadeira-controle-remoto-brinquedo-amarelo-para-presente-menino-menina-trator-carro-caminhao-solta-fumaca-recarregavel-articulada-infantil/p/mlb83910513",
-    "imagem": "img/e4621f5d6c533a9c.jpg",
-    "data": "2026-12-26T15:40:26.866Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pistola-fixacao-finca-pino-acao-direta-pregos-epi-maleta-pinador-pregador-grampeador-rebitador-de-prego-pressao-manual-ferramenta-para-drywal-gesso-concreto-aco-parede-forro-pvc-grampo-smarter-tools/p/mlb55824605",
-    "titulo": "FINCA PREGO NA PAREDE SEM MARTELADA",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/2b12NRb",
-    "produto": "https://www.mercadolivre.com.br/pistola-fixacao-finca-pino-acao-direta-pregos-epi-maleta-pinador-pregador-grampeador-rebitador-de-prego-pressao-manual-ferramenta-para-drywal-gesso-concreto-aco-parede-forro-pvc-grampo-smarter-tools/p/mlb55824605",
-    "imagem": "img/fb4fb4ec4c1047d4.jpg",
-    "data": "2026-12-26T15:38:56.491Z"
   }
 ]
