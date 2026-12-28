@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3925287566-camiseta-black-skull-dry-fit-soldado-bope-preta-original-_jm",
+    "titulo": "PRECINHO NA CAMISETA DRY FIT BLACK SKULL",
+    "loja": "Mercado Livre",
+    "preco": 39,
+    "precoAntigo": 54,
+    "cupom": "",
+    "link": "https://meli.la/2vyEYr6",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3925287566-camiseta-black-skull-dry-fit-soldado-bope-preta-original-_jm",
+    "imagem": "img/6c53d9a64435a2b9.jpg",
+    "data": "2026-12-28T11:40:37.643Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0029zcqym",
+    "titulo": "WHISKY DE PATRÃO",
+    "loja": "Amazon",
+    "preco": 179.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0029ZCQYM?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0029zcqym",
+    "imagem": "img/a14386374c8acfaa.jpg",
+    "data": "2026-12-28T11:39:51.758Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mascara-wella-oil-reflections-150ml/p/mlb19525627",
+    "titulo": "SEU CABELO TA PRECISANDO",
+    "loja": "Mercado Livre",
+    "preco": 107,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1de2MQ9",
+    "produto": "https://www.mercadolivre.com.br/mascara-wella-oil-reflections-150ml/p/mlb19525627",
+    "imagem": "img/174e98c9c395a974.jpg",
+    "data": "2026-12-28T11:37:40.474Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5044170500-kit-2-calcas-jogger-tactel-com-elastano-impulse-_jm",
     "titulo": "2 CALÇAS JOGGER TACTEL PRO SEU TREINO NO PRECIN",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit4-body-splash-feminino-rabe-importado-200mlalta-fixacao/up/mlbu3820665528",
     "imagem": "img/cfeb1960be58f388.jpg",
     "data": "2026-12-26T00:50:33.992Z"
-  },
-  {
-    "id": "ae:1005006863847501",
-    "titulo": "Suporte de Anel MagSafe para Celular, Compatível com Ímãs MagSafe, Acessórios para iPhone ",
-    "loja": "AliExpress",
-    "preco": 44.89,
-    "precoAntigo": 93.52,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3JVbti2",
-    "produto": "ae:1005006863847501",
-    "imagem": "img/c36c78da9833e42e.jpg",
-    "data": "2026-12-26T00:24:33.905Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/chiclete-trident-xgamers-framboesa-lim%c3%a3o/dp/b0dxr1m87b",
-    "titulo": "APENAS PARA GAMERS",
-    "loja": "Amazon",
-    "preco": 46.22,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DXR1M87B?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/chiclete-trident-xgamers-framboesa-lim%c3%a3o/dp/b0dxr1m87b",
-    "imagem": "img/e1f2aab239b2df18.jpg",
-    "data": "2026-12-26T00:11:54.221Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/principia-hidratante-manteiga-glicerina-niacinamida/dp/b0fbdlylsz",
-    "titulo": "DEIXA QUE O URUBU CUIDA DA SUA PELE",
-    "loja": "Amazon",
-    "preco": 31.47,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0FBDLYLSZ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/principia-hidratante-manteiga-glicerina-niacinamida/dp/b0fbdlylsz",
-    "imagem": "img/544865016166a93d.jpg",
-    "data": "2026-12-25T23:47:53.898Z"
   }
 ]
