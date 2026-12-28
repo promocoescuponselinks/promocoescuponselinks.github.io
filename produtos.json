@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005008498427863",
+    "titulo": "Cabo de teclado enrolado tipo c para USB-A cabo de teclado mecânico destacável metal aviad",
+    "loja": "AliExpress",
+    "preco": 37.19,
+    "precoAntigo": 77.48,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4aGBEou",
+    "produto": "ae:1005008498427863",
+    "imagem": "img/bbe04f352dc7d264.jpg",
+    "data": "2026-12-28T10:54:33.151Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b08dfcf9hw",
     "titulo": "PRA TOMAR AQUELE SHAKEZÃO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b08vrp737y",
     "imagem": "img/e4e729a784b1eb7b.jpg",
     "data": "2026-12-25T23:23:53.838Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dxr7gnwj",
-    "titulo": "CORRE, DESPENCOU O IPHONE 16E",
-    "loja": "Amazon",
-    "preco": 3039,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dxr7gnwj",
-    "imagem": "img/a0be0587bcdf2c86.jpg",
-    "data": "2026-12-25T23:05:54.578Z"
   }
 ]
