@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/chiclete-trident-cool-raspberry-a%c3%a7%c3%bacar/dp/b0csl5mjrd",
+    "titulo": "SEMPRE BOM ANDAR COM UM",
+    "loja": "Amazon",
+    "preco": 35.14,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CSL5MJRD?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/chiclete-trident-cool-raspberry-a%c3%a7%c3%bacar/dp/b0csl5mjrd",
+    "imagem": "img/a1a178d9fe9a236e.jpg",
+    "data": "2026-12-28T19:03:07.775Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/cadeira-escritorio-presidente-ergonomica-sweet-studio-preta-507-com-apoio-lombar-e-encosto-mesh-premium/p/mlb81060058",
+    "titulo": "CADEIRA GAMER É COISA DO PASSADO",
+    "loja": "Mercado Livre",
+    "preco": 278,
+    "precoAntigo": 799,
+    "cupom": "",
+    "link": "https://meli.la/2tbqUoH",
+    "produto": "https://www.mercadolivre.com.br/cadeira-escritorio-presidente-ergonomica-sweet-studio-preta-507-com-apoio-lombar-e-encosto-mesh-premium/p/mlb81060058",
+    "imagem": "img/c1d6229eff7e7d65.jpg",
+    "data": "2026-12-28T19:01:37.469Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/smart-tv-samsung-32-hd-tizen-hdr-wi-fi-hdmi-monitor-bivolt-preta-preto/p/mlb52027456",
+    "titulo": "MONITORZÃO OU TVZINHA",
+    "loja": "Mercado Livre",
+    "preco": 979,
+    "precoAntigo": 2100,
+    "cupom": "",
+    "link": "https://meli.la/1RUVRnN",
+    "produto": "https://www.mercadolivre.com.br/smart-tv-samsung-32-hd-tizen-hdr-wi-fi-hdmi-monitor-bivolt-preta-preto/p/mlb52027456",
+    "imagem": "img/6518de582b44ee32.jpg",
+    "data": "2026-12-28T18:58:38.011Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07g7kbwbw",
     "titulo": "PREÇÃO NAS BARRINHAS DA INTEGRAL",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mochila-c-rodas-estojo-e-lancheira-avengers-preto-exc-desenho-do-tecido-liso/p/mlb54150939",
     "imagem": "img/c2f0522876b1e6e9.jpg",
     "data": "2026-12-26T20:44:35.587Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/lg-xboom-go-xg8t-ilumina%c3%a7%c3%a3o/dp/b0ctrxp4vh",
-    "titulo": "SÓ CUIDADO COM A MULTA",
-    "loja": "Amazon",
-    "preco": 597.65,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CTRXP4VH?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/lg-xboom-go-xg8t-ilumina%c3%a7%c3%a3o/dp/b0ctrxp4vh",
-    "imagem": "img/7f703d9a0c45e759.jpg",
-    "data": "2026-12-26T20:37:27.986Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/micro-ondas-20l-prata-porta-espelhada-mastercook-midea/p/mlb53782017",
-    "titulo": "O ELETRO-DOMÉSTICO MAIS IMPORTANTE DA COZINHA",
-    "loja": "Mercado Livre",
-    "preco": 464.55,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1XQoXuv",
-    "produto": "https://www.mercadolivre.com.br/micro-ondas-20l-prata-porta-espelhada-mastercook-midea/p/mlb53782017",
-    "imagem": "img/3916a56bad92c821.jpg",
-    "data": "2026-12-26T20:35:12.004Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/conjunto-6-copos-370ml-e-1-jarra-15l-daisy-cristal-wolff-incolor/p/mlb69612141",
-    "titulo": "VAI FICAR ATÉ MAIS GOSTOSO DE TOMAR SUCO",
-    "loja": "Mercado Livre",
-    "preco": 89.1,
-    "precoAntigo": 104.58,
-    "cupom": "",
-    "link": "https://meli.la/237HDYr",
-    "produto": "https://www.mercadolivre.com.br/conjunto-6-copos-370ml-e-1-jarra-15l-daisy-cristal-wolff-incolor/p/mlb69612141",
-    "imagem": "img/8d86ed1c4d3550ee.jpg",
-    "data": "2026-12-26T20:14:35.300Z"
   }
 ]
