@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/hastes-flex%c3%adveis-cotonetes-transparente-unidades/dp/b00eimpz1a",
+    "titulo": "150 CHANCES PRA VC LIMPAR O OUVIDO",
+    "loja": "Amazon",
+    "preco": 9.97,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B00EIMPZ1A?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/hastes-flex%c3%adveis-cotonetes-transparente-unidades/dp/b00eimpz1a",
+    "imagem": "img/8abc062f8d8bb023.jpg",
+    "data": "2026-12-28T22:45:53.651Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/picape-carro-brinquedo-de-controle-remoto-com-duas-baterias/up/mlbu4564568356",
     "titulo": "O PRESENTE QUE TODA CRIANÇA GOSTA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mala-de-viagem-10kg-roda-dupla-removivel-360o-ziper-expansor/up/mlbu3399531209",
     "imagem": "img/df201851573239d9.jpg",
     "data": "2026-12-27T15:26:36.429Z"
-  },
-  {
-    "id": "ae:1005010119248627",
-    "titulo": "Rato sem fio 2.4ghz bluetooth recarregável mouse silencioso ergonômico gaming mouse com lu",
-    "loja": "AliExpress",
-    "preco": 21.19,
-    "precoAntigo": 44.14,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3vxbu0s",
-    "produto": "ae:1005010119248627",
-    "imagem": "img/48b63f7d77f7fb7a.jpg",
-    "data": "2026-12-27T15:24:35.514Z"
   }
 ]
