@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005007412668346",
+    "titulo": "Organizador de Fios para Cozinha, Suporte Fixo de Cabos Elétricos Sem Marcas para Uso Domé",
+    "loja": "AliExpress",
+    "preco": 12.91,
+    "precoAntigo": 36.88,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3q2rUTI",
+    "produto": "ae:1005007412668346",
+    "imagem": "img/56a2f124f0606288.jpg",
+    "data": "2026-12-28T03:24:34.067Z"
+  },
+  {
     "id": "https://shopee.com.br/m/espaco-tecnologia",
     "titulo": "CUPOM SHOPEE TECNOLOGIA",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mega-plus-60-capsulas-dark-lab-sem-sabor/p/mlb60940276",
     "imagem": "img/949e23d5632a6f47.jpg",
     "data": "2026-12-25T22:00:33.931Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b08khr5b5y",
-    "titulo": "QUASE UM KG DE FELICIDADE",
-    "loja": "Amazon",
-    "preco": 16.1,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08KHR5B5Y?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b08khr5b5y",
-    "imagem": "img/9443f28f0ff05398.jpg",
-    "data": "2026-12-25T21:53:08.515Z"
   }
 ]
