@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b08khpdmlc",
+    "titulo": "NÃO DEIXE PRA COMPRAR NO MERCADO",
+    "loja": "Amazon",
+    "preco": 18,
+    "precoAntigo": 25,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08KHPDMLC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08khpdmlc",
+    "imagem": "img/2ad46b2965e9d2d2.jpg",
+    "data": "2026-12-28T12:22:36.783Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/espumante-casa-perini-moskatel-750/dp/b07jm6yqzc",
+    "titulo": "JÁ SEPAROU PRO REVEILLON?",
+    "loja": "Amazon",
+    "preco": 47,
+    "precoAntigo": 72,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07JM6YQZC?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/espumante-casa-perini-moskatel-750/dp/b07jm6yqzc",
+    "imagem": "img/85ea2c667b65634d.jpg",
+    "data": "2026-12-28T12:21:51.877Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/basike-fone-de-ouvido-sem-fio-bluetooth-esportivo-60hrs-ipx6-anc-fone-bluetooth-gancho-estere-para-iphone-auricula-branco/p/mlb60073309",
+    "titulo": "PRA OUVIR SUAS EDITS NO TREINO",
+    "loja": "Mercado Livre",
+    "preco": 77,
+    "precoAntigo": 233,
+    "cupom": "",
+    "link": "https://meli.la/1D4oqbm",
+    "produto": "https://www.mercadolivre.com.br/basike-fone-de-ouvido-sem-fio-bluetooth-esportivo-60hrs-ipx6-anc-fone-bluetooth-gancho-estere-para-iphone-auricula-branco/p/mlb60073309",
+    "imagem": "img/e7c94463f9fbccfe.jpg",
+    "data": "2026-12-28T12:18:38.398Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/eau-de-parfum-zuhoor-da-mawwal-arabia-100-ml-para-mulheres/p/mlb46460584",
+    "titulo": "INSPIRADO NO SCANDAL DA JPG",
+    "loja": "Mercado Livre",
+    "preco": 169,
+    "precoAntigo": 454,
+    "cupom": "",
+    "link": "https://meli.la/2d8QwVR",
+    "produto": "https://www.mercadolivre.com.br/eau-de-parfum-zuhoor-da-mawwal-arabia-100-ml-para-mulheres/p/mlb46460584",
+    "imagem": "img/852083d4d3479656.jpg",
+    "data": "2026-12-28T12:17:21.605Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hcrppxb1",
+    "titulo": "VOCÊ MERECE ESSE PRESENTE",
+    "loja": "Amazon",
+    "preco": 2278,
+    "precoAntigo": 3099,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HCRPPXB1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hcrppxb1",
+    "imagem": "img/e0363b542bfea2c7.jpg",
+    "data": "2026-12-28T12:15:53.141Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/protetor-solar-facial-com-cor-fps-60-anthelios-ultra-cover-la-roche-posay-30g/p/mlb19801958",
+    "titulo": "CE N QUER VIRAR UM CARANGUEIJO COZINHADO NE",
+    "loja": "Mercado Livre",
+    "preco": 79,
+    "precoAntigo": 109.9,
+    "cupom": "",
+    "link": "https://meli.la/18RnWH7",
+    "produto": "https://www.mercadolivre.com.br/protetor-solar-facial-com-cor-fps-60-anthelios-ultra-cover-la-roche-posay-30g/p/mlb19801958",
+    "imagem": "img/b2625007453f523f.jpg",
+    "data": "2026-12-28T12:14:37.791Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0crtyzg5c",
     "titulo": "PRECINHO NESSE FONE CxB",
     "loja": "Amazon",
@@ -3526,77 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/412425678/18199392788",
     "imagem": "img/5b0a802cfad0a1f8.jpg",
     "data": "2026-12-26T10:26:36.277Z"
-  },
-  {
-    "id": "ae:1005013255475752",
-    "titulo": "Luz de LED Neon para Interior de Carro, Iluminação Ambiente para os Pés, para Tesla, Contr",
-    "loja": "AliExpress",
-    "preco": 39.69,
-    "precoAntigo": 79.32,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4aycagE",
-    "produto": "ae:1005013255475752",
-    "imagem": "img/ed1a3e637b0f3646.jpg",
-    "data": "2026-12-26T09:24:36.642Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/756505357/23792358483",
-    "titulo": "HABEMUS LUZ",
-    "loja": "Shopee",
-    "preco": 21.99,
-    "precoAntigo": 49.98,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/756505357/23792358483?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/756505357/23792358483",
-    "imagem": "img/2530fcde89f9fa50.jpg",
-    "data": "2026-12-26T08:56:37.994Z"
-  },
-  {
-    "id": "ae:1005007306738110",
-    "titulo": "Pulseira esportiva para apple watch band 45mm 49mm 44mm 40mm 41mm 42mm pulseira de silicon",
-    "loja": "AliExpress",
-    "preco": 11.02,
-    "precoAntigo": 22.05,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3hddXI6",
-    "produto": "ae:1005007306738110",
-    "imagem": "img/adcfe709a6da6fdd.jpg",
-    "data": "2026-12-26T07:54:35.184Z"
-  },
-  {
-    "id": "ae:1005008112477409",
-    "titulo": "25l/50l resistente náilon impermeável tático esportes trekking pesca caça acampamento cami",
-    "loja": "AliExpress",
-    "preco": 108.61,
-    "precoAntigo": 241.37,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3D3fA46",
-    "produto": "ae:1005008112477409",
-    "imagem": "img/bf2040ce3d38b112.jpg",
-    "data": "2026-12-26T06:24:35.125Z"
-  },
-  {
-    "id": "ae:1005010096355987",
-    "titulo": "Nova câmera de 800w ai óculos masculino mudança de cor óculos de tradução inteligente foto",
-    "loja": "AliExpress",
-    "preco": 295.32,
-    "precoAntigo": 682.29,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4PbW74m",
-    "produto": "ae:1005010096355987",
-    "imagem": "img/ab0cd69422ce0880.jpg",
-    "data": "2026-12-26T04:54:33.821Z"
-  },
-  {
-    "id": "ae:1005013266330240",
-    "titulo": "20-100 peças de Interruptores de Teclado Mecânico Azuis Personalizáveis Hot-Swappable com ",
-    "loja": "AliExpress",
-    "preco": 15.22,
-    "precoAntigo": 30.43,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c2u5FpW2",
-    "produto": "ae:1005013266330240",
-    "imagem": "img/6a8e02fcd186979b.jpg",
-    "data": "2026-12-26T03:24:33.127Z"
   }
 ]
