@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3906376211-protein-crush-900g-under-labz-100-whey-protein-coenzima-q10-_jm",
+    "titulo": "DEPOIS DO TREINO VEM A RECOMPENSA",
+    "loja": "Mercado Livre",
+    "preco": 114,
+    "precoAntigo": 139,
+    "cupom": "MEUDESCONTO",
+    "link": "https://meli.la/1DQgv6b",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3906376211-protein-crush-900g-under-labz-100-whey-protein-coenzima-q10-_jm",
+    "imagem": "img/8806bebd93d48765.jpg",
+    "data": "2026-12-28T23:42:37.616Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-la-rive-charisme-feminino-90ml-eau-de-parfum-floral-mbar/p/mlb45010238",
     "titulo": "PERFUME DE PATRICINHA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-kappa-kontroll-20-masculino-feminino-corrida-academia/up/mlbu5291470688",
     "imagem": "img/f3d2308e06a15d44.jpg",
     "data": "2026-12-27T15:36:36.004Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b09yvvh7j1",
-    "titulo": "MALA HYPADA MUITO BARATA",
-    "loja": "Amazon",
-    "preco": 60,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09YVVH7J1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b09yvvh7j1",
-    "imagem": "img/da3b98f72769d80a.jpg",
-    "data": "2026-12-27T15:34:34.435Z"
   }
 ]
