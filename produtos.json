@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0dxqyhd2f",
+    "titulo": "PRA QUEM NÃO VIVE SEM UM CHICLETE",
+    "loja": "Amazon",
+    "preco": 47,
+    "precoAntigo": 83,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DXQYHD2F?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dxqyhd2f",
+    "imagem": "img/6d7551501ce82fa2.jpg",
+    "data": "2026-12-28T17:30:52.764Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/smartwatch-bettdow-fb055-185-esportivo-ia-gps-3atm-musica-prateado/p/mlb65334694",
     "titulo": "SMARTWATCH PRA MONITORAR TEU DESEMPENHO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-7770915106-perfume-granado-esplendor-75ml-_jm",
     "imagem": "img/3b78f03159fff703.jpg",
     "data": "2026-12-26T18:02:34.903Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/ferro-passar-antiaderente-oster-gcstbs5002/dp/b09lnnhfsf",
-    "titulo": "PRA AQUELA SUA CAMISA QUE PARECE QUE SAIU DE UMA GARRAFA",
-    "loja": "Amazon",
-    "preco": 73.72,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09LNNHFSF?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/ferro-passar-antiaderente-oster-gcstbs5002/dp/b09lnnhfsf",
-    "imagem": "img/34c41ece428e7c56.jpg",
-    "data": "2026-12-26T18:02:12.234Z"
   }
 ]
