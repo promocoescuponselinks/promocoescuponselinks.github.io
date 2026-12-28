@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005009054910669",
+    "titulo": "Conjunto de Facas Utilitárias de Aço Inoxidável 1/5/10 Peças, Cortador de Papel Antiderrap",
+    "loja": "AliExpress",
+    "preco": 14.69,
+    "precoAntigo": 30.6,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4oaKzR2",
+    "produto": "ae:1005009054910669",
+    "imagem": "img/de7e7fbc51502d94.jpg",
+    "data": "2026-12-28T06:24:33.270Z"
+  },
+  {
     "id": "ae:1005007499830997",
     "titulo": "Balança Digital de Cozinha 10/5kg-1g com Display LED, Painel de Aço Inoxidável, Balanças E",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/caixa-termica-cooler-12l-alca-pratica-e-diversas-cores-cor-preto/p/mlb58786977",
     "imagem": "img/99b3e3484ee46c09.jpg",
     "data": "2026-12-25T22:12:33.726Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/lava-roupas-omo-puro-cuidado-caixa/dp/b0hd2dr2yp",
-    "titulo": "TU NÃO É O CASCÃO PRA ANDAR DE ROUPA SUJA",
-    "loja": "Amazon",
-    "preco": 24.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HD2DR2YP?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/lava-roupas-omo-puro-cuidado-caixa/dp/b0hd2dr2yp",
-    "imagem": "img/101108cc192e879a.jpg",
-    "data": "2026-12-25T22:11:53.939Z"
   }
 ]
