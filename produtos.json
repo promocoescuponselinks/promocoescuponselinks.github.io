@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4110664543-tnis-adidas-barreda-branco-cinza-e-preto-_jm",
+    "titulo": "TRÊS LISTRAS PRO ROLE",
+    "loja": "Mercado Livre",
+    "preco": 236,
+    "precoAntigo": 399,
+    "cupom": "PROMOPRAMODA",
+    "link": "https://meli.la/2RPGQMd",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4110664543-tnis-adidas-barreda-branco-cinza-e-preto-_jm",
+    "imagem": "img/62b2292a360b9160.jpg",
+    "data": "2026-12-28T12:52:37.609Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-neutrogena-protetor-solar-scor-fps70-gel-limpeza-60g/p/mlb2098860363",
+    "titulo": "KITZINHO PRO TEU ROSTO",
+    "loja": "Mercado Livre",
+    "preco": 69,
+    "precoAntigo": 89.99,
+    "cupom": "",
+    "link": "https://meli.la/2wD4zVv",
+    "produto": "https://www.mercadolivre.com.br/kit-neutrogena-protetor-solar-scor-fps70-gel-limpeza-60g/p/mlb2098860363",
+    "imagem": "img/b6721f393be6863d.jpg",
+    "data": "2026-12-28T12:50:38.101Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camisa-termica-masculina-segunda-pele-manga-longa-com-ziper/up/mlbu4002690249",
+    "titulo": "VALORIZA E PROTEGE SEU SHAPE",
+    "loja": "Mercado Livre",
+    "preco": 38,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://meli.la/1fCsdgS",
+    "produto": "https://www.mercadolivre.com.br/camisa-termica-masculina-segunda-pele-manga-longa-com-ziper/up/mlbu4002690249",
+    "imagem": "img/49079b2529bb660b.jpg",
+    "data": "2026-12-28T12:50:21.740Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-fila-progress-lite-masculino-leve-confortavel-treino/up/mlbu5201254860",
     "titulo": "FILA DIFERENCIADO NO PREÇÃO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4133319409-kit-3-legging-com-bolso-fitness-feminino-atletyca-_jm",
     "imagem": "img/1454481114a4e9eb.jpg",
     "data": "2026-12-26T12:41:11.185Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5004194280-mochila-tatica-impermeavel-militar-reforcada-grande-50litros-_jm",
-    "titulo": "COM ESSA VOCÊ LEVA TUDO ATRÁS",
-    "loja": "Mercado Livre",
-    "preco": 86,
-    "precoAntigo": 179,
-    "cupom": "",
-    "link": "https://meli.la/11Zu9ge",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5004194280-mochila-tatica-impermeavel-militar-reforcada-grande-50litros-_jm",
-    "imagem": "img/7489c03621c45669.jpg",
-    "data": "2026-12-26T12:26:10.952Z"
-  },
-  {
-    "id": "ae:1005007539958713",
-    "titulo": "Teclado mecânico para jogos AJAZZ AK820 com fio Type-C e teclado sem fio Bluetooth 5.1 AK8",
-    "loja": "AliExpress",
-    "preco": 166.94,
-    "precoAntigo": 388.17,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3xzPiro",
-    "produto": "ae:1005007539958713",
-    "imagem": "img/1a03fb31fbf79135.jpg",
-    "data": "2026-12-26T12:24:34.637Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-all-star-chuck-taylor-lift-cano-baixo-prata/up/mlbu5181566525",
-    "titulo": "VOU FICAR CHAVOSO DEMAIS",
-    "loja": "Mercado Livre",
-    "preco": 154.9,
-    "precoAntigo": 449.9,
-    "cupom": "",
-    "link": "https://meli.la/2YPWTvT",
-    "produto": "https://www.mercadolivre.com.br/tenis-all-star-chuck-taylor-lift-cano-baixo-prata/up/mlbu5181566525",
-    "imagem": "img/623fb22eca5d5316.jpg",
-    "data": "2026-12-26T12:10:36.008Z"
   }
 ]
