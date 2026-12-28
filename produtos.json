@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4993070394-camiseta-americana-canelada-ribana-algodo-justa-premium-_jm",
+    "titulo": "CANELADA MODELO AMERICANA",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 62,
+    "cupom": "",
+    "link": "https://meli.la/1tPdHVN",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4993070394-camiseta-americana-canelada-ribana-algodo-justa-premium-_jm",
+    "imagem": "img/51b598958a805dbc.jpg",
+    "data": "2026-12-28T22:57:07.676Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mini-compressor-de-ar-digital-portatil-para-pneus-recarregavel-com-lanterna-carro-moto-bolas/p/mlb67409469",
+    "titulo": "PREÇÃO NO MINI COMPRESSOR",
+    "loja": "Mercado Livre",
+    "preco": 52,
+    "precoAntigo": 157,
+    "cupom": "MELISUPERCLUB",
+    "link": "https://meli.la/28MHE8h",
+    "produto": "https://www.mercadolivre.com.br/mini-compressor-de-ar-digital-portatil-para-pneus-recarregavel-com-lanterna-carro-moto-bolas/p/mlb67409469",
+    "imagem": "img/e29c409d3eee6226.jpg",
+    "data": "2026-12-28T22:54:53.117Z"
+  },
+  {
+    "id": "ae:1005012479714366",
+    "titulo": "Escorredor de Louça e Utensílios de Cozinha em Ferro com Cesto de Drenagem e Bico, Acessór",
+    "loja": "AliExpress",
+    "preco": 56.09,
+    "precoAntigo": 112.11,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3DVrneC",
+    "produto": "ae:1005012479714366",
+    "imagem": "img/fe18a33f9a7028ee.jpg",
+    "data": "2026-12-28T22:54:34.348Z"
+  },
+  {
     "id": "https://www.amazon.com.br/hastes-flex%c3%adveis-cotonetes-transparente-unidades/dp/b00eimpz1a",
     "titulo": "150 CHANCES PRA VC LIMPAR O OUVIDO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/shorts-bermuda-compressao-2-em-1-sandrini-academia-bolso/up/mlbu3900293198",
     "imagem": "img/85adf60c048696f6.jpg",
     "data": "2026-12-27T15:30:03.895Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/extensao-eletrica-two-lef-de-30-metros-com-3-tomadas-e-20a-bivolt/p/mlb54934723",
-    "titulo": "EVITE SEU PC PIPOCAR TODO",
-    "loja": "Mercado Livre",
-    "preco": 65.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/24BptWM",
-    "produto": "https://www.mercadolivre.com.br/extensao-eletrica-two-lef-de-30-metros-com-3-tomadas-e-20a-bivolt/p/mlb54934723",
-    "imagem": "img/133f8907c844e233.jpg",
-    "data": "2026-12-27T15:28:36.821Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/colageno-hidrolisado-150g-growth-supplements-laranja/p/mlb23682897",
-    "titulo": "COLÁGENAAADDAAH 💅",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/2dagtgc",
-    "produto": "https://www.mercadolivre.com.br/colageno-hidrolisado-150g-growth-supplements-laranja/p/mlb23682897",
-    "imagem": "img/533103906147f3fe.jpg",
-    "data": "2026-12-27T15:27:03.356Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mala-de-viagem-10kg-roda-dupla-removivel-360o-ziper-expansor/up/mlbu3399531209",
-    "titulo": "PRA VIAJAR BONITO ATÉ DE BUSÃO",
-    "loja": "Mercado Livre",
-    "preco": 142,
-    "precoAntigo": 239.99,
-    "cupom": "MELIOI",
-    "link": "https://meli.la/1Uc3EJy",
-    "produto": "https://www.mercadolivre.com.br/mala-de-viagem-10kg-roda-dupla-removivel-360o-ziper-expansor/up/mlbu3399531209",
-    "imagem": "img/df201851573239d9.jpg",
-    "data": "2026-12-27T15:26:36.429Z"
   }
 ]
