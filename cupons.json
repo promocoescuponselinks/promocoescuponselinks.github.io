@@ -1,5 +1,47 @@
 [
   {
+    "codigo": "CUPOMRELAMPAGO25",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 31.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/268fi2A",
+    "loja": "Mercado Livre",
+    "data": "2026-12-28T13:02:37.875Z"
+  },
+  {
+    "codigo": "ECONOMIACOMMELI30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 31.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/1S7owgb",
+    "loja": "Mercado Livre",
+    "data": "2026-12-28T13:02:37.875Z"
+  },
+  {
+    "codigo": "CUPOMNAHORA25",
+    "desconto": "25% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/2gjQeoM",
+    "loja": "Mercado Livre",
+    "data": "2026-12-28T13:02:37.875Z"
+  },
+  {
+    "codigo": "DESCONTOEXTRA30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500"
+    ],
+    "link": "https://meli.la/16rcRT3",
+    "loja": "Mercado Livre",
+    "data": "2026-12-28T13:02:37.875Z"
+  },
+  {
     "codigo": "KERASTASE20",
     "desconto": "R$20 OFF",
     "info": [
@@ -150,26 +192,6 @@
       "Compra mínima: R$1 | Desconto máx: R$500"
     ],
     "link": "https://meli.la/1UB7QH2",
-    "loja": "Mercado Livre",
-    "data": "2026-12-21T13:01:55.449Z"
-  },
-  {
-    "codigo": "CUPOMNAHORA25",
-    "desconto": "25% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/1yD96FA",
-    "loja": "Mercado Livre",
-    "data": "2026-12-21T13:01:55.449Z"
-  },
-  {
-    "codigo": "DESCONTOEXTRA30",
-    "desconto": "30% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/1xMqsRc",
     "loja": "Mercado Livre",
     "data": "2026-12-21T13:01:55.449Z"
   },
@@ -828,28 +850,5 @@
     "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
     "data": "2026-12-11T13:05:36.252Z"
-  },
-  {
-    "codigo": "APROVEITAHJ",
-    "desconto": "10% OFF",
-    "info": [
-      "Compra mín.: R$199 | Desconto máx: R$100",
-      "Válido em produtos elegíveis."
-    ],
-    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-11T11:01:36.295Z"
-  },
-  {
-    "codigo": "TECHMELIHJ",
-    "desconto": "10% OFF",
-    "info": [
-      "Tecnologia",
-      "Compra mín.: R$199 | Desconto máx: R$200",
-      "Válido em até 90% da categoria."
-    ],
-    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-11T11:01:36.295Z"
   }
 ]
