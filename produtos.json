@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/eudora-pulse-colonia-100ml/p/mlb21881538",
+    "titulo": "VALE CADA CENTAVO",
+    "loja": "Mercado Livre",
+    "preco": 63,
+    "precoAntigo": 94.99,
+    "cupom": "",
+    "link": "https://meli.la/2jNcn3Y",
+    "produto": "https://www.mercadolivre.com.br/eudora-pulse-colonia-100ml/p/mlb21881538",
+    "imagem": "img/924db1b18542e83d.jpg",
+    "data": "2026-12-28T16:42:37.242Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0bjkyhkgb",
+    "titulo": "CAMISETA GRINGA NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 69,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0BJKYHKGB?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0bjkyhkgb",
+    "imagem": "img/98f7389f177947c0.jpg",
+    "data": "2026-12-28T16:37:37.364Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-10-organizadores-multiuso-para-geladeira-cozinha-e-despensa-em-acrilico-transparente/p/mlb58713114",
     "titulo": "AGORA TU ACHA AS COISAS NA GELADEIRA KK",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/opk-original-relogio-masculino-quartzo-prova-dagua-6003/up/mlbu2908216854",
     "imagem": "img/eaf0fc316a8f7c63.jpg",
     "data": "2026-12-26T16:50:35.414Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/caixa-de-ferramentas-tatica-cinza-183-polegadas-metasul/p/mlb20573476",
-    "titulo": "PARA OS MACHOS ALPHAS 🗿",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/1wqDE9A",
-    "produto": "https://www.mercadolivre.com.br/caixa-de-ferramentas-tatica-cinza-183-polegadas-metasul/p/mlb20573476",
-    "imagem": "img/799779e5eedacec4.jpg",
-    "data": "2026-12-26T16:49:26.659Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bermuda-masculina-jeans-cargo-baggy-larga-streetwear-grafite/up/mlbu5322593271",
-    "titulo": "BOLSO CARGO PRA TUDO QUE É TRECO",
-    "loja": "Mercado Livre",
-    "preco": 51,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/1Hqe1ab",
-    "produto": "https://www.mercadolivre.com.br/bermuda-masculina-jeans-cargo-baggy-larga-streetwear-grafite/up/mlbu5322593271",
-    "imagem": "img/862884ce01fa7a06.jpg",
-    "data": "2026-12-26T16:46:26.807Z"
   }
 ]
