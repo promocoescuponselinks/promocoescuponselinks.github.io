@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0crtyzg5c",
+    "titulo": "PRECINHO NESSE FONE CxB",
+    "loja": "Amazon",
+    "preco": 167,
+    "precoAntigo": 369,
+    "cupom": "PRIMEELETRO",
+    "link": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0crtyzg5c",
+    "imagem": "img/58ab86e05b392f63.jpg",
+    "data": "2026-12-28T12:02:21.749Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0gqz8pshh",
+    "titulo": "SÓ FALTOU A MAÇÃ ATRÁS",
+    "loja": "Amazon",
+    "preco": 142,
+    "precoAntigo": 399,
+    "cupom": "PRIMEELETRO",
+    "link": "https://www.amazon.com.br/dp/B0GQZ8PSHH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gqz8pshh",
+    "imagem": "img/7e4160d007d31667.jpg",
+    "data": "2026-12-28T12:01:37.138Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0crt6hq82",
+    "titulo": "O GOAT DOS FONES NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 407,
+    "precoAntigo": 799,
+    "cupom": "PRIMEELETRO",
+    "link": "https://www.amazon.com.br/dp/B0CRT6HQ82?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0crt6hq82",
+    "imagem": "img/28b2793482e99acb.jpg",
+    "data": "2026-12-28T11:57:51.907Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/whey-core-70-proteina-concentrada-chocolate-900g-30-doses/p/mlb74125006",
     "titulo": "MENOS DE 80 CONTO NO WHEY CONCENTRADO SOLDIERS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005013266330240",
     "imagem": "img/6a8e02fcd186979b.jpg",
     "data": "2026-12-26T03:24:33.127Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1045085918/23798710869",
-    "titulo": "PRA FICAR GATÍSSIMA PRO ROLÊ",
-    "loja": "Shopee",
-    "preco": 10.99,
-    "precoAntigo": 22.43,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1045085918/23798710869?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1045085918/23798710869",
-    "imagem": "img/5c1efb240a09ba89.jpg",
-    "data": "2026-12-26T02:02:44.608Z"
-  },
-  {
-    "id": "ae:1005012524162015",
-    "titulo": "Mouse Gamer Sem Fio KYSONA Jupiter X Ultra PAW3950 8000Hz 54L15 MCU Fibra de Carbono Compo",
-    "loja": "AliExpress",
-    "preco": 259.66,
-    "precoAntigo": 597.96,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c2QwYNVo",
-    "produto": "ae:1005012524162015",
-    "imagem": "img/68f5282bae0c2277.jpg",
-    "data": "2026-12-26T01:54:34.253Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cafeteira-eletrica-15-xicaras-elgin-coffee-break-preta/p/mlb40210437",
-    "titulo": "NÃO DA PRA VIVER A VIDA ADULTA SEM CAFÉ",
-    "loja": "Mercado Livre",
-    "preco": 75.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1CLSPqu",
-    "produto": "https://www.mercadolivre.com.br/cafeteira-eletrica-15-xicaras-elgin-coffee-break-preta/p/mlb40210437",
-    "imagem": "img/4eb39fe102331f3a.jpg",
-    "data": "2026-12-26T00:57:38.860Z"
   }
 ]
