@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/328536526/50072281540",
+    "titulo": "OLHA ISSO AQUI",
+    "loja": "Shopee",
+    "preco": 22.85,
+    "precoAntigo": 35,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/328536526/50072281540?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/328536526/50072281540",
+    "imagem": "img/db402c3361791984.jpg",
+    "data": "2026-12-28T20:02:48.115Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/escova-secadora-de-cabelos-soft-beauty-cherry-philco-pec13-1300w-4-em-1-seca-alisa-modela-e-da-volume/p/mlb19750535",
+    "titulo": "SUA MULHER ME PEDIU ESSA ☝️",
+    "loja": "Mercado Livre",
+    "preco": 89,
+    "precoAntigo": 124,
+    "cupom": "",
+    "link": "https://meli.la/2mQsAPG",
+    "produto": "https://www.mercadolivre.com.br/escova-secadora-de-cabelos-soft-beauty-cherry-philco-pec13-1300w-4-em-1-seca-alisa-modela-e-da-volume/p/mlb19750535",
+    "imagem": "img/557a4ab11b115294.jpg",
+    "data": "2026-12-28T19:59:23.533Z"
+  },
+  {
+    "id": "ae:1005012584016845",
+    "titulo": "Carregador para Xiaomi 120W 100W Adaptador de Carregamento Rápido Turbo para Xiaomi 18 17 ",
+    "loja": "AliExpress",
+    "preco": 67.69,
+    "precoAntigo": 141.02,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3Ws9DBS",
+    "produto": "ae:1005012584016845",
+    "imagem": "img/53e348bfd412bcaa.jpg",
+    "data": "2026-12-28T19:54:33.042Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/areia-higienica-fina-biodegradavel-para-gatos-kadi-4kg/p/mlb51858893",
     "titulo": "VALE CADA CENTAVO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "ae:1005010653217849",
     "imagem": "img/a87291f3c855a5dd.jpg",
     "data": "2026-12-27T01:54:34.203Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/suporte-celular-veicular-carro-ventosa-automatico-painel/up/mlbu2998001254",
-    "titulo": "TEM MOTORISTA DE APP NO XET?",
-    "loja": "Mercado Livre",
-    "preco": 20,
-    "precoAntigo": 32,
-    "cupom": "",
-    "link": "https://meli.la/2coRrJy",
-    "produto": "https://www.mercadolivre.com.br/suporte-celular-veicular-carro-ventosa-automatico-painel/up/mlbu2998001254",
-    "imagem": "img/d89bbf91a695f24d.jpg",
-    "data": "2026-12-27T01:25:28.686Z"
-  },
-  {
-    "id": "ae:1005006860726664",
-    "titulo": "Aspirador de pó sem fio portátil para carro, forte sucção, 2 em 1 ventilador, portátil, ca",
-    "loja": "AliExpress",
-    "preco": 102.59,
-    "precoAntigo": 213.73,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3QgP7VW",
-    "produto": "ae:1005006860726664",
-    "imagem": "img/98c3d117569deb45.jpg",
-    "data": "2026-12-27T00:24:34.201Z"
-  },
-  {
-    "id": "ae:1005009738214436",
-    "titulo": "Câmera Mini WiFi Ourlife, Câmera de Segurança Externa para Casa Inteligente, Câmera de Mon",
-    "loja": "AliExpress",
-    "preco": 43.69,
-    "precoAntigo": 91.02,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4pVvRB6",
-    "produto": "ae:1005009738214436",
-    "imagem": "img/e7386576359a15cd.jpg",
-    "data": "2026-12-26T22:54:34.386Z"
   }
 ]
