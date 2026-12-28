@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07g7kbwbw",
+    "titulo": "PREÇÃO NAS BARRINHAS DA INTEGRAL",
+    "loja": "Amazon",
+    "preco": 78,
+    "precoAntigo": 125,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07G7KBWBW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07g7kbwbw",
+    "imagem": "img/b946e1eb0e576ecb.jpg",
+    "data": "2026-12-28T18:54:08.278Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5277588776-kit-6-pares-meias-lupo-cano-medio-sport-academia-original-_jm",
+    "titulo": "MEIA DA LUPO É MUITA QUALIDADE",
+    "loja": "Mercado Livre",
+    "preco": 53,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://meli.la/1yGyVRb",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5277588776-kit-6-pares-meias-lupo-cano-medio-sport-academia-original-_jm",
+    "imagem": "img/6027e003b62a171c.jpg",
+    "data": "2026-12-28T18:48:07.143Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b08ndwzj2d",
+    "titulo": "COMPRAR NO MERCADO = PERDER DINHEIRO",
+    "loja": "Amazon",
+    "preco": 18.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B08NDWZJ2D?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08ndwzj2d",
+    "imagem": "img/bb2f3c0bb5404d8b.jpg",
+    "data": "2026-12-28T18:46:37.924Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/chave-de-impacto-a-bateria-atverce-300-nm-12-brushless-com-soquete/p/mlb77950516",
     "titulo": "ESTOU IMPACTADO 😔",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/conjunto-6-copos-370ml-e-1-jarra-15l-daisy-cristal-wolff-incolor/p/mlb69612141",
     "imagem": "img/8d86ed1c4d3550ee.jpg",
     "data": "2026-12-26T20:14:35.300Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/vittak-sapateira-9-prateleiras-organizador-de-sapatos-tnt-cor-preto/p/mlb63112839",
-    "titulo": "PRA PARAR DE PISAR NOS TÊNIS",
-    "loja": "Mercado Livre",
-    "preco": 56,
-    "precoAntigo": 90,
-    "cupom": "",
-    "link": "https://meli.la/2y5dJ5Y",
-    "produto": "https://www.mercadolivre.com.br/vittak-sapateira-9-prateleiras-organizador-de-sapatos-tnt-cor-preto/p/mlb63112839",
-    "imagem": "img/38ef127ce4083079.jpg",
-    "data": "2026-12-26T20:12:42.865Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-digital-mesa-despertador-inteligente-cabeceira-quarto-idoso-com-sensor-de-temperatura-micgeek/p/mlb28463712",
-    "titulo": "QUEM AQUI SÓ ACORDA NO TERCEIRO ALARME?",
-    "loja": "Mercado Livre",
-    "preco": 23,
-    "precoAntigo": 40,
-    "cupom": "",
-    "link": "https://meli.la/2pyPxoR",
-    "produto": "https://www.mercadolivre.com.br/relogio-digital-mesa-despertador-inteligente-cabeceira-quarto-idoso-com-sensor-de-temperatura-micgeek/p/mlb28463712",
-    "imagem": "img/80cc5f3051344ae6.jpg",
-    "data": "2026-12-26T19:58:27.283Z"
-  },
-  {
-    "id": "ae:1005006861733555",
-    "titulo": "50 pçs cor misturada lagosta fecho cabos cinta encantos cordão corda de pulso para telefon",
-    "loja": "AliExpress",
-    "preco": 13.59,
-    "precoAntigo": 28.31,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3NfemNa",
-    "produto": "ae:1005006861733555",
-    "imagem": "img/cbb6252a4f6b25f0.jpg",
-    "data": "2026-12-26T19:54:35.141Z"
   }
 ]
