@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-3-blusas-feminina-ribana-canelado-basica-casual/up/mlbu5443179322",
+    "titulo": "KIT DO BÁSICO QUE DÁ CERTO",
+    "loja": "Mercado Livre",
+    "preco": 49.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1hx3Sfr",
+    "produto": "https://www.mercadolivre.com.br/kit-3-blusas-feminina-ribana-canelado-basica-casual/up/mlbu5443179322",
+    "imagem": "img/af4af00f0a9ad737.jpg",
+    "data": "2026-12-29T17:48:38.024Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5242646700-kit-2-camisetas-new-fluid-masculina-dry-alpha-_jm",
+    "titulo": "O UNIFORME OFICIAL DA SMART FIT",
+    "loja": "Mercado Livre",
+    "preco": 58,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/2nDBg6x",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5242646700-kit-2-camisetas-new-fluid-masculina-dry-alpha-_jm",
+    "imagem": "img/3ecb7400225069f9.jpg",
+    "data": "2026-12-29T17:46:41.047Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-3-camisetas-algodao-dia-dia-sandrini-basica-conforto/up/mlbu3171302579",
+    "titulo": "PRONTO PRA TUDO, DO TRABALHO AO COCHILO DA TARDE",
+    "loja": "Mercado Livre",
+    "preco": 78.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1KRSpMN",
+    "produto": "https://www.mercadolivre.com.br/kit-3-camisetas-algodao-dia-dia-sandrini-basica-conforto/up/mlbu3171302579",
+    "imagem": "img/9bc37ba67b709a43.jpg",
+    "data": "2026-12-29T17:44:37.846Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/barbeador-aparador-pelos-3-em-1-recarregavel-bivolt-km6558-preto/p/mlb29164669",
     "titulo": "PRA VOCÊ FICAR LISO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/geladeira-consul-degelo-seco-263-litros-cra30mb/p/mlb52112549",
     "imagem": "img/7c4c297fc08a48b2.jpg",
     "data": "2026-12-28T16:58:37.181Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/944861960/21099247807",
-    "titulo": "É MUITO POTE RAPAZIADA",
-    "loja": "Shopee",
-    "preco": 27.49,
-    "precoAntigo": 174,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/944861960/21099247807?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/944861960/21099247807",
-    "imagem": "img/9b1cc66b4d17c553.jpg",
-    "data": "2026-12-28T16:56:47.478Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-wella-invigo-nutri-enrich-shampoo-250ml-condicionador/p/mlb65617459",
-    "titulo": "KIT SHAMPOO + CONDICIONADOR WELLA NO PRECINHO",
-    "loja": "Mercado Livre",
-    "preco": 155,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2sRnU3R",
-    "produto": "https://www.mercadolivre.com.br/kit-wella-invigo-nutri-enrich-shampoo-250ml-condicionador/p/mlb65617459",
-    "imagem": "img/4524346e77e4f93c.jpg",
-    "data": "2026-12-28T16:54:37.111Z"
-  },
-  {
-    "id": "ae:1005009926833649",
-    "titulo": "Baseus bc1 clipe de orelha fones de ouvido aberto sem fio bluetooth 6.0 clipe em fones de ",
-    "loja": "AliExpress",
-    "preco": 123.46,
-    "precoAntigo": 304.08,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4LqBkw8",
-    "produto": "ae:1005009926833649",
-    "imagem": "img/0004e8ed9067cec0.jpg",
-    "data": "2026-12-28T16:54:33.386Z"
   }
 ]
