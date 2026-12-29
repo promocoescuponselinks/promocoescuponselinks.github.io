@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/barra-de-proteinas-nutrata-whey-grego-40g-sabor-torta-de-limao-x-480g-12-un/p/mlb18723724",
+    "titulo": "ESSA O NUTRI LIBEROU",
+    "loja": "Mercado Livre",
+    "preco": 71,
+    "precoAntigo": 95,
+    "cupom": "",
+    "link": "https://meli.la/279ZxuP",
+    "produto": "https://www.mercadolivre.com.br/barra-de-proteinas-nutrata-whey-grego-40g-sabor-torta-de-limao-x-480g-12-un/p/mlb18723724",
+    "imagem": "img/8835252005d99259.jpg",
+    "data": "2026-12-29T18:43:41.681Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/cadeira-escritorio-ergonomica-genebra-b500-nr-17-luvinco-cor-preto-com-suporte-lombar-estofado-mesh/p/mlb46220740",
+    "titulo": "O ANTI-CAMARÃO",
+    "loja": "Mercado Livre",
+    "preco": 461.96,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1z9M5NH",
+    "produto": "https://www.mercadolivre.com.br/cadeira-escritorio-ergonomica-genebra-b500-nr-17-luvinco-cor-preto-com-suporte-lombar-estofado-mesh/p/mlb46220740",
+    "imagem": "img/339fd5eb3e7fba4d.jpg",
+    "data": "2026-12-29T18:36:39.433Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/chinelo-aramis-slide-cap-masculino-preto/up/mlbu3919567007",
     "titulo": "SIMPLESMENTE O SLIDE DA ARAMIS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/jogo-de-lencol-800-fios-4-pcs-casal-conforto-macio-linhas/up/mlbu5608169537",
     "imagem": "img/7a2f6f7fbd7ccbac.jpg",
     "data": "2026-12-28T17:50:38.417Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-masculino-mizuno-neo-pryzma-envio-full/up/mlbu6432402138",
-    "titulo": "O ESTILO DOS CABA MEO",
-    "loja": "Mercado Livre",
-    "preco": 150,
-    "precoAntigo": 560,
-    "cupom": "",
-    "link": "https://meli.la/1dWZzz1",
-    "produto": "https://www.mercadolivre.com.br/tenis-masculino-mizuno-neo-pryzma-envio-full/up/mlbu6432402138",
-    "imagem": "img/9bee77bb92b35405.jpg",
-    "data": "2026-12-28T17:40:37.286Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cp6cvjsg",
-    "titulo": "PRA COMEÇAR 2027 COM CELULAR NOVO",
-    "loja": "Amazon",
-    "preco": 3499,
-    "precoAntigo": 5999,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cp6cvjsg",
-    "imagem": "img/d3250c54d93712ee.jpg",
-    "data": "2026-12-28T17:39:54.172Z"
   }
 ]
