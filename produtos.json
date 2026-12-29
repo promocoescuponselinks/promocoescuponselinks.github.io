@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-2-banquetas-60cm-balcao-ilha-bistro-cozinha-gourmet-bar/up/mlbu3821363829",
+    "titulo": "ESSE PEQUENO QUEBRA UM GALHO",
+    "loja": "Mercado Livre",
+    "preco": 268,
+    "precoAntigo": 388.99,
+    "cupom": "",
+    "link": "https://meli.la/1Re8Kjo",
+    "produto": "https://www.mercadolivre.com.br/kit-2-banquetas-60cm-balcao-ilha-bistro-cozinha-gourmet-bar/up/mlbu3821363829",
+    "imagem": "img/8a07e7a857b7e9d9.jpg",
+    "data": "2026-12-29T19:12:38.822Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/adaptador-chave-de-encaixe-angular-105-graus-metalico-para-parafusadeira-marca-mfl/p/mlb29228512",
+    "titulo": "VALE CADA CENTAVO",
+    "loja": "Mercado Livre",
+    "preco": 20,
+    "precoAntigo": 27,
+    "cupom": "",
+    "link": "https://meli.la/2xTMT8j",
+    "produto": "https://www.mercadolivre.com.br/adaptador-chave-de-encaixe-angular-105-graus-metalico-para-parafusadeira-marca-mfl/p/mlb29228512",
+    "imagem": "img/ef31daad6d86a5d7.jpg",
+    "data": "2026-12-29T19:08:38.729Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-feminino-vector-fila/up/mlbu3687616220",
     "titulo": "BOM PRA FAZER UMA TRILHA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-2-camisetas-mosqueteiro-half-face-gremio-reserva/up/mlbu6077924620",
     "imagem": "img/33d2aa12447944d7.jpg",
     "data": "2026-12-28T18:21:07.598Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mini-geladeira-mini-minis-com-2-capsulas-surpresa/up/mlbu4156353485",
-    "titulo": "OLHA ISSO AQUI",
-    "loja": "Mercado Livre",
-    "preco": 103.99,
-    "precoAntigo": 499.9,
-    "cupom": "MAISOFERTA",
-    "link": "https://www.mercadolivre.com.br/mini-geladeira-mini-minis-com-2-capsulas-surpresa/up/MLBU4156353485?matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://www.mercadolivre.com.br/mini-geladeira-mini-minis-com-2-capsulas-surpresa/up/mlbu4156353485",
-    "imagem": "img/bd5487d265b7bff5.jpg",
-    "data": "2026-12-28T18:18:37.288Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0954r6fnh",
-    "titulo": "PRA TOMAR SEM CULPA",
-    "loja": "Amazon",
-    "preco": 29.88,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0954R6FNH?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0954r6fnh",
-    "imagem": "img/ae5218b7ea4f77c3.jpg",
-    "data": "2026-12-28T18:15:52.925Z"
   }
 ]
