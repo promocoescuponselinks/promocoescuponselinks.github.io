@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/469344855/22291814832",
+    "titulo": "LEAVE-IN É O BÁSICO DA FINALIZAÇÃO NÉ AMG",
+    "loja": "Shopee",
+    "preco": 81.9,
+    "precoAntigo": 199.76,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/469344855/22291814832?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/469344855/22291814832",
+    "imagem": "img/1d17676654694611.jpg",
+    "data": "2026-12-29T11:42:40.432Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mochila-esportiva-masculina-e-feminina-apex-carrier-p03-capacidade-208l-cor-preto-dc-shoes/p/mlb43534402",
+    "titulo": "A MAIS HYPADA DO MOMENTO",
+    "loja": "Mercado Livre",
+    "preco": 70,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1sSx92o",
+    "produto": "https://www.mercadolivre.com.br/mochila-esportiva-masculina-e-feminina-apex-carrier-p03-capacidade-208l-cor-preto-dc-shoes/p/mlb43534402",
+    "imagem": "img/24d32dcba423831b.jpg",
+    "data": "2026-12-29T11:40:38.479Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0f5ykw8vk",
+    "titulo": "STANLEY DIFERENCIADA NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 98,
+    "precoAntigo": 219,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F5YKW8VK?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0f5ykw8vk",
+    "imagem": "img/84b44c6408cfbdf6.jpg",
+    "data": "2026-12-29T11:36:57.083Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/cesto-de-roupa-bambu-retangular-de-72l-com-tampa-e-forro-de-linho/p/mlb66267207",
     "titulo": "A SUA MULHER VAI ME AGRADECER",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4150820817-conjunto-fitness-top-short-roupa-academia-feminino-treino-_jm",
     "imagem": "img/36da3ce94a620393.jpg",
     "data": "2026-12-27T20:18:04.551Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b004cyz7zi",
-    "titulo": "ESSE DESCE IGUAL ÁGUA",
-    "loja": "Amazon",
-    "preco": 74.04,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B004CYZ7ZI?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b004cyz7zi",
-    "imagem": "img/1336495e83c2fc77.jpg",
-    "data": "2026-12-27T19:59:19.089Z"
-  },
-  {
-    "id": "ae:1005012959257669",
-    "titulo": "BT21 Chimmy Cooky Koya Shooky Tata chaveiro criativo de anime e desenho animado enfeite fo",
-    "loja": "AliExpress",
-    "preco": 21.69,
-    "precoAntigo": 43.36,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3SX5UlS",
-    "produto": "ae:1005012959257669",
-    "imagem": "img/4d836dd0110f9cf3.jpg",
-    "data": "2026-12-27T19:54:33.938Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1865760002-camiseta-feminina-termica-manga-longa-proteco-solar-uv-_jm",
-    "titulo": "TÉRMICA PRA ELAS",
-    "loja": "Mercado Livre",
-    "preco": 30,
-    "precoAntigo": 43,
-    "cupom": "",
-    "link": "https://meli.la/2idDUts",
-    "produto": "https://produto.mercadolivre.com.br/mlb-1865760002-camiseta-feminina-termica-manga-longa-proteco-solar-uv-_jm",
-    "imagem": "img/d37c6e6aef10d7b6.jpg",
-    "data": "2026-12-27T19:40:33.931Z"
   }
 ]
