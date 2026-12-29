@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.amazon.com.br/perfume-nautica-colors-toilette-100ml/dp/b0f8p16k2l",
+    "titulo": "NAUTICA RED",
+    "loja": "Amazon",
+    "preco": 89,
+    "precoAntigo": 209,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F8P16K2L?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/perfume-nautica-colors-toilette-100ml/dp/b0f8p16k2l",
+    "imagem": "img/06011ff7eb159086.jpg",
+    "data": "2026-12-29T13:13:41.708Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-compartilhavel-effervescent-100-ml-lab-8-niche/p/mlb79265463",
+    "titulo": "BRABÍSSIMO DA LAB 8, dupe do sospiro vibrato",
+    "loja": "Mercado Livre",
+    "preco": 180,
+    "precoAntigo": 249,
+    "cupom": "",
+    "link": "https://meli.la/2gChaoT",
+    "produto": "https://www.mercadolivre.com.br/perfume-compartilhavel-effervescent-100-ml-lab-8-niche/p/mlb79265463",
+    "imagem": "img/f8cfa5b1f2273c6d.jpg",
+    "data": "2026-12-29T13:12:55.870Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0b729qd5y",
+    "titulo": "TORRADA PERFEITA TODA MANHÃ",
+    "loja": "Amazon",
+    "preco": 99,
+    "precoAntigo": 169,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0B729QD5Y?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0b729qd5y",
+    "imagem": "img/593f413d21fd8e83.jpg",
+    "data": "2026-12-29T13:08:26.230Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/frigideira-tramontina-turim-com-tampa-16-e-20cm-antiaderente-cor-vermelho/p/mlb44275579",
+    "titulo": "JOGO DE FRIGIDEIRAS TRAMONTINA",
+    "loja": "Mercado Livre",
+    "preco": 78,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://meli.la/2ix4N5L",
+    "produto": "https://www.mercadolivre.com.br/frigideira-tramontina-turim-com-tampa-16-e-20cm-antiaderente-cor-vermelho/p/mlb44275579",
+    "imagem": "img/bedd984ff6f96c26.jpg",
+    "data": "2026-12-29T13:06:56.089Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1509845472/47909725592",
+    "titulo": "FIO É COISA DO PASSADO, IRMÃO",
+    "loja": "Shopee",
+    "preco": 76,
+    "precoAntigo": 199,
+    "cupom": "4FFD3Z3MBR0",
+    "link": "https://shopee.com.br/opaanlp/1509845472/47909725592?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1509845472/47909725592",
+    "imagem": "img/280a5044770e573a.jpg",
+    "data": "2026-12-29T13:06:41.240Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/retrovisor-bmw-f800-rebaixado-90-honda-lente-convexo-azul/p/mlb2088858214",
+    "titulo": "BAIXOU DE VERDADE",
+    "loja": "Mercado Livre",
+    "preco": 39.98,
+    "precoAntigo": 57.99,
+    "cupom": "",
+    "link": "https://meli.la/2KBxTke",
+    "produto": "https://www.mercadolivre.com.br/retrovisor-bmw-f800-rebaixado-90-honda-lente-convexo-azul/p/mlb2088858214",
+    "imagem": "img/7d79382b16235372.jpg",
+    "data": "2026-12-29T13:04:38.660Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/teclado-magnetico-gamer-60-8000hz-rt001-switch-huano-preto-portugues-brasil/p/mlb66450720",
     "titulo": "OCUPA POUQUIN ESPAÇO NA MESA",
     "loja": "Mercado Livre",
@@ -3526,77 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-2660542976-havaianas-brasil-original-mod-light-varias-cores-_jm",
     "imagem": "img/42ac42c3b3c70be0.jpg",
     "data": "2026-12-28T01:55:35.285Z"
-  },
-  {
-    "id": "ae:1005012650227040",
-    "titulo": "Cabo Carregador Rápido Turbo USB Tipo C 120W 6A para Xiaomi 14 13 12 11 Redmi Note 14 Pro ",
-    "loja": "AliExpress",
-    "preco": 26.39,
-    "precoAntigo": 54.98,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4rYHdy4",
-    "produto": "ae:1005012650227040",
-    "imagem": "img/190d7422425ec780.jpg",
-    "data": "2026-12-28T01:54:34.825Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hky7z1p2",
-    "titulo": "MEIA DE TREINO POR DOZE CONTO",
-    "loja": "Amazon",
-    "preco": 12,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HKY7Z1P2?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hky7z1p2",
-    "imagem": "img/91c9204e2e6b69a8.jpg",
-    "data": "2026-12-28T01:51:06.166Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/100-whey-concentrado-900g-growth-supplements-baunilha/p/mlb70374358",
-    "titulo": "WHEY CONCENTRADO DA GROUFI",
-    "loja": "Mercado Livre",
-    "preco": 179,
-    "precoAntigo": 269,
-    "cupom": "",
-    "link": "https://meli.la/2q9MWtp",
-    "produto": "https://www.mercadolivre.com.br/100-whey-concentrado-900g-growth-supplements-baunilha/p/mlb70374358",
-    "imagem": "img/b4905cc96e072f13.jpg",
-    "data": "2026-12-28T01:47:20.103Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/regata-dri-fit-nike-flex-masculina/up/mlbu4314004996",
-    "titulo": "PRA MOSTRAR OS 40CM DE BRAÇO",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2u78EP1",
-    "produto": "https://www.mercadolivre.com.br/regata-dri-fit-nike-flex-masculina/up/mlbu4314004996",
-    "imagem": "img/6ef71ff446ef61b7.jpg",
-    "data": "2026-12-28T01:27:06.148Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/oculos-de-sol-escuro-masculino-unissex-tendencia-premium/up/mlbu1436022971",
-    "titulo": "PRA FICAR ESTILOSO EM UBATUBA",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/1p8At8o",
-    "produto": "https://www.mercadolivre.com.br/oculos-de-sol-escuro-masculino-unissex-tendencia-premium/up/mlbu1436022971",
-    "imagem": "img/63bf721b9f2dc419.jpg",
-    "data": "2026-12-28T01:00:49.672Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/regata-alca-fina-fitness-blusa-feminino-poliamida-camiseta/up/mlbu4009729737",
-    "titulo": "PRA TREINAR SEM MORRER DE CALOR",
-    "loja": "Mercado Livre",
-    "preco": 37,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/1YkJnGg",
-    "produto": "https://www.mercadolivre.com.br/regata-alca-fina-fitness-blusa-feminino-poliamida-camiseta/up/mlbu4009729737",
-    "imagem": "img/3753c282dc2b2e6e.jpg",
-    "data": "2026-12-28T00:50:20.052Z"
   }
 ]
