@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1137412789/58205435109",
+    "titulo": "PEGA ESSE",
+    "loja": "Shopee",
+    "preco": 14.9,
+    "precoAntigo": 31,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1137412789/58205435109?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1137412789/58205435109",
+    "imagem": "img/a6c4148143a35c18.jpg",
+    "data": "2026-12-29T23:42:40.731Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-puma-academia-corrida-caminhada-macio-mega-promocao/up/mlbu5708415360",
+    "titulo": "OS CARAS TAMBÉM GOSTAM DE PUMA",
+    "loja": "Mercado Livre",
+    "preco": 120,
+    "precoAntigo": 333,
+    "cupom": "",
+    "link": "https://meli.la/1Xrab8M",
+    "produto": "https://www.mercadolivre.com.br/tenis-puma-academia-corrida-caminhada-macio-mega-promocao/up/mlbu5708415360",
+    "imagem": "img/3bf90f461466a1b3.jpg",
+    "data": "2026-12-29T23:40:38.910Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/placa-mae-asus-tuf-gaming-a520m-plus-ii-am4-matx-ddr4/p/mlb58620756",
+    "titulo": "A MÃE QUE SEU PC SEMPRE QUIS TER",
+    "loja": "Mercado Livre",
+    "preco": 637.87,
+    "precoAntigo": 1199.94,
+    "cupom": "",
+    "link": "https://meli.la/26vBhGy",
+    "produto": "https://www.mercadolivre.com.br/placa-mae-asus-tuf-gaming-a520m-plus-ii-am4-matx-ddr4/p/mlb58620756",
+    "imagem": "img/b098d4f3f3087160.jpg",
+    "data": "2026-12-29T23:34:38.834Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-masculino-mizuno-neo-pryzma-all-trail-envio-full/up/mlbu6432529264",
     "titulo": "MIZUNO PRA DAR UM JET",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4993070394-camiseta-americana-canelada-ribana-algodo-justa-premium-_jm",
     "imagem": "img/51b598958a805dbc.jpg",
     "data": "2026-12-28T22:57:07.676Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mini-compressor-de-ar-digital-portatil-para-pneus-recarregavel-com-lanterna-carro-moto-bolas/p/mlb67409469",
-    "titulo": "PREÇÃO NO MINI COMPRESSOR",
-    "loja": "Mercado Livre",
-    "preco": 52,
-    "precoAntigo": 157,
-    "cupom": "MELISUPERCLUB",
-    "link": "https://meli.la/28MHE8h",
-    "produto": "https://www.mercadolivre.com.br/mini-compressor-de-ar-digital-portatil-para-pneus-recarregavel-com-lanterna-carro-moto-bolas/p/mlb67409469",
-    "imagem": "img/e29c409d3eee6226.jpg",
-    "data": "2026-12-28T22:54:53.117Z"
-  },
-  {
-    "id": "ae:1005012479714366",
-    "titulo": "Escorredor de Louça e Utensílios de Cozinha em Ferro com Cesto de Drenagem e Bico, Acessór",
-    "loja": "AliExpress",
-    "preco": 56.09,
-    "precoAntigo": 112.11,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3DVrneC",
-    "produto": "ae:1005012479714366",
-    "imagem": "img/fe18a33f9a7028ee.jpg",
-    "data": "2026-12-28T22:54:34.348Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/hastes-flex%c3%adveis-cotonetes-transparente-unidades/dp/b00eimpz1a",
-    "titulo": "150 CHANCES PRA VC LIMPAR O OUVIDO",
-    "loja": "Amazon",
-    "preco": 9.97,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B00EIMPZ1A?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/hastes-flex%c3%adveis-cotonetes-transparente-unidades/dp/b00eimpz1a",
-    "imagem": "img/8abc062f8d8bb023.jpg",
-    "data": "2026-12-28T22:45:53.651Z"
   }
 ]
