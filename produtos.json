@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0ghpkz1cf",
+    "titulo": "A SUA TELA TÁ TODA ENSEBADA, vai nesse",
+    "loja": "Amazon",
+    "preco": 20,
+    "precoAntigo": 31,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GHPKZ1CF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0ghpkz1cf",
+    "imagem": "img/6aa5d14f17373127.jpg",
+    "data": "2026-12-29T11:19:40.481Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4803658086-escova-secadora-philco-pes19sg-bivolt-prata-127220v-_jm",
+    "titulo": "VAPT VUPT CABELOS LINDOS RAPIDINHO",
+    "loja": "Mercado Livre",
+    "preco": 158.08,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://produto.mercadolivre.com.br/MLB-4803658086-escova-secadora-philco-pes19sg-bivolt-prata-127220v-_JM?matt_word=guifariass&matt_tool=11659451",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4803658086-escova-secadora-philco-pes19sg-bivolt-prata-127220v-_jm",
+    "imagem": "img/78f332e11f81850d.jpg",
+    "data": "2026-12-29T11:14:39.469Z"
+  },
+  {
     "id": "ae:1005007038384547",
     "titulo": "Heróico cavaleiro mochila de viagem dos homens mochila de negócios escola expansível saco ",
     "loja": "AliExpress",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-masculino-e-feminino-response-runner-2-adidas/up/mlbu3938379515",
     "imagem": "img/92122d625933b260.jpg",
     "data": "2026-12-27T18:32:37.007Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6686650696-chinelo-nuvem-ortopedica-unissex-sandalia-macia-_jm",
-    "titulo": "SÍMBOLO NACIONAL",
-    "loja": "Mercado Livre",
-    "preco": 27.97,
-    "precoAntigo": 59.9,
-    "cupom": "",
-    "link": "https://meli.la/1tTLoge",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6686650696-chinelo-nuvem-ortopedica-unissex-sandalia-macia-_jm",
-    "imagem": "img/00f4f1c689025a41.jpg",
-    "data": "2026-12-27T18:30:36.522Z"
-  },
-  {
-    "id": "ae:1005012049541905",
-    "titulo": "Aspirador de pó para carro, portátil, alta potência, sem fio, motor sem escova, máquina de",
-    "loja": "AliExpress",
-    "preco": 188.59,
-    "precoAntigo": 376.76,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3uxPtlm",
-    "produto": "ae:1005012049541905",
-    "imagem": "img/5eb8b6221b16880f.jpg",
-    "data": "2026-12-27T18:24:34.747Z"
   }
 ]
