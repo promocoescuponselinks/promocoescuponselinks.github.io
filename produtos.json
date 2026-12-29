@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0djwj7r15",
+    "titulo": "NESCAU 60% NO PRECINHO",
+    "loja": "Amazon",
+    "preco": 13,
+    "precoAntigo": 21,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DJWJ7R15?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0djwj7r15",
+    "imagem": "img/c8558e237ebc7b1e.jpg",
+    "data": "2026-12-29T13:41:26.099Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/omo-sab%c3%a3o-l%c3%adquido-omo-multia%c3%a7%c3%a3o/dp/b07dyhdxx8",
+    "titulo": "VOLTOU OS 5L DE OMO, corre que sempre acaba rápido",
+    "loja": "Amazon",
+    "preco": 50,
+    "precoAntigo": 69,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DYHDXX8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/omo-sab%c3%a3o-l%c3%adquido-omo-multia%c3%a7%c3%a3o/dp/b07dyhdxx8",
+    "imagem": "img/14520810d4d0d865.jpg",
+    "data": "2026-12-29T13:39:11.161Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-54-sabala-200w-36h-portatil-app-eq-ipx6-tws-potente-dr-909-39000mah-hifi-eq-estereo-35hz-20khz-cor-preto/p/mlb53658747",
+    "titulo": "SÓ SEU VIZINHO QUE NÃO GOSTOU",
+    "loja": "Mercado Livre",
+    "preco": 1051,
+    "precoAntigo": 1995,
+    "cupom": "",
+    "link": "https://meli.la/1rhzjrE",
+    "produto": "https://www.mercadolivre.com.br/caixa-de-som-bluetooth-54-sabala-200w-36h-portatil-app-eq-ipx6-tws-potente-dr-909-39000mah-hifi-eq-estereo-35hz-20khz-cor-preto/p/mlb53658747",
+    "imagem": "img/16fbb7a699948324.jpg",
+    "data": "2026-12-29T13:36:38.436Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/camiseta-basica-polo-wear/up/mlbu4212406312",
+    "titulo": "PRECINHO NA BÁSICA DA POLO WEAR",
+    "loja": "Mercado Livre",
+    "preco": 49,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/1CNqwG6",
+    "produto": "https://www.mercadolivre.com.br/camiseta-basica-polo-wear/up/mlbu4212406312",
+    "imagem": "img/3bc85be0148c4540.jpg",
+    "data": "2026-12-29T13:35:25.664Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/extensao-filtro-de-linha-regua-5-tomadas-2m-2usb-2usb-c-20a/up/mlbu6013690330",
     "titulo": "TÁ FALTANDO TOMADA?",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "ae:1005008498427863",
     "imagem": "img/bbe04f352dc7d264.jpg",
     "data": "2026-12-28T10:54:33.151Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08dfcf9hw",
-    "titulo": "PRA TOMAR AQUELE SHAKEZÃO",
-    "loja": "Amazon",
-    "preco": 127.49,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08DFCF9HW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08dfcf9hw",
-    "imagem": "img/d34c70bd9364ec03.jpg",
-    "data": "2026-12-28T10:41:21.532Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4113792113-tnis-sandrini-aero-run-academia-caminhada-treino-_jm",
-    "titulo": "39 CONTO NO TÊNIS AERO RUN DA SANDRINI",
-    "loja": "Mercado Livre",
-    "preco": 39,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/1KCuH2q",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4113792113-tnis-sandrini-aero-run-academia-caminhada-treino-_jm",
-    "imagem": "img/fa8a32525f65448e.jpg",
-    "data": "2026-12-28T10:40:36.691Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-10-pote-de-vidro-marmita-hermetico-370ml-freezer-vitrex/p/mlb78457348",
-    "titulo": "10 POTES DE VIDRO HERMÉTICOS 370ML",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/11Lw8Ab",
-    "produto": "https://www.mercadolivre.com.br/kit-10-pote-de-vidro-marmita-hermetico-370ml-freezer-vitrex/p/mlb78457348",
-    "imagem": "img/8a80a06d7fb36d00.jpg",
-    "data": "2026-12-28T10:32:36.715Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/4-caixas-organizadora-de-guarda-roupa-cesto-gaveta-dobravel/up/mlbu4896178768",
-    "titulo": "4 CESTOS ORGANIZADORES PRO SEU GUARDA ROUPAS",
-    "loja": "Mercado Livre",
-    "preco": 54,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/1SKLySQ",
-    "produto": "https://www.mercadolivre.com.br/4-caixas-organizadora-de-guarda-roupa-cesto-gaveta-dobravel/up/mlbu4896178768",
-    "imagem": "img/04dbd5cf326d3acd.jpg",
-    "data": "2026-12-28T10:28:36.694Z"
   }
 ]
