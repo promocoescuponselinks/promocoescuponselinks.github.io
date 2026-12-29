@@ -1,5 +1,45 @@
 [
   {
+    "codigo": "MELIGARNIER",
+    "desconto": "15% OFF",
+    "info": [
+      "Compra mín.: R$59,90"
+    ],
+    "link": "https://meli.la/11Eo8jY",
+    "loja": "Mercado Livre",
+    "data": "2026-12-29T18:00:39.684Z"
+  },
+  {
+    "codigo": "MELILOREAL",
+    "desconto": "15% OFF",
+    "info": [
+      "Compra mín.: R$79,90"
+    ],
+    "link": "https://meli.la/1erCvkV",
+    "loja": "Mercado Livre",
+    "data": "2026-12-29T18:00:39.684Z"
+  },
+  {
+    "codigo": "MELIMAYBELLINE",
+    "desconto": "15% OFF",
+    "info": [
+      "Compra mín.: R$79,90"
+    ],
+    "link": "https://meli.la/13UubFU",
+    "loja": "Mercado Livre",
+    "data": "2026-12-29T18:00:39.684Z"
+  },
+  {
+    "codigo": "MELIELSEVE",
+    "desconto": "15% OFF",
+    "info": [
+      "Compra mín.: R$69,90"
+    ],
+    "link": "https://meli.la/2iAgPLV",
+    "loja": "Mercado Livre",
+    "data": "2026-12-29T18:00:39.684Z"
+  },
+  {
     "codigo": "PRECINHO22",
     "desconto": "22% OFF",
     "info": [
@@ -804,47 +844,5 @@
     "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
     "data": "2026-12-12T11:01:37.769Z"
-  },
-  {
-    "codigo": "LARDECORADO",
-    "desconto": "8% OFF",
-    "info": [
-      "Casa & decor",
-      "Compra mín.: R$199 | Desconto máx: R$20"
-    ],
-    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-12T11:01:37.769Z"
-  },
-  {
-    "codigo": "PISTAEMDIA",
-    "desconto": "8% OFF",
-    "info": [
-      "Acessórios para veículos",
-      "Compra mín.: R$199 | Desconto máx: R$20"
-    ],
-    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-12T11:01:37.769Z"
-  },
-  {
-    "codigo": "DESCONTODAHORA",
-    "desconto": "25% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2TpLFb3",
-    "loja": "Mercado Livre",
-    "data": "2026-12-11T20:33:36.942Z"
-  },
-  {
-    "codigo": "PRECOREDUZIDO",
-    "desconto": "30% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500"
-    ],
-    "link": "https://meli.la/2fAwpk2",
-    "loja": "Mercado Livre",
-    "data": "2026-12-11T20:33:36.942Z"
   }
 ]
