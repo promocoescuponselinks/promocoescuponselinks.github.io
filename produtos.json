@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1295467768/54514560217",
+    "titulo": "PRA VC ESTAR SEMPRE CHEIROSA",
+    "loja": "Shopee",
+    "preco": 180.41,
+    "precoAntigo": 416.46,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1295467768/54514560217?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1295467768/54514560217",
+    "imagem": "img/ecb6ed9a64d8ebd6.jpg",
+    "data": "2026-12-29T20:22:41.573Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-de-6-pares-de-meias-masculino-e-feminino-sapatilha-lupo/up/mlbu2369983137",
+    "titulo": "É MUITA MEIA TROPA",
+    "loja": "Mercado Livre",
+    "preco": 34,
+    "precoAntigo": 79,
+    "cupom": "",
+    "link": "https://meli.la/2JtkiMc",
+    "produto": "https://www.mercadolivre.com.br/kit-de-6-pares-de-meias-masculino-e-feminino-sapatilha-lupo/up/mlbu2369983137",
+    "imagem": "img/742166a2a5927a49.jpg",
+    "data": "2026-12-29T20:14:38.647Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3165560208-camiseta-prohibido-linha-fitness-3vs-nutrition-_jm",
     "titulo": "PROHIBIDO FALTAR NO TREINO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fone-ouvido-sem-fio-bluetooth-para-xiaomi-samsung-motorola/up/mlbu3421054852",
     "imagem": "img/59fdfb50ddc44885.jpg",
     "data": "2026-12-28T19:24:38.080Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6518149746-kit-4-camisas-camiseta-basica-lisa-100-algodo-premium-301-_jm",
-    "titulo": "16 CONTO CADA PEITA BÁSICA",
-    "loja": "Mercado Livre",
-    "preco": 67,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/2kXVWSz",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6518149746-kit-4-camisas-camiseta-basica-lisa-100-algodo-premium-301-_jm",
-    "imagem": "img/5920d99ca8d93723.jpg",
-    "data": "2026-12-28T19:23:22.553Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/extratora-e-higienizadora-portatil-wap-spot-cleaner-w2-1600w-pulveriza-esfrega-e-extrai/p/mlb22511802",
-    "titulo": "ESSE AQUI SUGA TUDO",
-    "loja": "Mercado Livre",
-    "preco": 521.91,
-    "precoAntigo": 927.14,
-    "cupom": "",
-    "link": "https://meli.la/1phFsvV",
-    "produto": "https://www.mercadolivre.com.br/extratora-e-higienizadora-portatil-wap-spot-cleaner-w2-1600w-pulveriza-esfrega-e-extrai/p/mlb22511802",
-    "imagem": "img/78bf2262803799ad.jpg",
-    "data": "2026-12-28T19:20:38.319Z"
   }
 ]
