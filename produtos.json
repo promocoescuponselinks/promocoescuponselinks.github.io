@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0fp8kdp36",
+    "titulo": "BUDS CORE NO PREÇÃO",
+    "loja": "Amazon",
+    "preco": 173,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FP8KDP36?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fp8kdp36",
+    "imagem": "img/d00c38e53a1e6a07.jpg",
+    "data": "2026-12-29T14:44:26.342Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/illegal-pump-sabor-uva-pre-treino-extra-forte-formula-para-a-performance-atraves-da-vasodilatacao-avancada/p/mlb57362486",
+    "titulo": "PREÇO DE HOJE",
+    "loja": "Mercado Livre",
+    "preco": 75.88,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1BuDcuF",
+    "produto": "https://www.mercadolivre.com.br/illegal-pump-sabor-uva-pre-treino-extra-forte-formula-para-a-performance-atraves-da-vasodilatacao-avancada/p/mlb57362486",
+    "imagem": "img/3a05bde0b3cdf1b3.jpg",
+    "data": "2026-12-29T14:40:38.062Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/wd-40-spray-produto-multiusos-300/dp/b07cv2jxnh",
+    "titulo": "ESSE RESOLVE TUDO, se não resolveu é só tacar mais",
+    "loja": "Amazon",
+    "preco": 35,
+    "precoAntigo": 57,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07CV2JXNH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/wd-40-spray-produto-multiusos-300/dp/b07cv2jxnh",
+    "imagem": "img/cfa83b152e5d9d32.jpg",
+    "data": "2026-12-29T14:36:56.598Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/espelho-organico-70x30cm-moldura-de-couro-cafe-decorativos-sala-premium-luxo-closet-corpo-inteiro-para-quarto-sala-camarim-hall-moderno-reforcado-prime-vmex/p/mlb68590004",
     "titulo": "VAI FICAR LINDO NA SUA SALA",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-5-cueca-samba-cancao-short-masculino-pijama-conforto/up/mlbu5669548949",
     "imagem": "img/7c084fedfa67d1c9.jpg",
     "data": "2026-12-28T13:08:38.449Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-cuba-gourmet-cozinha-aco-inox-60x42cm-torneira-gourmet/up/mlbu1474483333",
-    "titulo": "DEIXA A COZINHA UM FRUFRUZINHO",
-    "loja": "Mercado Livre",
-    "preco": 295,
-    "precoAntigo": 659,
-    "cupom": "",
-    "link": "https://meli.la/1agrR3Z",
-    "produto": "https://www.mercadolivre.com.br/kit-cuba-gourmet-cozinha-aco-inox-60x42cm-torneira-gourmet/up/mlbu1474483333",
-    "imagem": "img/fbda7931879bf382.jpg",
-    "data": "2026-12-28T13:04:37.441Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-special-oud-al-wataniah-unisex-100-ml-original/up/mlbu3960351318",
-    "titulo": "SPECIAL OUD É BOM DEMAIS",
-    "loja": "Mercado Livre",
-    "preco": 134,
-    "precoAntigo": 379,
-    "cupom": "",
-    "link": "https://meli.la/22U6c8h",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-special-oud-al-wataniah-unisex-100-ml-original/up/mlbu3960351318",
-    "imagem": "img/8e7d03933a527cda.jpg",
-    "data": "2026-12-28T13:03:07.056Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/oculos-de-sol-ray-ban-justin-classic-rb4165/p/mlb68580606",
-    "titulo": "VOCÊ DE RAYBAN 🫵",
-    "loja": "Mercado Livre",
-    "preco": 77.7,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/2NYUpoP",
-    "produto": "https://www.mercadolivre.com.br/oculos-de-sol-ray-ban-justin-classic-rb4165/p/mlb68580606",
-    "imagem": "img/de1c64259cf86d8d.jpg",
-    "data": "2026-12-28T13:02:39.644Z"
   }
 ]
