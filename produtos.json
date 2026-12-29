@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/armario-para-cozinha-3-portas-rose-itatiaia-af/p/mlb32457722",
+    "titulo": "JA PODE TIRAR OS PRATOS DAS CAIXAS",
+    "loja": "Mercado Livre",
+    "preco": 195.69,
+    "precoAntigo": 396.85,
+    "cupom": "",
+    "link": "https://meli.la/2Cnwyxw",
+    "produto": "https://www.mercadolivre.com.br/armario-para-cozinha-3-portas-rose-itatiaia-af/p/mlb32457722",
+    "imagem": "img/42d63f45a0cc11ba.jpg",
+    "data": "2026-12-29T23:18:38.638Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0cwb2h5jx",
     "titulo": "O QUERIDINHO DA EUDORA",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-6-body-splash-masculino-200ml-perfume-citrico-primacial/up/mlbu5964649108",
     "imagem": "img/2122b5ac7be47669.jpg",
     "data": "2026-12-28T22:26:23.004Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-3-regatas-femininas-tradicional-canelado-premium-balse/up/mlbu4904967694",
-    "titulo": "REGATA PRO TREINÃO",
-    "loja": "Mercado Livre",
-    "preco": 53,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/1udtJ3E",
-    "produto": "https://www.mercadolivre.com.br/kit-3-regatas-femininas-tradicional-canelado-premium-balse/up/mlbu4904967694",
-    "imagem": "img/110b2a0102fcb8b5.jpg",
-    "data": "2026-12-28T22:24:37.954Z"
   }
 ]
