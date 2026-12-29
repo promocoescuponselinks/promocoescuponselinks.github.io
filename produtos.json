@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/696196245/21698780136",
+    "titulo": "MUITO CHIQUE TÁ",
+    "loja": "Shopee",
+    "preco": 41,
+    "precoAntigo": 113,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/696196245/21698780136?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/696196245/21698780136",
+    "imagem": "img/32ec48da33bbe920.jpg",
+    "data": "2026-12-29T00:58:39.676Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/caminhao-dinossauro-pista-com-carrinhos-maleta-transporte-cor-roxo/p/mlb51652593",
     "titulo": "DINOSSAURO E CARRINHO NUM BRINQUEDO SÓ! 🦖",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/energy-gel-z2-iced-coffee-box-10un-sache-40g-cafeina/up/mlbu3821171106",
     "imagem": "img/8b553b9b966d5c4e.jpg",
     "data": "2026-12-27T16:29:18.408Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b079vps7nm",
-    "titulo": "NINGUÉM MERECE VOLTAR DA PRAIA VERMELHO",
-    "loja": "Amazon",
-    "preco": 32,
-    "precoAntigo": 139,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B079VPS7NM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b079vps7nm",
-    "imagem": "img/ca19193542982687.jpg",
-    "data": "2026-12-27T16:27:49.581Z"
   }
 ]
