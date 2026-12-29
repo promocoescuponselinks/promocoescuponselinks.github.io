@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1222919401/20197664283",
+    "titulo": "VALE CADA CENTAVO",
+    "loja": "Shopee",
+    "preco": 34.9,
+    "precoAntigo": 70,
+    "cupom": "4FFD3Z3MBR0",
+    "link": "https://shopee.com.br/opaanlp/1222919401/20197664283?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1222919401/20197664283",
+    "imagem": "img/43d5bf831d08869b.jpg",
+    "data": "2026-12-29T17:08:40.327Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0fpnxm7tf",
+    "titulo": "CUIDADO PRA NÃO DERRUBAR AS PAREDES",
+    "loja": "Amazon",
+    "preco": 189.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FPNXM7TF?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0fpnxm7tf",
+    "imagem": "img/7284624fcdddc5fc.jpg",
+    "data": "2026-12-29T17:08:26.844Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/gp/product/b0djmyg4jm",
+    "titulo": "SIM, ISSO É UMA INDIRETA",
+    "loja": "Amazon",
+    "preco": 9.3,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DJMYG4JM?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/gp/product/b0djmyg4jm",
+    "imagem": "img/81ce148298bbae1c.jpg",
+    "data": "2026-12-29T17:05:26.888Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/liquidificador-philco-1500w-31l-12-velocidades-com-6-laminas-plq15a/p/mlb47264452",
     "titulo": "VITAMINA SEM DÓ NEM PIEDADE",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-casual-feminino-via-marte-leve-confortavel-moda-casual/up/mlbu5754815321",
     "imagem": "img/3c9bfebc4abc30a1.jpg",
     "data": "2026-12-28T15:54:37.303Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07wmqgdmg",
-    "titulo": "O FAMOSO PERFUME DE MERDA",
-    "loja": "Amazon",
-    "preco": 13,
-    "precoAntigo": 19,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07WMQGDMG?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07wmqgdmg",
-    "imagem": "img/6e52049c965d2717.jpg",
-    "data": "2026-12-28T15:51:52.562Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mouse-gamer-m711-cobra-chroma-redragon-com-fio-para-jogos-12400-dpi-com-led-rgb-preto/p/mlb45160657",
-    "titulo": "IMAGINA AS FLICKADAS COM ESSE AQUI",
-    "loja": "Mercado Livre",
-    "preco": 72,
-    "precoAntigo": 143.43,
-    "cupom": "",
-    "link": "https://meli.la/1ADyAvb",
-    "produto": "https://www.mercadolivre.com.br/mouse-gamer-m711-cobra-chroma-redragon-com-fio-para-jogos-12400-dpi-com-led-rgb-preto/p/mlb45160657",
-    "imagem": "img/9acf1a7c0d5dd959.jpg",
-    "data": "2026-12-28T15:50:37.238Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1226189783/22297782498",
-    "titulo": "SEI QUE TU TÁ PRECISANDO",
-    "loja": "Shopee",
-    "preco": 41.9,
-    "precoAntigo": 59.97,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1226189783/22297782498?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1226189783/22297782498",
-    "imagem": "img/a66f9bd9b47f92fa.jpg",
-    "data": "2026-12-28T15:48:40.471Z"
   }
 ]
