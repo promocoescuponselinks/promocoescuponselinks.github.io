@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0ckwdgdxj",
+    "titulo": "SÓ QUERIA UMA COQUINHA GELADA",
+    "loja": "Amazon",
+    "preco": 35,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CKWDGDXJ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0ckwdgdxj",
+    "imagem": "img/d0435bbf1e9d5c13.jpg",
+    "data": "2026-12-29T19:31:42.802Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jogo-6-copos-vidro-diamante-grosso-resistente-agua-300ml-transparente-ms-variedades/p/mlb64093958",
     "titulo": "SUA ÁGUA VAI TER CARA DE DRINK CHIQUE! 💎",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/pisca-pisca-de-natal-10m-8-funcoes-100-led-interiorexterior/up/mlbu3441932019",
     "imagem": "img/7ad288d7ec838132.jpg",
     "data": "2026-12-28T18:38:37.468Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-mondaine-masculino-esportivo-prateado-e-preto-com-pulseira-de-silicone/p/mlb74444565",
-    "titulo": "RELÓGIO DE PATRÃO 😎✨️",
-    "loja": "Mercado Livre",
-    "preco": 172.98,
-    "precoAntigo": 446.02,
-    "cupom": "",
-    "link": "https://meli.la/1hMcAyb",
-    "produto": "https://www.mercadolivre.com.br/relogio-mondaine-masculino-esportivo-prateado-e-preto-com-pulseira-de-silicone/p/mlb74444565",
-    "imagem": "img/acc45847267b7aea.jpg",
-    "data": "2026-12-28T18:26:37.993Z"
   }
 ]
