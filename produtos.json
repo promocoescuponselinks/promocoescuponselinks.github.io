@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/whey-protein-fort-3w-vitafor-900g-sabor-chocolate/p/mlb18724527",
+    "titulo": "WHEYZINHO DE LEI",
+    "loja": "Mercado Livre",
+    "preco": 177,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2utPbMA",
+    "produto": "https://www.mercadolivre.com.br/whey-protein-fort-3w-vitafor-900g-sabor-chocolate/p/mlb18724527",
+    "imagem": "img/9a5a50248be0950f.jpg",
+    "data": "2026-12-29T22:56:38.579Z"
+  },
+  {
+    "id": "ae:1005010439199972",
+    "titulo": "HTMCK RGB Luminária Noturna de Cristal com Efeito de Ondas de Água e Chama em 16 Cores, Pr",
+    "loja": "AliExpress",
+    "preco": 25.79,
+    "precoAntigo": 51.57,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c2xrzkak",
+    "produto": "ae:1005010439199972",
+    "imagem": "img/3399cc586661a7df.jpg",
+    "data": "2026-12-29T22:54:33.637Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-7-brocas-de-titanio-liga-dura-universal-fura-tudo/up/mlbu3674737334",
     "titulo": "KIT QUE TODO HOMEM PRECISA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5680000054-macaquinho-curto-short-fitness-feminino-estampado-forrado-_jm",
     "imagem": "img/1ec03149f9ca8ad6.jpg",
     "data": "2026-12-28T22:03:07.849Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/coleira-antiparasitario-para-pulgas-msd-scalibor-48cm-unidade/p/mlb62110513",
-    "titulo": "PROTEJA SEU PINSCHER",
-    "loja": "Mercado Livre",
-    "preco": 48.15,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/11tXqJF",
-    "produto": "https://www.mercadolivre.com.br/coleira-antiparasitario-para-pulgas-msd-scalibor-48cm-unidade/p/mlb62110513",
-    "imagem": "img/2d66cf998ed082fd.jpg",
-    "data": "2026-12-28T21:54:07.730Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bolsa-esportiva-challenger-extra-small-s-puma/p/mlb64967429",
-    "titulo": "SUA NOVA ALIADA NO TREINO",
-    "loja": "Mercado Livre",
-    "preco": 152,
-    "precoAntigo": 329,
-    "cupom": "",
-    "link": "https://meli.la/1G1hwM5",
-    "produto": "https://www.mercadolivre.com.br/bolsa-esportiva-challenger-extra-small-s-puma/p/mlb64967429",
-    "imagem": "img/b40c2d77d4f597bf.jpg",
-    "data": "2026-12-28T21:51:52.870Z"
   }
 ]
