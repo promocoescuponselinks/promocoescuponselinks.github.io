@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0cwb2h5jx",
+    "titulo": "O QUERIDINHO DA EUDORA",
+    "loja": "Amazon",
+    "preco": 55,
+    "precoAntigo": 89,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CWB2H5JX?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0cwb2h5jx",
+    "imagem": "img/049def70250979cd.jpg",
+    "data": "2026-12-29T23:13:42.820Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/dispenser-automatico-de-pasta-de-dente-com-esterilizador-uv/up/mlbu5070329557",
+    "titulo": "PRÁTICO DEMAISSS",
+    "loja": "Mercado Livre",
+    "preco": 17,
+    "precoAntigo": 48,
+    "cupom": "SUPERPROMO35",
+    "link": "https://meli.la/2s79QF7",
+    "produto": "https://www.mercadolivre.com.br/dispenser-automatico-de-pasta-de-dente-com-esterilizador-uv/up/mlbu5070329557",
+    "imagem": "img/0697e4ef293126a5.jpg",
+    "data": "2026-12-29T23:12:38.928Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-headset-gamer-sem-fio-titorion-mintak-pro-tri-mode-wireless-24ghz-bluetooth-cabo-ultraleve-preto/p/mlb64601484",
+    "titulo": "HEADSET BOLADO PRA TUAS JOGATINAS",
+    "loja": "Mercado Livre",
+    "preco": 200,
+    "precoAntigo": 299.9,
+    "cupom": "",
+    "link": "https://meli.la/1qBjQ28",
+    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-headset-gamer-sem-fio-titorion-mintak-pro-tri-mode-wireless-24ghz-bluetooth-cabo-ultraleve-preto/p/mlb64601484",
+    "imagem": "img/2de4efaf50e8dad0.jpg",
+    "data": "2026-12-29T23:08:39.316Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mixer-eletrico-portatil-2-em-1-recarregavel-potente-misturador-de-bebidas-e-ovos-3-velocidades-usb-batedor-e-fue-fouet-woosh/p/mlb20306137",
+    "titulo": "BRAÇO DESCANSA, MIXER TRABALHA",
+    "loja": "Mercado Livre",
+    "preco": 18,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2gQmCdv",
+    "produto": "https://www.mercadolivre.com.br/mixer-eletrico-portatil-2-em-1-recarregavel-potente-misturador-de-bebidas-e-ovos-3-velocidades-usb-batedor-e-fue-fouet-woosh/p/mlb20306137",
+    "imagem": "img/bd2f7495cac6994b.jpg",
+    "data": "2026-12-29T23:04:38.571Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/whey-protein-fort-3w-vitafor-900g-sabor-chocolate/p/mlb18724527",
     "titulo": "WHEYZINHO DE LEI",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-3-regatas-femininas-tradicional-canelado-premium-balse/up/mlbu4904967694",
     "imagem": "img/110b2a0102fcb8b5.jpg",
     "data": "2026-12-28T22:24:37.954Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-travesseiros-70x50-antialergico-lavavel-fibra-siliconada-toque-de-pluma-de-ganso-oaktex-cor-branco/p/mlb43954645",
-    "titulo": "TÁ NA HORA DE TROCAR ESSE SEU MOFADO",
-    "loja": "Mercado Livre",
-    "preco": 17.5,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/1erqAuX",
-    "produto": "https://www.mercadolivre.com.br/kit-2-travesseiros-70x50-antialergico-lavavel-fibra-siliconada-toque-de-pluma-de-ganso-oaktex-cor-branco/p/mlb43954645",
-    "imagem": "img/39977550bb5b8eca.jpg",
-    "data": "2026-12-28T22:14:37.497Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cadeira-de-praia-dobravel-luvinco-em-aco-para-lazer/p/mlb66758882",
-    "titulo": "QUEM ALUGA NA PRAIA É MALUCO",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/1Ycrj4n",
-    "produto": "https://www.mercadolivre.com.br/cadeira-de-praia-dobravel-luvinco-em-aco-para-lazer/p/mlb66758882",
-    "imagem": "img/465c2f49613b63cb.jpg",
-    "data": "2026-12-28T22:14:23.289Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3901417667-camiseta-esportiva-lupo-masculina-dry-academia-confortavel-_jm",
-    "titulo": "PEITA DA LUPO PRO SEU TREINO",
-    "loja": "Mercado Livre",
-    "preco": 69,
-    "precoAntigo": 118,
-    "cupom": "",
-    "link": "https://meli.la/1uw5fZW",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3901417667-camiseta-esportiva-lupo-masculina-dry-academia-confortavel-_jm",
-    "imagem": "img/9665e72db039c45f.jpg",
-    "data": "2026-12-28T22:12:08.092Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5680000054-macaquinho-curto-short-fitness-feminino-estampado-forrado-_jm",
-    "titulo": "TÁ DADO ESSE MACAQUINHO",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 119,
-    "cupom": "",
-    "link": "https://meli.la/2DSPNqx",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5680000054-macaquinho-curto-short-fitness-feminino-estampado-forrado-_jm",
-    "imagem": "img/1ec03149f9ca8ad6.jpg",
-    "data": "2026-12-28T22:03:07.849Z"
   }
 ]
