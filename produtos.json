@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1194122484/20399845461",
+    "titulo": "ATÉ A POSTURA NA PADARIA VAI MUDAR",
+    "loja": "Shopee",
+    "preco": 34.4,
+    "precoAntigo": 49.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1194122484/20399845461?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1194122484/20399845461",
+    "imagem": "img/2c899ceb5658a07f.jpg",
+    "data": "2026-12-29T21:32:50.607Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/2-camiseta-esportiva-on-unissex-dry-fit-academia-confortavel/up/mlbu4361280571",
+    "titulo": "BÁSICA SÓ NO NOME 👕",
+    "loja": "Mercado Livre",
+    "preco": 66,
+    "precoAntigo": 69.9,
+    "cupom": "",
+    "link": "https://meli.la/2QHiV1a",
+    "produto": "https://www.mercadolivre.com.br/2-camiseta-esportiva-on-unissex-dry-fit-academia-confortavel/up/mlbu4361280571",
+    "imagem": "img/7c9da4d3825c4a46.jpg",
+    "data": "2026-12-29T21:26:38.732Z"
+  },
+  {
+    "id": "ae:1005012847614465",
+    "titulo": "Kit com 6 Escovas Mágicas para Limpeza de Vidros, Removedor Poderoso de Manchas de Água e ",
+    "loja": "AliExpress",
+    "preco": 19.16,
+    "precoAntigo": 39.93,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3tbSALA",
+    "produto": "ae:1005012847614465",
+    "imagem": "img/0a6731576bfa1c27.jpg",
+    "data": "2026-12-29T21:24:33.209Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/manaal-perfume-arabe-da-ard-al-zaafaran-edp-100-ml/p/mlb49757710",
     "titulo": "PERFUME DE CHEFONA QUE SABE VIVER",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/escorredor-suspenso-louca-pia-2-niveis-75cm-aco-inox-preto-shanyin/p/mlb57363142",
     "imagem": "img/ab9e2a7d0b82f50d.jpg",
     "data": "2026-12-28T20:28:37.672Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pista-de-carrinhos-bombeiros-brinquedo-infantil-corrida-vermelho/p/mlb31616886",
-    "titulo": "O PEQUENO BOMBEIRO JÁ TEM MISSÃO PRA HOJE! 🚒",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2dcKrXy",
-    "produto": "https://www.mercadolivre.com.br/pista-de-carrinhos-bombeiros-brinquedo-infantil-corrida-vermelho/p/mlb31616886",
-    "imagem": "img/a3ca0b439e7a78ed.jpg",
-    "data": "2026-12-28T20:24:38.232Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/eucerin-hyaluron-filler-longevity-epigenetic-noite-50ml/up/mlbu5416824256",
-    "titulo": "PREÇO DE HOJE",
-    "loja": "Mercado Livre",
-    "preco": 208,
-    "precoAntigo": 349.9,
-    "cupom": "",
-    "link": "https://meli.la/1NfFwfF",
-    "produto": "https://www.mercadolivre.com.br/eucerin-hyaluron-filler-longevity-epigenetic-noite-50ml/up/mlbu5416824256",
-    "imagem": "img/2cf0f63dca649594.jpg",
-    "data": "2026-12-28T20:22:37.951Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cortafacil-pro-16-em-1-mandolin-multifuncional-para-fatiar-ralar-triturar-e-picar-legumes/p/mlb62321972",
-    "titulo": "ISSO AQUI É A DEFINIÇÃO DE PRATICIDADE",
-    "loja": "Mercado Livre",
-    "preco": 38.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2vWU3AZ",
-    "produto": "https://www.mercadolivre.com.br/cortafacil-pro-16-em-1-mandolin-multifuncional-para-fatiar-ralar-triturar-e-picar-legumes/p/mlb62321972",
-    "imagem": "img/e97d2796b0326364.jpg",
-    "data": "2026-12-28T20:20:22.866Z"
   }
 ]
