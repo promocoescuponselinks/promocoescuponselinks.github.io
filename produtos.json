@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/beta-alanina-250g-growth-supplements-sem-sabor-em-po/p/mlb20302850",
+    "titulo": "ESSE TÁ VALENDO",
+    "loja": "Mercado Livre",
+    "preco": 69.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1XhLWoK",
+    "produto": "https://www.mercadolivre.com.br/beta-alanina-250g-growth-supplements-sem-sabor-em-po/p/mlb20302850",
+    "imagem": "img/5c3857a3a2092b59.jpg",
+    "data": "2026-12-29T22:02:39.317Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/shampoo-anticaspa-cabelos-normais-oleosos/dp/b0cz4c8g3r",
+    "titulo": "PREÇÃO NO REFIL DO SHAMPOO DERCOS",
+    "loja": "Amazon",
+    "preco": 64,
+    "precoAntigo": 98,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CZ4C8G3R?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/shampoo-anticaspa-cabelos-normais-oleosos/dp/b0cz4c8g3r",
+    "imagem": "img/61e02883dde1df14.jpg",
+    "data": "2026-12-29T21:58:42.272Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/torneira-cozinha-gourmet-bancada-flexivel-monocomando-pia/up/mlbu3376382968",
     "titulo": "TORNEIRA DE RICO NA PROMO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/creatina-dark-lab-premium-em-capsula-sem-sabor-de-120-un/p/mlb23181844",
     "imagem": "img/7ce8a98e59f33d3a.jpg",
     "data": "2026-12-28T20:43:37.364Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0bv4tky77",
-    "titulo": "AGORA VOCÊ PARA DE QUEIMAR O ARROZ",
-    "loja": "Amazon",
-    "preco": 97.94,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0BV4TKY77?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0bv4tky77",
-    "imagem": "img/873222026595ca4b.jpg",
-    "data": "2026-12-28T20:36:53.186Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/circulador-de-ar-ventilador-coluna-100w-alta-rotacao-3-pas/up/mlbu6319796097",
-    "titulo": "ARZINHO OFICIAL DA CASA ALUGADA",
-    "loja": "Mercado Livre",
-    "preco": 173,
-    "precoAntigo": 498,
-    "cupom": "",
-    "link": "https://meli.la/1EjwVPu",
-    "produto": "https://www.mercadolivre.com.br/circulador-de-ar-ventilador-coluna-100w-alta-rotacao-3-pas/up/mlbu6319796097",
-    "imagem": "img/6c92d4878bf84179.jpg",
-    "data": "2026-12-28T20:34:37.943Z"
   }
 ]
