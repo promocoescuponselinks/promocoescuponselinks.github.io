@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/potes-hermeticos-electrolux-de-vidro-quadrados-4-unidades/p/mlb31064407",
+    "titulo": "POTES DE QUALIDADE PRA SUA MARMITA",
+    "loja": "Mercado Livre",
+    "preco": 34,
+    "precoAntigo": 87,
+    "cupom": "",
+    "link": "https://meli.la/2C4nqVb",
+    "produto": "https://www.mercadolivre.com.br/potes-hermeticos-electrolux-de-vidro-quadrados-4-unidades/p/mlb31064407",
+    "imagem": "img/01c73d9c92e9d8fc.jpg",
+    "data": "2026-12-30T19:34:01.444Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/compressor-de-ar-calibrador-digital-mini-portatil-powerbank-4000mah-lanterna-led-bivolt-para-carro-moto-e-pneus/p/mlb67142285",
+    "titulo": "PEQUENO, PORTÁTIL E PRONTO PRA SALVAR O ROLÊ",
+    "loja": "Mercado Livre",
+    "preco": 75,
+    "precoAntigo": 199.98,
+    "cupom": "",
+    "link": "https://meli.la/1ShnboF",
+    "produto": "https://www.mercadolivre.com.br/compressor-de-ar-calibrador-digital-mini-portatil-powerbank-4000mah-lanterna-led-bivolt-para-carro-moto-e-pneus/p/mlb67142285",
+    "imagem": "img/9b749b87175ff6e4.jpg",
+    "data": "2026-12-30T19:32:39.953Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b000030000",
     "titulo": "VAI SER A DIVERSÃO DA CRIANÇADA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/pote-hermetico-multiuso-plastico-tampa-com-medidor-2-litros-wow-world-of-wonders/p/mlb55898600",
     "imagem": "img/66a2952f853d2f0e.jpg",
     "data": "2026-12-29T18:06:38.458Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-anzarun-vivid-unissex/up/mlbu5857792277",
-    "titulo": "ESSE PUMA É NOVIDADE",
-    "loja": "Mercado Livre",
-    "preco": 249,
-    "precoAntigo": 329,
-    "cupom": "",
-    "link": "https://meli.la/1A2mP63",
-    "produto": "https://www.mercadolivre.com.br/tenis-anzarun-vivid-unissex/up/mlbu5857792277",
-    "imagem": "img/f319b28a1960d1cf.jpg",
-    "data": "2026-12-29T18:05:26.592Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0c24yrp11",
-    "titulo": "TÁ BARATO DEMAIS, na farmácia é mais caro",
-    "loja": "Amazon",
-    "preco": 24,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C24YRP11?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0c24yrp11",
-    "imagem": "img/a4a6e67c27246d59.jpg",
-    "data": "2026-12-29T18:03:56.862Z"
   }
 ]
