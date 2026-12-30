@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0gr1vjmcr",
+    "titulo": "ESSE TRABALHA NA ESCALA 24/7",
+    "loja": "Amazon",
+    "preco": 299,
+    "precoAntigo": 419,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0GR1VJMCR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0gr1vjmcr",
+    "imagem": "img/5973d1bbb919243b.jpg",
+    "data": "2026-12-30T16:31:01.531Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3718380393-kit-10-pares-meias-mash-invisivel-esportiva-algodo-original-_jm",
+    "titulo": "MEIA BEM ESCONDIDINHA",
+    "loja": "Mercado Livre",
+    "preco": 44.99,
+    "precoAntigo": 121.99,
+    "cupom": "",
+    "link": "https://meli.la/1yvPMRp",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3718380393-kit-10-pares-meias-mash-invisivel-esportiva-algodo-original-_jm",
+    "imagem": "img/b38ae5d376a73e29.jpg",
+    "data": "2026-12-30T16:30:39.583Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-ferramentas-46-pecas-jogo-de-soquetes-chave-catraca-reversivel-14-maleta-completa-bits-allen-torx-phillips-fenda-chaves-mecanica-automotiva-moto-carro-bicicleta-manutencao-e-reparo/p/mlb82830389",
+    "titulo": "46 PEÇAS NESSE KIT DE FERRAMENTAS POR 24 CONTO",
+    "loja": "Mercado Livre",
+    "preco": 24,
+    "precoAntigo": 38,
+    "cupom": "",
+    "link": "https://meli.la/1mUdg86",
+    "produto": "https://www.mercadolivre.com.br/kit-ferramentas-46-pecas-jogo-de-soquetes-chave-catraca-reversivel-14-maleta-completa-bits-allen-torx-phillips-fenda-chaves-mecanica-automotiva-moto-carro-bicicleta-manutencao-e-reparo/p/mlb82830389",
+    "imagem": "img/fdf5334d1ff29404.jpg",
+    "data": "2026-12-30T16:26:39.323Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/top-selene-com-bojo-removivel-fitness-sem-costura-alca-fina/up/mlbu3834110420",
+    "titulo": "TOP DA SELENE TEM QUALIDADE",
+    "loja": "Mercado Livre",
+    "preco": 29,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/1ZiZeHj",
+    "produto": "https://www.mercadolivre.com.br/top-selene-com-bojo-removivel-fitness-sem-costura-alca-fina/up/mlbu3834110420",
+    "imagem": "img/19ad6ab0b181bb9b.jpg",
+    "data": "2026-12-30T16:25:45.912Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit3-short-futebol-bermuda-masculina-academia-treino-esporte/up/mlbu3017408765",
     "titulo": "BERMA TOP PRO TREINO",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/panela-de-arroz-eletrica-elgin-5-xicaras-1-litro-400w/p/mlb24048020",
     "imagem": "img/b7dc0d0c0d01f182.jpg",
     "data": "2026-12-29T15:58:39.053Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mini-compressor-de-ar-digital-bg-portatil-para-carro-moto-e-bicicleta-com-power-bank/p/mlb53921316",
-    "titulo": "COMPRESSOR MULTI FUNÇÕES",
-    "loja": "Mercado Livre",
-    "preco": 137,
-    "precoAntigo": 259,
-    "cupom": "MEGADESCONTO",
-    "link": "https://meli.la/2Kf9Yz1",
-    "produto": "https://www.mercadolivre.com.br/mini-compressor-de-ar-digital-bg-portatil-para-carro-moto-e-bicicleta-com-power-bank/p/mlb53921316",
-    "imagem": "img/54f762946b451ee5.jpg",
-    "data": "2026-12-29T15:54:11.192Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/caixa-de-som-boombox-aiwa-aws-bbs-01-b-200w-ip66-30hs-de-bateria/p/mlb34113516",
-    "titulo": "AGR É PRA FAZER ZUADA MEMO",
-    "loja": "Mercado Livre",
-    "preco": 1528.48,
-    "precoAntigo": 2699.14,
-    "cupom": "",
-    "link": "https://meli.la/1Q66QwE",
-    "produto": "https://www.mercadolivre.com.br/caixa-de-som-boombox-aiwa-aws-bbs-01-b-200w-ip66-30hs-de-bateria/p/mlb34113516",
-    "imagem": "img/b017f6d7a1edb931.jpg",
-    "data": "2026-12-29T15:52:38.379Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mouse-vertical-ergonomico-sem-fio-recarregavel-bluetooth-e-usb-24g-rgb-silencioso-dpi-ajustavel-reduz-tensao-no-pulso-portatil-e-confortavel-compativel-com-notebook-pc-windows-e-mac-apfer/p/mlb59019868",
-    "titulo": "A CULPA NÃO VAI SER MAIS DO MOUSE 🎮",
-    "loja": "Mercado Livre",
-    "preco": 43.6,
-    "precoAntigo": 69.9,
-    "cupom": "MELISUPERCLUB",
-    "link": "https://meli.la/1Z6SsBV",
-    "produto": "https://www.mercadolivre.com.br/mouse-vertical-ergonomico-sem-fio-recarregavel-bluetooth-e-usb-24g-rgb-silencioso-dpi-ajustavel-reduz-tensao-no-pulso-portatil-e-confortavel-compativel-com-notebook-pc-windows-e-mac-apfer/p/mlb59019868",
-    "imagem": "img/ad69c5b61b5600ad.jpg",
-    "data": "2026-12-29T15:50:38.606Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/camiseta-masculina-ess-logo-tee-puma/up/mlbu3319159780",
-    "titulo": "OUTDOOR DO TIGRINHO",
-    "loja": "Mercado Livre",
-    "preco": 52,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/2mf77f1",
-    "produto": "https://www.mercadolivre.com.br/camiseta-masculina-ess-logo-tee-puma/up/mlbu3319159780",
-    "imagem": "img/1460b5d467b02007.jpg",
-    "data": "2026-12-29T15:43:41.015Z"
   }
 ]
