@@ -1,5 +1,27 @@
 [
   {
+    "codigo": "POUPAAGORA35",
+    "desconto": "35% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido até 02.01, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/2wxHkHJ",
+    "loja": "Mercado Livre",
+    "data": "2026-12-30T17:00:38.786Z"
+  },
+  {
+    "codigo": "SEUFAVORITO30",
+    "desconto": "30% OFF",
+    "info": [
+      "Compra mínima: R$1 | Desconto máx: R$500",
+      "Válido somente em 30.12, enquanto durarem os estoques, em produtos elegíveis."
+    ],
+    "link": "https://meli.la/1ihzZMi",
+    "loja": "Mercado Livre",
+    "data": "2026-12-30T17:00:38.786Z"
+  },
+  {
     "codigo": "DESCONTOEXTRA",
     "desconto": "25% OFF",
     "info": [
@@ -416,17 +438,6 @@
     "data": "2026-12-18T13:03:48.654Z"
   },
   {
-    "codigo": "POUPAAGORA35",
-    "desconto": "35% OFF",
-    "info": [
-      "Compra mínima: R$1 | Desconto máx: R$500",
-      "Válido até 02.01, enquanto durarem os estoques, em produtos elegíveis."
-    ],
-    "link": "https://meli.la/1Qxfe5f",
-    "loja": "Mercado Livre",
-    "data": "2026-12-17T17:27:45.632Z"
-  },
-  {
     "codigo": "LEVEAGORA35",
     "desconto": "35% OFF",
     "info": [
@@ -829,17 +840,6 @@
     "info": [
       "Moda",
       "Compra mín.: R$149 | Desconto máx: R$30"
-    ],
-    "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
-    "loja": "Mercado Livre",
-    "data": "2026-12-12T11:01:37.769Z"
-  },
-  {
-    "codigo": "FERRAMENTAS",
-    "desconto": "10% OFF",
-    "info": [
-      "Indústria e comércio",
-      "Compra mín.: R$199 | Desconto máx: R$25"
     ],
     "link": "https://www.mercadolivre.com.br/natal?matt_word=guifariass&matt_tool=11659451",
     "loja": "Mercado Livre",
