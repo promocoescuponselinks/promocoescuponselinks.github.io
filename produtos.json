@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07mbxdb51",
+    "titulo": "NÃO PRECISA NEM PASSAR PERFUME COM ESSE",
+    "loja": "Amazon",
+    "preco": 43,
+    "precoAntigo": 74,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07MBXDB51?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07mbxdb51",
+    "imagem": "img/072fbce7715a8170.jpg",
+    "data": "2026-12-30T12:02:29.763Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1635368637/47853287576",
+    "titulo": "ESSE PREÇO TÁ CERTO",
+    "loja": "Shopee",
+    "preco": 30.9,
+    "precoAntigo": 61.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1635368637/47853287576?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1635368637/47853287576",
+    "imagem": "img/325bdc1f58bb6bcf.jpg",
+    "data": "2026-12-30T12:00:42.895Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-chuck-taylor-all-star-linen-pack-cano-alto-converse/up/mlbu4030308087",
+    "titulo": "QUERO SUJAR IMEDIATAMENTE",
+    "loja": "Mercado Livre",
+    "preco": 176,
+    "precoAntigo": 370,
+    "cupom": "",
+    "link": "https://meli.la/1PbNtvq",
+    "produto": "https://www.mercadolivre.com.br/tenis-chuck-taylor-all-star-linen-pack-cano-alto-converse/up/mlbu4030308087",
+    "imagem": "img/eace4030177748d0.jpg",
+    "data": "2026-12-30T11:58:39.558Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/relogio-masculino-saint-germain-murray-caixa-prateada-de-40mm/p/mlb21404840",
+    "titulo": "ALL BLACK MINIMALISTA",
+    "loja": "Mercado Livre",
+    "preco": 96,
+    "precoAntigo": 249,
+    "cupom": "",
+    "link": "https://meli.la/1jzYQbs",
+    "produto": "https://www.mercadolivre.com.br/relogio-masculino-saint-germain-murray-caixa-prateada-de-40mm/p/mlb21404840",
+    "imagem": "img/361353d9c605c7dd.jpg",
+    "data": "2026-12-30T11:54:59.189Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b0cy3lm59n",
     "titulo": "VOU PASSAR O FERRO EM VOCÊS",
     "loja": "Amazon",
@@ -3550,53 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/408653169/48852424107",
     "imagem": "img/01f87c18b736904e.jpg",
     "data": "2026-12-29T11:30:49.787Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-tommy-hilfiger-tommy-girl-feminino-edt-100ml/up/mlbu691118914",
-    "titulo": "DESIGNER DA TOMMY PRA ELAS",
-    "loja": "Mercado Livre",
-    "preco": 249,
-    "precoAntigo": 339,
-    "cupom": "",
-    "link": "https://meli.la/1tygES4",
-    "produto": "https://www.mercadolivre.com.br/perfume-tommy-hilfiger-tommy-girl-feminino-edt-100ml/up/mlbu691118914",
-    "imagem": "img/3be7b2fc5f0d4546.jpg",
-    "data": "2026-12-29T11:30:10.046Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-3254583335-short-praia-masculino-bermuda-vero-academia-corrida-voker-_jm",
-    "titulo": "SHORT DA VOKER BARATINHO",
-    "loja": "Mercado Livre",
-    "preco": 36,
-    "precoAntigo": 49,
-    "cupom": "",
-    "link": "https://meli.la/1xUdPkM",
-    "produto": "https://produto.mercadolivre.com.br/mlb-3254583335-short-praia-masculino-bermuda-vero-academia-corrida-voker-_jm",
-    "imagem": "img/3abf8c4a0430df27.jpg",
-    "data": "2026-12-29T11:29:25.348Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0ghpkz1cf",
-    "titulo": "A SUA TELA TÁ TODA ENSEBADA, vai nesse",
-    "loja": "Amazon",
-    "preco": 20,
-    "precoAntigo": 31,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GHPKZ1CF?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0ghpkz1cf",
-    "imagem": "img/6aa5d14f17373127.jpg",
-    "data": "2026-12-29T11:19:40.481Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4803658086-escova-secadora-philco-pes19sg-bivolt-prata-127220v-_jm",
-    "titulo": "VAPT VUPT CABELOS LINDOS RAPIDINHO",
-    "loja": "Mercado Livre",
-    "preco": 158.08,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://produto.mercadolivre.com.br/MLB-4803658086-escova-secadora-philco-pes19sg-bivolt-prata-127220v-_JM?matt_word=guifariass&matt_tool=11659451",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4803658086-escova-secadora-philco-pes19sg-bivolt-prata-127220v-_jm",
-    "imagem": "img/78f332e11f81850d.jpg",
-    "data": "2026-12-29T11:14:39.469Z"
   }
 ]
