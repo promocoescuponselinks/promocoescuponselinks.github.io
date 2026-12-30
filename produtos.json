@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/280451496/17802984610",
+    "titulo": "DESCONTO DE RESPEITO",
+    "loja": "Shopee",
+    "preco": 27.9,
+    "precoAntigo": 39.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/280451496/17802984610?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/280451496/17802984610",
+    "imagem": "img/207d6b5d6fd26c72.jpg",
+    "data": "2026-12-30T12:10:42.867Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0b3n28tq4",
+    "titulo": "MELHOR QUE A CASEIRINHA A CASA",
+    "loja": "Amazon",
+    "preco": 37,
+    "precoAntigo": 49,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0B3N28TQ4?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0b3n28tq4",
+    "imagem": "img/3a7cb3920a2d4fc0.jpg",
+    "data": "2026-12-30T12:10:00.077Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b08n1b3chg",
+    "titulo": "90 CONTO NO VENTILADOR DE MESA MONDIAL",
+    "loja": "Amazon",
+    "preco": 90,
+    "precoAntigo": null,
+    "cupom": "VENTILAR10",
+    "link": "https://www.amazon.com.br/dp/B08N1B3CHG?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b08n1b3chg",
+    "imagem": "img/6a4044dc32460ffb.jpg",
+    "data": "2026-12-30T12:06:40.025Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hpm83kc6",
+    "titulo": "REFRIGERA E CONGELA, se é o bichão mesmo em",
+    "loja": "Amazon",
+    "preco": 994,
+    "precoAntigo": 1269,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HPM83KC6?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hpm83kc6",
+    "imagem": "img/64ab212c2ce37d8e.jpg",
+    "data": "2026-12-30T12:04:46.799Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-presente-egeo-choc-o-boticario-original/up/mlbu1867205881",
+    "titulo": "VC COM CHEIRO DE SOBREMESA",
+    "loja": "Mercado Livre",
+    "preco": 179,
+    "precoAntigo": 199.9,
+    "cupom": "",
+    "link": "https://meli.la/1sQveNL",
+    "produto": "https://www.mercadolivre.com.br/kit-presente-egeo-choc-o-boticario-original/up/mlbu1867205881",
+    "imagem": "img/6fdd59481fee1e44.jpg",
+    "data": "2026-12-30T12:04:42.899Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07mbxdb51",
     "titulo": "NÃO PRECISA NEM PASSAR PERFUME COM ESSE",
     "loja": "Amazon",
@@ -3538,65 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mochila-esportiva-masculina-e-feminina-apex-carrier-p03-capacidade-208l-cor-preto-dc-shoes/p/mlb43534402",
     "imagem": "img/24d32dcba423831b.jpg",
     "data": "2026-12-29T11:40:38.479Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0f5ykw8vk",
-    "titulo": "STANLEY DIFERENCIADA NO PRECINHO",
-    "loja": "Amazon",
-    "preco": 98,
-    "precoAntigo": 219,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F5YKW8VK?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0f5ykw8vk",
-    "imagem": "img/84b44c6408cfbdf6.jpg",
-    "data": "2026-12-29T11:36:57.083Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/cesto-de-roupa-bambu-retangular-de-72l-com-tampa-e-forro-de-linho/p/mlb66267207",
-    "titulo": "A SUA MULHER VAI ME AGRADECER",
-    "loja": "Mercado Livre",
-    "preco": 57,
-    "precoAntigo": 97,
-    "cupom": "",
-    "link": "https://meli.la/2Tyb7rW",
-    "produto": "https://www.mercadolivre.com.br/cesto-de-roupa-bambu-retangular-de-72l-com-tampa-e-forro-de-linho/p/mlb66267207",
-    "imagem": "img/421fa86ff7df3080.jpg",
-    "data": "2026-12-29T11:33:54.947Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/359066629/10747178878",
-    "titulo": "FRIGIDEIRA QUE RESISTE ATÉ AO SEU AZAR CULINÁRIO",
-    "loja": "Shopee",
-    "preco": 55.3,
-    "precoAntigo": 75,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/359066629/10747178878?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/359066629/10747178878",
-    "imagem": "img/d748b827d4707354.jpg",
-    "data": "2026-12-29T11:32:40.687Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cr4swqxy",
-    "titulo": "CAFÉ GELADO VAI BEM NESSE CALOR",
-    "loja": "Amazon",
-    "preco": 8,
-    "precoAntigo": 16,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CR4SWQXY?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cr4swqxy",
-    "imagem": "img/d8ac92d4335a7c6a.jpg",
-    "data": "2026-12-29T11:31:40.482Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/408653169/48852424107",
-    "titulo": "PRA VISITA PENSAR \"SELOCO ESSE CARA EH CHIQUE\"",
-    "loja": "Shopee",
-    "preco": 29,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/408653169/48852424107?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/408653169/48852424107",
-    "imagem": "img/01f87c18b736904e.jpg",
-    "data": "2026-12-29T11:30:49.787Z"
   }
 ]
