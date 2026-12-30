@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/m%c3%a1scara-capilar-lola-star-300gr/dp/b0h2ffj23w",
+    "titulo": "SEU CABELO AINDA TEM SALVAÇÃO...",
+    "loja": "Amazon",
+    "preco": 49.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H2FFJ23W?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/m%c3%a1scara-capilar-lola-star-300gr/dp/b0h2ffj23w",
+    "imagem": "img/34c006d251546449.jpg",
+    "data": "2026-12-30T22:01:07.005Z"
+  },
+  {
     "id": "https://www.amazon.com.br/licor-quarenta-creme-brul%c3%a9e-700ml/dp/b0cvn1kcd9",
     "titulo": "QUARTA É QUASE SEXTA",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-5559182464-fone-de-ouvido-bluetooth-53-par-sem-fio-duplo-todos-celular-_jm",
     "imagem": "img/ec6c49c10ab37c2c.jpg",
     "data": "2026-12-29T20:56:38.321Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fechadura-eletrica-de-sobrepor-fx-500-intelbras/p/mlb21411050",
-    "titulo": "FECHADURA DE QUALIDADE PRO SEU PORTÃO",
-    "loja": "Mercado Livre",
-    "preco": 108,
-    "precoAntigo": 219,
-    "cupom": "",
-    "link": "https://meli.la/2VERhD4",
-    "produto": "https://www.mercadolivre.com.br/fechadura-eletrica-de-sobrepor-fx-500-intelbras/p/mlb21411050",
-    "imagem": "img/fe248f87c6172940.jpg",
-    "data": "2026-12-29T20:53:26.617Z"
   }
 ]
