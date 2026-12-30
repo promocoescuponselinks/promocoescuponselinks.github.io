@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/coleira-peitoral-com-guia-que-nao-machuca-segura-resistente-tamanho-1-pinkverde-caes-pequenos-ajustavel-e-confortavel-pet-finess/p/mlb27581838",
+    "titulo": "PREÇO DE HOJE",
+    "loja": "Mercado Livre",
+    "preco": 104.83,
+    "precoAntigo": 139.77,
+    "cupom": "PEGUESEUCUPOM",
+    "link": "https://meli.la/1zp4skg",
+    "produto": "https://www.mercadolivre.com.br/coleira-peitoral-com-guia-que-nao-machuca-segura-resistente-tamanho-1-pinkverde-caes-pequenos-ajustavel-e-confortavel-pet-finess/p/mlb27581838",
+    "imagem": "img/7bb4c18bf1c0a0d4.jpg",
+    "data": "2026-12-30T11:42:39.618Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b07xtft7g1",
+    "titulo": "EU AMO ALPINO 😍",
+    "loja": "Amazon",
+    "preco": 22,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07XTFT7G1?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07xtft7g1",
+    "imagem": "img/3ee1e91f7224fac4.jpg",
+    "data": "2026-12-30T11:40:44.544Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-feminino-ramarim-chunky-streetwear-moda-confortavel/up/mlbu4584739297",
+    "titulo": "EU VOU EMOLDURAR ESSA OBRA DE ARTE",
+    "loja": "Mercado Livre",
+    "preco": 96,
+    "precoAntigo": 320,
+    "cupom": "",
+    "link": "https://meli.la/1KuBpQ3",
+    "produto": "https://www.mercadolivre.com.br/tenis-feminino-ramarim-chunky-streetwear-moda-confortavel/up/mlbu4584739297",
+    "imagem": "img/afe1da895232c710.jpg",
+    "data": "2026-12-30T11:38:39.856Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/526596865/23398026079",
+    "titulo": "ESSA AQUI É FOFOQUEIRA",
+    "loja": "Shopee",
+    "preco": 134.99,
+    "precoAntigo": 299.98,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/526596865/23398026079?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/526596865/23398026079",
+    "imagem": "img/5fc1d4ea097f1797.jpg",
+    "data": "2026-12-30T11:34:41.753Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/448670448/23593588164",
     "titulo": "MICROFIBRA FAZ DIFERENÇA 💙",
     "loja": "Shopee",
@@ -3550,53 +3598,5 @@
     "produto": "ae:1005007476831436",
     "imagem": "img/9b482c8cc3c001a2.jpg",
     "data": "2026-12-29T07:54:33.589Z"
-  },
-  {
-    "id": "ae:1005010123369856",
-    "titulo": "1/4/5/9 botão teclado fidget clicker teclado mecânico fidget chaveiro para presentes para ",
-    "loja": "AliExpress",
-    "preco": 10,
-    "precoAntigo": 20.41,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3YnCYNa",
-    "produto": "ae:1005010123369856",
-    "imagem": "img/9ae1606b1cd746be.jpg",
-    "data": "2026-12-29T06:24:33.619Z"
-  },
-  {
-    "id": "ae:1005010755499245",
-    "titulo": "Mouse Sem Fio SMAILWOLF M3 PRO Bluetooth Três Modos para Jogos E-sports Laptop Desktop PAW",
-    "loja": "AliExpress",
-    "preco": 72.69,
-    "precoAntigo": 145.37,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4N6joBm",
-    "produto": "ae:1005010755499245",
-    "imagem": "img/ec538c3a3b036d7f.jpg",
-    "data": "2026-12-29T04:54:34.997Z"
-  },
-  {
-    "id": "ae:1005012370817163",
-    "titulo": "Suporte Criativo de Silicone para Celular - Suporte Flexível Dobrável e Transformável para",
-    "loja": "AliExpress",
-    "preco": 13.44,
-    "precoAntigo": 26.86,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c41WcxDO",
-    "produto": "ae:1005012370817163",
-    "imagem": "img/c8b254f0a4970a2b.jpg",
-    "data": "2026-12-29T03:24:35.474Z"
-  },
-  {
-    "id": "ae:1005010439360477",
-    "titulo": "7 modos rgb luzes da noite led projetor luz estrelada lua lâmpada de projeção 5v usb para ",
-    "loja": "AliExpress",
-    "preco": 18.33,
-    "precoAntigo": 38.18,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3nOgmIU",
-    "produto": "ae:1005010439360477",
-    "imagem": "img/45c7ce3ca14e4b86.jpg",
-    "data": "2026-12-29T01:54:34.135Z"
   }
 ]
