@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1855294045/58262710542",
+    "titulo": "OLHA ISSO AQUI",
+    "loja": "Shopee",
+    "preco": 73.9,
+    "precoAntigo": 104.89,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1855294045/58262710542?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1855294045/58262710542",
+    "imagem": "img/504c6480900fcb95.jpg",
+    "data": "2026-12-30T11:20:43.236Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-silicone-radio-comunicador-baofeng-777s-uv5r/up/mlbu4095164121",
+    "titulo": "FONEZADA COMPLETO",
+    "loja": "Mercado Livre",
+    "preco": 21.24,
+    "precoAntigo": 39,
+    "cupom": "",
+    "link": "https://meli.la/2sSFJ7s",
+    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-silicone-radio-comunicador-baofeng-777s-uv5r/up/mlbu4095164121",
+    "imagem": "img/d6d851ddaf842699.jpg",
+    "data": "2026-12-30T11:16:40.856Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-presente-natura-humor-festival-gel-corporal-iluminador-200g-gloss-rosto-e-boca-iluminador-9g-sacola-p/up/mlbu6210307404",
     "titulo": "PEGA ESSE",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/ventilador-de-mesa-serie-1000-philips-walita/p/mlb77977807",
     "imagem": "img/ea3d171717eb6229.jpg",
     "data": "2026-12-29T01:40:37.600Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/whey-protein-100-concentrado-pote-900g-sabor-morango-ftw/p/mlb23502295",
-    "titulo": "SHHHII 🤫 ELE ESTÁ CONCENTRADO",
-    "loja": "Mercado Livre",
-    "preco": 134,
-    "precoAntigo": 159.9,
-    "cupom": "",
-    "link": "https://meli.la/2tFgSvh",
-    "produto": "https://www.mercadolivre.com.br/whey-protein-100-concentrado-pote-900g-sabor-morango-ftw/p/mlb23502295",
-    "imagem": "img/18e4f664dc191dbf.jpg",
-    "data": "2026-12-29T01:36:37.522Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/pequeno-pr%c3%adncipe-almofadada-aquarelas-originais/dp/6559801365",
-    "titulo": "PEQUENO PRÍNCIPE EDIÇÃO ESPECIAL POR 10 CONTO",
-    "loja": "Amazon",
-    "preco": 10,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/6559801365?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/pequeno-pr%c3%adncipe-almofadada-aquarelas-originais/dp/6559801365",
-    "imagem": "img/d4a0f55297b22357.jpg",
-    "data": "2026-12-29T01:35:25.836Z"
   }
 ]
