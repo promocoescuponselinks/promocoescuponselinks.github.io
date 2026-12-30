@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hd2tbtxm",
+    "titulo": "PREÇÃO NO OMO DE 2KG",
+    "loja": "Amazon",
+    "preco": 24,
+    "precoAntigo": 36,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HD2TBTXM?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hd2tbtxm",
+    "imagem": "img/b045288be0b51437.jpg",
+    "data": "2026-12-30T13:31:00.334Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1304396058/22498705080",
+    "titulo": "DESCONTO DE RESPEITO",
+    "loja": "Shopee",
+    "preco": 15.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1304396058/22498705080?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1304396058/22498705080",
+    "imagem": "img/95957b250ecaaaf4.jpg",
+    "data": "2026-12-30T13:30:51.594Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0dky79fq8",
+    "titulo": "DESPENCOU O PREÇO DESSA AIR FRYER",
+    "loja": "Amazon",
+    "preco": 299,
+    "precoAntigo": 399,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0DKY79FQ8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0dky79fq8",
+    "imagem": "img/9622f9749add2464.jpg",
+    "data": "2026-12-30T13:28:45.171Z"
+  },
+  {
     "id": "https://www.amazon.com.br/mawwal-sama-parfum-compartilhado-100ml/dp/b0f4q8jyth",
     "titulo": "PERFUMAÇO ÁRABE",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/animale-animale-for-men-eau-de-toilette-edt-masculino-200ml/up/mlbu3961005099",
     "imagem": "img/8626e54fd0aff267.jpg",
     "data": "2026-12-29T12:48:10.137Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/482840775/22093626930",
-    "titulo": "OLHA ISSO AQUI",
-    "loja": "Shopee",
-    "preco": 24.7,
-    "precoAntigo": 59.4,
-    "cupom": "4FFD3Z3MBR0",
-    "link": "https://shopee.com.br/opaanlp/482840775/22093626930?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/482840775/22093626930",
-    "imagem": "img/1c7a6b42497a1502.jpg",
-    "data": "2026-12-29T12:46:40.809Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-2669880878-penteadeira-com-espelho-2-gavetas-3-nichos-notavel-_jm",
-    "titulo": "SUA MULHER VIVE ME PEDINDO ESSE",
-    "loja": "Mercado Livre",
-    "preco": 377,
-    "precoAntigo": 539,
-    "cupom": "",
-    "link": "https://meli.la/1NfxxYW",
-    "produto": "https://produto.mercadolivre.com.br/mlb-2669880878-penteadeira-com-espelho-2-gavetas-3-nichos-notavel-_jm",
-    "imagem": "img/f1b994cfdf4c2aa1.jpg",
-    "data": "2026-12-29T12:45:10.313Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/delineador-liquido-tattoo-liner-play-cor-punch-21g-maybelline/p/mlb35933399",
-    "titulo": "ÓTIMA COBERTURA",
-    "loja": "Mercado Livre",
-    "preco": 60,
-    "precoAntigo": 94.79,
-    "cupom": "MELIMAYBELLINE",
-    "link": "https://meli.la/2bhXbqp",
-    "produto": "https://www.mercadolivre.com.br/delineador-liquido-tattoo-liner-play-cor-punch-21g-maybelline/p/mlb35933399",
-    "imagem": "img/4ed5e63a645a8640.jpg",
-    "data": "2026-12-29T12:44:37.900Z"
   }
 ]
