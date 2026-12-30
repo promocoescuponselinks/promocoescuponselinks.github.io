@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0czpvdmvd",
+    "titulo": "SEU CORPO TÁ IMPLORANDO POR UM GOLE DE ÁGUA GELADA",
+    "loja": "Amazon",
+    "preco": 155.7,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CZPVDMVD?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0czpvdmvd",
+    "imagem": "img/4f91d25998f22735.jpg",
+    "data": "2026-12-30T22:13:51.759Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/carregador-turbo-para-iphone-modelos-compativeis-6-7-8-x-xr-11-12-13-14-cabo-reforcado-alta-qualidade-personalized-view/p/mlb70295753",
+    "titulo": "COMO QUE O CABA VOLTA PRA CASA SEM BATERIA?",
+    "loja": "Mercado Livre",
+    "preco": 19,
+    "precoAntigo": 59,
+    "cupom": "",
+    "link": "https://meli.la/1U8PfXp",
+    "produto": "https://www.mercadolivre.com.br/carregador-turbo-para-iphone-modelos-compativeis-6-7-8-x-xr-11-12-13-14-cabo-reforcado-alta-qualidade-personalized-view/p/mlb70295753",
+    "imagem": "img/fb74424fc7a68842.jpg",
+    "data": "2026-12-30T22:08:39.857Z"
+  },
+  {
     "id": "https://www.amazon.com.br/m%c3%a1scara-capilar-lola-star-300gr/dp/b0h2ffj23w",
     "titulo": "SEU CABELO AINDA TEM SALVAÇÃO...",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/smart-tv-lg-nano-uhd-ai-4k-nu850-50-polegadas-2026/up/mlbu5766490369",
     "imagem": "img/46ac664da7abe14b.jpg",
     "data": "2026-12-29T21:16:38.417Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-creatina-500g-100-pura-pre-treino-evolution-workout-300g-limonada-suica-soldiers-nutrition/up/mlbu5832434843",
-    "titulo": "ESTOQUE DE CREATINA RESOLVIDO 💪",
-    "loja": "Mercado Livre",
-    "preco": 78.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2uvvk3D",
-    "produto": "https://www.mercadolivre.com.br/kit-creatina-500g-100-pura-pre-treino-evolution-workout-300g-limonada-suica-soldiers-nutrition/up/mlbu5832434843",
-    "imagem": "img/0a09d02ae6332b3d.jpg",
-    "data": "2026-12-29T21:04:38.839Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5559182464-fone-de-ouvido-bluetooth-53-par-sem-fio-duplo-todos-celular-_jm",
-    "titulo": "PRA NINGUÉM TE ATRAPALHAR NA ACADEMIA",
-    "loja": "Mercado Livre",
-    "preco": 57,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1WETnJE",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5559182464-fone-de-ouvido-bluetooth-53-par-sem-fio-duplo-todos-celular-_jm",
-    "imagem": "img/ec6c49c10ab37c2c.jpg",
-    "data": "2026-12-29T20:56:38.321Z"
   }
 ]
