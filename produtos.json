@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/mawwal-fada-parfum-masculino-100ml/dp/b0f3l6vrz2",
+    "titulo": "MAWWAL NÃO TEM ERRO",
+    "loja": "Amazon",
+    "preco": 194,
+    "precoAntigo": 453,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F3L6VRZ2?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/mawwal-fada-parfum-masculino-100ml/dp/b0f3l6vrz2",
+    "imagem": "img/f085d028e074879d.jpg",
+    "data": "2026-12-30T12:51:14.870Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4258109581-kit-2-legging-grossa-feminina-cintura-alta-fitness-academia-_jm",
+    "titulo": "KIT COM 2 LEGGINGS GROSSAS PELO PREÇO DE UMA",
+    "loja": "Mercado Livre",
+    "preco": 46,
+    "precoAntigo": 65.9,
+    "cupom": "APROVEITAMAIS",
+    "link": "https://meli.la/1uSQrBg",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4258109581-kit-2-legging-grossa-feminina-cintura-alta-fitness-academia-_jm",
+    "imagem": "img/a608b503917c3e1d.jpg",
+    "data": "2026-12-30T12:48:39.555Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/627750190/58216935407",
+    "titulo": "TEC TEC TEC NO TECLADO",
+    "loja": "Shopee",
+    "preco": 240.9,
+    "precoAntigo": 963.6,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/627750190/58216935407?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/627750190/58216935407",
+    "imagem": "img/7c9b6e52f007f46e.jpg",
+    "data": "2026-12-30T12:46:42.662Z"
+  },
+  {
     "id": "https://www.amazon.com.br/mawwal-shams-parfum-masculino-100ml/dp/b0f3l6mxmw",
     "titulo": "MENOR VALOR NESSE ÁRABE",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/coqueteleira-shaker-academia-bpa-free-600ml/p/mlb37809946",
     "imagem": "img/d0fc36fec5c093b0.jpg",
     "data": "2026-12-29T12:32:25.013Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-parfum-ralph-lauren-polo-67-125-ml/p/mlb48929169",
-    "titulo": "POLO 67 NA VERSÂO EDP",
-    "loja": "Mercado Livre",
-    "preco": 504,
-    "precoAntigo": 829,
-    "cupom": "BOASFESTAS",
-    "link": "https://meli.la/1K1orvc",
-    "produto": "https://www.mercadolivre.com.br/perfume-masculino-eau-de-parfum-ralph-lauren-polo-67-125-ml/p/mlb48929169",
-    "imagem": "img/18998b48007944e3.jpg",
-    "data": "2026-12-29T12:30:55.207Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-2-chinelos-antiderrapantes-polo-wear-original/up/mlbu3787539967",
-    "titulo": "22 CONTO CADA PAR DE CHINELO",
-    "loja": "Mercado Livre",
-    "preco": 44,
-    "precoAntigo": 109,
-    "cupom": "",
-    "link": "https://meli.la/2yDYSpv",
-    "produto": "https://www.mercadolivre.com.br/kit-2-chinelos-antiderrapantes-polo-wear-original/up/mlbu3787539967",
-    "imagem": "img/cb3ffc05ec4a4c96.jpg",
-    "data": "2026-12-29T12:27:10.398Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-1971552076-havaianas-top-branca-original-em-promoco-_jm",
-    "titulo": "NINGUÉM VAI FICAR SEM CHINELO",
-    "loja": "Mercado Livre",
-    "preco": 36,
-    "precoAntigo": 80,
-    "cupom": "",
-    "link": "https://meli.la/1AbRdNV",
-    "produto": "https://produto.mercadolivre.com.br/mlb-1971552076-havaianas-top-branca-original-em-promoco-_jm",
-    "imagem": "img/9f1f5479a4c44dbb.jpg",
-    "data": "2026-12-29T12:24:54.842Z"
   }
 ]
