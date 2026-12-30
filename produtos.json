@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/protetor-de-colchao-casal-buddemeyer-maison-ii-branco/p/mlb27461918",
+    "titulo": "TÁ DADO",
+    "loja": "Mercado Livre",
+    "preco": 178,
+    "precoAntigo": 279,
+    "cupom": "",
+    "link": "https://meli.la/1heezAw",
+    "produto": "https://www.mercadolivre.com.br/protetor-de-colchao-casal-buddemeyer-maison-ii-branco/p/mlb27461918",
+    "imagem": "img/ca5f8ae3ee9bfaab.jpg",
+    "data": "2026-12-30T22:30:40.137Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-caneta-acrilica-marcador-permanente-60-cores-pincel/up/mlbu3923600928",
+    "titulo": "CANETAS QUE ATÉ O GRAFITEIRO VIRA PICASSO",
+    "loja": "Mercado Livre",
+    "preco": 99,
+    "precoAntigo": 238.5,
+    "cupom": "",
+    "link": "https://meli.la/1M4CN57",
+    "produto": "https://www.mercadolivre.com.br/kit-caneta-acrilica-marcador-permanente-60-cores-pincel/up/mlbu3923600928",
+    "imagem": "img/3c28ffabb8dbc183.jpg",
+    "data": "2026-12-30T22:24:40.852Z"
+  },
+  {
     "id": "https://www.amazon.com.br/protetor-solar-corporal-lor%c3%a9al-paris/dp/b077c3sy25",
     "titulo": "NA FARMÁCIA CUSTA UNS 3 MIL REAIS",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/headphone-philips-bluetooth-e-energia-para-55h-tah2300bk00-preto/p/mlb55776599",
     "imagem": "img/40bb8f2562b1140c.jpg",
     "data": "2026-12-29T21:40:38.668Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mouse-sem-fio-logitech-m170-24ghz-ambidestro-com-nano-receptor-usb-conexao-sem-fio-tecnologia-wireless-de-1000dpi/p/mlb15144095",
-    "titulo": "OIA O MOUSE",
-    "loja": "Mercado Livre",
-    "preco": 51,
-    "precoAntigo": 69.9,
-    "cupom": "",
-    "link": "https://meli.la/1wDiu9n",
-    "produto": "https://www.mercadolivre.com.br/mouse-sem-fio-logitech-m170-24ghz-ambidestro-com-nano-receptor-usb-conexao-sem-fio-tecnologia-wireless-de-1000dpi/p/mlb15144095",
-    "imagem": "img/3b9922e648a2d543.jpg",
-    "data": "2026-12-29T21:38:38.740Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1194122484/20399845461",
-    "titulo": "ATÉ A POSTURA NA PADARIA VAI MUDAR",
-    "loja": "Shopee",
-    "preco": 34.4,
-    "precoAntigo": 49.9,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1194122484/20399845461?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1194122484/20399845461",
-    "imagem": "img/2c899ceb5658a07f.jpg",
-    "data": "2026-12-29T21:32:50.607Z"
   }
 ]
