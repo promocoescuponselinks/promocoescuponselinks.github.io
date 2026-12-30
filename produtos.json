@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/espregui%c3%a7adeira-port%c3%a1til-madeira-maci%c3%a7a-envernizada/dp/b0frszsy2h",
+    "titulo": "O CONFORTO QUE TODO PREGUIÇOSO MERECE",
+    "loja": "Amazon",
+    "preco": 180,
+    "precoAntigo": 299,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0FRSZSY2H?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/espregui%c3%a7adeira-port%c3%a1til-madeira-maci%c3%a7a-envernizada/dp/b0frszsy2h",
+    "imagem": "img/436541e02d9ba897.jpg",
+    "data": "2026-12-30T15:24:16.526Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creatina-integralmedica-hardcore-em-capsula-sem-sabor-x-105g-de-120-un/p/mlb19540092",
+    "titulo": "PRECINHO NA CREATINA EM CÁPSULAS HARDCORE",
+    "loja": "Mercado Livre",
+    "preco": 33,
+    "precoAntigo": 63,
+    "cupom": "",
+    "link": "https://meli.la/18J6d5T",
+    "produto": "https://www.mercadolivre.com.br/creatina-integralmedica-hardcore-em-capsula-sem-sabor-x-105g-de-120-un/p/mlb19540092",
+    "imagem": "img/b3fabf194b23311b.jpg",
+    "data": "2026-12-30T15:16:39.103Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/pistola-fixacao-finca-pino-acao-direta-pregos-maleta-epi-pinador-pregador-de-prego-pressao-manual-ferramenta-para-drywal-gesso-concreto-aco-parede-forro-pvc-kit-premium/p/mlb79749573",
+    "titulo": "NUNCA FOI TÃO FÁCIL FURAR A PAREDE",
+    "loja": "Mercado Livre",
+    "preco": 56,
+    "precoAntigo": 199,
+    "cupom": "",
+    "link": "https://meli.la/2piVLWQ",
+    "produto": "https://www.mercadolivre.com.br/pistola-fixacao-finca-pino-acao-direta-pregos-maleta-epi-pinador-pregador-de-prego-pressao-manual-ferramenta-para-drywal-gesso-concreto-aco-parede-forro-pvc-kit-premium/p/mlb79749573",
+    "imagem": "img/22d1c7cae6ee0961.jpg",
+    "data": "2026-12-30T15:16:01.154Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/porta-condimentos-temperos-giratorio-9-potes-de-vidro-preto/up/mlbu3766403562",
     "titulo": "TEMPEROS BEM ORGANIZADOS",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4803207431-tnis-de-corrida-masculino-dasher-lite-puma-verde-liso-41-br-_jm",
     "imagem": "img/546bcc7ca989fa49.jpg",
     "data": "2026-12-29T14:18:38.409Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/perfume-arabe-masculino-fakhar-black-eau-de-parfum-100-ml/up/mlbu3145047223",
-    "titulo": "ÁRABE ABSURDO, lembra demais o yves saint laurent y",
-    "loja": "Mercado Livre",
-    "preco": 189,
-    "precoAntigo": 310,
-    "cupom": "",
-    "link": "https://meli.la/1utUCKj",
-    "produto": "https://www.mercadolivre.com.br/perfume-arabe-masculino-fakhar-black-eau-de-parfum-100-ml/up/mlbu3145047223",
-    "imagem": "img/25217b4b59639ae0.jpg",
-    "data": "2026-12-29T14:18:10.853Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4307047663-short-saia-academia-feminino-cintura-alta-legging-fitness-_jm",
-    "titulo": "O SHORT FAVORITO DAS MENINAS",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://meli.la/2Wv7nAU",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4307047663-short-saia-academia-feminino-cintura-alta-legging-fitness-_jm",
-    "imagem": "img/fa40c225cd0f5d34.jpg",
-    "data": "2026-12-29T14:17:25.925Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/desodorante-antitranspirante-lavanda-balanceado-secret/dp/b07cn97914",
-    "titulo": "JÁ VIU O PREÇO DISSO NO MERCADO?",
-    "loja": "Amazon",
-    "preco": 18,
-    "precoAntigo": 27,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07CN97914?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/desodorante-antitranspirante-lavanda-balanceado-secret/dp/b07cn97914",
-    "imagem": "img/cf2cae449815c838.jpg",
-    "data": "2026-12-29T14:15:56.264Z"
   }
 ]
