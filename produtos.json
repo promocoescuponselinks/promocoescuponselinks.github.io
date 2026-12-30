@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/licor-quarenta-creme-brul%c3%a9e-700ml/dp/b0cvn1kcd9",
+    "titulo": "QUARTA É QUASE SEXTA",
+    "loja": "Amazon",
+    "preco": 169.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0CVN1KCD9?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/licor-quarenta-creme-brul%c3%a9e-700ml/dp/b0cvn1kcd9",
+    "imagem": "img/501c826c83177c6a.jpg",
+    "data": "2026-12-30T21:54:17.056Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/licor-ballena-creme-morango-tequila/dp/b09sgpq2j7",
+    "titulo": "JÁ TA PODENDO ?",
+    "loja": "Amazon",
+    "preco": 89.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09SGPQ2J7?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/licor-ballena-creme-morango-tequila/dp/b09sgpq2j7",
+    "imagem": "img/5ca8e583c8dc4da3.jpg",
+    "data": "2026-12-30T21:46:02.073Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/amarula-ethiopian-coffee-alco%c3%b3lico-garrafa/dp/b098rqlfy5",
+    "titulo": "PARA OS AMANTES DE CAFÉ",
+    "loja": "Amazon",
+    "preco": 98.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B098RQLFY5?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/amarula-ethiopian-coffee-alco%c3%b3lico-garrafa/dp/b098rqlfy5",
+    "imagem": "img/ac9a093d27de0b37.jpg",
+    "data": "2026-12-30T21:44:32.269Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/ssd-m2-1tb-sandisk-plus-nvme-2280/p/mlb32362095",
     "titulo": "SSD QUE FAZ ATÉ O PC ANTIGO VOAR",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fechadura-eletrica-de-sobrepor-fx-500-intelbras/p/mlb21411050",
     "imagem": "img/fe248f87c6172940.jpg",
     "data": "2026-12-29T20:53:26.617Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4187952579-kit-3-t-shirts-oversized-classic-algodo-clea-store-_jm",
-    "titulo": "OVERSIZED PRA ELAS",
-    "loja": "Mercado Livre",
-    "preco": 129,
-    "precoAntigo": 349,
-    "cupom": "",
-    "link": "https://meli.la/2QFCm7U",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4187952579-kit-3-t-shirts-oversized-classic-algodo-clea-store-_jm",
-    "imagem": "img/9a0195b7a92e2ab0.jpg",
-    "data": "2026-12-29T20:52:41.793Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-com-12-utensilios-de-silicone-premium-com-cabo-de-madeira-bahrein-preto/p/mlb68350394",
-    "titulo": "O ÚNICO SILICONE QUE CONSIGO COMPRAR",
-    "loja": "Mercado Livre",
-    "preco": 32,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/2yZ9hCg",
-    "produto": "https://www.mercadolivre.com.br/kit-com-12-utensilios-de-silicone-premium-com-cabo-de-madeira-bahrein-preto/p/mlb68350394",
-    "imagem": "img/8f4fcd8fa897c19b.jpg",
-    "data": "2026-12-29T20:50:26.670Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/fone-bluetooth-54-sem-fio-tws-kaidi-kd780-graves-potentes/up/mlbu3730930045",
-    "titulo": "40 CONTO NO FONEZINHO",
-    "loja": "Mercado Livre",
-    "preco": 40,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://meli.la/27HW7oY",
-    "produto": "https://www.mercadolivre.com.br/fone-bluetooth-54-sem-fio-tws-kaidi-kd780-graves-potentes/up/mlbu3730930045",
-    "imagem": "img/090accb549b5a953.jpg",
-    "data": "2026-12-29T20:46:41.581Z"
   }
 ]
