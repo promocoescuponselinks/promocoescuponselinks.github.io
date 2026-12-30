@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-2806382228-kit-6-capa-cadeira-jantar-malha-spandex-lisa-e-estampada-_jm",
+    "titulo": "ESSE PREÇO TÁ CERTO",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 110.87,
+    "cupom": "",
+    "link": "https://meli.la/27U3uhk",
+    "produto": "https://produto.mercadolivre.com.br/mlb-2806382228-kit-6-capa-cadeira-jantar-malha-spandex-lisa-e-estampada-_jm",
+    "imagem": "img/874119de36e156e4.jpg",
+    "data": "2026-12-30T17:50:39.762Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/jogo-de-lencol-casal-padrao-3-pcs-400-fios-c-elastico-hotel/up/mlbu3419246078",
     "titulo": "EU TOU VENDO SEU LENÇOL TODO AMARELADO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0d6nlhv8n",
     "imagem": "img/6325edceb2d289f3.jpg",
     "data": "2026-12-29T17:01:41.605Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/licor-43-chocolate-700ml/dp/b09hhdlm2t",
-    "titulo": "UM LICOR DE CHOCOLATE É OUTRA PARADA",
-    "loja": "Amazon",
-    "preco": 167.28,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B09HHDLM2T?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/licor-43-chocolate-700ml/dp/b09hhdlm2t",
-    "imagem": "img/b439b86b313831a8.jpg",
-    "data": "2026-12-29T16:58:41.684Z"
   }
 ]
