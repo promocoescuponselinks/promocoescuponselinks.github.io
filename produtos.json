@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/suplemento-em-po-dark-lab-venom-underground-colostro-sabor-mango-loko-x-300g/p/mlb36211243",
+    "titulo": "É O PÓ QUE OS MAROMBA TANTO FALA?",
+    "loja": "Mercado Livre",
+    "preco": 89,
+    "precoAntigo": 400,
+    "cupom": "",
+    "link": "https://meli.la/2Rg3SEQ",
+    "produto": "https://www.mercadolivre.com.br/suplemento-em-po-dark-lab-venom-underground-colostro-sabor-mango-loko-x-300g/p/mlb36211243",
+    "imagem": "img/30bcd0c50a0457a3.jpg",
+    "data": "2026-12-30T21:02:39.583Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0h1swt13q",
+    "titulo": "BARRINHA DO DR. PEANUT",
+    "loja": "Amazon",
+    "preco": 56,
+    "precoAntigo": 111,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0H1SWT13Q?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0h1swt13q",
+    "imagem": "img/00a47c6cd73dd2e3.jpg",
+    "data": "2026-12-30T20:57:24.740Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-coca-cola-kick-confortavel-leve/up/mlbu4398235272",
     "titulo": "PRIMO DISTANTE DO VANS",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/981953256/21598142644",
     "imagem": "img/fbde6dbdab656a6f.jpg",
     "data": "2026-12-29T20:06:41.197Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-3-caixa-organizadora-8l-branca-com-tampa-ref-0512/up/mlbu2522134403",
-    "titulo": "SEM DESCULPA DE FALTA DE ESPAÇO",
-    "loja": "Mercado Livre",
-    "preco": 56.99,
-    "precoAntigo": 199.9,
-    "cupom": "",
-    "link": "https://meli.la/2VVve3F",
-    "produto": "https://www.mercadolivre.com.br/kit-3-caixa-organizadora-8l-branca-com-tampa-ref-0512/up/mlbu2522134403",
-    "imagem": "img/89e5b36f1de7c297.jpg",
-    "data": "2026-12-29T20:02:38.775Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/furadeira-parafusadeira-impacto-12v-maleta-pi-10ma-mondial/p/mlb19725984",
-    "titulo": "KIT BÁSICO PRA TODA CASA",
-    "loja": "Mercado Livre",
-    "preco": 83,
-    "precoAntigo": 159,
-    "cupom": "",
-    "link": "https://meli.la/23u2k5p",
-    "produto": "https://www.mercadolivre.com.br/furadeira-parafusadeira-impacto-12v-maleta-pi-10ma-mondial/p/mlb19725984",
-    "imagem": "img/41c08762b590610c.jpg",
-    "data": "2026-12-29T20:00:56.587Z"
   }
 ]
