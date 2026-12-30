@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.amazon.com.br/mawwal-shams-parfum-masculino-100ml/dp/b0f3l6mxmw",
+    "titulo": "MENOR VALOR NESSE ÁRABE",
+    "loja": "Amazon",
+    "preco": 165,
+    "precoAntigo": 269,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F3L6MXMW?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/mawwal-shams-parfum-masculino-100ml/dp/b0f3l6mxmw",
+    "imagem": "img/d1aad29a39e8e0b3.jpg",
+    "data": "2026-12-30T12:41:31.630Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/bombay-saphire-gin-750ml-destilados/dp/b001tp3gce",
+    "titulo": "MÃE, AS BB QUER GIN 😔",
+    "loja": "Amazon",
+    "preco": 77,
+    "precoAntigo": 126,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B001TP3GCE?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/bombay-saphire-gin-750ml-destilados/dp/b001tp3gce",
+    "imagem": "img/acfadf73451cff73.jpg",
+    "data": "2026-12-30T12:40:44.780Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/campainha-sem-fio-com-bateria-cib-101s-branca/p/mlb64911296",
+    "titulo": "PRECINHO NA CAMPAINHA SEM FIO INTELBRAS",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/2mAxSyA",
+    "produto": "https://www.mercadolivre.com.br/campainha-sem-fio-com-bateria-cib-101s-branca/p/mlb64911296",
+    "imagem": "img/b087774f09bfa8c7.jpg",
+    "data": "2026-12-30T12:38:39.317Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/buffet-aparador-industrial-multiuso-p-apartamento-notebook/up/mlbu6077725932",
+    "titulo": "TÁ NO PRECINHO A MESA PRO TEU ESTUDO E HOME OFFICE",
+    "loja": "Mercado Livre",
+    "preco": 115,
+    "precoAntigo": 197,
+    "cupom": "",
+    "link": "https://meli.la/24JMsJb",
+    "produto": "https://www.mercadolivre.com.br/buffet-aparador-industrial-multiuso-p-apartamento-notebook/up/mlbu6077725932",
+    "imagem": "img/ab8be027d69c58ae.jpg",
+    "data": "2026-12-30T12:36:39.851Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/shampoo-v-floc-revitalizador-intense-pretinho/dp/b0f9z3d8tz",
+    "titulo": "PRA DEIXAR O CORSA BRILHANDO",
+    "loja": "Amazon",
+    "preco": 82,
+    "precoAntigo": 125,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F9Z3D8TZ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/shampoo-v-floc-revitalizador-intense-pretinho/dp/b0f9z3d8tz",
+    "imagem": "img/cafdb54572707728.jpg",
+    "data": "2026-12-30T12:36:14.830Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/ringlinght-led-lumi-luz-flash-estudio-profissional-com-tripe-210m-cor-preto-18w-pontokit/p/mlb24072660",
+    "titulo": "40 CONTO NO RING LIGHT LED COM TRIPÉ CORRE!",
+    "loja": "Mercado Livre",
+    "preco": 41,
+    "precoAntigo": 129,
+    "cupom": "",
+    "link": "https://meli.la/1JR3G9z",
+    "produto": "https://www.mercadolivre.com.br/ringlinght-led-lumi-luz-flash-estudio-profissional-com-tripe-210m-cor-preto-18w-pontokit/p/mlb24072660",
+    "imagem": "img/312e84c82969301f.jpg",
+    "data": "2026-12-30T12:34:39.735Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/carregador-super-rapido-25w-para-samsung-galaxy-s24-s23-s22-s21-s20-fe-ultra-motorola-m22-m31-m32-m62-m63-m64-g15-xiaomi-redmi-note-12-13-14-15-lg-super-fast-cabo-blindado-tipo-usb-c-dtimp/p/mlb47889235",
     "titulo": "TÁ DADO O CARREGADOR RÁPIDO",
     "loja": "Mercado Livre",
@@ -3526,77 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-1971552076-havaianas-top-branca-original-em-promoco-_jm",
     "imagem": "img/9f1f5479a4c44dbb.jpg",
     "data": "2026-12-29T12:24:54.842Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-digital-despertador-mesa-cabeceira-quarto-idoso-cor-branco-micgeek/p/mlb32101995",
-    "titulo": "ATÉ O DESPERTADOR TÁ COM PRESSA ⏰",
-    "loja": "Mercado Livre",
-    "preco": 23.95,
-    "precoAntigo": 40,
-    "cupom": "",
-    "link": "https://meli.la/131Jird",
-    "produto": "https://www.mercadolivre.com.br/relogio-digital-despertador-mesa-cabeceira-quarto-idoso-cor-branco-micgeek/p/mlb32101995",
-    "imagem": "img/e1c546cfee27a1ec.jpg",
-    "data": "2026-12-29T12:24:38.145Z"
-  },
-  {
-    "id": "ae:1005006997324750",
-    "titulo": "Laxafasfit novo relógio inteligente masculino bluetooth talk 2.01 polegada tela hd led lan",
-    "loja": "AliExpress",
-    "preco": 58.69,
-    "precoAntigo": 122.27,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c40Hgj7S",
-    "produto": "ae:1005006997324750",
-    "imagem": "img/884e9478f174681e.jpg",
-    "data": "2026-12-29T12:24:33.723Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/2-luminarias-emergencia-lampada-30-leds-recarregavel-bivolt/up/mlbu2987496578",
-    "titulo": "QUANDO FALTAR ENERGIA VC VAI ME AGRADECER",
-    "loja": "Mercado Livre",
-    "preco": 26,
-    "precoAntigo": 41,
-    "cupom": "",
-    "link": "https://meli.la/2S8Yu6R",
-    "produto": "https://www.mercadolivre.com.br/2-luminarias-emergencia-lampada-30-leds-recarregavel-bivolt/up/mlbu2987496578",
-    "imagem": "img/47d9d19724cc81c4.jpg",
-    "data": "2026-12-29T12:21:55.087Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-vara-de-pesca-telescopica-summer-170m-fibra-vidro-2-molinetes/p/mlb25477992",
-    "titulo": "PEGA ESSE",
-    "loja": "Mercado Livre",
-    "preco": 187,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/31AzKB9",
-    "produto": "https://www.mercadolivre.com.br/kit-vara-de-pesca-telescopica-summer-170m-fibra-vidro-2-molinetes/p/mlb25477992",
-    "imagem": "img/0d5f5bc96030c2f3.jpg",
-    "data": "2026-12-29T12:18:38.447Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/interruptor-inteligente-de-3-botoes-touch-forestory-wi-fi-para-alexa-e-google-home/p/mlb68010360",
-    "titulo": "OLHA O PREÇO DISSO",
-    "loja": "Mercado Livre",
-    "preco": 50,
-    "precoAntigo": 150.99,
-    "cupom": "",
-    "link": "https://meli.la/1eq5YbG",
-    "produto": "https://www.mercadolivre.com.br/interruptor-inteligente-de-3-botoes-touch-forestory-wi-fi-para-alexa-e-google-home/p/mlb68010360",
-    "imagem": "img/8b75efdef557e330.jpg",
-    "data": "2026-12-29T12:16:38.055Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-de-relogio-feminino-dumont-dourado-com-semijoia-para-mulheres/p/mlb26820450",
-    "titulo": "RELÓGIO DE RESPEITO TÁ",
-    "loja": "Mercado Livre",
-    "preco": 188,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/1cXTKaW",
-    "produto": "https://www.mercadolivre.com.br/kit-de-relogio-feminino-dumont-dourado-com-semijoia-para-mulheres/p/mlb26820450",
-    "imagem": "img/21a792d3841e2574.jpg",
-    "data": "2026-12-29T12:12:38.392Z"
   }
 ]
