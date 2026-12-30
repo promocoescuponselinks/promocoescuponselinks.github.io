@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/ssd-m2-1tb-sandisk-plus-nvme-2280/p/mlb32362095",
+    "titulo": "SSD QUE FAZ ATÉ O PC ANTIGO VOAR",
+    "loja": "Mercado Livre",
+    "preco": 999,
+    "precoAntigo": 1183,
+    "cupom": "MELIMAISTEMTEC",
+    "link": "https://meli.la/18HFbnJ",
+    "produto": "https://www.mercadolivre.com.br/ssd-m2-1tb-sandisk-plus-nvme-2280/p/mlb32362095",
+    "imagem": "img/ff6df364f3351e09.jpg",
+    "data": "2026-12-30T21:38:39.639Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/bolsa-de-viagem-de-mao-grande-preta-para-bordo-e-academia-fortivus-preto-liso/p/mlb26721714",
+    "titulo": "TÁ DADA A MALA DE MÃO",
+    "loja": "Mercado Livre",
+    "preco": 39,
+    "precoAntigo": 109,
+    "cupom": "",
+    "link": "https://meli.la/1GtWzN4",
+    "produto": "https://www.mercadolivre.com.br/bolsa-de-viagem-de-mao-grande-preta-para-bordo-e-academia-fortivus-preto-liso/p/mlb26721714",
+    "imagem": "img/91bde33c963db71a.jpg",
+    "data": "2026-12-30T21:36:16.838Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b09rg5sdf8",
     "titulo": "PRA MANTER SUA ÁGUA FRESQUINHA",
     "loja": "Amazon",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fone-bluetooth-54-sem-fio-tws-kaidi-kd780-graves-potentes/up/mlbu3730930045",
     "imagem": "img/090accb549b5a953.jpg",
     "data": "2026-12-29T20:46:41.581Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-10-potes-500ml-transparente-plastico-com-tampa-de-encaixe-para-alimentos-marmita-fitness-reutilizavel-apto-micro-ondas-e-lava-loucas-cozinha-geladeira-comida-mantimentos-ponte-lar-utilidades/p/mlb75430600",
-    "titulo": "É MUITO POTE FML",
-    "loja": "Mercado Livre",
-    "preco": 23.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/15h3so7",
-    "produto": "https://www.mercadolivre.com.br/kit-10-potes-500ml-transparente-plastico-com-tampa-de-encaixe-para-alimentos-marmita-fitness-reutilizavel-apto-micro-ondas-e-lava-loucas-cozinha-geladeira-comida-mantimentos-ponte-lar-utilidades/p/mlb75430600",
-    "imagem": "img/78ca4d1ee8f01b70.jpg",
-    "data": "2026-12-29T20:32:38.522Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/whey-isolate-protein-fuse-900g-dark-lab-sabor-baunilha/p/mlb19373961",
-    "titulo": "BAUNILHA PRA MISTURAR ATÉ COM CAFÉ",
-    "loja": "Mercado Livre",
-    "preco": 78.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1eCQKr9",
-    "produto": "https://www.mercadolivre.com.br/whey-isolate-protein-fuse-900g-dark-lab-sabor-baunilha/p/mlb19373961",
-    "imagem": "img/f30d6dbca153a40d.jpg",
-    "data": "2026-12-29T20:30:39.252Z"
   }
 ]
