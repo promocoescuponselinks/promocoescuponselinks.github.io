@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b09rg5sdf8",
+    "titulo": "PRA MANTER SUA ÁGUA FRESQUINHA",
+    "loja": "Amazon",
+    "preco": 54,
+    "precoAntigo": 73,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B09RG5SDF8?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b09rg5sdf8",
+    "imagem": "img/4ca38b0248ef9b44.jpg",
+    "data": "2026-12-30T21:34:02.311Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/vexus-izer-limpa-roda-motor-descontaminante-vonixx-500ml/up/mlbu1733101225",
+    "titulo": "DESCONTO DE RESPEITO",
+    "loja": "Mercado Livre",
+    "preco": 64,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/2kjhoRF",
+    "produto": "https://www.mercadolivre.com.br/vexus-izer-limpa-roda-motor-descontaminante-vonixx-500ml/up/mlbu1733101225",
+    "imagem": "img/0c6ed894afbeb8e4.jpg",
+    "data": "2026-12-30T21:28:39.734Z"
+  },
+  {
+    "id": "ae:1005006904646242",
+    "titulo": "Mouse Gamer Ergonômico Sem Fio com Luz RGB, Compatível com USB, Recarregável, Silencioso, ",
+    "loja": "AliExpress",
+    "preco": 19.21,
+    "precoAntigo": 40.02,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3tazS5K",
+    "produto": "ae:1005006904646242",
+    "imagem": "img/0916af5306404894.jpg",
+    "data": "2026-12-30T21:24:34.417Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/regua-rack-19-filtro-linha-10a-12-tomadas-extensao-eletrica-preto-com-chave-de-protecao-eletronica-max-amper/p/mlb61377254",
     "titulo": "RÉGUA RACK DE TOMADAS PRA ORGANIZAR O SETUP!😲",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/whey-isolate-protein-fuse-900g-dark-lab-sabor-baunilha/p/mlb19373961",
     "imagem": "img/f30d6dbca153a40d.jpg",
     "data": "2026-12-29T20:30:39.252Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pasta-termica-ctg10-145wmk-2gr-maxtor-alta-performance-cor-preto/p/mlb45591244",
-    "titulo": "SEU PROCESSADOR AGRADECE 🖥️",
-    "loja": "Mercado Livre",
-    "preco": 34,
-    "precoAntigo": 55.9,
-    "cupom": "",
-    "link": "https://meli.la/31ZK7dX",
-    "produto": "https://www.mercadolivre.com.br/pasta-termica-ctg10-145wmk-2gr-maxtor-alta-performance-cor-preto/p/mlb45591244",
-    "imagem": "img/f0a3e757cb3733b9.jpg",
-    "data": "2026-12-29T20:26:40.596Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1295467768/54514560217",
-    "titulo": "PRA VC ESTAR SEMPRE CHEIROSA",
-    "loja": "Shopee",
-    "preco": 180.41,
-    "precoAntigo": 416.46,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1295467768/54514560217?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1295467768/54514560217",
-    "imagem": "img/ecb6ed9a64d8ebd6.jpg",
-    "data": "2026-12-29T20:22:41.573Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-de-6-pares-de-meias-masculino-e-feminino-sapatilha-lupo/up/mlbu2369983137",
-    "titulo": "É MUITA MEIA TROPA",
-    "loja": "Mercado Livre",
-    "preco": 34,
-    "precoAntigo": 79,
-    "cupom": "",
-    "link": "https://meli.la/2JtkiMc",
-    "produto": "https://www.mercadolivre.com.br/kit-de-6-pares-de-meias-masculino-e-feminino-sapatilha-lupo/up/mlbu2369983137",
-    "imagem": "img/742166a2a5927a49.jpg",
-    "data": "2026-12-29T20:14:38.647Z"
   }
 ]
