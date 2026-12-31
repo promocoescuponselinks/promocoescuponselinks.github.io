@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-3816225489-tnis-feminino-moleca-casual-confortavel-moda-lancamento-_jm",
+    "titulo": "MUITO LINDO ESSE SAPATÊNIS DE MUIÉ",
+    "loja": "Mercado Livre",
+    "preco": 78,
+    "precoAntigo": 112,
+    "cupom": "",
+    "link": "https://meli.la/1XY68hL",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3816225489-tnis-feminino-moleca-casual-confortavel-moda-lancamento-_jm",
+    "imagem": "img/1395330a283c0ee8.jpg",
+    "data": "2026-12-31T20:04:41.714Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/perfume-la-vita-feminino-100-ml-lab-8-essencial/p/mlb79252675",
     "titulo": "ESSENCIAL PRA MARCAR PRESENÇA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/bombay-saphire-gin-750ml-destilados/dp/b001tp3gce",
     "imagem": "img/acfadf73451cff73.jpg",
     "data": "2026-12-30T12:40:44.780Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/campainha-sem-fio-com-bateria-cib-101s-branca/p/mlb64911296",
-    "titulo": "PRECINHO NA CAMPAINHA SEM FIO INTELBRAS",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/2mAxSyA",
-    "produto": "https://www.mercadolivre.com.br/campainha-sem-fio-com-bateria-cib-101s-branca/p/mlb64911296",
-    "imagem": "img/b087774f09bfa8c7.jpg",
-    "data": "2026-12-30T12:38:39.317Z"
   }
 ]
