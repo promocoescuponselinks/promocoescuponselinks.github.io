@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/micro-ondas-25l-philco-funcao-tira-odor-1100w-pm27/p/mlb44897592",
+    "titulo": "PRA ESQUENTAR SUA LASANHA 😋",
+    "loja": "Mercado Livre",
+    "preco": 451,
+    "precoAntigo": 666.9,
+    "cupom": "",
+    "link": "https://meli.la/1dxhwPr",
+    "produto": "https://www.mercadolivre.com.br/micro-ondas-25l-philco-funcao-tira-odor-1100w-pm27/p/mlb44897592",
+    "imagem": "img/8e9409ba8dfe6c90.jpg",
+    "data": "2026-12-31T16:22:40.844Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/447591813/9099743600",
     "titulo": "SMARTWATCH ABSURDO TROPA",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/liquidificador-1400-full-preto-oster/dp/b08dfjrcjb",
     "imagem": "img/e7800eb1d2056de5.jpg",
     "data": "2026-12-30T11:49:44.738Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0cz4c88vd",
-    "titulo": "PRECINHO NA CAFETEIRA PHILCO",
-    "loja": "Amazon",
-    "preco": 89,
-    "precoAntigo": 169,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CZ4C88VD?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0cz4c88vd",
-    "imagem": "img/90a83fa8e330ec64.jpg",
-    "data": "2026-12-30T11:47:29.824Z"
   }
 ]
