@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/carrinho-de-mao-60-litros-reforcado-galvanizado-cacamba-aco/up/mlbu3914433358",
+    "titulo": "OLHA ISSO AQUI",
+    "loja": "Mercado Livre",
+    "preco": 239.9,
+    "precoAntigo": 559.9,
+    "cupom": "MEUDESCONTAO",
+    "link": "https://meli.la/2RTBfuz",
+    "produto": "https://www.mercadolivre.com.br/carrinho-de-mao-60-litros-reforcado-galvanizado-cacamba-aco/up/mlbu3914433358",
+    "imagem": "img/45ba3c764845705e.jpg",
+    "data": "2026-12-31T02:12:40.214Z"
+  },
+  {
     "id": "ae:1005008666399542",
     "titulo": "Aspirador de Carro Portátil Sem Fio com Funções de Sucção e Extração, Ferramenta de Limpez",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005010439199972",
     "imagem": "img/3399cc586661a7df.jpg",
     "data": "2026-12-29T22:54:33.637Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-7-brocas-de-titanio-liga-dura-universal-fura-tudo/up/mlbu3674737334",
-    "titulo": "KIT QUE TODO HOMEM PRECISA",
-    "loja": "Mercado Livre",
-    "preco": 38,
-    "precoAntigo": 53.69,
-    "cupom": "",
-    "link": "https://meli.la/1y64n1H",
-    "produto": "https://www.mercadolivre.com.br/kit-7-brocas-de-titanio-liga-dura-universal-fura-tudo/up/mlbu3674737334",
-    "imagem": "img/24820fb07cb9ef6e.jpg",
-    "data": "2026-12-29T22:52:38.658Z"
   }
 ]
