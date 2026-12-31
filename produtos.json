@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/mangueira-expansivel-rocow-30m-para-jardim-e-carro-com-esguicho-7-jatos/p/mlb80526834",
+    "titulo": "PEGA ESSE",
+    "loja": "Mercado Livre",
+    "preco": 44,
+    "precoAntigo": 69,
+    "cupom": "OFERTABOA",
+    "link": "https://meli.la/1XXGX3v",
+    "produto": "https://www.mercadolivre.com.br/mangueira-expansivel-rocow-30m-para-jardim-e-carro-com-esguicho-7-jatos/p/mlb80526834",
+    "imagem": "img/d2a8068faa3de38d.jpg",
+    "data": "2026-12-31T23:00:41.158Z"
+  },
+  {
+    "id": "ae:1005007171248263",
+    "titulo": "Relógio esportivo digital masculino, à prova d'água, casual, luminoso, cronômetro, alarme,",
+    "loja": "AliExpress",
+    "preco": 17.99,
+    "precoAntigo": 35.95,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4FeR3iG",
+    "produto": "ae:1005007171248263",
+    "imagem": "img/194e7c0650260ad8.jpg",
+    "data": "2026-12-31T22:54:34.842Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/body-splash-intense-goat-by-matheus-ueta-200ml-barbours/up/mlbu6198093117",
     "titulo": "CHEIROSA O DIA INTEIRO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0b7sdzgbn",
     "imagem": "img/b2b21559a768ef74.jpg",
     "data": "2026-12-30T13:38:29.956Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/blend-vonixx-500ml-protecao-brilho-e-flanela-microfibra/up/mlbu5874524916",
-    "titulo": "ACHADO DO DIA",
-    "loja": "Mercado Livre",
-    "preco": 46,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2CprAC2",
-    "produto": "https://www.mercadolivre.com.br/blend-vonixx-500ml-protecao-brilho-e-flanela-microfibra/up/mlbu5874524916",
-    "imagem": "img/c4bd84c0a42ac928.jpg",
-    "data": "2026-12-30T13:34:39.639Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hd2tbtxm",
-    "titulo": "PREÇÃO NO OMO DE 2KG",
-    "loja": "Amazon",
-    "preco": 24,
-    "precoAntigo": 36,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HD2TBTXM?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hd2tbtxm",
-    "imagem": "img/b045288be0b51437.jpg",
-    "data": "2026-12-30T13:31:00.334Z"
   }
 ]
