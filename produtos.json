@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/413702429/23036704338",
+    "titulo": "OIA O TAMANHO",
+    "loja": "Shopee",
+    "preco": 278,
+    "precoAntigo": 499,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/413702429/23036704338?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/413702429/23036704338",
+    "imagem": "img/db941b573a12e7f3.jpg",
+    "data": "2026-12-31T18:38:43.321Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/creatina-max-titanium-monohidratada-micronizada-pura-em-capsula-sem-sabor-de-120-un/p/mlb19550304",
+    "titulo": "SEM PÓ, SEM SHAKE, SEM BAGUNÇA",
+    "loja": "Mercado Livre",
+    "preco": 30,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/19nDsJ1",
+    "produto": "https://www.mercadolivre.com.br/creatina-max-titanium-monohidratada-micronizada-pura-em-capsula-sem-sabor-de-120-un/p/mlb19550304",
+    "imagem": "img/095df677fc6eeb5b.jpg",
+    "data": "2026-12-31T18:36:41.133Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/creme-clareador-para-axilas-virilha-60g/p/mlb56408764",
     "titulo": "DESCONTO DE RESPEITO",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b07tkc1mgb",
     "imagem": "img/56b3c95f5cb2e539.jpg",
     "data": "2026-12-30T12:31:00.875Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/832036467/22892833180",
-    "titulo": "KIT CHAVE CATRACA PRA VIRAR MECÂNICO EM CASA",
-    "loja": "Shopee",
-    "preco": 28.99,
-    "precoAntigo": 90.59,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/832036467/22892833180?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/832036467/22892833180",
-    "imagem": "img/f76dfbec5365234e.jpg",
-    "data": "2026-12-30T12:30:41.658Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/balanca-corporal-de-bioimpedancia-digital-bluetooth-aparelho-alta-capacidade-balanca-de-banheiro-academia-nutricionista-app-para-android-e-para-ios-cor-preto-marca-chrome-technology/p/mlb80508559",
-    "titulo": "25 CONTO NA BALANÇA DIGITAL INTELIGENTE PRA ACOMPANHAR EVOLUÇÃO DE CASA",
-    "loja": "Mercado Livre",
-    "preco": 25,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2p2Pb3L",
-    "produto": "https://www.mercadolivre.com.br/balanca-corporal-de-bioimpedancia-digital-bluetooth-aparelho-alta-capacidade-balanca-de-banheiro-academia-nutricionista-app-para-android-e-para-ios-cor-preto-marca-chrome-technology/p/mlb80508559",
-    "imagem": "img/2293509751182d94.jpg",
-    "data": "2026-12-30T12:28:39.579Z"
   }
 ]
