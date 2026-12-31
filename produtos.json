@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b0hf1n8qgr",
+    "titulo": "PRA DEIXAR A ÁGUA FRESQUINHA, igual você",
+    "loja": "Amazon",
+    "preco": 158,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HF1N8QGR?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hf1n8qgr",
+    "imagem": "img/bdcdc0cac3270001.jpg",
+    "data": "2026-12-31T13:52:50.976Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/carregador-portatil-power-bank-i2go-10000mah-1-saida-usb-c-e-2-usb/p/mlb21030521",
+    "titulo": "SEM BATERIA VOCÊ NÃO FICA MAIS",
+    "loja": "Mercado Livre",
+    "preco": 69,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://meli.la/2Ld2ehN",
+    "produto": "https://www.mercadolivre.com.br/carregador-portatil-power-bank-i2go-10000mah-1-saida-usb-c-e-2-usb/p/mlb21030521",
+    "imagem": "img/72603192fbe703fb.jpg",
+    "data": "2026-12-31T13:49:49.789Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3896627743-kit-2-bermuda-shorts-seda-elastico-secagem-rapida-masculino-_jm",
+    "titulo": "DUAS BERMUDAS POR 53 CONTO",
+    "loja": "Mercado Livre",
+    "preco": 26,
+    "precoAntigo": 85,
+    "cupom": "",
+    "link": "https://meli.la/251vAKc",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3896627743-kit-2-bermuda-shorts-seda-elastico-secagem-rapida-masculino-_jm",
+    "imagem": "img/3f414edcc7314314.jpg",
+    "data": "2026-12-31T13:46:49.718Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/992612253/57452009724",
     "titulo": "SEM FIO E SEM DÁ OUVIDOS AOS OUTROS",
     "loja": "Shopee",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/balanca-digital-mini-de-alta-precisao-01g-2kg-profissional/up/mlbu1440110228",
     "imagem": "img/49e0a01586d5a8c6.jpg",
     "data": "2026-12-30T10:08:40.416Z"
-  },
-  {
-    "id": "ae:1005010724623265",
-    "titulo": "Fones de Ouvido Sem Fio Baseus Bowie MC2 AIR Clip-on TWS, Fones de Ouvido Bluetooth 6.0, F",
-    "loja": "AliExpress",
-    "preco": 205.72,
-    "precoAntigo": 337.75,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3aEAZ8y",
-    "produto": "ae:1005010724623265",
-    "imagem": "img/8b8c073d71c5e327.jpg",
-    "data": "2026-12-30T09:24:33.230Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-seculus-feminino-a-prova-dagua-com-bolsa-original-dourado-branco/p/mlb77375228",
-    "titulo": "PRESENTÃO PRA ELA",
-    "loja": "Mercado Livre",
-    "preco": 181.35,
-    "precoAntigo": 466,
-    "cupom": "",
-    "link": "https://meli.la/2MP8xHp",
-    "produto": "https://www.mercadolivre.com.br/relogio-seculus-feminino-a-prova-dagua-com-bolsa-original-dourado-branco/p/mlb77375228",
-    "imagem": "img/f19c5a7e154856cc.jpg",
-    "data": "2026-12-30T08:56:39.357Z"
-  },
-  {
-    "id": "ae:1005007037911635",
-    "titulo": "Relógio masculino de quartzo casual e de negócios",
-    "loja": "AliExpress",
-    "preco": 13.12,
-    "precoAntigo": 26.25,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c333qNws",
-    "produto": "ae:1005007037911635",
-    "imagem": "img/2f7d2994dfe302e9.jpg",
-    "data": "2026-12-30T07:54:34.120Z"
   }
 ]
