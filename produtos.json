@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/perfume-la-vita-feminino-100-ml-lab-8-essencial/p/mlb79252675",
+    "titulo": "ESSENCIAL PRA MARCAR PRESENÇA",
+    "loja": "Mercado Livre",
+    "preco": 142,
+    "precoAntigo": 399.9,
+    "cupom": "",
+    "link": "https://meli.la/1bK75tb",
+    "produto": "https://www.mercadolivre.com.br/perfume-la-vita-feminino-100-ml-lab-8-essencial/p/mlb79252675",
+    "imagem": "img/4887be0ba708d087.jpg",
+    "data": "2026-12-31T19:56:40.962Z"
+  },
+  {
+    "id": "ae:1005007476666646",
+    "titulo": "Câmera para cães de estimação Boykeep 2K com aplicativo de telefone, câmera de segurança i",
+    "loja": "AliExpress",
+    "preco": 127.99,
+    "precoAntigo": 255.92,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3k0qVJm",
+    "produto": "ae:1005007476666646",
+    "imagem": "img/1c08fb488fd6748d.jpg",
+    "data": "2026-12-31T19:54:34.697Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mini-caixa-de-som-portatil-bluetooth-fm-al-6880-altomex/up/mlbu3823155391",
     "titulo": "PRA TOCAR SÓ AS MARCANTES",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/campainha-sem-fio-com-bateria-cib-101s-branca/p/mlb64911296",
     "imagem": "img/b087774f09bfa8c7.jpg",
     "data": "2026-12-30T12:38:39.317Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/buffet-aparador-industrial-multiuso-p-apartamento-notebook/up/mlbu6077725932",
-    "titulo": "TÁ NO PRECINHO A MESA PRO TEU ESTUDO E HOME OFFICE",
-    "loja": "Mercado Livre",
-    "preco": 115,
-    "precoAntigo": 197,
-    "cupom": "",
-    "link": "https://meli.la/24JMsJb",
-    "produto": "https://www.mercadolivre.com.br/buffet-aparador-industrial-multiuso-p-apartamento-notebook/up/mlbu6077725932",
-    "imagem": "img/ab8be027d69c58ae.jpg",
-    "data": "2026-12-30T12:36:39.851Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/shampoo-v-floc-revitalizador-intense-pretinho/dp/b0f9z3d8tz",
-    "titulo": "PRA DEIXAR O CORSA BRILHANDO",
-    "loja": "Amazon",
-    "preco": 82,
-    "precoAntigo": 125,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F9Z3D8TZ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/shampoo-v-floc-revitalizador-intense-pretinho/dp/b0f9z3d8tz",
-    "imagem": "img/cafdb54572707728.jpg",
-    "data": "2026-12-30T12:36:14.830Z"
   }
 ]
