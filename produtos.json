@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/moedor-de-cafe-eletrico-triturador-aco-inox-graos-temperos/up/mlbu4708198873",
+    "titulo": "DIA SÓ COMEÇA DEPOIS DO MEU CAFÉZINHO",
+    "loja": "Mercado Livre",
+    "preco": 43,
+    "precoAntigo": 78,
+    "cupom": "",
+    "link": "https://meli.la/2GMiHRa",
+    "produto": "https://www.mercadolivre.com.br/moedor-de-cafe-eletrico-triturador-aco-inox-graos-temperos/up/mlbu4708198873",
+    "imagem": "img/a64d753432312f27.jpg",
+    "data": "2026-12-31T23:12:41.381Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mangueira-expansivel-rocow-30m-para-jardim-e-carro-com-esguicho-7-jatos/p/mlb80526834",
     "titulo": "PEGA ESSE",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/filtro-de-linha-extensao-regua-eletrica-bivolt-usb-tipo-c/up/mlbu5885429142",
     "imagem": "img/5be394656dee4abf.jpg",
     "data": "2026-12-30T13:40:40.181Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0b7sdzgbn",
-    "titulo": "SUA MUIÉ PEDIU ESSE AQUI",
-    "loja": "Amazon",
-    "preco": 72,
-    "precoAntigo": 139,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0B7SDZGBN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0b7sdzgbn",
-    "imagem": "img/b2b21559a768ef74.jpg",
-    "data": "2026-12-30T13:38:29.956Z"
   }
 ]
