@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/447591813/9099743600",
+    "titulo": "SMARTWATCH ABSURDO TROPA",
+    "loja": "Shopee",
+    "preco": 249,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/447591813/9099743600?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/447591813/9099743600",
+    "imagem": "img/dd8f1a9c68988d62.jpg",
+    "data": "2026-12-31T16:12:43.127Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/bomba-tira-leite-materno-eletrica-portatil-mamadeira-extratora-amamentacao-sem-bpa-coletor-sugador-bombinha-peito-3-modos-9-niveis-de-succao-recarregavel-silenciosa-display-digital-davely/p/mlb42724138",
     "titulo": "OLHA ISSO AQUI",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0cz4c88vd",
     "imagem": "img/90a83fa8e330ec64.jpg",
     "data": "2026-12-30T11:47:29.824Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dwbcg2m9",
-    "titulo": "COMBASSO DA NINJA",
-    "loja": "Amazon",
-    "preco": 1277,
-    "precoAntigo": 2499,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DWBCG2M9?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dwbcg2m9",
-    "imagem": "img/88205f43af2bb82c.jpg",
-    "data": "2026-12-30T11:46:44.869Z"
   }
 ]
