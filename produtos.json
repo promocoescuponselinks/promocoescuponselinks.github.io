@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1495626487/46407347628",
+    "titulo": "O TRONO DO PODEROSO CHEFINHO",
+    "loja": "Shopee",
+    "preco": 69.9,
+    "precoAntigo": 199.71,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1495626487/46407347628?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1495626487/46407347628",
+    "imagem": "img/6fbe76e9fb961a61.jpg",
+    "data": "2026-12-31T17:32:43.373Z"
+  },
+  {
     "id": "https://www.amazon.com.br/dp/b07hzmf512",
     "titulo": "TEM QUE SER MALUCO PRA COMPRAR ISSO NO MERCADO",
     "loja": "Amazon",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0b3n28tq4",
     "imagem": "img/3a7cb3920a2d4fc0.jpg",
     "data": "2026-12-30T12:10:00.077Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08n1b3chg",
-    "titulo": "90 CONTO NO VENTILADOR DE MESA MONDIAL",
-    "loja": "Amazon",
-    "preco": 90,
-    "precoAntigo": null,
-    "cupom": "VENTILAR10",
-    "link": "https://www.amazon.com.br/dp/B08N1B3CHG?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08n1b3chg",
-    "imagem": "img/6a4044dc32460ffb.jpg",
-    "data": "2026-12-30T12:06:40.025Z"
   }
 ]
