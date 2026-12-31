@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/616222685/58260273393",
+    "titulo": "CRONOGRAMA COMPLETO PRA ESSE CABELINHO",
+    "loja": "Shopee",
+    "preco": 45.05,
+    "precoAntigo": 67.2,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/616222685/58260273393?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/616222685/58260273393",
+    "imagem": "img/23a46aafa2d039eb.jpg",
+    "data": "2026-12-31T01:40:42.232Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/electrolux-kit-4-potes-hermeticos-de-plastico-cinza-455l-empilhavel-e-modular/p/mlb66589072",
     "titulo": "É POTE Q NÃO ACABA MAIS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/cesto-organizador-de-roupa-bambu-eps-3903-com-tampa-forro-e-alcas-dobravel-epsilon-grande/p/mlb81834421",
     "imagem": "img/4da735179e9324c1.jpg",
     "data": "2026-12-29T22:49:42.166Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/gp/product/b0c3sm52xx",
-    "titulo": "REFIL DO SHAMPOO ANTI-CALVO",
-    "loja": "Amazon",
-    "preco": 55,
-    "precoAntigo": 84,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C3SM52XX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/gp/product/b0c3sm52xx",
-    "imagem": "img/db83cd164059426d.jpg",
-    "data": "2026-12-29T22:48:13.936Z"
   }
 ]
