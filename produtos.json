@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/papel-de-parede-linho-bege-autocolante-adesivo-lavavel-5mts/up/mlbu5752361552",
+    "titulo": "TUA CASA A CARA DA RIQUEZA",
+    "loja": "Mercado Livre",
+    "preco": 22,
+    "precoAntigo": 35,
+    "cupom": "",
+    "link": "https://meli.la/1RjKGp1",
+    "produto": "https://www.mercadolivre.com.br/papel-de-parede-linho-bege-autocolante-adesivo-lavavel-5mts/up/mlbu5752361552",
+    "imagem": "img/6e838625fcad8551.jpg",
+    "data": "2026-12-31T22:14:41.936Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5226420562-oculos-de-sol-uv400-original-acetato-unissex-premium-case-_jm",
     "titulo": "PREÇÃO NESSE ÓCULOS DE SOL",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/1304396058/22498705080",
     "imagem": "img/95957b250ecaaaf4.jpg",
     "data": "2026-12-30T13:30:51.594Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0dky79fq8",
-    "titulo": "DESPENCOU O PREÇO DESSA AIR FRYER",
-    "loja": "Amazon",
-    "preco": 299,
-    "precoAntigo": 399,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0DKY79FQ8?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0dky79fq8",
-    "imagem": "img/9622f9749add2464.jpg",
-    "data": "2026-12-30T13:28:45.171Z"
   }
 ]
