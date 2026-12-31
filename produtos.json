@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1516488834/58268314886",
+    "titulo": "DESCONTO DE RESPEITO",
+    "loja": "Shopee",
+    "preco": 15.89,
+    "precoAntigo": 26,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1516488834/58268314886?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1516488834/58268314886",
+    "imagem": "img/0a9e05f5a65a0c08.jpg",
+    "data": "2026-12-31T20:28:52.690Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5323738938-sandalia-chinelo-feminino-ortopedico-leve-macio-promoco-_jm",
     "titulo": "JA TA HR DE USAR ESSE CHINELIN?",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/627750190/58216935407",
     "imagem": "img/7c9b6e52f007f46e.jpg",
     "data": "2026-12-30T12:46:42.662Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/mawwal-shams-parfum-masculino-100ml/dp/b0f3l6mxmw",
-    "titulo": "MENOR VALOR NESSE ÁRABE",
-    "loja": "Amazon",
-    "preco": 165,
-    "precoAntigo": 269,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0F3L6MXMW?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/mawwal-shams-parfum-masculino-100ml/dp/b0f3l6mxmw",
-    "imagem": "img/d1aad29a39e8e0b3.jpg",
-    "data": "2026-12-30T12:41:31.630Z"
   }
 ]
