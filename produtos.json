@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/347988064/42086987313",
+    "titulo": "OLHA ISSO AQUI",
+    "loja": "Shopee",
+    "preco": 86,
+    "precoAntigo": 109.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/347988064/42086987313?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/347988064/42086987313",
+    "imagem": "img/812cdd41cc5b50fb.jpg",
+    "data": "2026-12-31T18:50:43.438Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/413702429/23036704338",
     "titulo": "OIA O TAMANHO",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0fmfx575c",
     "imagem": "img/a0fc3ba8e5700001.jpg",
     "data": "2026-12-30T12:31:44.644Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07tkc1mgb",
-    "titulo": "SUA MÁQUINA TAMBÉM PRECISA DE UMA LIMPEZA",
-    "loja": "Amazon",
-    "preco": 15,
-    "precoAntigo": 34,
-    "cupom": "LIMPEZA20",
-    "link": "https://www.amazon.com.br/dp/B07TKC1MGB?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07tkc1mgb",
-    "imagem": "img/56b3c95f5cb2e539.jpg",
-    "data": "2026-12-30T12:31:00.875Z"
   }
 ]
