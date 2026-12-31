@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/992612253/57452009724",
+    "titulo": "SEM FIO E SEM DÁ OUVIDOS AOS OUTROS",
+    "loja": "Shopee",
+    "preco": 124,
+    "precoAntigo": 297.94,
+    "cupom": "4N0N0V0N4SH0",
+    "link": "https://shopee.com.br/opaanlp/992612253/57452009724?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/992612253/57452009724",
+    "imagem": "img/c4493049b70495c2.jpg",
+    "data": "2026-12-31T13:42:52.916Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-6722991554-tnis-de-corrida-masculino-questar-4-adidas-azul-liso-39-br-_jm",
     "titulo": "O ADIDAS CLÁSSICO NAS RUAS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "ae:1005007037911635",
     "imagem": "img/2f7d2994dfe302e9.jpg",
     "data": "2026-12-30T07:54:34.120Z"
-  },
-  {
-    "id": "ae:1005013266296245",
-    "titulo": "Mochila 25L/50L em nylon 1000D impermeável para trekking, pesca, caça, atividades ao ar li",
-    "loja": "AliExpress",
-    "preco": 157.59,
-    "precoAntigo": 314.79,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c4ONDSZK",
-    "produto": "ae:1005013266296245",
-    "imagem": "img/0524f5a88918c7c1.jpg",
-    "data": "2026-12-30T06:24:33.788Z"
   }
 ]
