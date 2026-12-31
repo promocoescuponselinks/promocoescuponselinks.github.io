@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b07hzmf512",
+    "titulo": "TEM QUE SER MALUCO PRA COMPRAR ISSO NO MERCADO",
+    "loja": "Amazon",
+    "preco": 11.01,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07HZMF512?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b07hzmf512",
+    "imagem": "img/205603ef8bdd252a.jpg",
+    "data": "2026-12-31T17:16:10.318Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/panela-de-pressao-nexmidiocasa-de-aco-inoxidavel-8-litros-com-fechamento-externo/p/mlb68028603",
     "titulo": "DE OLHO NO FEIJÃO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b08n1b3chg",
     "imagem": "img/6a4044dc32460ffb.jpg",
     "data": "2026-12-30T12:06:40.025Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hpm83kc6",
-    "titulo": "REFRIGERA E CONGELA, se é o bichão mesmo em",
-    "loja": "Amazon",
-    "preco": 994,
-    "precoAntigo": 1269,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HPM83KC6?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hpm83kc6",
-    "imagem": "img/64ab212c2ce37d8e.jpg",
-    "data": "2026-12-30T12:04:46.799Z"
   }
 ]
