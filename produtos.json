@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1298460069/22397733650",
+    "titulo": "ACHADO DO DIA",
+    "loja": "Shopee",
+    "preco": 51,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1298460069/22397733650?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1298460069/22397733650",
+    "imagem": "img/36d265595a911c4d.jpg",
+    "data": "2026-12-31T10:30:52.361Z"
+  },
+  {
     "id": "ae:1005008001052903",
     "titulo": "Carregador Rápido USB 67W 6A com Cabo Tipo C para Xiaomi 10 11 12 Lite 13T 14 Redmi Note 1",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/faqueiro-kenya-30-pecas-inox-preto-modelo-laguiole-apto-lava-loucas/p/mlb45030060",
     "imagem": "img/f6b2bbac4b19bef3.jpg",
     "data": "2026-12-29T23:26:38.870Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/armario-para-cozinha-3-portas-rose-itatiaia-af/p/mlb32457722",
-    "titulo": "JA PODE TIRAR OS PRATOS DAS CAIXAS",
-    "loja": "Mercado Livre",
-    "preco": 195.69,
-    "precoAntigo": 396.85,
-    "cupom": "",
-    "link": "https://meli.la/2Cnwyxw",
-    "produto": "https://www.mercadolivre.com.br/armario-para-cozinha-3-portas-rose-itatiaia-af/p/mlb32457722",
-    "imagem": "img/42d63f45a0cc11ba.jpg",
-    "data": "2026-12-29T23:18:38.638Z"
   }
 ]
