@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1311907820/20299545400",
+    "titulo": "ESSE SUGA ATÉ A ALMA DA POEIRA",
+    "loja": "Shopee",
+    "preco": 25.69,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1311907820/20299545400?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1311907820/20299545400",
+    "imagem": "img/436a962275a82df9.jpg",
+    "data": "2026-12-31T02:24:42.405Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/carrinho-de-mao-60-litros-reforcado-galvanizado-cacamba-aco/up/mlbu3914433358",
     "titulo": "OLHA ISSO AQUI",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/whey-protein-fort-3w-vitafor-900g-sabor-chocolate/p/mlb18724527",
     "imagem": "img/9a5a50248be0950f.jpg",
     "data": "2026-12-29T22:56:38.579Z"
-  },
-  {
-    "id": "ae:1005010439199972",
-    "titulo": "HTMCK RGB Luminária Noturna de Cristal com Efeito de Ondas de Água e Chama em 16 Cores, Pr",
-    "loja": "AliExpress",
-    "preco": 25.79,
-    "precoAntigo": 51.57,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c2xrzkak",
-    "produto": "ae:1005010439199972",
-    "imagem": "img/3399cc586661a7df.jpg",
-    "data": "2026-12-29T22:54:33.637Z"
   }
 ]
