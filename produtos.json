@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-olympikus-dynamic-masculino-feminino-envio-imediato/up/mlbu6432313805",
+    "titulo": "OLYMPIKUS CAPRICHOU NESSE DESIGN",
+    "loja": "Mercado Livre",
+    "preco": 90,
+    "precoAntigo": 400,
+    "cupom": "",
+    "link": "https://meli.la/28jD1xz",
+    "produto": "https://www.mercadolivre.com.br/tenis-olympikus-dynamic-masculino-feminino-envio-imediato/up/mlbu6432313805",
+    "imagem": "img/7111f1a80c4b295b.jpg",
+    "data": "2027-01-01T18:42:42.602Z"
+  },
+  {
     "id": "ae:1005011822691924",
     "titulo": "Carregador XIAOMI 45W 33W com carregamento turbo rápido, cabo USB-C e adaptador de viagem ",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/geladeirainverse-347l-hq-inverter-black-inox-hq-347bmfffs/up/mlbu5806082525",
     "imagem": "img/06bf371a9debf1d5.jpg",
     "data": "2026-12-30T14:42:38.948Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/creme-nivea-hidratante-lata-56g/dp/b079vtjlmz",
-    "titulo": "PRECINHO NO HIDRATANTE NA LATA",
-    "loja": "Amazon",
-    "preco": 16,
-    "precoAntigo": 27,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B079VTJLMZ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/creme-nivea-hidratante-lata-56g/dp/b079vtjlmz",
-    "imagem": "img/4620873efb985b43.jpg",
-    "data": "2026-12-30T14:40:46.210Z"
   }
 ]
