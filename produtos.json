@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005008932814378",
+    "titulo": "Suportes para copos de carrinho de bebê, suporte para garrafa de carrinho de bebê, design ",
+    "loja": "AliExpress",
+    "preco": 21.62,
+    "precoAntigo": 47.01,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3a7peQC",
+    "produto": "ae:1005008932814378",
+    "imagem": "img/f5db2eee65b757a5.jpg",
+    "data": "2027-01-01T09:24:36.736Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/976415369/24298196846",
     "titulo": "POTINHOS HERMÉTICOS PERFEITOS PRAS SUAS MARMITAS",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/relogio-orient-masculino-prata-esportivo-aco-inoxidavel-prova-dagua-100-metros-analogico-fundo-azul-casual-original/p/mlb37566754",
     "imagem": "img/7598ee72e9141f98.jpg",
     "data": "2026-12-30T13:54:18.881Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/cerave-hidratante-corporal-textura-hialur%c3%b4nico/dp/b0cyvjytdl",
-    "titulo": "REFIL DE UM DOS MELHORES HIDRATANTES",
-    "loja": "Amazon",
-    "preco": 43,
-    "precoAntigo": 84,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CYVJYTDL?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/cerave-hidratante-corporal-textura-hialur%c3%b4nico/dp/b0cyvjytdl",
-    "imagem": "img/c8f17262217e2486.jpg",
-    "data": "2026-12-30T13:54:17.071Z"
   }
 ]
