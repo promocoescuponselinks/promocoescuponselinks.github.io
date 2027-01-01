@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/976415369/24298196846",
+    "titulo": "POTINHOS HERMÉTICOS PERFEITOS PRAS SUAS MARMITAS",
+    "loja": "Shopee",
+    "preco": 22.9,
+    "precoAntigo": 29.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/976415369/24298196846?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/976415369/24298196846",
+    "imagem": "img/f3a9913a4909bdb5.jpg",
+    "data": "2027-01-01T09:12:44.226Z"
+  },
+  {
     "id": "ae:1005007010635226",
     "titulo": "Fita de Luz LED 5050 5M 10M 20M 40M RGB para Fundo de TV com Controle Bluetooth USB, Luz D",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/cerave-hidratante-corporal-textura-hialur%c3%b4nico/dp/b0cyvjytdl",
     "imagem": "img/c8f17262217e2486.jpg",
     "data": "2026-12-30T13:54:17.071Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07zqmbfmx",
-    "titulo": "ROUPA SUJA NUNCA MAIS",
-    "loja": "Amazon",
-    "preco": 45.55,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07ZQMBFMX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07zqmbfmx",
-    "imagem": "img/08456928f86babe5.jpg",
-    "data": "2026-12-30T13:54:14.987Z"
   }
 ]
