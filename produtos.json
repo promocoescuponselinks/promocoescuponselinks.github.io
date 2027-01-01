@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/m/shopee-nubank",
+    "titulo": "CUPOM SHOPEE - EXCLUSIVO NUBANK",
+    "loja": "Shopee",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/shopee-nubank?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/shopee-nubank",
+    "imagem": "img/9e37614e23751512.jpg",
+    "data": "2027-01-01T02:59:47.185Z"
+  },
+  {
     "id": "ae:1005010653477287",
     "titulo": "Para samsung galaxy watch 7/6/6 clássico/5/5 pro/4/4 carregadores clássicos USB-C carregad",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-puma-feminino-casual-court-lally-sola-reta-original/up/mlbu3787265783",
     "imagem": "img/ca81065c2e1e6012.jpg",
     "data": "2026-12-30T13:47:29.943Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mochila-impermeavel-executiva-preto-30l-unissex-faculdade-trabalho-escolar-viagem-compartimento-reforcada-resistente-grande-notebook-costas-alcas-masculina-acolchoadas-confortavel-usb-bizcocho/p/mlb74865335",
-    "titulo": "PRA CARREGAR TEUS TRECOS",
-    "loja": "Mercado Livre",
-    "preco": 25,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/1k23AXu",
-    "produto": "https://www.mercadolivre.com.br/mochila-impermeavel-executiva-preto-30l-unissex-faculdade-trabalho-escolar-viagem-compartimento-reforcada-resistente-grande-notebook-costas-alcas-masculina-acolchoadas-confortavel-usb-bizcocho/p/mlb74865335",
-    "imagem": "img/92f616b29ba1b94a.jpg",
-    "data": "2026-12-30T13:46:39.897Z"
   }
 ]
