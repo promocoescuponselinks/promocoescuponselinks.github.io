@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/357239640/13752788451",
+    "titulo": "O ÚNICO SUV QUE CABE NA VARANDA",
+    "loja": "Shopee",
+    "preco": 79,
+    "precoAntigo": 126.46,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/357239640/13752788451?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/357239640/13752788451",
+    "imagem": "img/11f43e2230ee00fb.jpg",
+    "data": "2027-01-01T15:30:44.589Z"
+  },
+  {
+    "id": "ae:1005008830601930",
+    "titulo": "Novo Relógio Inteligente Masculino 2026 com Tela HD de 2,01 Polegadas, Chamada Bluetooth, ",
+    "loja": "AliExpress",
+    "preco": 23.79,
+    "precoAntigo": 47.58,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c45yOaQo",
+    "produto": "ae:1005008830601930",
+    "imagem": "img/2dd1f81d1ec15c85.jpg",
+    "data": "2027-01-01T15:24:34.293Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1082747237/22897137686",
     "titulo": "ESSA N FAZ KABOMMM, RELAXA",
     "loja": "Shopee",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-casual-feminino-via-marte-leve-confortavel-moda-casual/up/mlbu5754811481",
     "imagem": "img/fd856235a6492303.jpg",
     "data": "2026-12-30T14:30:39.885Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/1509845472/54960312916",
-    "titulo": "O VIZINHO QUE SE CUIDE",
-    "loja": "Shopee",
-    "preco": 170,
-    "precoAntigo": 925,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/1509845472/54960312916?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/1509845472/54960312916",
-    "imagem": "img/8a26a13161169116.jpg",
-    "data": "2026-12-30T14:26:43.039Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-4-refletores-led-300w-uc68-branco-quente-3500k-ip67-externo/p/mlb62260642",
-    "titulo": "TÁ DADO",
-    "loja": "Mercado Livre",
-    "preco": 72.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2bwBmJc",
-    "produto": "https://www.mercadolivre.com.br/kit-4-refletores-led-300w-uc68-branco-quente-3500k-ip67-externo/p/mlb62260642",
-    "imagem": "img/c7b964bf83226fd9.jpg",
-    "data": "2026-12-30T14:22:39.816Z"
   }
 ]
