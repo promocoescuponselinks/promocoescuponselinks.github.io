@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005012993813919",
+    "titulo": "Organizador de Fios para Cozinha, Suporte Fixo de Cabos Elétricos Sem Marcas para Uso Domé",
+    "loja": "AliExpress",
+    "preco": 12.13,
+    "precoAntigo": 25.95,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c33RSn9K",
+    "produto": "ae:1005012993813919",
+    "imagem": "img/0bb58262a26f390f.jpg",
+    "data": "2027-01-01T04:54:34.417Z"
+  },
+  {
     "id": "ae:1005010423580724",
     "titulo": "67w 6a turbo carregador usb rápido para xiaomi 12 13 14 15 17 pro redmi nota 11 12 13 14 p",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0cyvjytdl",
     "imagem": "img/f60859b0439049f8.jpg",
     "data": "2026-12-30T13:50:30.148Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-fila-sprint-leve-masculino-esportivo-academia-treino/up/mlbu4497512759",
-    "titulo": "FILA CxB PRA CORRIDA",
-    "loja": "Mercado Livre",
-    "preco": 191,
-    "precoAntigo": 299,
-    "cupom": "",
-    "link": "https://meli.la/1B9MoQm",
-    "produto": "https://www.mercadolivre.com.br/tenis-fila-sprint-leve-masculino-esportivo-academia-treino/up/mlbu4497512759",
-    "imagem": "img/501f252cb1cb6ecd.jpg",
-    "data": "2026-12-30T13:48:14.903Z"
   }
 ]
