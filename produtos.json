@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/984366979/23892760698",
+    "titulo": "4 BOCAS PRA AGUENTAR TUDO",
+    "loja": "Shopee",
+    "preco": 263,
+    "precoAntigo": 548.18,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/984366979/23892760698?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/984366979/23892760698",
+    "imagem": "img/7c99f3d1a99660b9.jpg",
+    "data": "2027-01-01T12:44:53.205Z"
+  },
+  {
     "id": "ae:1005007822631376",
     "titulo": "Esponjas de nano-limpeza mecânicas, algodão de limpeza eletrônica profissional para teclad",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/creatina-monohidratada-300g-100-pura-3vs-nutrition/p/mlb22463592",
     "imagem": "img/1148a218f3fa1956.jpg",
     "data": "2026-12-30T14:00:39.726Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/sapateira-vertical-empilhavel-6-pares-organizador-de-calcados-modular-branco-caixa-de-tenis-facil-montagem/p/mlb63888771",
-    "titulo": "NOVO LAR PARA SEUS TENIS",
-    "loja": "Mercado Livre",
-    "preco": 114.9,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2wjth9L",
-    "produto": "https://www.mercadolivre.com.br/sapateira-vertical-empilhavel-6-pares-organizador-de-calcados-modular-branco-caixa-de-tenis-facil-montagem/p/mlb63888771",
-    "imagem": "img/ec2bd996c2061a73.jpg",
-    "data": "2026-12-30T13:59:29.704Z"
   }
 ]
