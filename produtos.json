@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/divine-shampoo-condicionador-masc-mini-essential-200-g-brae/p/mlb66637007",
+    "titulo": "VAMOS CUIDAR DO SEU CABELO?",
+    "loja": "Mercado Livre",
+    "preco": 141,
+    "precoAntigo": 363.45,
+    "cupom": "",
+    "link": "https://meli.la/2fiSbkj",
+    "produto": "https://www.mercadolivre.com.br/divine-shampoo-condicionador-masc-mini-essential-200-g-brae/p/mlb66637007",
+    "imagem": "img/1f5cccfb62f59736.jpg",
+    "data": "2027-01-01T21:30:42.629Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1347491961/23993471317",
+    "titulo": "ESSE PREÇO TÁ CERTO",
+    "loja": "Shopee",
+    "preco": 27.59,
+    "precoAntigo": 35.37,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1347491961/23993471317?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1347491961/23993471317",
+    "imagem": "img/8be15ea809fd2da7.jpg",
+    "data": "2027-01-01T21:26:44.865Z"
+  },
+  {
+    "id": "ae:1005009582635020",
+    "titulo": "1 unidade de caixa organizadora de ovos para geladeira, para porta lateral, utensílio de c",
+    "loja": "AliExpress",
+    "preco": 37.81,
+    "precoAntigo": 75.63,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3jSr9jQ",
+    "produto": "ae:1005009582635020",
+    "imagem": "img/d44e4d87795a21e4.jpg",
+    "data": "2027-01-01T21:24:33.577Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/berco-meu-soninho-p-boneca-infantil-monte-libano/p/mlb26693140",
     "titulo": "O BB VAI SE SENTIR NUM MINI QUARTO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.amazon.com.br/reebok-masculinas-microfibra-costura-sortidos/dp/b0cw24291v",
     "imagem": "img/2ff62ca9d2a508e1.jpg",
     "data": "2026-12-30T16:03:16.404Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kriska-flores-natura-deo-colonia-100ml-relancamento-100-ml/p/mlb35211847",
-    "titulo": "PERFUME DE CHEFE MESMO",
-    "loja": "Mercado Livre",
-    "preco": 67,
-    "precoAntigo": 169,
-    "cupom": "",
-    "link": "https://meli.la/1gfHYia",
-    "produto": "https://www.mercadolivre.com.br/kriska-flores-natura-deo-colonia-100ml-relancamento-100-ml/p/mlb35211847",
-    "imagem": "img/9807376668ef63a2.jpg",
-    "data": "2026-12-30T16:02:39.854Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4167684809-kit-bota-adventure-leve-casual-botina-masculina-com-chinelo-_jm",
-    "titulo": "KIT BOTA ADVENTURE + CHINELO POR 96 CONTO!",
-    "loja": "Mercado Livre",
-    "preco": 96,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/1i89Ved",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4167684809-kit-bota-adventure-leve-casual-botina-masculina-com-chinelo-_jm",
-    "imagem": "img/2480e0c5f4f50f6c.jpg",
-    "data": "2026-12-30T15:58:42.386Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4057772381-perfume-colnia-disney-carros-relmpago-mcqueen-25ml-jequiti-_jm",
-    "titulo": "PERFUME DO SAPATINHO",
-    "loja": "Mercado Livre",
-    "preco": 22,
-    "precoAntigo": 49.77,
-    "cupom": "",
-    "link": "https://meli.la/2EqB76E",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4057772381-perfume-colnia-disney-carros-relmpago-mcqueen-25ml-jequiti-_jm",
-    "imagem": "img/501228ed17dad0f8.jpg",
-    "data": "2026-12-30T15:58:41.119Z"
   }
 ]
