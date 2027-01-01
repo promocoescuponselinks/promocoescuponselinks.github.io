@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-5312090728-sapateira-organizador-sapatos-empilhavel-vertical-6-andares-_jm",
+    "titulo": "O GOAT 🐐 DAS SAPATEIRAS",
+    "loja": "Mercado Livre",
+    "preco": 114.48,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2hHE97v",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5312090728-sapateira-organizador-sapatos-empilhavel-vertical-6-andares-_jm",
+    "imagem": "img/6b8bf4f02e48e59f.jpg",
+    "data": "2027-01-01T20:12:42.696Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-de-copos-long-drink-oca-nadir-transparente-em-vidro-300ml-para-6-pessoas/p/mlb24746708",
+    "titulo": "COPOS PRA TU PARAR DE BEBER ÁGUA NA CUMBUCA",
+    "loja": "Mercado Livre",
+    "preco": 22.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2Rnmc5e",
+    "produto": "https://www.mercadolivre.com.br/kit-de-copos-long-drink-oca-nadir-transparente-em-vidro-300ml-para-6-pessoas/p/mlb24746708",
+    "imagem": "img/f0d0144c93c4219a.jpg",
+    "data": "2027-01-01T20:04:43.742Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/secador-de-cabelos-infrared-mondial-2000w-scp-01-ir/p/mlb26599139",
     "titulo": "MAIS FORTE QUE O SOPRO DO LOBO MAU",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/caixa-termica-mor-26l-preta-com-tampa-e-alca-preta-cor-preto/p/mlb24539406",
     "imagem": "img/24c69ac7e6e4c11d.jpg",
     "data": "2026-12-30T15:40:46.002Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pulverizador-de-espuma-eletrico-2l-74v-usb-c-para-lavagem-e-limpeza-automotiva/p/mlb82389361",
-    "titulo": "VOU TOMAR BANHO COM ESSE",
-    "loja": "Mercado Livre",
-    "preco": 59,
-    "precoAntigo": 149,
-    "cupom": "",
-    "link": "https://meli.la/276SivR",
-    "produto": "https://www.mercadolivre.com.br/pulverizador-de-espuma-eletrico-2l-74v-usb-c-para-lavagem-e-limpeza-automotiva/p/mlb82389361",
-    "imagem": "img/796f45b34175ae37.jpg",
-    "data": "2026-12-30T15:40:00.546Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-5958247444-tnis-lacoste-baseshot-original-_jm",
-    "titulo": "JACARÉ NO PÉ",
-    "loja": "Mercado Livre",
-    "preco": 178.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1pJBPas",
-    "produto": "https://produto.mercadolivre.com.br/mlb-5958247444-tnis-lacoste-baseshot-original-_jm",
-    "imagem": "img/d7de12e503a29c7b.jpg",
-    "data": "2026-12-30T15:38:39.608Z"
   }
 ]
