@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/426378412/18294047426",
+    "titulo": "SHORTS PRO JANTAR COM A SOGRA",
+    "loja": "Shopee",
+    "preco": 49.24,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/426378412/18294047426?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/426378412/18294047426",
+    "imagem": "img/1df253ee8bfa0085.jpg",
+    "data": "2027-01-01T11:50:46.538Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1856353080/58267043375",
     "titulo": "SONHO DE CONSUMO 😭😭😭",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/tenis-casual-puma-feminino-carina-l-bdp-375565/up/mlbu779439033",
     "imagem": "img/9940531d70e5b9a5.jpg",
     "data": "2026-12-30T13:56:29.581Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/micro-ondas-philco-branco-pmo23bb-220v/dp/b097cm9h5m",
-    "titulo": "COMIDA FRIA NUNCA MAIS",
-    "loja": "Amazon",
-    "preco": 416.98,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B097CM9H5M?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/micro-ondas-philco-branco-pmo23bb-220v/dp/b097cm9h5m",
-    "imagem": "img/ee6b19382b483b64.jpg",
-    "data": "2026-12-30T13:55:45.130Z"
   }
 ]
