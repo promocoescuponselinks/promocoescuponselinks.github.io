@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/cesto-de-roupa-suja-bambu-dobravel-com-tampa-alcas-72-litros/up/mlbu3726935279",
+    "titulo": "TUDO NO LUGAR SEM VIRAR BAGUNÇA",
+    "loja": "Mercado Livre",
+    "preco": 56,
+    "precoAntigo": 129.99,
+    "cupom": "",
+    "link": "https://meli.la/1CpZkMc",
+    "produto": "https://www.mercadolivre.com.br/cesto-de-roupa-suja-bambu-dobravel-com-tampa-alcas-72-litros/up/mlbu3726935279",
+    "imagem": "img/9f96e23f3f63aaed.jpg",
+    "data": "2027-01-01T21:42:42.681Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/proteina-growth-supplements-basic-whey-em-po-sabor-chocolate-x-1kg/p/mlb18725403",
+    "titulo": "WHEY NÃO PRECISA TER GOSTO RUIM",
+    "loja": "Mercado Livre",
+    "preco": 74.9,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2cc8NeA",
+    "produto": "https://www.mercadolivre.com.br/proteina-growth-supplements-basic-whey-em-po-sabor-chocolate-x-1kg/p/mlb18725403",
+    "imagem": "img/f9c2f6c71c24c2f3.jpg",
+    "data": "2027-01-01T21:38:42.675Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/divine-shampoo-condicionador-masc-mini-essential-200-g-brae/p/mlb66637007",
     "titulo": "VAMOS CUIDAR DO SEU CABELO?",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-3-tapetes-de-banheiro-microfibra-bolinha-macio-seca-pes-flar-import/p/mlb44181677",
     "imagem": "img/e4e2533092ae08ed.jpg",
     "data": "2026-12-30T16:06:39.903Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mega-3-epa-dha-240-capsulas-dark-lab/p/mlb60940335",
-    "titulo": "240 CÁPSULAS NUM POTE SÓ",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://meli.la/1dyvGKB",
-    "produto": "https://www.mercadolivre.com.br/mega-3-epa-dha-240-capsulas-dark-lab/p/mlb60940335",
-    "imagem": "img/8a29ff085114e903.jpg",
-    "data": "2026-12-30T16:06:16.165Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/reebok-masculinas-microfibra-costura-sortidos/dp/b0cw24291v",
-    "titulo": "UMA CUECA POR MÊS",
-    "loja": "Amazon",
-    "preco": 96,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CW24291V?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/reebok-masculinas-microfibra-costura-sortidos/dp/b0cw24291v",
-    "imagem": "img/2ff62ca9d2a508e1.jpg",
-    "data": "2026-12-30T16:03:16.404Z"
   }
 ]
