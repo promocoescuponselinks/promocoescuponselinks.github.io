@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1856353080/58267043375",
+    "titulo": "SONHO DE CONSUMO 😭😭😭",
+    "loja": "Shopee",
+    "preco": 15.98,
+    "precoAntigo": 34.74,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1856353080/58267043375?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1856353080/58267043375",
+    "imagem": "img/ba3b600f30a4075f.jpg",
+    "data": "2027-01-01T11:00:44.264Z"
+  },
+  {
+    "id": "ae:1005009916144912",
+    "titulo": "SMAILWOLF RS7 Bluetooth mouse para jogos sem fio PAW3311 macro driver laptop desktop compu",
+    "loja": "AliExpress",
+    "preco": 67.09,
+    "precoAntigo": 148.27,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3a0bbKy",
+    "produto": "ae:1005009916144912",
+    "imagem": "img/c1480f3e690c7126.jpg",
+    "data": "2027-01-01T10:54:34.845Z"
+  },
+  {
     "id": "ae:1005008932814378",
     "titulo": "Suportes para copos de carrinho de bebê, suporte para garrafa de carrinho de bebê, design ",
     "loja": "AliExpress",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.amazon.com.br/micro-ondas-philco-branco-pmo23bb-220v/dp/b097cm9h5m",
     "imagem": "img/ee6b19382b483b64.jpg",
     "data": "2026-12-30T13:55:45.130Z"
-  },
-  {
-    "id": "ae:1005012382436424",
-    "titulo": "2 Conjuntos de Organizadores Modulares para Cabos e Dados, Design Modular DIY, Adequado pa",
-    "loja": "AliExpress",
-    "preco": 13.11,
-    "precoAntigo": 27.32,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c3TzN6Rq",
-    "produto": "ae:1005012382436424",
-    "imagem": "img/8b11986327517894.jpg",
-    "data": "2026-12-30T13:54:33.661Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-orient-masculino-prata-esportivo-aco-inoxidavel-prova-dagua-100-metros-analogico-fundo-azul-casual-original/p/mlb37566754",
-    "titulo": "HOMEM SÉRIO USA RELÓGIO",
-    "loja": "Mercado Livre",
-    "preco": 243,
-    "precoAntigo": 446,
-    "cupom": "",
-    "link": "https://meli.la/2FbikR8",
-    "produto": "https://www.mercadolivre.com.br/relogio-orient-masculino-prata-esportivo-aco-inoxidavel-prova-dagua-100-metros-analogico-fundo-azul-casual-original/p/mlb37566754",
-    "imagem": "img/7598ee72e9141f98.jpg",
-    "data": "2026-12-30T13:54:18.881Z"
   }
 ]
