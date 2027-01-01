@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://shopee.com.br/m/shopeevip",
+    "titulo": "CUPOM 50% SHOPEE VIP ATIVO",
+    "loja": "Shopee",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/shopeevip?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/shopeevip",
+    "imagem": "img/4a424ad4940ae2fb.jpg",
+    "data": "2027-01-01T23:01:15.336Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-condor-masculino-speed-co2115ncck4k-prata/p/mlb68058300",
+    "titulo": "KIT CONDOR SPEED PRA UM VISUAL SEMPRE ALINHADO",
+    "loja": "Mercado Livre",
+    "preco": 107,
+    "precoAntigo": 299.99,
+    "cupom": "",
+    "link": "https://meli.la/2bK5AWX",
+    "produto": "https://www.mercadolivre.com.br/kit-condor-masculino-speed-co2115ncck4k-prata/p/mlb68058300",
+    "imagem": "img/5e01c516a60b2836.jpg",
+    "data": "2027-01-01T22:56:42.899Z"
+  },
+  {
+    "id": "ae:1005009582350684",
+    "titulo": "Luz rgb led monitor barra de luz tela do computador luzes penduradas atmosfera candeeiro m",
+    "loja": "AliExpress",
+    "preco": 33.79,
+    "precoAntigo": 67.58,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4paigc8",
+    "produto": "ae:1005009582350684",
+    "imagem": "img/4bf496d8d53c27d6.jpg",
+    "data": "2027-01-01T22:54:34.860Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/whey-protein-isolate-protein-mix-900g-cookies-and-cream-profit-laboratorios/p/mlb79325453",
     "titulo": "WHEY DA VAQUINHA TA TENO 🐮🐮🐄🐄",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-6448442404-kit-5-camisetas-basica-hering-algodo-masculina-original-_jm",
     "imagem": "img/7d2e3e321d8e5460.jpg",
     "data": "2026-12-30T16:46:38.885Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/opk-relogio-masculino-original-silicone-quartz-luminoso-6109/up/mlbu5620266187",
-    "titulo": "CHEFE É CHEFE NÉ PAE",
-    "loja": "Mercado Livre",
-    "preco": 82,
-    "precoAntigo": 276,
-    "cupom": "",
-    "link": "https://meli.la/2XH7Syk",
-    "produto": "https://www.mercadolivre.com.br/opk-relogio-masculino-original-silicone-quartz-luminoso-6109/up/mlbu5620266187",
-    "imagem": "img/9881d82b62e16566.jpg",
-    "data": "2026-12-30T16:42:39.366Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/karsten-empire-fio-cardado-jogo-de-banho-cor-branco/p/mlb29367157",
-    "titulo": "CORRE, TÁ DADO AS TOALHAS KARSTEN",
-    "loja": "Mercado Livre",
-    "preco": 72,
-    "precoAntigo": 189,
-    "cupom": "",
-    "link": "https://meli.la/1ziW77n",
-    "produto": "https://www.mercadolivre.com.br/karsten-empire-fio-cardado-jogo-de-banho-cor-branco/p/mlb29367157",
-    "imagem": "img/122fb55fed70ed3d.jpg",
-    "data": "2026-12-30T16:37:01.116Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b08dhj54hx",
-    "titulo": "PRA VOCÊ PASSAR DEPOIS DE TORRAR NO SOL",
-    "loja": "Amazon",
-    "preco": 32,
-    "precoAntigo": 50,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08DHJ54HX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b08dhj54hx",
-    "imagem": "img/b1b8ff1fc3d48d3d.jpg",
-    "data": "2026-12-30T16:36:16.407Z"
   }
 ]
