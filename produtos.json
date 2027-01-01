@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-kolosh-masculino-h3761/up/mlbu4346285430",
+    "titulo": "GENTE MAI QUE MÁQUINA É ESSA",
+    "loja": "Mercado Livre",
+    "preco": 163.19,
+    "precoAntigo": 319.99,
+    "cupom": "PROMOPRAMODA",
+    "link": "https://meli.la/1uj47GW",
+    "produto": "https://www.mercadolivre.com.br/tenis-kolosh-masculino-h3761/up/mlbu4346285430",
+    "imagem": "img/7a59e49b264303c0.jpg",
+    "data": "2027-01-01T23:06:43.768Z"
+  },
+  {
     "id": "https://shopee.com.br/m/shopeevip",
     "titulo": "CUPOM 50% SHOPEE VIP ATIVO",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/condicionado-inverter-airstage-essencial-aska18cpba/dp/b0gg69rs5r",
     "imagem": "img/a9c51bc923a90764.jpg",
     "data": "2026-12-30T16:47:31.269Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-6448442404-kit-5-camisetas-basica-hering-algodo-masculina-original-_jm",
-    "titulo": "UNIFORME DO CLT",
-    "loja": "Mercado Livre",
-    "preco": 123.99,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1c72Kbi",
-    "produto": "https://produto.mercadolivre.com.br/mlb-6448442404-kit-5-camisetas-basica-hering-algodo-masculina-original-_jm",
-    "imagem": "img/7d2e3e321d8e5460.jpg",
-    "data": "2026-12-30T16:46:38.885Z"
   }
 ]
