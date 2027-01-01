@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005010037084184",
+    "titulo": "Baseus bc1 clipe de orelha fones de ouvido aberto sem fio bluetooth 6.0 clipe em fones de ",
+    "loja": "AliExpress",
+    "preco": 101.49,
+    "precoAntigo": 224.27,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4m1dfnA",
+    "produto": "ae:1005010037084184",
+    "imagem": "img/3d223528a7ea9ca1.jpg",
+    "data": "2027-01-01T16:54:35.220Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/357239640/13752788451",
     "titulo": "O ÚNICO SUV QUE CABE NA VARANDA",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.amazon.com.br/dp/b0hgncxwsx",
     "imagem": "img/204e92f501923b12.jpg",
     "data": "2026-12-30T14:31:45.142Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-casual-feminino-via-marte-leve-confortavel-moda-casual/up/mlbu5754811481",
-    "titulo": "PEZINHO DE PRINCESA",
-    "loja": "Mercado Livre",
-    "preco": 117,
-    "precoAntigo": 300,
-    "cupom": "",
-    "link": "https://meli.la/19eLVnw",
-    "produto": "https://www.mercadolivre.com.br/tenis-casual-feminino-via-marte-leve-confortavel-moda-casual/up/mlbu5754811481",
-    "imagem": "img/fd856235a6492303.jpg",
-    "data": "2026-12-30T14:30:39.885Z"
   }
 ]
