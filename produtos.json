@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/camiseta-masculina-basica-algodao-premium/up/mlbu6165944657",
+    "titulo": "A BÁSICA PRO DIA A DIA",
+    "loja": "Mercado Livre",
+    "preco": 47,
+    "precoAntigo": 119,
+    "cupom": "",
+    "link": "https://meli.la/172x4fn",
+    "produto": "https://www.mercadolivre.com.br/camiseta-masculina-basica-algodao-premium/up/mlbu6165944657",
+    "imagem": "img/51688ad38142ac91.jpg",
+    "data": "2027-01-01T19:51:24.595Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/20-placas-painel-madeira-ripada-montavel-mdf-45x11/up/mlbu3920215353",
+    "titulo": "MUITO NECESSÁRIO TÁ?",
+    "loja": "Mercado Livre",
+    "preco": 38,
+    "precoAntigo": 59,
+    "cupom": "",
+    "link": "https://meli.la/2f77jX4",
+    "produto": "https://www.mercadolivre.com.br/20-placas-painel-madeira-ripada-montavel-mdf-45x11/up/mlbu3920215353",
+    "imagem": "img/7ac2a837384c3969.jpg",
+    "data": "2027-01-01T19:50:42.866Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-4898742063-sapato-masculino-oxford-casual-comfort-calsatto-_jm",
+    "titulo": "SAPATO DE PAI",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 159.9,
+    "cupom": "",
+    "link": "https://meli.la/1Yc6Wty",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4898742063-sapato-masculino-oxford-casual-comfort-calsatto-_jm",
+    "imagem": "img/1c8d7fd2e4cfd0e8.jpg",
+    "data": "2027-01-01T19:44:42.708Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/filamento-pla-silk-bicolor-tricolor-1kg-175mm-impressao-3d/up/mlbu5532537319",
     "titulo": "IMAGINA PRECISAR E NÃO TER",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/suporte-porta-shampoo-3-andares-preto-linha-luxo-para-box/p/mlb52744293",
     "imagem": "img/c616fa7127cd3638.jpg",
     "data": "2026-12-30T15:32:39.748Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-esportivo-feminino-413v3-new-balance/up/mlbu3245114208",
-    "titulo": "NB NÃO TEM ERRO",
-    "loja": "Mercado Livre",
-    "preco": 188,
-    "precoAntigo": 349,
-    "cupom": "",
-    "link": "https://meli.la/1PhJ7KN",
-    "produto": "https://www.mercadolivre.com.br/tenis-esportivo-feminino-413v3-new-balance/up/mlbu3245114208",
-    "imagem": "img/2e39a011760c521a.jpg",
-    "data": "2026-12-30T15:31:00.733Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b079vpmxhf",
-    "titulo": "CETAPHIL TEM MUITA QUALIDADE",
-    "loja": "Amazon",
-    "preco": 80,
-    "precoAntigo": 134,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B079VPMXHF?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b079vpmxhf",
-    "imagem": "img/2cff52d2a352ac69.jpg",
-    "data": "2026-12-30T15:25:46.332Z"
-  },
-  {
-    "id": "ae:1005006982664881",
-    "titulo": "Espumador de leite sem fio batedor de café liquidificador elétrico batedor de ovos mini es",
-    "loja": "AliExpress",
-    "preco": 12.61,
-    "precoAntigo": 26.28,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c2xoDT2o",
-    "produto": "ae:1005006982664881",
-    "imagem": "img/f15b2aa755e91521.jpg",
-    "data": "2026-12-30T15:24:34.092Z"
   }
 ]
