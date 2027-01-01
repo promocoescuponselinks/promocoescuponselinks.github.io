@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/m/1-1",
+    "titulo": "CUPONS RENOVADOS 1.1 SHOPEE",
+    "loja": "Shopee",
+    "preco": null,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/m/1-1?mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/m/1-1",
+    "imagem": "img/0c01c5cc12b09960.jpg",
+    "data": "2027-01-01T12:01:56.206Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/426378412/18294047426",
     "titulo": "SHORTS PRO JANTAR COM A SOGRA",
     "loja": "Shopee",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/comoda-infantil-para-quarto-4-gavetas-napoli-organizador-de-roupas-crianca-bebe-moderno/p/mlb79690250",
     "imagem": "img/e82f673d77b14e96.jpg",
     "data": "2026-12-30T13:58:40.574Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-casual-puma-feminino-carina-l-bdp-375565/up/mlbu779439033",
-    "titulo": "CORRE MENINAS PREÇÃO NESSE PUMA",
-    "loja": "Mercado Livre",
-    "preco": 155,
-    "precoAntigo": 399,
-    "cupom": "",
-    "link": "https://meli.la/2GP3yzq",
-    "produto": "https://www.mercadolivre.com.br/tenis-casual-puma-feminino-carina-l-bdp-375565/up/mlbu779439033",
-    "imagem": "img/9940531d70e5b9a5.jpg",
-    "data": "2026-12-30T13:56:29.581Z"
   }
 ]
