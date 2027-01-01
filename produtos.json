@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/344381236/56070091500",
+    "titulo": "PRO TEU PC VIRAR SORVETE",
+    "loja": "Shopee",
+    "preco": 286,
+    "precoAntigo": 531.29,
+    "cupom": "1D01S0N4SH0",
+    "link": "https://shopee.com.br/opaanlp/344381236/56070091500?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/344381236/56070091500",
+    "imagem": "img/8cd39e3f399825d4.jpg",
+    "data": "2027-01-01T19:22:45.110Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5272716428-mochila-tatica-militar-impermeavel-30-litros-super-reforcada-_jm",
+    "titulo": "PERFEITO PRA VIAJAR",
+    "loja": "Mercado Livre",
+    "preco": 59,
+    "precoAntigo": 76.99,
+    "cupom": "",
+    "link": "https://meli.la/1zaC17r",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5272716428-mochila-tatica-militar-impermeavel-30-litros-super-reforcada-_jm",
+    "imagem": "img/da5afd852a842f69.jpg",
+    "data": "2027-01-01T19:14:43.044Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-jogo-tapete-automotivo-borracha-volkswagen-5-pecas/up/mlbu3776806510",
     "titulo": "QUE TAL TROCAR O SEU?",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-1460945578-bota-bico-fino-coturno-feminino-cano-curto-salto-confortavel-_jm",
     "imagem": "img/fc4c7bbbfa18a125.jpg",
     "data": "2026-12-30T15:04:41.481Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/al-wataniah-attar-al-wesal-edp-100ml/p/mlb62129517",
-    "titulo": "PRA SAIR CHEIROSO DE CASA",
-    "loja": "Mercado Livre",
-    "preco": 116,
-    "precoAntigo": 212,
-    "cupom": "",
-    "link": "https://meli.la/2dLLtG6",
-    "produto": "https://www.mercadolivre.com.br/al-wataniah-attar-al-wesal-edp-100ml/p/mlb62129517",
-    "imagem": "img/fbb8ab4b5c3b0ca1.jpg",
-    "data": "2026-12-30T15:03:14.988Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/378486098/23597840528",
-    "titulo": "VOU ASSISTIR ATÉ NO TETO",
-    "loja": "Shopee",
-    "preco": 229.92,
-    "precoAntigo": 605.05,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/378486098/23597840528?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/378486098/23597840528",
-    "imagem": "img/5a50f180db4d67dd.jpg",
-    "data": "2026-12-30T15:02:41.330Z"
   }
 ]
