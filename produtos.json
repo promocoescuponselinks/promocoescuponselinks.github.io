@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-4027416937-kit-3-oversized-masculina-stretwear-basica-lisa-premium-_jm",
+    "titulo": "TROPA DO OVERSIZED",
+    "loja": "Mercado Livre",
+    "preco": 49.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2RFJfNC",
+    "produto": "https://produto.mercadolivre.com.br/mlb-4027416937-kit-3-oversized-masculina-stretwear-basica-lisa-premium-_jm",
+    "imagem": "img/6b214ac6f810ff70.jpg",
+    "data": "2027-01-01T20:26:43.048Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/creatina-growth-supplements-em-comprimidos-sem-sabor-de-120-un/p/mlb23930598",
     "titulo": "MUITO MAIS PRÁTICO MLK",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3591334869-kit-3-shorts-tactel-femininos-praia-caminhada-corrida-_jm",
     "imagem": "img/c4dbfca0b21964e8.jpg",
     "data": "2026-12-30T15:43:46.018Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tenis-esportivo-feminino-puma-flyer-flex-wns-bdp-379406/up/mlbu775789117",
-    "titulo": "BOM PRA CORRIDINHA LEVE",
-    "loja": "Mercado Livre",
-    "preco": 147,
-    "precoAntigo": 379,
-    "cupom": "",
-    "link": "https://meli.la/1d6gjMg",
-    "produto": "https://www.mercadolivre.com.br/tenis-esportivo-feminino-puma-flyer-flex-wns-bdp-379406/up/mlbu775789117",
-    "imagem": "img/9870cda5ca4086de.jpg",
-    "data": "2026-12-30T15:41:31.024Z"
   }
 ]
