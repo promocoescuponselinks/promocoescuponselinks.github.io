@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores/up/mlbu1160704522",
+    "titulo": "KIT PRO SOLTEIRO SAIR DE CASA",
+    "loja": "Mercado Livre",
+    "preco": 188,
+    "precoAntigo": 299,
+    "cupom": "",
+    "link": "https://meli.la/31rwZSm",
+    "produto": "https://www.mercadolivre.com.br/conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores/up/mlbu1160704522",
+    "imagem": "img/ab6b7b947af14731.jpg",
+    "data": "2027-01-01T17:43:09.439Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5496761948-calca-legging-gkd-leg-grossa-cintura-alta-zero-transparncia-_jm",
+    "titulo": "LEGGING NOVA PRA ELAS",
+    "loja": "Mercado Livre",
+    "preco": 37,
+    "precoAntigo": 59,
+    "cupom": "MELIPROMOJA",
+    "link": "https://meli.la/2xa1YWm",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5496761948-calca-legging-gkd-leg-grossa-cintura-alta-zero-transparncia-_jm",
+    "imagem": "img/e929ad16e9dc1e96.jpg",
+    "data": "2027-01-01T17:41:39.535Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jogo-de-toalha-banho-4-pecas-100-algodao-400-grm-loft-camesa/p/mlb46014466",
+    "titulo": "TOALHA DE ALGODÃO PRA SAIR DO BANHO",
+    "loja": "Mercado Livre",
+    "preco": 80,
+    "precoAntigo": 149,
+    "cupom": "",
+    "link": "https://meli.la/23Rujrd",
+    "produto": "https://www.mercadolivre.com.br/jogo-de-toalha-banho-4-pecas-100-algodao-400-grm-loft-camesa/p/mlb46014466",
+    "imagem": "img/cbcffb325e64fe5e.jpg",
+    "data": "2027-01-01T17:39:24.810Z"
+  },
+  {
     "id": "ae:1005010037084184",
     "titulo": "Baseus bc1 clipe de orelha fones de ouvido aberto sem fio bluetooth 6.0 clipe em fones de ",
     "loja": "AliExpress",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/fechadura-digital-knup-kp-ca621-de-embutir-para-portas-internas/p/mlb75224341",
     "imagem": "img/41f95119bfe21a83.jpg",
     "data": "2026-12-30T14:36:59.672Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07yn9zy51",
-    "titulo": "HEINZ É A MELHOR QUE EXISTE",
-    "loja": "Amazon",
-    "preco": 11,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07YN9ZY51?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07yn9zy51",
-    "imagem": "img/1b1e2dcd44450795.jpg",
-    "data": "2026-12-30T14:36:15.199Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/4-caixas-organizadora-de-guarda-roupa-cesto-gaveta-dobravel/up/mlbu2993936953",
-    "titulo": "ORGANIZE O SEU ARMÁRIO",
-    "loja": "Mercado Livre",
-    "preco": 47,
-    "precoAntigo": 78,
-    "cupom": "EXCLUSIVONOMELI",
-    "link": "https://meli.la/25EkjES",
-    "produto": "https://www.mercadolivre.com.br/4-caixas-organizadora-de-guarda-roupa-cesto-gaveta-dobravel/up/mlbu2993936953",
-    "imagem": "img/e7c5306cda5a0ea2.jpg",
-    "data": "2026-12-30T14:33:14.412Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0hgncxwsx",
-    "titulo": "COR DIFERENCIADA DO ADIDAS SUPER",
-    "loja": "Amazon",
-    "preco": 378,
-    "precoAntigo": 579,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0HGNCXWSX?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0hgncxwsx",
-    "imagem": "img/204e92f501923b12.jpg",
-    "data": "2026-12-30T14:31:45.142Z"
   }
 ]
