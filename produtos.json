@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-6294890390-tnis-on-running-cloud-macio-leve-oferta-black-friday-70off-_jm",
+    "titulo": "É O BDO OU NUM É???",
+    "loja": "Mercado Livre",
+    "preco": 232,
+    "precoAntigo": 800,
+    "cupom": "",
+    "link": "https://meli.la/1TSUuo4",
+    "produto": "https://produto.mercadolivre.com.br/mlb-6294890390-tnis-on-running-cloud-macio-leve-oferta-black-friday-70off-_jm",
+    "imagem": "img/8c14864717de39c7.jpg",
+    "data": "2027-01-01T22:00:43.619Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1450151344/19498037239",
+    "titulo": "ACHADO DO DIA",
+    "loja": "Shopee",
+    "preco": 25.93,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1450151344/19498037239?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1450151344/19498037239",
+    "imagem": "img/b254cfa032d70fed.jpg",
+    "data": "2027-01-01T21:56:46.134Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/1180298845/23293287284",
+    "titulo": "TÁ DADO",
+    "loja": "Shopee",
+    "preco": 25.79,
+    "precoAntigo": 55.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1180298845/23293287284?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1180298845/23293287284",
+    "imagem": "img/b2aa6f0dc0984722.jpg",
+    "data": "2027-01-01T21:54:45.274Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/proteina-bodyaction-tradicional-isolate-definition-em-po-sabor-chocolate-x-900g/p/mlb19707860",
     "titulo": "CHOKITO DE MUTANTE",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/deo-parfum-natura-ilia-florescer-50-ml/p/mlb39071880",
     "imagem": "img/0f3545887da69395.jpg",
     "data": "2026-12-30T16:12:40.745Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/puff-redondo-estofado-banqueta-apoio-dos-pes-decorativo/up/mlbu5192786125",
-    "titulo": "VAI FICAR UM CHARME NA SUA SALA",
-    "loja": "Mercado Livre",
-    "preco": 42,
-    "precoAntigo": 58,
-    "cupom": "",
-    "link": "https://meli.la/1Z3H66q",
-    "produto": "https://www.mercadolivre.com.br/puff-redondo-estofado-banqueta-apoio-dos-pes-decorativo/up/mlbu5192786125",
-    "imagem": "img/936db6e3b83cb846.jpg",
-    "data": "2026-12-30T16:11:30.871Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-10-potes-1-litro-transparente-marmita-fitness-bpa-free-tampa-hermetica-reutilizavel-micro-e-freezer-mantimentos-ponte-lar-utilidades/p/mlb27146487",
-    "titulo": "10 POTÕES DE 1L PRA FAZER SUAS MARMITAS",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 69,
-    "cupom": "",
-    "link": "https://meli.la/1oMAgXo",
-    "produto": "https://www.mercadolivre.com.br/kit-10-potes-1-litro-transparente-marmita-fitness-bpa-free-tampa-hermetica-reutilizavel-micro-e-freezer-mantimentos-ponte-lar-utilidades/p/mlb27146487",
-    "imagem": "img/3a115e3f9a51d1d3.jpg",
-    "data": "2026-12-30T16:10:41.244Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/piscina-arma%c3%a7%c3%a3o-metal-galvanizado-1-828l/dp/b08dj96pkd",
-    "titulo": "O VERÃO PEDE ISSO",
-    "loja": "Amazon",
-    "preco": 534,
-    "precoAntigo": 799,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B08DJ96PKD?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/piscina-arma%c3%a7%c3%a3o-metal-galvanizado-1-828l/dp/b08dj96pkd",
-    "imagem": "img/06d0c9680998b365.jpg",
-    "data": "2026-12-30T16:07:46.182Z"
   }
 ]
