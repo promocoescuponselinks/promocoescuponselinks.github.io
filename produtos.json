@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-jogo-tapete-automotivo-borracha-volkswagen-5-pecas/up/mlbu3776806510",
+    "titulo": "QUE TAL TROCAR O SEU?",
+    "loja": "Mercado Livre",
+    "preco": 33,
+    "precoAntigo": null,
+    "cupom": "LEVEAGORA",
+    "link": "https://meli.la/13mv2gr",
+    "produto": "https://www.mercadolivre.com.br/kit-jogo-tapete-automotivo-borracha-volkswagen-5-pecas/up/mlbu3776806510",
+    "imagem": "img/b2b43f795bb9fa4b.jpg",
+    "data": "2027-01-01T19:02:42.504Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/jogo-xicaras-cafe-com-pires-porcelana-branca-12-pecas/up/mlbu2175517543",
+    "titulo": "CAFÉ PRA VISITA SEM FALTAR XÍCARA! ☕",
+    "loja": "Mercado Livre",
+    "preco": 61.6,
+    "precoAntigo": 77,
+    "cupom": "",
+    "link": "https://meli.la/2qCUs3S",
+    "produto": "https://www.mercadolivre.com.br/jogo-xicaras-cafe-com-pires-porcelana-branca-12-pecas/up/mlbu2175517543",
+    "imagem": "img/744adb1ded7690e3.jpg",
+    "data": "2027-01-01T19:00:43.148Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/purificador-de-agua-ibbl-vivax-prata/p/mlb23573041",
     "titulo": "NADA DE ÁGUA DA BICA❌❌❌",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://shopee.com.br/opaanlp/378486098/23597840528",
     "imagem": "img/5a50f180db4d67dd.jpg",
     "data": "2026-12-30T15:02:41.330Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/astronauta-para-teto-galaxia-com-caixa-de-som-bluetooth-e-luz-noturna-led/p/mlb26806376",
-    "titulo": "ESSE FAZ UMA BALADA NO SEU QUARTO",
-    "loja": "Mercado Livre",
-    "preco": 52,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/1NpaVZn",
-    "produto": "https://www.mercadolivre.com.br/astronauta-para-teto-galaxia-com-caixa-de-som-bluetooth-e-luz-noturna-led/p/mlb26806376",
-    "imagem": "img/f7a339ff25afe438.jpg",
-    "data": "2026-12-30T15:00:59.903Z"
-  },
-  {
-    "id": "https://shopee.com.br/opaanlp/676690142/41001867408",
-    "titulo": "PREÇO DE HOJE",
-    "loja": "Shopee",
-    "preco": 163,
-    "precoAntigo": 279.9,
-    "cupom": "",
-    "link": "https://shopee.com.br/opaanlp/676690142/41001867408?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
-    "produto": "https://shopee.com.br/opaanlp/676690142/41001867408",
-    "imagem": "img/91113bc952f2a74e.jpg",
-    "data": "2026-12-30T15:00:41.488Z"
   }
 ]
