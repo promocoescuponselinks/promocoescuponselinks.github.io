@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-4-body-splash-arabe-masculinos-200ml-citrico-amadeirado/up/mlbu6523644859",
+    "titulo": "ÁRABE PRO DIA A DIA",
+    "loja": "Mercado Livre",
+    "preco": 75,
+    "precoAntigo": 159.99,
+    "cupom": "",
+    "link": "https://meli.la/1y2sDcf",
+    "produto": "https://www.mercadolivre.com.br/kit-4-body-splash-arabe-masculinos-200ml-citrico-amadeirado/up/mlbu6523644859",
+    "imagem": "img/40613d59e0a1b36a.jpg",
+    "data": "2027-01-01T23:14:43.548Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-kolosh-masculino-h3761/up/mlbu4346285430",
     "titulo": "GENTE MAI QUE MÁQUINA É ESSA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/chinelo-ipanema-feminino-pluma-pop-27564/up/mlbu4174621636",
     "imagem": "img/6cefc00d6adba43a.jpg",
     "data": "2026-12-30T16:50:39.598Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/condicionado-inverter-airstage-essencial-aska18cpba/dp/b0gg69rs5r",
-    "titulo": "18K BTUS FUJITSU",
-    "loja": "Amazon",
-    "preco": 2915,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0GG69RS5R?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/condicionado-inverter-airstage-essencial-aska18cpba/dp/b0gg69rs5r",
-    "imagem": "img/a9c51bc923a90764.jpg",
-    "data": "2026-12-30T16:47:31.269Z"
   }
 ]
