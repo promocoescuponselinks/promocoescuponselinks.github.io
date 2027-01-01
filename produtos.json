@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1937528299/58221421667",
+    "titulo": "TROPA DOS QUE NÃO VIVEM SEM FONE",
+    "loja": "Shopee",
+    "preco": 94,
+    "precoAntigo": 170,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1937528299/58221421667?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1937528299/58221421667",
+    "imagem": "img/0f317509fd0903e0.jpg",
+    "data": "2027-01-01T22:08:45.906Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/258857310/58271090934",
+    "titulo": "BAIXOU DE VERDADE",
+    "loja": "Shopee",
+    "preco": 34.64,
+    "precoAntigo": 39.9,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/258857310/58271090934?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/258857310/58271090934",
+    "imagem": "img/8b902212172c7589.jpg",
+    "data": "2027-01-01T22:05:26.308Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-6294890390-tnis-on-running-cloud-macio-leve-oferta-black-friday-70off-_jm",
     "titulo": "É O BDO OU NUM É???",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/top-selene-com-bojo-removivel-fitness-sem-costura-alca-fina/up/mlbu3834110420",
     "imagem": "img/19ad6ab0b181bb9b.jpg",
     "data": "2026-12-30T16:25:45.912Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit3-short-futebol-bermuda-masculina-academia-treino-esporte/up/mlbu3017408765",
-    "titulo": "BERMA TOP PRO TREINO",
-    "loja": "Mercado Livre",
-    "preco": 78,
-    "precoAntigo": 129,
-    "cupom": "",
-    "link": "https://meli.la/1EDQ1ge",
-    "produto": "https://www.mercadolivre.com.br/kit3-short-futebol-bermuda-masculina-academia-treino-esporte/up/mlbu3017408765",
-    "imagem": "img/06fee02080f5fa18.jpg",
-    "data": "2026-12-30T16:17:30.872Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/deo-parfum-natura-ilia-florescer-50-ml/p/mlb39071880",
-    "titulo": "MUIÉ CHEIRANDO A FLORES",
-    "loja": "Mercado Livre",
-    "preco": 99,
-    "precoAntigo": 199.9,
-    "cupom": "",
-    "link": "https://meli.la/1XSg1z6",
-    "produto": "https://www.mercadolivre.com.br/deo-parfum-natura-ilia-florescer-50-ml/p/mlb39071880",
-    "imagem": "img/0f3545887da69395.jpg",
-    "data": "2026-12-30T16:12:40.745Z"
   }
 ]
