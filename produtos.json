@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://www.amazon.com.br/dp/b088z64c82",
+    "titulo": "3 CONTO CADA SABONETE DOVE",
+    "loja": "Amazon",
+    "preco": 26,
+    "precoAntigo": 44,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B088Z64C82?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b088z64c82",
+    "imagem": "img/22f3b771c03274a4.jpg",
+    "data": "2027-01-02T16:31:17.027Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-5715807752-biquini-3-pecas-conjunto-trikini-short-praia-tendncia-moda-_jm",
     "titulo": "KIT COMPLETO PRA CURTIR O VERÃO",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-3985772345-lava-loucas-8-servicos-brastemp-blf08bs-_jm",
     "imagem": "img/99ac96aab4977789.jpg",
     "data": "2026-12-30T20:43:01.803Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/heemli-organizador-guarda-roupa-dobravel-gaveta-branco/up/mlbu4013327211",
-    "titulo": "BAIXOU DE VERDADE",
-    "loja": "Mercado Livre",
-    "preco": 45,
-    "precoAntigo": 94.11,
-    "cupom": "LEVEAGORA35",
-    "link": "https://meli.la/2ZXQPMu",
-    "produto": "https://www.mercadolivre.com.br/heemli-organizador-guarda-roupa-dobravel-gaveta-branco/up/mlbu4013327211",
-    "imagem": "img/8d557a2c9a040c38.jpg",
-    "data": "2026-12-30T20:42:39.727Z"
   }
 ]
