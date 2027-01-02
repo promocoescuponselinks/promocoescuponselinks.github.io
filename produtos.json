@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/kit-2-camisetas-aramis-basic-lisa/up/mlbu5314963775",
+    "titulo": "ARAMIS QUE NÃO FURAM 🤪",
+    "loja": "Mercado Livre",
+    "preco": 169.99,
+    "precoAntigo": 499,
+    "cupom": "",
+    "link": "https://meli.la/1JCc2Vt",
+    "produto": "https://www.mercadolivre.com.br/kit-2-camisetas-aramis-basic-lisa/up/mlbu5314963775",
+    "imagem": "img/19fbcdc9e178d5f1.jpg",
+    "data": "2027-01-02T13:50:43.678Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/glosslicious-kit-fran-by-franciny-elkhe/p/mlb37946694",
+    "titulo": "DEIXA SEMPRE POR PERTO",
+    "loja": "Mercado Livre",
+    "preco": 41.39,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/1M1QzYB",
+    "produto": "https://www.mercadolivre.com.br/glosslicious-kit-fran-by-franciny-elkhe/p/mlb37946694",
+    "imagem": "img/18740ad9be92dd62.jpg",
+    "data": "2027-01-02T13:44:43.288Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/tenis-masculino-mizuno-creation-20-original-wave-caminhada/up/mlbu6477938717",
     "titulo": "CORRIDA DE LEI",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/kit-ferramentas-200-pecas-c-maleta-titanium-chaves-alicates-martelos-serra-aco-carbono-diy-oficina-casa/p/mlb35200276",
     "imagem": "img/acd0e01a5f14196e.jpg",
     "data": "2026-12-30T19:39:16.299Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b07xshscgn",
-    "titulo": "EU NÃO TENHO EDUCAÇÃO PRA COMER ISSO 🤤",
-    "loja": "Amazon",
-    "preco": 17,
-    "precoAntigo": 29,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B07XSHSCGN?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b07xshscgn",
-    "imagem": "img/dae19fdbd829a8fc.jpg",
-    "data": "2026-12-30T19:38:36.726Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/chuteira-de-campo-feminina-de-cano-alto-f50-sparkfus-adidas/up/mlbu3946320944",
-    "titulo": "A ZAGA SÓ VÊ A PLACA DESSA CHUTEIRA",
-    "loja": "Mercado Livre",
-    "preco": 258,
-    "precoAntigo": 499.99,
-    "cupom": "",
-    "link": "https://meli.la/2nLFNme",
-    "produto": "https://www.mercadolivre.com.br/chuteira-de-campo-feminina-de-cano-alto-f50-sparkfus-adidas/up/mlbu3946320944",
-    "imagem": "img/b935f8a2d7afd5e8.jpg",
-    "data": "2026-12-30T19:36:39.612Z"
   }
 ]
