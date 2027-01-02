@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/limpador-cremoso-original-500-cif/dp/b07dtnb6sy",
+    "titulo": "SUA CASA VAI FICAR UM BRINCO",
+    "loja": "Amazon",
+    "preco": 13.29,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B07DTNB6SY?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/limpador-cremoso-original-500-cif/dp/b07dtnb6sy",
+    "imagem": "img/4d459acf2e399b13.jpg",
+    "data": "2027-01-02T12:32:00.953Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/kit-9-pares-meias-kappa-algodao-cano-medio-conforto-original/up/mlbu5237188548",
+    "titulo": "N VAI FALTAR MEIA",
+    "loja": "Mercado Livre",
+    "preco": 61,
+    "precoAntigo": 99,
+    "cupom": "",
+    "link": "https://meli.la/2N6d8Uu",
+    "produto": "https://www.mercadolivre.com.br/kit-9-pares-meias-kappa-algodao-cano-medio-conforto-original/up/mlbu5237188548",
+    "imagem": "img/c1bcdd11456943b0.jpg",
+    "data": "2027-01-02T12:30:43.840Z"
+  },
+  {
+    "id": "ae:1005009045188656",
+    "titulo": "Saco de armazenamento dobrável para acampamento 30L impermeável isolado grande capacidade ",
+    "loja": "AliExpress",
+    "preco": 109.3,
+    "precoAntigo": 233.82,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c4qSbEAo",
+    "produto": "ae:1005009045188656",
+    "imagem": "img/e162663c7aa03a1e.jpg",
+    "data": "2027-01-02T12:24:34.048Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-2-saco-para-lavar-sapatos-na-maquina-de-lavar-pratico/up/mlbu3869115439",
     "titulo": "2 SACOS PRA LAVAR OS TÊNIS NA MÁQUINA POR 29 CONTO",
     "loja": "Mercado Livre",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/water-cooler-machenike-lc360w-360mm-branco/p/mlb70040707",
     "imagem": "img/e997f53cabec36b4.jpg",
     "data": "2026-12-30T19:08:39.672Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/porta-medalhas-corrida-de-rua-masculino-suporte-medalhas/up/mlbu3375684030",
-    "titulo": "PRA PENDURAR SUAS MEDALHAS DE PARTICIPAÇÃO",
-    "loja": "Mercado Livre",
-    "preco": 29,
-    "precoAntigo": 59,
-    "cupom": "",
-    "link": "https://meli.la/1GrAK81",
-    "produto": "https://www.mercadolivre.com.br/porta-medalhas-corrida-de-rua-masculino-suporte-medalhas/up/mlbu3375684030",
-    "imagem": "img/0f5100d07077930b.jpg",
-    "data": "2026-12-30T18:59:31.381Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pochete-esportiva-cinto-de-hidratacao-para-corrida-eps-5181-duas-garrafas-refil/p/mlb78718377",
-    "titulo": "NÃO ESQUEÇAM DE SE HIDRATAR",
-    "loja": "Mercado Livre",
-    "preco": 33,
-    "precoAntigo": 78,
-    "cupom": "",
-    "link": "https://meli.la/2XLY4Cg",
-    "produto": "https://www.mercadolivre.com.br/pochete-esportiva-cinto-de-hidratacao-para-corrida-eps-5181-duas-garrafas-refil/p/mlb78718377",
-    "imagem": "img/34f009ceb3051ce5.jpg",
-    "data": "2026-12-30T18:54:16.377Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0ch5ptdy1",
-    "titulo": "ESSE AQUI É BRABA",
-    "loja": "Amazon",
-    "preco": 81,
-    "precoAntigo": 219,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0CH5PTDY1?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0ch5ptdy1",
-    "imagem": "img/2a534ee3174ad746.jpg",
-    "data": "2026-12-30T18:50:41.749Z"
   }
 ]
