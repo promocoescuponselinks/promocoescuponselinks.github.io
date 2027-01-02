@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1541994310/23098686875",
+    "titulo": "LUZINHA INDIRETA MUDA TOTALMENTE A CASA",
+    "loja": "Shopee",
+    "preco": 32.98,
+    "precoAntigo": 99.94,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1541994310/23098686875?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1541994310/23098686875",
+    "imagem": "img/3ed6e157bde0a93f.jpg",
+    "data": "2027-01-02T09:58:55.281Z"
+  },
+  {
     "id": "ae:1005006677981770",
     "titulo": "Fones de ouvido esportivos sem fio originais Lenovo XT80 com microfones, display de energi",
     "loja": "AliExpress",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/interruptor-inteligente-forestory-touch-wi-fi-de-1-botao-para-alexa-e-google-home/p/mlb68021435",
     "imagem": "img/099e498af9006bb3.jpg",
     "data": "2026-12-30T18:10:39.698Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/mochila-masculina-impermeavel-faculdade-alca-reforcada-preto/up/mlbu3549581342",
-    "titulo": "DÁ ATÉ PRA TOMAR BANHO USANDO ELA SE QUISER",
-    "loja": "Mercado Livre",
-    "preco": 42.55,
-    "precoAntigo": 78.87,
-    "cupom": "MEGADESCONTO",
-    "link": "https://meli.la/1LfUVvx",
-    "produto": "https://www.mercadolivre.com.br/mochila-masculina-impermeavel-faculdade-alca-reforcada-preto/up/mlbu3549581342",
-    "imagem": "img/c66ca7d878d66483.jpg",
-    "data": "2026-12-30T18:08:40.010Z"
   }
 ]
