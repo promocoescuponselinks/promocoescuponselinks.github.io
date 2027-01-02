@@ -1,5 +1,17 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/1686293292/58217297888",
+    "titulo": "PEGA LOGO CARA",
+    "loja": "Shopee",
+    "preco": 65.23,
+    "precoAntigo": 151.7,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/1686293292/58217297888?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/1686293292/58217297888",
+    "imagem": "img/57077497ee67e635.jpg",
+    "data": "2027-01-02T11:20:47.226Z"
+  },
+  {
     "id": "https://produto.mercadolivre.com.br/mlb-3827168491-tnis-fila-racer-speedzone-masculino-_jm",
     "titulo": "PROS MANOS QUE PAGAM PRA CORRER NA RUA",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/chaleira-eletrica-kian-18l-inox-vermelha-ch-100-premium-cor-vermelho/p/mlb49706760",
     "imagem": "img/41146aa5e9d7b3ef.jpg",
     "data": "2026-12-30T18:34:39.443Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/bone-ess-no1-logo-baseball-puma/p/mlb56108046",
-    "titulo": "TÁ BARATO TAMPAR AS ENTRADAS",
-    "loja": "Mercado Livre",
-    "preco": 70,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/12GEECK",
-    "produto": "https://www.mercadolivre.com.br/bone-ess-no1-logo-baseball-puma/p/mlb56108046",
-    "imagem": "img/1157d6ac048e8638.jpg",
-    "data": "2026-12-30T18:31:46.543Z"
   }
 ]
