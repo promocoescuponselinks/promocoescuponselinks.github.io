@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://www.amazon.com.br/jagermeister-licor-cold-brew/dp/b0f44ctfrq",
+    "titulo": "ESSE AÍ QUE FAZ O URUBU PERDER O RUMO",
+    "loja": "Amazon",
+    "preco": 142.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0F44CTFRQ?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/jagermeister-licor-cold-brew/dp/b0f44ctfrq",
+    "imagem": "img/c1fb8c16471bdbba.jpg",
+    "data": "2027-01-02T12:44:01.059Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/perfume-banderas-the-icon-eau-de-toilette-100-ml/p/mlb1034081170",
+    "titulo": "TÃO CHEIROSO QUE É QUASE HERÓICO",
+    "loja": "Mercado Livre",
+    "preco": 137,
+    "precoAntigo": 269,
+    "cupom": "",
+    "link": "https://meli.la/2xtvPPi",
+    "produto": "https://www.mercadolivre.com.br/perfume-banderas-the-icon-eau-de-toilette-100-ml/p/mlb1034081170",
+    "imagem": "img/64a31464ae2bc8bd.jpg",
+    "data": "2027-01-02T12:40:44.553Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/mini-compressor-digital-portatil-bomba-de-encher-pneus-bola-inflavel-para-carro-moto-bicicleta-com-calibrador-de-ar-preto/p/mlb57490795",
+    "titulo": "SUA BICICLETA NUNCA MAIS FICA DE RODA MURCHA",
+    "loja": "Mercado Livre",
+    "preco": 61.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2J8WbUH",
+    "produto": "https://www.mercadolivre.com.br/mini-compressor-digital-portatil-bomba-de-encher-pneus-bola-inflavel-para-carro-moto-bicicleta-com-calibrador-de-ar-preto/p/mlb57490795",
+    "imagem": "img/50ecf6d709b6ea9d.jpg",
+    "data": "2027-01-02T12:35:00.960Z"
+  },
+  {
     "id": "https://www.amazon.com.br/limpador-cremoso-original-500-cif/dp/b07dtnb6sy",
     "titulo": "SUA CASA VAI FICAR UM BRINCO",
     "loja": "Amazon",
@@ -3562,41 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/chinelo-kivah-line-kenner/up/mlbu3968010010",
     "imagem": "img/5bfb50dce5837d3a.jpg",
     "data": "2026-12-30T19:14:39.624Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/pre-treino-evolution-300g-termogenico-melancia-soldiers-nutrition/p/mlb29149224",
-    "titulo": "TREINÃO VAI RENDER UMAS SÉRIES A MAIS",
-    "loja": "Mercado Livre",
-    "preco": 44.9,
-    "precoAntigo": 99,
-    "cupom": "",
-    "link": "https://meli.la/2q4DFhK",
-    "produto": "https://www.mercadolivre.com.br/pre-treino-evolution-300g-termogenico-melancia-soldiers-nutrition/p/mlb29149224",
-    "imagem": "img/50e98d8d2c91505e.jpg",
-    "data": "2026-12-30T19:12:39.334Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/kit-4-garra-jacare-reforcada-800a-p-cabo-de-bateria-chupeta/up/mlbu609034177",
-    "titulo": "ACHADO DO DIA",
-    "loja": "Mercado Livre",
-    "preco": 43,
-    "precoAntigo": 59.78,
-    "cupom": "SUPERPROMO15",
-    "link": "https://meli.la/2LoYjWH",
-    "produto": "https://www.mercadolivre.com.br/kit-4-garra-jacare-reforcada-800a-p-cabo-de-bateria-chupeta/up/mlbu609034177",
-    "imagem": "img/dc8c2c7250d67480.jpg",
-    "data": "2026-12-30T19:10:39.994Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/water-cooler-machenike-lc360w-360mm-branco/p/mlb70040707",
-    "titulo": "CHAME MEU PC DE POLO NORTE ❄️",
-    "loja": "Mercado Livre",
-    "preco": 124,
-    "precoAntigo": 359.36,
-    "cupom": "",
-    "link": "https://meli.la/1YvuWUp",
-    "produto": "https://www.mercadolivre.com.br/water-cooler-machenike-lc360w-360mm-branco/p/mlb70040707",
-    "imagem": "img/e997f53cabec36b4.jpg",
-    "data": "2026-12-30T19:08:39.672Z"
   }
 ]
