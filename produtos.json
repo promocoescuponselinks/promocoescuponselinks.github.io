@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/carregador-turbo-v8-micro-usb-para-samsung-motorola-lg-xiaomi-asus-cabo-reforcado-alta-qualidade-personalized-view/p/mlb85090837",
+    "titulo": "LEVA SEU CELULAR PRA PASSEAR",
+    "loja": "Mercado Livre",
+    "preco": 19,
+    "precoAntigo": 39.79,
+    "cupom": "",
+    "link": "https://meli.la/2aymVRD",
+    "produto": "https://www.mercadolivre.com.br/carregador-turbo-v8-micro-usb-para-samsung-motorola-lg-xiaomi-asus-cabo-reforcado-alta-qualidade-personalized-view/p/mlb85090837",
+    "imagem": "img/8f34d8f12178b240.jpg",
+    "data": "2027-01-02T14:38:43.801Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-3973130965-kit-5-camisetas-femininas-baby-look-basica-lisa-algodo-_jm",
+    "titulo": "UMA PRA CADA DIA DA SEMANA",
+    "loja": "Mercado Livre",
+    "preco": 77,
+    "precoAntigo": 114.53,
+    "cupom": "",
+    "link": "https://meli.la/18U4pD9",
+    "produto": "https://produto.mercadolivre.com.br/mlb-3973130965-kit-5-camisetas-femininas-baby-look-basica-lisa-algodo-_jm",
+    "imagem": "img/3b80c9f174644107.jpg",
+    "data": "2027-01-02T14:34:43.914Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/mega-3-epa-dha-120-caps-dark-lab/p/mlb60940040",
     "titulo": "SÓ NÃO PODE ESQUECER DE TOMAR",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/mala-de-treino-mizuno-gym-cor-preto/p/mlb53339057",
     "imagem": "img/bb911f801a53c6c1.jpg",
     "data": "2026-12-30T19:53:31.485Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0c2r9ddpj/ref=cm_sw_r_as_gl_apa_gl_i_9yphhh2xcs76z0ye0yde",
-    "titulo": "CIF RESOLVE TUDO",
-    "loja": "Amazon",
-    "preco": 15,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C2R9DDPJ?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0c2r9ddpj/ref=cm_sw_r_as_gl_apa_gl_i_9yphhh2xcs76z0ye0yde",
-    "imagem": "img/2e70294329c40983.jpg",
-    "data": "2026-12-30T19:52:45.890Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b0c7dlxv6q/ref=cm_sw_r_as_gl_apa_gl_i_x1vkvrv6nfk0g8gw4g3f",
-    "titulo": "12 REAIS PRA FACILITAR SUA VIDA",
-    "loja": "Amazon",
-    "preco": 12,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B0C7DLXV6Q?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b0c7dlxv6q/ref=cm_sw_r_as_gl_apa_gl_i_x1vkvrv6nfk0g8gw4g3f",
-    "imagem": "img/0dc28ce36442c5b3.jpg",
-    "data": "2026-12-30T19:50:49.099Z"
   }
 ]
