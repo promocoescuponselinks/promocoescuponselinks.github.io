@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/fruteira-de-mesa-3-andares-cesto-de-frutas-legumes-multiuso/p/mlb45047643",
+    "titulo": "SUAS FRUTAS VIRAM DECORAÇÃO PRA CASA",
+    "loja": "Mercado Livre",
+    "preco": 39.61,
+    "precoAntigo": 52.91,
+    "cupom": "MELICOMPRAAI",
+    "link": "https://meli.la/2K7oD8h",
+    "produto": "https://www.mercadolivre.com.br/fruteira-de-mesa-3-andares-cesto-de-frutas-legumes-multiuso/p/mlb45047643",
+    "imagem": "img/39c9e454ab04ef49.jpg",
+    "data": "2027-01-02T10:40:43.615Z"
+  },
+  {
+    "id": "https://shopee.com.br/opaanlp/451332066/22293506157",
+    "titulo": "SÓ NÃO PEGA QUEM N QUER AQUI",
+    "loja": "Shopee",
+    "preco": 17.99,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/451332066/22293506157?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/451332066/22293506157",
+    "imagem": "img/86a2022fdc8cf59a.jpg",
+    "data": "2027-01-02T10:38:46.879Z"
+  },
+  {
     "id": "https://shopee.com.br/opaanlp/1541994310/23098686875",
     "titulo": "LUZINHA INDIRETA MUDA TOTALMENTE A CASA",
     "loja": "Shopee",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/caixa-de-som-caixinha-bluetooth-led-grande-2-alto-falante-duplo-led-usb-pendrive/p/mlb48932213",
     "imagem": "img/1772f9f9a67499cf.jpg",
     "data": "2026-12-30T18:21:16.381Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/relogio-garmin-forerunner-165-gps-amoled-43-mm-preto-cinza/p/mlb34229153",
-    "titulo": "SMARTWATCH PRA QUEM NÃO PARA UM MINUTO ⌚🔥",
-    "loja": "Mercado Livre",
-    "preco": 1408,
-    "precoAntigo": 2797.9,
-    "cupom": "",
-    "link": "https://meli.la/16G4kTZ",
-    "produto": "https://www.mercadolivre.com.br/relogio-garmin-forerunner-165-gps-amoled-43-mm-preto-cinza/p/mlb34229153",
-    "imagem": "img/3113cdf139318cec.jpg",
-    "data": "2026-12-30T18:14:39.369Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/interruptor-inteligente-forestory-touch-wi-fi-de-1-botao-para-alexa-e-google-home/p/mlb68021435",
-    "titulo": "OLHA O PREÇO DISSO",
-    "loja": "Mercado Livre",
-    "preco": 47,
-    "precoAntigo": 150.99,
-    "cupom": "",
-    "link": "https://meli.la/1DcAcPe",
-    "produto": "https://www.mercadolivre.com.br/interruptor-inteligente-forestory-touch-wi-fi-de-1-botao-para-alexa-e-google-home/p/mlb68021435",
-    "imagem": "img/099e498af9006bb3.jpg",
-    "data": "2026-12-30T18:10:39.698Z"
   }
 ]
