@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://produto.mercadolivre.com.br/mlb-6172401058-kit-4-tapetes-banheiro-antiderrapantes-eficazes-e-magicos-_jm",
+    "titulo": "APESAR DO NOME ELE NÃO VOA OK",
+    "loja": "Mercado Livre",
+    "preco": 38.84,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://meli.la/2e2QZpm",
+    "produto": "https://produto.mercadolivre.com.br/mlb-6172401058-kit-4-tapetes-banheiro-antiderrapantes-eficazes-e-magicos-_jm",
+    "imagem": "img/01103a66b8c5d475.jpg",
+    "data": "2027-01-02T11:00:43.575Z"
+  },
+  {
+    "id": "ae:1005012099532999",
+    "titulo": "Saco de armazenamento para filamento de impressora 3D em tecido não tecido com janela tran",
+    "loja": "AliExpress",
+    "preco": 16.59,
+    "precoAntigo": 33.18,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c3isT3qy",
+    "produto": "ae:1005012099532999",
+    "imagem": "img/1b4ec2aac5ebfc24.jpg",
+    "data": "2027-01-02T10:54:36.283Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/fruteira-de-mesa-3-andares-cesto-de-frutas-legumes-multiuso/p/mlb45047643",
     "titulo": "SUAS FRUTAS VIRAM DECORAÇÃO PRA CASA",
     "loja": "Mercado Livre",
@@ -3574,29 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4104507061-kit-10-pares-meias-zhamaro-algodo-sapatilha-invisivel-_jm",
     "imagem": "img/a0631d0c9bc85e87.jpg",
     "data": "2026-12-30T18:28:39.224Z"
-  },
-  {
-    "id": "ae:1005007170841697",
-    "titulo": "Fita LED RGB USB 5V com Controle Inteligente via APP Bluetooth, Sincronização Musical e Lu",
-    "loja": "AliExpress",
-    "preco": 13.89,
-    "precoAntigo": 28.94,
-    "cupom": "",
-    "link": "https://s.click.aliexpress.com/e/_c35ydoFA",
-    "produto": "ae:1005007170841697",
-    "imagem": "img/4a6b7d2d376fcc59.jpg",
-    "data": "2026-12-30T18:24:34.718Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/caixa-de-som-caixinha-bluetooth-led-grande-2-alto-falante-duplo-led-usb-pendrive/p/mlb48932213",
-    "titulo": "SUAS FESTAS DE FIM DE ANO MERECEM",
-    "loja": "Mercado Livre",
-    "preco": 127,
-    "precoAntigo": 198,
-    "cupom": "",
-    "link": "https://meli.la/2XapRAK",
-    "produto": "https://www.mercadolivre.com.br/caixa-de-som-caixinha-bluetooth-led-grande-2-alto-falante-duplo-led-usb-pendrive/p/mlb48932213",
-    "imagem": "img/1772f9f9a67499cf.jpg",
-    "data": "2026-12-30T18:21:16.381Z"
   }
 ]
