@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://shopee.com.br/opaanlp/902298974/58252984984",
+    "titulo": "A SALA FICOU CHIQUE SEM AVISAR ✨",
+    "loja": "Shopee",
+    "preco": 66.88,
+    "precoAntigo": 133.76,
+    "cupom": "",
+    "link": "https://shopee.com.br/opaanlp/902298974/58252984984?__mobile__=1&exp_group=rollout&mmp_pid=an_18328560568&utm_source=an_18328560568&utm_medium=affiliates&utm_campaign=bot",
+    "produto": "https://shopee.com.br/opaanlp/902298974/58252984984",
+    "imagem": "img/9537d62fdc418410.jpg",
+    "data": "2027-01-02T14:10:46.070Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/tenis-mizuno-rider-3-masculino-academia-envio-imediato/up/mlbu6149615379",
+    "titulo": "MIZUNO VIRA AMIGO PRA VIDA TODA",
+    "loja": "Mercado Livre",
+    "preco": 110,
+    "precoAntigo": 400,
+    "cupom": "",
+    "link": "https://meli.la/2ZdYCxA",
+    "produto": "https://www.mercadolivre.com.br/tenis-mizuno-rider-3-masculino-academia-envio-imediato/up/mlbu6149615379",
+    "imagem": "img/ac67b6ac3c85e036.jpg",
+    "data": "2027-01-02T14:06:44.500Z"
+  },
+  {
     "id": "ae:1005007345613255",
     "titulo": "Bluetooth LED Lights Strip 5050, Smart App, Controle remoto, Lâmpada de diodo flexível, Fi",
     "loja": "AliExpress",
@@ -3574,29 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/esteira-ergometrica-eletrica-dobravel-residencial-cardio/up/mlbu4760101286",
     "imagem": "img/760d64dc02775970.jpg",
     "data": "2026-12-30T19:46:01.308Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/headset-gamer-redragon-zeus-lite-preto-drivers-53mm-com-microfone-removivel/p/mlb48468943",
-    "titulo": "OUVA OS PASSOS DE LONGE",
-    "loja": "Mercado Livre",
-    "preco": 120.71,
-    "precoAntigo": null,
-    "cupom": "",
-    "link": "https://meli.la/2iYtkpW",
-    "produto": "https://www.mercadolivre.com.br/headset-gamer-redragon-zeus-lite-preto-drivers-53mm-com-microfone-removivel/p/mlb48468943",
-    "imagem": "img/6edfbb8ff14e8a1c.jpg",
-    "data": "2026-12-30T19:44:40.831Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/tanquinho-itatiaia-10kg-lavadora-semiautomatica-branca-127v/up/mlbu4147878942",
-    "titulo": "BAIXOU DE VERDADE",
-    "loja": "Mercado Livre",
-    "preco": 331,
-    "precoAntigo": 811.25,
-    "cupom": "MEUDESCONTAO",
-    "link": "https://meli.la/2ghXLZE",
-    "produto": "https://www.mercadolivre.com.br/tanquinho-itatiaia-10kg-lavadora-semiautomatica-branca-127v/up/mlbu4147878942",
-    "imagem": "img/1be98b0990fb522b.jpg",
-    "data": "2026-12-30T19:40:39.590Z"
   }
 ]
