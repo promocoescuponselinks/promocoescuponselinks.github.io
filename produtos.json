@@ -1,5 +1,17 @@
 [
   {
+    "id": "ae:1005007306784123",
+    "titulo": "Suporte para celular de alta qualidade, cabeceira preguiçosa, ipad, tablet, suporte cantil",
+    "loja": "AliExpress",
+    "preco": 33.69,
+    "precoAntigo": 72.06,
+    "cupom": "",
+    "link": "https://s.click.aliexpress.com/e/_c45CvT64",
+    "produto": "ae:1005007306784123",
+    "imagem": "img/86c15ffcd9889918.jpg",
+    "data": "2027-01-02T00:24:34.439Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/caixa-termica-termolar-suv-cooler-20-l-com-alca-e-porta-copos/p/mlb21963843",
     "titulo": "ESSE AQUI NA PRAIA É GOAT DEMAIS",
     "loja": "Mercado Livre",
@@ -3586,17 +3598,5 @@
     "produto": "https://produto.mercadolivre.com.br/mlb-4012769899-kit-2-jaquetas-corta-vento-rock-saints-liso-com-capuz-_jm",
     "imagem": "img/fcc14abc99b558f0.jpg",
     "data": "2026-12-30T17:01:01.448Z"
-  },
-  {
-    "id": "https://produto.mercadolivre.com.br/mlb-4510456376-karsten-empire-fio-cardado-jogo-de-banho-cor-branco-_jm",
-    "titulo": "TOALHAS DE HOTEL SÓ QUE EM CASA",
-    "loja": "Mercado Livre",
-    "preco": 72,
-    "precoAntigo": 189.9,
-    "cupom": "",
-    "link": "https://meli.la/2xcH4Z6",
-    "produto": "https://produto.mercadolivre.com.br/mlb-4510456376-karsten-empire-fio-cardado-jogo-de-banho-cor-branco-_jm",
-    "imagem": "img/04fe6c11cfdb1276.jpg",
-    "data": "2026-12-30T17:00:40.277Z"
   }
 ]
