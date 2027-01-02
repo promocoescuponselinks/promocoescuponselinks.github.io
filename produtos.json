@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.mercadolivre.com.br/tenis-masculino-mizuno-creation-20-original-wave-caminhada/up/mlbu6477938717",
+    "titulo": "CORRIDA DE LEI",
+    "loja": "Mercado Livre",
+    "preco": 90,
+    "precoAntigo": 415,
+    "cupom": "",
+    "link": "https://meli.la/1pFfC5E",
+    "produto": "https://www.mercadolivre.com.br/tenis-masculino-mizuno-creation-20-original-wave-caminhada/up/mlbu6477938717",
+    "imagem": "img/44160c355e6fa784.jpg",
+    "data": "2027-01-02T13:32:43.791Z"
+  },
+  {
+    "id": "https://www.amazon.com.br/dp/b0hh5cvpgh",
+    "titulo": "MONITORANDO OS RESULTADOS DO MONJAURO",
+    "loja": "Amazon",
+    "preco": 25,
+    "precoAntigo": null,
+    "cupom": "",
+    "link": "https://www.amazon.com.br/dp/B0HH5CVPGH?tag=achadin022061-20",
+    "produto": "https://www.amazon.com.br/dp/b0hh5cvpgh",
+    "imagem": "img/9d03e4bfa3548934.jpg",
+    "data": "2027-01-02T13:30:31.933Z"
+  },
+  {
+    "id": "https://produto.mercadolivre.com.br/mlb-5094751434-bermuda-masculina-jeans-short-tradicional-com-elastano-_jm",
+    "titulo": "COM ELASTANO PRA SENTAR NO CHURRASCO",
+    "loja": "Mercado Livre",
+    "preco": 42,
+    "precoAntigo": 71,
+    "cupom": "",
+    "link": "https://meli.la/1Em4pe1",
+    "produto": "https://produto.mercadolivre.com.br/mlb-5094751434-bermuda-masculina-jeans-short-tradicional-com-elastano-_jm",
+    "imagem": "img/e6c28fd066259034.jpg",
+    "data": "2027-01-02T13:27:30.692Z"
+  },
+  {
+    "id": "https://www.mercadolivre.com.br/fone-de-ouvido-on-ear-jbl-tune-530bt-jbl-pure-bass-drivers-de-33-mm-bluetooth-60-multiponto-2-microfones-beamforming-carga-rapida-ate-76h-de-bateria-e-app-jbl-headphones-azul/p/mlb65553357",
+    "titulo": "FONEZÃO DA JBL PRO SEU TREINO",
+    "loja": "Mercado Livre",
+    "preco": 188,
+    "precoAntigo": 299.99,
+    "cupom": "",
+    "link": "https://meli.la/1SkUURk",
+    "produto": "https://www.mercadolivre.com.br/fone-de-ouvido-on-ear-jbl-tune-530bt-jbl-pure-bass-drivers-de-33-mm-bluetooth-60-multiponto-2-microfones-beamforming-carga-rapida-ate-76h-de-bateria-e-app-jbl-headphones-azul/p/mlb65553357",
+    "imagem": "img/4f583e2ded7b1269.jpg",
+    "data": "2027-01-02T13:24:43.824Z"
+  },
+  {
     "id": "https://www.mercadolivre.com.br/kit-4-camisetas-canelada-americana-masculina-ribana-premium/up/mlbu3851212046",
     "titulo": "CANELADA TÁ NA MODA AGORA",
     "loja": "Mercado Livre",
@@ -3550,53 +3598,5 @@
     "produto": "https://www.mercadolivre.com.br/chuteira-de-campo-feminina-de-cano-alto-f50-sparkfus-adidas/up/mlbu3946320944",
     "imagem": "img/b935f8a2d7afd5e8.jpg",
     "data": "2026-12-30T19:36:39.612Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/potes-hermeticos-electrolux-de-vidro-quadrados-4-unidades/p/mlb31064407",
-    "titulo": "POTES DE QUALIDADE PRA SUA MARMITA",
-    "loja": "Mercado Livre",
-    "preco": 34,
-    "precoAntigo": 87,
-    "cupom": "",
-    "link": "https://meli.la/2C4nqVb",
-    "produto": "https://www.mercadolivre.com.br/potes-hermeticos-electrolux-de-vidro-quadrados-4-unidades/p/mlb31064407",
-    "imagem": "img/01c73d9c92e9d8fc.jpg",
-    "data": "2026-12-30T19:34:01.444Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/compressor-de-ar-calibrador-digital-mini-portatil-powerbank-4000mah-lanterna-led-bivolt-para-carro-moto-e-pneus/p/mlb67142285",
-    "titulo": "PEQUENO, PORTÁTIL E PRONTO PRA SALVAR O ROLÊ",
-    "loja": "Mercado Livre",
-    "preco": 75,
-    "precoAntigo": 199.98,
-    "cupom": "",
-    "link": "https://meli.la/1ShnboF",
-    "produto": "https://www.mercadolivre.com.br/compressor-de-ar-calibrador-digital-mini-portatil-powerbank-4000mah-lanterna-led-bivolt-para-carro-moto-e-pneus/p/mlb67142285",
-    "imagem": "img/9b749b87175ff6e4.jpg",
-    "data": "2026-12-30T19:32:39.953Z"
-  },
-  {
-    "id": "https://www.amazon.com.br/dp/b000030000",
-    "titulo": "VAI SER A DIVERSÃO DA CRIANÇADA",
-    "loja": "Amazon",
-    "preco": 114,
-    "precoAntigo": 199,
-    "cupom": "",
-    "link": "https://www.amazon.com.br/dp/B000030000?tag=achadin022061-20",
-    "produto": "https://www.amazon.com.br/dp/b000030000",
-    "imagem": "img/4046dae27c2b9dcd.jpg",
-    "data": "2026-12-30T19:22:01.915Z"
-  },
-  {
-    "id": "https://www.mercadolivre.com.br/natura-homem-aromaticos-deo-colonia-100-ml/up/mlbu3028283984",
-    "titulo": "HOMIS APAREÇAM",
-    "loja": "Mercado Livre",
-    "preco": 111,
-    "precoAntigo": 413,
-    "cupom": "",
-    "link": "https://meli.la/22MNabQ",
-    "produto": "https://www.mercadolivre.com.br/natura-homem-aromaticos-deo-colonia-100-ml/up/mlbu3028283984",
-    "imagem": "img/fdac6d36e5f449a1.jpg",
-    "data": "2026-12-30T19:20:39.695Z"
   }
 ]
